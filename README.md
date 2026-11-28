@@ -25,3 +25,7 @@ Use `reviewedVector` in an approved question to prefer a reviewed SVG under `pub
 For approved JEE formats with typeset mathematics embedded as images, a reviewed `sourcePrompt` entry can use the original prompt and four separate option crops. Record the ordered option IDs in `expectedOptionIds`. The importer checks that order against the official paper and grades using the final key. Use `deferredQuestions` for items that need a figure redraw or further extraction review.
 
 Worked solutions can declare `originalSolution.expectedOptionId` and parallel ordered lists in `originalSolution.steps.en` and `originalSolution.steps.hi`. Each list needs at least two substantive steps. The importer checks the expected option against the final key before publishing either language. Lesson pages report how many questions have explanations. Practice and timed tests can be filtered to questions with worked solutions.
+
+## Original Practice
+
+Approved chapter banks in `data/original.mjs` use deterministic, checked problem templates. A bank generates 500 questions with bilingual worked steps, per exam/subject/chapter, at build time. Original questions have stable IDs and a separate practice and test entry point. They carry no exam year or official-key label. The build rejects duplicate prompts, ambiguous choices and incomplete language pairs. Add a chapter through reviewed templates rather than relabeling generated questions as PYQs.

@@ -68,7 +68,7 @@ function solution(q){
   return `<section class="solution"><h3>${available?'Worked solution':'Answer review'}</h3>
     ${available?`<div class="tabs" aria-label="Solution language">${[['en','English'],['hi','Hinglish']].map(([key,value])=>`<button class="button light" data-lang="${key}" aria-pressed="${data.language===key}">${value}</button>`).join('')}</div>`:''}
     ${state}${available?renderExplanation(q,data.language)+diagram(q.solutionDiagram,q.solutionAlt):q.solutionUrl?'':'<p>Worked solution pending.</p>'}
-    <p class="solution-answer"><strong>${q.demo?'Demo answer':'Official answer'} · ${label(q.answer,q)}${q.options[q.answer]?' · '+escape(q.options[q.answer]):''}</strong>${q.optionDiagrams?.[q.answer]?`<img class="answer-image" src="${escape(q.optionDiagrams[q.answer])}" alt="${escape('Correct option '+label(q.answer,q))}">`:''}</p>
+    <p class="solution-answer"><strong>${q.original?'Answer':q.demo?'Demo answer':'Official answer'} · ${label(q.answer,q)}${q.options[q.answer]?' · '+escape(q.options[q.answer]):''}</strong>${q.optionDiagrams?.[q.answer]?`<img class="answer-image" src="${escape(q.optionDiagrams[q.answer])}" alt="${escape('Correct option '+label(q.answer,q))}">`:''}</p>
     ${q.solutionUrl&&!available?`<p><a href="${escape(q.solutionUrl)}">${escape(q.attribution?'View solution on '+q.attribution:'View matched solution')} ↗</a></p>`:''}
     <a href="/report?id=${encodeURIComponent(q.id)}">Report an error</a></section>`;
 }
@@ -90,17 +90,41 @@ if(target){
         const render=()=>{target.innerHTML=solution(q);language(target,render);};
         render();
       }
-    }else practice(catalog,target);
+    }else{
+      const banks=catalog.originalLessons||[];
+      const original=banks.find(bank=>bank.id===params.get('original'));
+      if(params.has('original')&&!original&&page==='/practice'){
+        target.innerHTML='<p>This Original Practice lesson is unavailable. <a href="/chapters">Browse chapters</a>.</p>';
+      }else{
+        const saved=page==='/bookmarks'?data.bookmarks:page==='/revision'?data.wrong:null;
+        const savedLessons=saved?new Set([...saved].filter(id=>id.startsWith('original:')).map(id=>id.split(':')[1])):new Set();
+        const toLoad=original?[original]:banks.filter(bank=>savedLessons.has(bank.id));
+        const results=await Promise.allSettled(toLoad.map(async bank=>{
+          const response=await fetch('/original/'+bank.id+'.json');
+          if(!response.ok)throw Error('original bank');
+          return response.json();
+        }));
+        if(original&&results[0].status==='rejected')throw results[0].reason;
+        const loaded=results.flatMap(result=>result.status==='fulfilled'?result.value:[]);
+        catalog.questions=original?loaded:[...catalog.questions,...loaded];
+        practice(catalog,target,original,results.some(result=>result.status==='rejected'));
+      }
+    }
   }catch{target.textContent='Questions could not load. Refresh to try again.';}
 }
-function practice(catalog,root){
+function practice(catalog,root,original,partial){
   const timed=params.get('mode')==='timed'&&page==='/practice';
   if(timed){$('h1').textContent='Timed tests';$('#practiceSubtitle').textContent='Build a timed set. Each correct answer earns 4 marks and each incorrect answer loses 1 mark.';}
+  if(original){
+    $('h1').textContent=timed?'Timed Original Practice':'Original Practice';
+    $('#practiceSubtitle').textContent=original.exam+' · '+original.subject+' · '+original.chapter;
+  }
   if(page==='/bookmarks')$('#practiceSubtitle').textContent='Review questions saved on this device.';
   if(page==='/revision')$('#practiceSubtitle').textContent='Retry questions you missed. A correct attempt clears the question from this set.';
   const pool=catalog.questions.filter(q=>page==='/bookmarks'?data.bookmarks.has(q.id):page==='/revision'?data.wrong.has(q.id):true);
-  const fields=[['exam','Exam'],['year','Year'],['shift','Shift / booklet'],['subject','Subject'],['chapter','Chapter']];
+  const fields=original?[]:[['exam','Exam'],['year','Year'],['shift','Shift / booklet'],['subject','Subject'],['chapter','Chapter']];
   const filters=Object.fromEntries(fields.map(([key])=>[key,params.get(key)||'']));
+  let listingPage=0;
   let includeDemo=params.get('demo')==='1';
   let solvedOnly=params.get('solved')==='1';
   let set=[],current=0,selected={},checked=new Set(),deadline=0,clock,finished=false,revisit=false;
@@ -114,19 +138,27 @@ function practice(catalog,root){
   function catalogView(){
     clearInterval(clock);
     const matches=results();
+    const perPage=25;
+    const lastPage=Math.max(0,Math.ceil(matches.length/perPage)-1);
+    listingPage=Math.min(listingPage,lastPage);
+    const pageStart=listingPage*perPage;
+    const displayed=matches.slice(pageStart,pageStart+perPage);
     root.innerHTML=`<section class="panel">
+      ${partial?'<p>Some saved Original Practice questions could not load. Refresh to retry.</p>':''}
       <div class="filters">${fields.map(([key,title],index)=>{
         const options=[...new Set([...choices(index),...(filters[key]?[filters[key]]:[])])].sort();
         if(key==='year')options.reverse();
         return `<label>${title}<select aria-label="${title}" data-filter="${key}"><option value="">All</option>${options.map(val=>`<option ${filters[key]===val?'selected':''}>${escape(val)}</option>`).join('')}</select></label>`;
       }).join('')}</div>
-      ${page==='/practice'?`<label class="demo-toggle"><input id="show-demo" type="checkbox" ${includeDemo?'checked':''}> Include demo questions</label><label class="demo-toggle"><input id="solved-only" type="checkbox" ${solvedOnly?'checked':''}> Only questions with worked solutions</label>`:''}
-      <p>${matches.length} available · ${matches.filter(hasExplanation).length} with worked solutions${matches.some(q=>q.demo)?' · '+matches.filter(q=>q.demo).length+' demo':''}</p>
+      ${page==='/practice'&&!original?`<label class="demo-toggle"><input id="show-demo" type="checkbox" ${includeDemo?'checked':''}> Include demo questions</label><label class="demo-toggle"><input id="solved-only" type="checkbox" ${solvedOnly?'checked':''}> Only questions with worked solutions</label>`:''}
+      <p>${matches.length} ${original?'original questions':'available'} · ${matches.filter(hasExplanation).length} with worked solutions${matches.some(q=>q.demo)?' · '+matches.filter(q=>q.demo).length+' demo':''}</p>
+      ${timed&&original?'<label>Questions in this test<select id="test-length"><option value="10">10 questions</option><option value="20" selected>20 questions</option><option value="45">45 questions</option><option value="75">75 questions</option></select></label>':''}
       ${timed?'<label>Time limit<select id="duration"><option value="5">5 minutes</option><option value="10" selected>10 minutes</option><option value="20">20 minutes</option><option value="60">60 minutes</option><option value="180">180 minutes</option></select></label>':''}
-      <div class="actions"><button class="button primary" id="begin" ${matches.length?'':'disabled'}>${timed?'Start test':'Start practice'} →</button><button class="button light" id="reset">Reset filters</button>${page==='/practice'?`<a class="button light" href="/practice?${new URLSearchParams({...Object.fromEntries(Object.entries(filters).filter(([,value])=>value)),...(timed?{}:{mode:'timed'}),...(includeDemo?{demo:'1'}:{}),...(solvedOnly?{solved:'1'}:{})})}">${timed?'Switch to practice':'Use these filters for a timed test'}</a>`:''}</div>
-    </section>${matches.length&&!timed?`<section class="panel"><h2>Questions</h2><ul class="catalog-list">${matches.map((q,i)=>`<li><button class="button light" data-open="${i}">${escape(q.chapter)} · ${q.demo?'Demo':escape(q.officialId)}</button>${hasExplanation(q)?'<span class="question-worked">Worked solution</span>':''}</li>`).join('')}</ul></section>`:!matches.length?'<p>No questions match this set.</p>':''}`;
+      <div class="actions"><button class="button primary" id="begin" ${matches.length?'':'disabled'}>${timed?'Start test':'Start practice'} →</button>${original?'<a href="/chapters" class="button light">Browse chapters</a>':'<button class="button light" id="reset">Reset filters</button>'}${page==='/practice'?`<a class="button light" href="/practice?${new URLSearchParams({...Object.fromEntries(Object.entries(filters).filter(([,value])=>value)),...(timed?{}:{mode:'timed'}),...(original?{original:original.id}:{}),...(includeDemo?{demo:'1'}:{}),...(solvedOnly?{solved:'1'}:{})})}">${timed?'Switch to practice':'Use these filters for a timed test'}</a>`:''}</div>
+    </section>${matches.length&&!timed?`<section class="panel"><h2>Questions</h2><ul class="catalog-list">${displayed.map((q,i)=>`<li><button class="button light" data-open="${pageStart+i}">${q.original?(original?'Original question '+q.number:escape(q.chapter)+' · Original '+q.number):escape(q.chapter)+' · '+(q.demo?'Demo':escape(q.officialId))}</button>${hasExplanation(q)?'<span class="question-worked">Worked solution</span>':''}</li>`).join('')}</ul>${lastPage?`<nav class="actions" aria-label="Question pages"><button class="button light" data-list-page="-1" ${listingPage===0?'disabled':''}>Previous page</button><span>Page ${listingPage+1} of ${lastPage+1}</span><button class="button light" data-list-page="1" ${listingPage===lastPage?'disabled':''}>Next page</button></nav>`:''}</section>`:!matches.length?'<p>No questions match this set.</p>':''}`;
     root.querySelectorAll('[data-filter]').forEach(control=>control.onchange=()=>{
       filters[control.dataset.filter]=control.value;
+      listingPage=0;
       const key=control.dataset.filter;
       const changed=fields.findIndex(([field])=>field===key);
       fields.forEach(([field],index)=>{
@@ -135,11 +167,29 @@ function practice(catalog,root){
       catalogView();
       root.querySelector('[data-filter='+key+']')?.focus();
     });
-    if($('#show-demo'))$('#show-demo').onchange=event=>{includeDemo=event.target.checked;catalogView();$('#show-demo').focus();};
-    if($('#solved-only'))$('#solved-only').onchange=event=>{solvedOnly=event.target.checked;catalogView();$('#solved-only').focus();};
-    $('#reset').onclick=()=>{fields.forEach(([key])=>filters[key]='');catalogView();};
-    $('#begin').onclick=()=>start(matches,0,timed?Number($('#duration').value):0);
+    if($('#show-demo'))$('#show-demo').onchange=event=>{includeDemo=event.target.checked;listingPage=0;catalogView();$('#show-demo').focus();};
+    if($('#solved-only'))$('#solved-only').onchange=event=>{solvedOnly=event.target.checked;listingPage=0;catalogView();$('#solved-only').focus();};
+    if($('#reset'))$('#reset').onclick=()=>{fields.forEach(([key])=>filters[key]='');listingPage=0;catalogView();};
+    root.querySelectorAll('[data-list-page]').forEach(button=>button.onclick=()=>{
+      listingPage+=Number(button.dataset.listPage);
+      catalogView();
+      const next=root.querySelector('[data-list-page="'+button.dataset.listPage+'"]');
+      (next.disabled?root.querySelector('[data-open]'):next)?.focus();
+    });
+    $('#begin').onclick=()=>{
+      const length=$('#test-length');
+      const picked=length?sample(matches,Number(length.value)):matches;
+      start(picked,0,timed?Number($('#duration').value):0);
+    };
     root.querySelectorAll('[data-open]').forEach(button=>button.onclick=()=>start(matches,Number(button.dataset.open),0));
+  }
+  function sample(matches,count){
+    const items=[...matches];
+    for(let i=0;i<Math.min(count,items.length);i++){
+      const j=i+Math.floor(Math.random()*(items.length-i));
+      [items[i],items[j]]=[items[j],items[i]];
+    }
+    return items.slice(0,count);
   }
   function start(matches,index,minutes){
     set=matches;current=index;finished=false;revisit=false;selected={};checked=new Set();
@@ -174,7 +224,7 @@ function practice(catalog,root){
   function questionView(moveFocus=false){
     const q=set[current],reveal=finished||checked.has(q.id);
     const bookmark=data.bookmarks.has(q.id);
-    root.innerHTML=`<section class="panel"><div class="questionbar"><span>${current+1} / ${set.length} · ${escape(q.subject)} · ${escape(q.chapter)} · <strong>${q.demo?'DEMO':escape(q.year+' · '+q.shift)}</strong></span>${timed&&!finished?'<strong id="clock" role="timer"></strong>':''}<button class="button light" id="bookmark" aria-pressed="${bookmark}">${bookmark?'★ Saved':'☆ Bookmark'}</button></div>
+    root.innerHTML=`<section class="panel"><div class="questionbar"><span>${current+1} / ${set.length} · ${escape(q.subject)} · ${escape(q.chapter)} · <strong>${q.original?'Original Practice':q.demo?'DEMO':escape(q.year+' · '+q.shift)}</strong></span>${timed&&!finished?'<strong id="clock" role="timer"></strong>':''}<button class="button light" id="bookmark" aria-pressed="${bookmark}">${bookmark?'★ Saved':'☆ Bookmark'}</button></div>
       <h2 class="question-title math" tabindex="-1">${escape(q.prompt||'Use the question image below.')}</h2>${diagram(q.diagram,q.alt,q.sourcePrompt?'Enlarge question':'Enlarge diagram')}${q.questionImage?diagram(q.questionImage,'Original question '+q.officialId+' and numbered options from the booklet','Enlarge question'):''}
       <div class="options" aria-label="Answer options">${q.options.map((option,i)=>`<button class="option ${reveal?(i===q.answer?'correct':i===selected[q.id]?'wrong':''):''}" data-option="${i}" aria-pressed="${selected[q.id]===i}" ${reveal?'disabled':''}><span>${label(i,q)}</span>${escape(option||(!q.optionDiagrams?.[i]?'Option '+label(i,q):''))}${q.optionDiagrams?.[i]?`<img class="option-image" src="${escape(q.optionDiagrams[i])}" alt="${escape(q.optionAlts?.[i]||'Source image for option '+label(i,q))}">`:''}</button>`).join('')}</div>
       ${reveal?solution(q):''}

@@ -207,7 +207,22 @@
             "3475771795",
             "3475771796",
             "3475771797"
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "For a root r of x² + √3x − 16 = 0, multiply r² + √3r = 16 by r²³ and sum over the two roots. This gives P₂₅ + √3P₂₄ = 16P₂₃.",
+                "For a root s of x² + 3x − 1 = 0, multiply s² − 1 = −3s by s²³ and sum: Q₂₅ − Q₂₃ = −3Q₂₄.",
+                "The required expression is 16/2 − 3 = 5."
+              ],
+              "hi": [
+                "x² + √3x − 16 = 0 ke root r ke liye r² + √3r = 16 ko r²³ se multiply karke dono roots par jodo. P₂₅ + √3P₂₄ = 16P₂₃ milta hai.",
+                "x² + 3x − 1 = 0 ke root s ke liye s² − 1 = −3s ko s²³ se multiply karke jodo: Q₂₅ − Q₂₃ = −3Q₂₄.",
+                "Required expression 16/2 − 3 = 5 hai."
+              ]
+            },
+            "expectedOptionId": "3475771796"
+          }
         },
         {
           "id": "347577529",
@@ -1976,7 +1991,22 @@
             "3475771965",
             "3475771966",
             "3475771967"
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Read the construction as intended: solution 1 uses 10 mol per 10 L of water, and the added solute and water keep the same 1 mol per 1 L proportion.",
+                "Concentration-dependent intensive properties are therefore unchanged in the idealised setup. The total amount of solution changes.",
+                "Total Gibbs free energy is extensive. At fixed temperature, pressure and composition, it scales with amount, so that is the property that changes."
+              ],
+              "hi": [
+                "Diagram ka intended setup dekho: solution 1 mein 10 L water par 10 mol hain aur added solute aur water ka proportion bhi 1 L par 1 mol hai.",
+                "Idealised setup mein concentration-based intensive properties same hain. Solution ka total amount badalta hai.",
+                "Total Gibbs free energy extensive hai. Fixed temperature, pressure aur composition par amount ke saath scale karti hai, isliye woh badalti hai."
+              ]
+            },
+            "expectedOptionId": "3475771964"
+          }
         },
         {
           "id": "347577579",
@@ -4936,7 +4966,20 @@
             540.36,
             562.68,
             619.92
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Stress is force divided by cross-sectional area.",
+                "Divide force dimensions MLT⁻² by area dimensions L². The result is ML⁻¹T⁻², option 2."
+              ],
+              "hi": [
+                "Stress force divided by cross-sectional area hai.",
+                "Force ke dimensions MLT⁻² ko area ke L² se divide karo. ML⁻¹T⁻² milta hai, option 2."
+              ]
+            },
+            "expectedOptionId": "2"
+          }
         },
         {
           "id": "95",
@@ -5202,7 +5245,20 @@
             473.76,
             562.68,
             546.84
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Brewster's law gives tan iᵦ = n₂/n₁ for incidence from medium 1 into medium 2.",
+                "For the usual exam case of incidence from air into an optically denser medium, n₂/n₁ exceeds 1. Therefore 45° < iᵦ < 90°, option 1. If the direction were reversed, the angle could be below 45°."
+              ],
+              "hi": [
+                "Brewster law mein medium 1 se medium 2 mein tan iᵦ = n₂/n₁ hai.",
+                "Exam ke usual air-to-denser case mein n₂/n₁, 1 se zyada hai. Toh 45° < iᵦ < 90°, option 1. Direction reverse ho to angle 45° se kam bhi ho sakta hai."
+              ]
+            },
+            "expectedOptionId": "1"
+          }
         },
         {
           "id": "105",
@@ -5468,7 +5524,20 @@
             83.52,
             305.28,
             166.32
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Use 1 eV ≈ 1.602 × 10⁻¹⁹ J. To convert joules to electronvolts, divide by the joules in one eV.",
+                "10⁻²⁰/(1.602 × 10⁻¹⁹) ≈ 0.0624 eV. The nearest option is 0.06 eV."
+              ],
+              "hi": [
+                "1 eV ≈ 1.602 × 10⁻¹⁹ J use karo. Joules se electronvolts mein jaane ke liye ek eV ke joules se divide karo.",
+                "10⁻²⁰/(1.602 × 10⁻¹⁹) ≈ 0.0624 eV. Closest option 0.06 eV hai."
+              ]
+            },
+            "expectedOptionId": "1"
+          }
         },
         {
           "id": "116",
@@ -5687,7 +5756,20 @@
             83.52,
             305.28,
             184.68
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Use the Rayleigh criterion θ = 1.22λ/D for a circular objective.",
+                "Here λ = 600 × 10⁻⁹ m and D = 2 m, so θ = 1.22(600 × 10⁻⁹)/2 = 3.66 × 10⁻⁷ rad."
+              ],
+              "hi": [
+                "Circular objective ke liye Rayleigh criterion θ = 1.22λ/D lagao.",
+                "Yahan λ = 600 × 10⁻⁹ m aur D = 2 m hai. θ = 1.22(600 × 10⁻⁹)/2 = 3.66 × 10⁻⁷ rad."
+              ]
+            },
+            "expectedOptionId": "3"
+          }
         },
         {
           "id": "125",
@@ -5885,7 +5967,20 @@
             633.6,
             562.68,
             725.04
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Subtract with full precision first: 9.99 − 0.0099 = 9.9801 m.",
+                "In subtraction, round to the fewest decimal places of the inputs. Here 9.99 m has two decimal places, so report 9.98 m."
+              ],
+              "hi": [
+                "Pehle full precision mein subtract karo: 9.99 − 0.0099 = 9.9801 m.",
+                "Subtraction mein inputs ki sabse kam decimal places tak round karo. 9.99 m mein do hain, isliye 9.98 m report karo."
+              ]
+            },
+            "expectedOptionId": "4"
+          }
         },
         {
           "id": "133",
@@ -6386,7 +6481,20 @@
             185.04,
             562.68,
             287.28
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Use the first-order law t = ln(m₀/mₜ)/k because mass is proportional to remaining reactant concentration here.",
+                "The mass ratio is 2.0/0.2 = 10. So t = ln(10)/(4.606 × 10⁻³) ≈ 500 s."
+              ],
+              "hi": [
+                "First-order law t = ln(m₀/mₜ)/k use karo. Yahan mass remaining concentration ke proportional hai.",
+                "Mass ratio 2.0/0.2 = 10 hai. Toh t = ln(10)/(4.606 × 10⁻³) ≈ 500 s."
+              ]
+            },
+            "expectedOptionId": "1"
+          }
         },
         {
           "id": "154",
@@ -6772,7 +6880,20 @@
             261.36,
             305.28,
             347.76
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Increasing concentration puts more reactant particles in the same volume. At unchanged temperature, encounters per unit time become more frequent.",
+                "The energy barrier and heat of reaction are properties of the reaction under the stated conditions. The quantity that changes here is collision frequency, option 2."
+              ],
+              "hi": [
+                "Concentration badhne se same volume mein zyada reactant particles hote hain. Same temperature par per unit time collisions badh jaate hain.",
+                "Energy barrier aur heat of reaction stated conditions mein reaction ki properties hain. Yahan collision frequency badalti hai, option 2."
+              ]
+            },
+            "expectedOptionId": "2"
+          }
         },
         {
           "id": "169",
@@ -6835,7 +6956,20 @@
             646.92,
             305.28,
             730.08
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Positive deviation means the mixture has higher vapour pressure than Raoult's law predicts. This happens when unlike-molecule attractions are weaker than the original interactions overall.",
+                "In the listed textbook example, adding acetone disrupts ethanol's self-hydrogen-bonded network. The result is positive deviation for ethanol and acetone, option 3."
+              ],
+              "hi": [
+                "Positive deviation mein mixture ka vapour pressure Raoult's law prediction se higher hai. Yeh tab hota hai jab unlike-molecule attraction overall original interactions se weaker ho.",
+                "Listed textbook example mein acetone ethanol ki self-hydrogen-bonded network ko disrupt karta hai. Ethanol aur acetone positive deviation dete hain, option 3."
+              ]
+            },
+            "expectedOptionId": "3"
+          }
         },
         {
           "id": "172",
@@ -6898,7 +7032,20 @@
             604.44,
             562.68,
             728.64
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "A non-electrolyte has van ’t Hoff factor i = 1. Apply ΔT𝒻 = iK𝒻m.",
+                "The depression is 1 × 5.12 × 0.078 = 0.39936 K. Rounded to two decimal places it is 0.40 K."
+              ],
+              "hi": [
+                "Non-electrolyte ke liye van ’t Hoff factor i = 1 hai. ΔT𝒻 = iK𝒻m lagao.",
+                "Depression 1 × 5.12 × 0.078 = 0.39936 K hai. Do decimal places par 0.40 K."
+              ]
+            },
+            "expectedOptionId": "1"
+          }
         },
         {
           "id": "175",
@@ -9151,7 +9298,22 @@
             "6952781216",
             "6952781217",
             "6952781218"
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "At fixed temperature and volume, let x be the pressure decrease of A. By A → B + C, each product gains pressure x.",
+                "Total pressure is pₜ = (pᵢ − x) + x + x = pᵢ + x, so the remaining A pressure is 2pᵢ − pₜ.",
+                "Substitute in the integrated first-order law: k = (1/t) ln[pᵢ/(2pᵢ − pₜ)]."
+              ],
+              "hi": [
+                "Fixed temperature aur volume par A ka pressure decrease x lo. A → B + C se har product ka pressure x badhta hai.",
+                "Total pₜ = (pᵢ − x) + x + x = pᵢ + x hai. Bacha hua A pressure 2pᵢ − pₜ hai.",
+                "Integrated first-order law mein rakho: k = (1/t) ln[pᵢ/(2pᵢ − pₜ)]."
+              ]
+            },
+            "expectedOptionId": "6952781215"
+          }
         },
         {
           "id": "695278358",
@@ -9819,7 +9981,22 @@
             "6911212",
             "6911213",
             "6911214"
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Rewrite the kth product as (x + k + 1)² − 1 for k = 0 to n − 1. The equation says that the average of the squares is 5.",
+                "The mean of 1, …, n is (n + 1)/2 and their variance is (n² − 1)/12. So [x + (n + 1)/2]² = 5 − (n² − 1)/12.",
+                "The roots differ by 2, hence the right side equals 1. This gives n² = 49 and n = 7. The roots are −4 ± 1, so α = −5 and n + α = 2."
+              ],
+              "hi": [
+                "k = 0 se n − 1 tak product ko (x + k + 1)² − 1 likho. Equation se squares ka average 5 hai.",
+                "1, …, n ka mean (n + 1)/2 aur variance (n² − 1)/12 hai. Toh [x + (n + 1)/2]² = 5 − (n² − 1)/12.",
+                "Roots mein difference 2 hai, isliye right side 1 hai. n² = 49 se n = 7. Roots −4 ± 1 hain, toh α = −5 aur n + α = 2."
+              ]
+            },
+            "expectedOptionId": "6911213"
+          }
         },
         {
           "id": "6911212",
@@ -12186,7 +12363,22 @@
             "691121188",
             "691121189",
             "691121190"
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Initial acid molality is (19.5/78)/0.500 = 0.50 mol/kg. From ΔT𝒻 = iK𝒻m, i = 1/(1.86 × 0.50) ≈ 1.0753.",
+                "For HA ⇌ H⁺ + A⁻, i = 1 + α, so α ≈ 0.0753. Use C ≈ 0.50 mol/L as instructed.",
+                "Kₐ = Cα²/(1 − α) ≈ 0.00306. The closest option is 3 × 10⁻³."
+              ],
+              "hi": [
+                "Initial acid molality (19.5/78)/0.500 = 0.50 mol/kg hai. ΔT𝒻 = iK𝒻m se i = 1/(1.86 × 0.50) ≈ 1.0753.",
+                "HA ⇌ H⁺ + A⁻ ke liye i = 1 + α, toh α ≈ 0.0753. Question ke mutabik C ≈ 0.50 mol/L lo.",
+                "Kₐ = Cα²/(1 − α) ≈ 0.00306 hai. Closest option 3 × 10⁻³ hai."
+              ]
+            },
+            "expectedOptionId": "691121190"
+          }
         },
         {
           "id": "69112156",
@@ -12360,7 +12552,22 @@
             "691121200",
             "691121201",
             "691121202"
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Zero order follows [A] = [A]₀ − kt. Half completion takes [A]₀/(2k), and complete depletion takes [A]₀/k, giving t₁₀₀ = 2t₁⁄₂.",
+                "First order follows [A] = [A]₀e⁻ᵏᵗ. This remains positive at every finite time and tends to zero only as t → ∞.",
+                "Choose the option pairing 2t₁⁄₂ with infinitely many half-lives for first order."
+              ],
+              "hi": [
+                "Zero order mein [A] = [A]₀ − kt hai. Half completion [A]₀/(2k) aur full depletion [A]₀/k leti hai, toh t₁₀₀ = 2t₁⁄₂.",
+                "First order mein [A] = [A]₀e⁻ᵏᵗ hai. Har finite time par positive hai aur sirf t → ∞ par zero ke paas jaati hai.",
+                "2t₁⁄₂ ke saath first order ke liye infinitely many half-lives wala option choose karo."
+              ]
+            },
+            "expectedOptionId": "691121200"
+          }
         },
         {
           "id": "69112159",
@@ -13084,7 +13291,22 @@
             "695278771",
             "695278772",
             "695278773"
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Apply equality in the triangle inequality: ∣u + v∣ = ∣u∣ + ∣v∣ exactly when u and v have the same sign or one is zero.",
+                "Here u = x and v = x² − 9. Solve x(x − 3)(x + 3) ≥ 0 using the three zeros −3, 0 and 3. The solution is [−3, 0] ∪ [3, ∞).",
+                "Therefore α² + β² + γ² = 9 + 0 + 9 = 18."
+              ],
+              "hi": [
+                "Triangle inequality mein equality tab hai jab u aur v ka sign same ho ya ek zero ho.",
+                "Yahan u = x aur v = x² − 9. Zeros −3, 0 aur 3 se x(x − 3)(x + 3) ≥ 0 ka sign check karo. Solution [−3, 0] ∪ [3, ∞) hai.",
+                "Isliye α² + β² + γ² = 9 + 0 + 9 = 18."
+              ]
+            },
+            "expectedOptionId": "695278771"
+          }
         },
         {
           "id": "695278228",
@@ -14957,7 +15179,20 @@
             "695278924",
             "695278925",
             "695278926"
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "For a circular telescope aperture, the Rayleigh limit is θ = 1.22λ/D, with D the objective diameter.",
+                "Convert 500 nm to 5 × 10⁻⁷ m. Then D = 1.22λ/θ = 1.22 m = 122 cm."
+              ],
+              "hi": [
+                "Circular telescope aperture ke liye Rayleigh limit θ = 1.22λ/D hai, jahan D objective diameter hai.",
+                "500 nm ko 5 × 10⁻⁷ m karo. D = 1.22λ/θ = 1.22 m = 122 cm."
+              ]
+            },
+            "expectedOptionId": "695278924"
+          }
         },
         {
           "id": "695278276",
@@ -15378,7 +15613,20 @@
             "695278961",
             "695278962",
             "695278963"
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "The first-order integrated law gives [R]ₜ/[R]₀ = e⁻ᵏ¹ᵗ, the fraction still present.",
+                "The decomposed fraction is one minus the remaining fraction, hence 1 − e⁻ᵏ¹ᵗ."
+              ],
+              "hi": [
+                "First-order integrated law [R]ₜ/[R]₀ = e⁻ᵏ¹ᵗ deta hai, jo remaining fraction hai.",
+                "Decomposed fraction = one minus remaining fraction = 1 − e⁻ᵏ¹ᵗ."
+              ]
+            },
+            "expectedOptionId": "695278963"
+          }
         },
         {
           "id": "695278283",
