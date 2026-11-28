@@ -1,0 +1,43 @@
+{
+  "Physics": {
+    "Units and Measurements": [
+      "Key terms | Physical quantity: aisi property jise measure kar sakte hain; unit: measurement ka standard; dimension: base quantity ki power.",
+      "SI base units | Length: m; mass: kg; time: s; current: A; temperature: K; amount: mol; luminous intensity: cd.",
+      "Base dimensions | Length L; mass M; time T; current I; temperature Θ; amount N; luminous intensity J.",
+      "Important formulas | Speed [LT⁻¹]; acceleration [LT⁻²]; force [MLT⁻²]; energy [ML²T⁻²]; power [ML²T⁻³]; pressure [ML⁻¹T⁻²]; density [ML⁻³].",
+      "Dimensional formula | [Q]=[MᵃLᵇTᶜIᵈΘᵉNᶠJᵍ]. Powers physical quantity par depend karti hain.",
+      "More examples | Momentum aur impulse [MLT⁻¹]; angular momentum [ML²T⁻¹]; torque [ML²T⁻²]; viscosity [ML⁻¹T⁻¹]; surface tension [MT⁻²].",
+      "Applications | Dimensional homogeneity check karo; proportionality derive karo; units convert karo. Dimensionless numerical constants nahi nikal sakte.",
+      "Conversions | 1 m=100 cm; 1 kg=1000 g; 1 h=3600 s; 1 N=1 kg·m/s²; 1 J=1 N·m; 1 Pa=1 N/m².",
+      "Errors and significant figures | Q=AᵃBᵇ ke liye maximum fractional error ≈ |a|ΔA/A+|b|ΔB/B. Addition mein least decimal places; multiplication mein least significant figures."
+    ],
+    "Kinematics": [
+      "Constant acceleration ke liye: v=u+at; s=ut+½at²; v²=u²+2as.",
+      "Level ground par projectile: R=u²sin(2θ)/g; H=u²sin²θ/(2g).",
+      "Graphs | x–t ka slope velocity deta hai; v–t ka slope acceleration deta hai; v–t ke neeche ka area displacement deta hai.",
+      "Projectile | Time of flight=2u sinθ/g; horizontal velocity=u cosθ; vertical velocity=u sinθ−gt.",
+      "Relative motion | vAB=vA−vB; average velocity=displacement/time."
+    ],
+    "Laws of Motion": [
+      "Fnet=ma; impulse=Δp.",
+      "Static friction ≤ μsN; kinetic friction=μkN.",
+      "Newton's laws | Inertia; net force momentum badalta hai; action aur reaction alag bodies par lagte hain.",
+      "Circular motion | Centre ki taraf Fnet=mv²/r; centrifugal force rotating frame ka pseudo force hai.",
+      "Incline | Weight ke components: slope ke along mg sinθ aur normal direction mein mg cosθ."
+    ],
+    "Work, Energy and Power": [
+      "W=Fs cosθ; K=½mv²; Wnet=ΔK.",
+      "P=F·v; spring potential=½kx².",
+      "Conservation | Jab sirf conservative forces work karti hain tab mechanical energy conserved rehti hai.",
+      "Collisions | Isolated system mein momentum conserved rehta hai; kinetic energy sirf elastic collision mein conserved rehti hai.",
+      "Potential energy | F=−dU/dx; U ke local minimum par stable equilibrium hota hai."
+    ],
+    "Oscillations and Waves": [
+      "SHM: a=−ω²x; spring T=2π√(m/k).",
+      "Small angle par pendulum T=2π√(l/g); wave speed=fλ.",
+      "SHM energy | E=½kA²; v=±ω√(A²−x²); x=A cos(ωt+φ).",
+      "Standing waves | Dono ends fixed string: fn=nv/(2L); closed pipe mein sirf odd harmonics, fn=nv/(4L).",
+      "Beats | Beat frequency = |f₁−f₂|; ideal gas mein sound speed = √(γP/ρ)."
+    ]
+  }
+}
