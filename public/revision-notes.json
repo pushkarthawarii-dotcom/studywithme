@@ -73,8 +73,7 @@
       "Small-angle pendulum T=2π√(l/g); wave speed=fλ.",
       "SHM energy | E=½kA²; v=±ω√(A²−x²); x=A cos(ωt+φ).",
       "Standing waves | String fixed ends: fn=nv/(2L); closed pipe: odd harmonics only, fn=nv/(4L).",
-      "Beats | Beat frequency=",
-      "f₁−f₂ | ; sound speed in ideal gas=√(γP/ρ)."
+      "Beats | Beat frequency = |f₁−f₂|; sound speed in ideal gas = √(γP/ρ)."
     ],
     "Electrostatics": [
       "F=kq₁q₂/r²; E=F/q; V=kq/r.",
@@ -303,8 +302,7 @@
       "Roots: (−b±√(b²−4ac))/(2a); sum=−b/a; product=c/a.",
       "Complex form | z=r(cosθ+i sinθ); De Moivre gives powers and roots.",
       "Quadratics | D=b²−4ac; real roots if D≥0; vertex x=−b/(2a).",
-      "Geometry | ",
-      "z−a | =r represents circle; argument gives direction."
+      "Geometry | |z−a|=r represents a circle of radius r centred at a; argument gives direction."
     ],
     "Matrices and Determinants": [
       "A⁻¹=adj(A)/det(A), if det(A)≠0.",
@@ -367,19 +365,14 @@
       "Distance=√(Δx²+Δy²+Δz²).",
       "Direction cosines satisfy l²+m²+n²=1.",
       "Lines | Vector equation r=a+λb; angle between lines from direction-vector dot product.",
-      "Skew lines | Shortest distance=",
-      "(a₂−a₁)·(b₁×b₂) | /",
-      "b₁×b₂ | for nonparallel lines.",
+      "Skew lines | Shortest distance = |(a₂−a₁)·(b₁×b₂)| / |b₁×b₂| for nonparallel lines.",
       "Section | Internal division uses weighted coordinates."
     ],
     "Vector Algebra": [
       "a·b=|a||b|cosθ; |a×b|=|a||b|sinθ.",
       "Scalar triple product gives signed volume.",
-      "Vectors | Unit vector=a/",
-      "a | for nonzero a; projection on b=a·b/",
-      "b | .",
-      "Cross product | Parallel vectors cross to zero; triangle area=½",
-      "a×b | .",
+      "Vectors | Unit vector=a/|a| for nonzero a; scalar projection on b=a·b/|b| for nonzero b.",
+      "Cross product | Parallel vectors cross to zero; triangle area=½|a×b|.",
       "Coplanarity | Scalar triple product zero."
     ],
     "Statistics and Probability": [
