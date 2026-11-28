@@ -265,7 +265,7 @@ def guided_method(subject, chapter):
             'Is chapter ki defining structure, function aur sequence recall karo, phir har statement ya labelled feature ek-ek karke evaluate karo.')
 
 
-def add_guided_solution(question):
+def add_guided_solution(question, stats):
     english_method, hinglish_method = guided_method(question['subject'], question['chapter'])
     if question.get('responseType') == 'integer':
         label = str(question['answer'])
@@ -283,6 +283,7 @@ def add_guided_solution(question):
                f'NTA final answer key question ID {question["officialId"]} ke liye {label} confirm karti hai.']
     }
     question['solutionKind'] = 'guided'
+    stats['guided'] += 1
 
 
 def read_solution(entry, question, paper, review, stats):
@@ -301,7 +302,7 @@ def read_solution(entry, question, paper, review, stats):
             review.append({'paper':paper['id'], 'reason':'Original explanation requires review for '+question['officialId']})
     record = entry.get('solution') or {}
     if not original and not record:
-        add_guided_solution(question)
+        add_guided_solution(question, stats)
         return
     if (entry.get('questionCrop') or entry.get('sourcePrompt')) and not record:
         return
@@ -432,7 +433,7 @@ def import_paper(paper, catalog, assets, seen):
 
 def main():
     config = json.loads((ROOT/'data/sources.json').read_text())
-    catalog = {'questions': [], 'queue': [], 'stats': dict(mapped=0, matched=0, republishable=0, translationReview=0), 'discovered': []}
+    catalog = {'questions': [], 'queue': [], 'stats': dict(mapped=0, matched=0, republishable=0, translationReview=0, guided=0), 'discovered': []}
     discovered = {}
     for archive in config['archives']:
         try:
