@@ -288,5 +288,106 @@
       "Titration | Equivalence par reacting amounts balanced equation follow karte hain; endpoint indicator change hai.",
       "Safety | Chemicals kabhi taste mat karo; appropriate protective equipment use karo."
     ]
+  },
+  "Mathematics": {
+    "Sets, Relations and Functions": [
+      "n(A∪B)=n(A)+n(B)−n(A∩B).",
+      "Bijection ke liye inverse exist karta hai.",
+      "Sets | De Morgan: (A∪B)ᶜ=Aᶜ∩Bᶜ; power set mein 2ⁿ elements hote hain.",
+      "Relations | Equivalence ke liye reflexive, symmetric aur transitive hona zaroori hai.",
+      "Functions | Domain, codomain aur range alag hain; composition ka order important hai."
+    ],
+    "Complex Numbers and Quadratics": [
+      "i²=−1; |z|²=z z̄.",
+      "Roots: (−b±√(b²−4ac))/(2a); sum=−b/a; product=c/a.",
+      "Complex form | z=r(cosθ+i sinθ); De Moivre se powers aur roots milte hain.",
+      "Quadratics | D=b²−4ac; D≥0 ho to real roots; vertex x=−b/(2a).",
+      "Geometry | |z−a|=r centre a aur radius r wala circle hai; argument direction batata hai."
+    ],
+    "Matrices and Determinants": [
+      "A⁻¹=adj(A)/det(A), jab det(A)≠0.",
+      "det(AB)=det(A)det(B).",
+      "Matrix rules | AB generally BA se alag hai; (AB)ᵀ=BᵀAᵀ.",
+      "Determinants | Rows swap karne se sign badalta hai; equal rows se zero milta hai; doosri row ka multiple add karne se determinant nahi badalta.",
+      "Linear systems | Coefficient determinant nonzero ho to unique solution milta hai."
+    ],
+    "Permutations and Combinations": [
+      "nPr=n!/(n−r)!; nCr=n!/[r!(n−r)!].",
+      "nCr=nC(n−r).",
+      "Counting | Successive choices ke liye multiplication rule; disjoint cases ke liye addition rule.",
+      "Repeated objects | Arrangements=n!/(p!q!…); distinct objects ke circular arrangements=(n−1)!.",
+      "Combinations | Pascal identity nCr=(n−1)Cr+(n−1)C(r−1)."
+    ],
+    "Binomial Theorem": [
+      "General term T(r+1)=nCr aⁿ⁻ʳbʳ.",
+      "(1+x)ⁿ mein coefficients ka sum=2ⁿ.",
+      "Middle terms | n even: ek middle term; n odd: do middle terms.",
+      "Coefficients | n>0 ke liye (1+x)ⁿ mein alternating sum zero hai.",
+      "Independent term | General term mein variable ki power zero rakho."
+    ],
+    "Sequences and Series": [
+      "AP: an=a+(n−1)d; Sn=n(a₁+an)/2.",
+      "GP: Sn=a(1−rⁿ)/(1−r); infinite sum=a/(1−r), |r|<1.",
+      "Series | Σk=n(n+1)/2; Σk²=n(n+1)(2n+1)/6; Σk³=[n(n+1)/2]².",
+      "Means | Nonnegative numbers ke liye AM≥GM.",
+      "GP | Common ratio r=an+1/an, jab denominator nonzero ho."
+    ],
+    "Limits, Continuity and Differentiability": [
+      "x→0 par lim sin x/x=1 (radians).",
+      "(uv)′=u′v+uv′; chain rule: (f∘g)′=f′(g)g′.",
+      "Differentiable stationary points par f′=0; sign changes check karo.",
+      "Derivatives | (sin x)'=cos x; (cos x)'=−sin x; (ln x)'=1/x; (eˣ)'=eˣ.",
+      "Continuity | Left limit=right limit=function value; differentiability se continuity imply hoti hai.",
+      "Applications | f′>0 par increasing; f′<0 par decreasing; tangent slope=f′; extrema ke liye endpoints check karo."
+    ],
+    "Integral Calculus": [
+      "∫xⁿdx=xⁿ⁺¹/(n+1)+C, n≠−1; ∫dx/x=ln|x|+C.",
+      "Integration by parts: ∫u dv=uv−∫v du.",
+      "Standard integrals | ∫sin x=−cos x+C; ∫eˣ=eˣ+C; ∫dx/(1+x²)=tan⁻¹x+C.",
+      "Definite integral | ∫aᵇ f(x)dx=∫aᵇ f(a+b−x)dx.",
+      "Area | Upper curve minus lower curve integrate karo; curves cross karein to interval split karo."
+    ],
+    "Differential Equations": [
+      "Linear y′+Py=Q; integrating factor=e^(∫Pdx).",
+      "Separable: dy/g(y)=f(x)dx jab g(y)≠0; equilibrium solutions check karo.",
+      "Order and degree | Order highest derivative hai; derivatives mein polynomial hone par degree highest derivative ki power hai.",
+      "Homogeneous | y′=F(y/x) ke liye y=vx substitute karo.",
+      "Linear solution | y·IF=∫Q·IF dx+C."
+    ],
+    "Coordinate Geometry": [
+      "Line distance=|Ax+By+C|/√(A²+B²).",
+      "Circle: (x−h)²+(y−k)²=r²; parabola y²=4ax.",
+      "Lines | Slope=(y₂−y₁)/(x₂−x₁); finite perpendicular slopes ka product −1 hai.",
+      "Conics | Ellipse x²/a²+y²/b²=1; hyperbola x²/a²−y²/b²=1; eccentricity c/a.",
+      "Circle | Point par tangent radius ke perpendicular hota hai; general equation x²+y²+2gx+2fy+c=0."
+    ],
+    "Three Dimensional Geometry": [
+      "Distance=√(Δx²+Δy²+Δz²).",
+      "Direction cosines ke liye l²+m²+n²=1.",
+      "Lines | Vector equation r=a+λb; direction vectors ke dot product se lines ka angle milta hai.",
+      "Skew lines | Nonparallel lines ke liye shortest distance = |(a₂−a₁)·(b₁×b₂)| / |b₁×b₂|.",
+      "Section | Internal division mein weighted coordinates use hote hain."
+    ],
+    "Vector Algebra": [
+      "a·b=|a||b|cosθ; |a×b|=|a||b|sinθ.",
+      "Scalar triple product signed volume deta hai.",
+      "Vectors | Nonzero a ke liye unit vector=a/|a|; nonzero b par scalar projection=a·b/|b|.",
+      "Cross product | Parallel vectors ka cross product zero; triangle area=½|a×b|.",
+      "Coplanarity | Scalar triple product zero hota hai."
+    ],
+    "Statistics and Probability": [
+      "P(A|B)=P(A∩B)/P(B), P(B)>0.",
+      "Variance=E(X²)−[E(X)]²; independent events ki probabilities multiply hoti hain.",
+      "Probability | P(A∪B)=P(A)+P(B)−P(A∩B); Bayes mein conditional probabilities use hoti hain.",
+      "Binomial | P(X=r)=nCr pʳ(1−p)ⁿ⁻ʳ; mean=np; variance=np(1−p).",
+      "Statistics | Standard deviation=√variance; mean=Σfx/Σf."
+    ],
+    "Trigonometry": [
+      "sin²x+cos²x=1; sin2x=2sinxcosx.",
+      "cos2x=cos²x−sin²x; tan(A+B)=(tanA+tanB)/(1−tanA tanB).",
+      "Identities | 1+tan²x=sec²x; sin(A±B)=sinA cosB±cosA sinB.",
+      "Equations | sin x=sinα ⇒ x=nπ+(−1)ⁿα; cos x=cosα ⇒ x=2nπ±α.",
+      "Inverse | Principal ranges: arcsin [−π/2,π/2]; arccos [0,π]; arctan (−π/2,π/2)."
+    ]
   }
 }
