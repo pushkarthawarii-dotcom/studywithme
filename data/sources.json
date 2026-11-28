@@ -17449,6 +17449,174 @@
           ]
         },
         {
+          "id": "6952782156",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Matrices and Determinants",
+          "prompt": "Question 21",
+          "options": [],
+          "sourcePrompt": true,
+          "responseType": "integer",
+          "promptCrop": [
+            7,
+            43.875,
+            277.575,
+            393.81,
+            420.87
+          ],
+          "promptAlt": "Original JEE Main numerical question 21 on Matrices and Determinants",
+          "expectedNumericAnswer": 4,
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "The given 3 × 3 matrix has determinant −1. Hence adj(adj A) = (det A)A = −A, and adj(A)adj(adj A) = I.",
+                "The matrix equation becomes A² − αA + βI. Its (1, 2) entry is −1 − α = −2, so α = 1. Its (2, 2) entry is 1 + β = 0, so β = −1.",
+                "Thus (α − β)² = (1 − (−1))² = 4."
+              ],
+              "hi": [
+                "Di hui 3 × 3 matrix ka determinant −1 hai. Isliye adj(adj A) = (det A)A = −A aur adj(A)adj(adj A) = I hai.",
+                "Matrix equation A² − αA + βI ban jaati hai. (1, 2) entry se −1 − α = −2, ya α = 1. (2, 2) entry se 1 + β = 0, ya β = −1.",
+                "Toh (α − β)² = (1 − (−1))² = 4."
+              ]
+            },
+            "expectedOptionId": "4"
+          }
+        },
+        {
+          "id": "6952782157",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Circles",
+          "prompt": "Question 22",
+          "options": [],
+          "sourcePrompt": true,
+          "responseType": "integer",
+          "promptCrop": [
+            7,
+            43.875,
+            561.705,
+            404.88,
+            620.745
+          ],
+          "promptAlt": "Original JEE Main numerical question 22 on Circles",
+          "expectedNumericAnswer": 80,
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "The area of the equilateral triangle gives √3s²/4 = 27√3, so its circumradius is s/√3 = 6.",
+                "If the centre is (h, k), the circle equation gives h² + k² = 61 and the line gives k = 2h − 4. Solving gives the first-quadrant centre (5, 6).",
+                "The distance to x = 1 is 4. The squared chord length is 4(6² − 4²) = 80."
+              ],
+              "hi": [
+                "Equilateral triangle ka area √3s²/4 = 27√3 hai, isliye circumradius s/√3 = 6 hai.",
+                "Centre (h, k) ke liye circle se h² + k² = 61 aur line se k = 2h − 4 hai. Solve karne par first-quadrant centre (5, 6) hai.",
+                "x = 1 se distance 4 hai. Chord length ka square 4(6² − 4²) = 80 hai."
+              ]
+            },
+            "expectedOptionId": "80"
+          }
+        },
+        {
+          "id": "6952782158",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Vector Algebra",
+          "prompt": "Question 23",
+          "options": [],
+          "sourcePrompt": true,
+          "responseType": "integer",
+          "promptCrop": [
+            7,
+            43.875,
+            761.58,
+            369.21,
+            803.4
+          ],
+          "promptAlt": "Original JEE Main numerical question 23 on Vector Algebra",
+          "expectedNumericAnswer": 3,
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "A cross product is perpendicular to both its inputs. Since a × c = b, this gives c · b = 0.",
+                "Therefore c · (a − 2b) = c · a − 2(c · b) = 3."
+              ],
+              "hi": [
+                "Cross product dono input vectors ke perpendicular hota hai. a × c = b se c · b = 0 hai.",
+                "Isliye c · (a − 2b) = c · a − 2(c · b) = 3."
+              ]
+            },
+            "expectedOptionId": "3"
+          }
+        },
+        {
+          "id": "6952782159",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Sequences and Series",
+          "prompt": "Question 24",
+          "options": [],
+          "sourcePrompt": true,
+          "responseType": "integer",
+          "promptCrop": [
+            8,
+            43.875,
+            167.49,
+            396.885,
+            288.03
+          ],
+          "promptAlt": "Original JEE Main numerical question 24 on Sequences and Series",
+          "expectedNumericAnswer": 1279,
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Let t = tan²θ > 0. By AM–GM, αt + β/t is at least 2√(αβ) and equality is attained. Also g(θ) ≤ α, with equality at θ = π/2.",
+                "Equating extrema gives 2√(αβ) = α, so α = 4β. The GP starts at 2 and has ratio 1/2.",
+                "Its ten-term sum is 2[1 − (1/2)¹⁰]/(1 − 1/2) = 1023/256 in lowest terms. Thus m + n = 1279."
+              ],
+              "hi": [
+                "t = tan²θ > 0 lo. AM–GM se αt + β/t ka minimum 2√(αβ) hai aur equality possible hai. g(θ) ka maximum α hai, θ = π/2 par.",
+                "Dono extrema equal rakho: 2√(αβ) = α, toh α = 4β. GP ka first term 2 aur ratio 1/2 hai.",
+                "Das terms ka sum 2[1 − (1/2)¹⁰]/(1 − 1/2) = 1023/256 lowest terms mein hai. Isliye m + n = 1279."
+              ]
+            },
+            "expectedOptionId": "1279"
+          }
+        },
+        {
+          "id": "6952782160",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Differential Equations",
+          "prompt": "Question 25",
+          "options": [],
+          "sourcePrompt": true,
+          "responseType": "integer",
+          "promptCrop": [
+            8,
+            43.875,
+            428.865,
+            372.9,
+            489.135
+          ],
+          "promptAlt": "Original JEE Main numerical question 25 on Differential Equations",
+          "expectedNumericAnswer": 3,
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Divide the equation by x − √(x² − 1), which is positive for x ≥ 1. The left side combines into (xy)′ = x/(x − √(x² − 1)) = x² + x√(x² − 1).",
+                "Integrate to get xy = x³/3 + (x² − 1)^(3/2)/3 + C. The condition y(1) = 1 gives C = 2/3.",
+                "At x = √5, y = 5/3 + 10/(3√5) ≈ 3.157. The greatest integer below it is 3."
+              ],
+              "hi": [
+                "Equation ko x − √(x² − 1) se divide karo, jo x ≥ 1 ke liye positive hai. Left side combine karke (xy)′ = x/(x − √(x² − 1)) = x² + x√(x² − 1) milta hai.",
+                "Integrate karo: xy = x³/3 + (x² − 1)^(3/2)/3 + C. y(1) = 1 se C = 2/3 hai.",
+                "x = √5 par y = 5/3 + 10/(3√5) ≈ 3.157 hai. Isse chhota greatest integer 3 hai."
+              ]
+            },
+            "expectedOptionId": "3"
+          }
+        },
+        {
           "id": "6952782161",
           "reviewed": true,
           "subject": "Physics",
@@ -18683,6 +18851,173 @@
           ]
         },
         {
+          "id": "6952782181",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Current Electricity",
+          "prompt": "Question 46",
+          "options": [],
+          "sourcePrompt": true,
+          "responseType": "integer",
+          "promptCrop": [
+            16,
+            43.875,
+            231.45,
+            402.42,
+            387.66
+          ],
+          "promptAlt": "Original JEE Main numerical question 46 on Current Electricity",
+          "expectedNumericAnswer": 3477,
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Take the right junction as 0 V. The two positive battery terminals in the diagram are at 2 V and 3 V. At the central junction of potential V, Kirchhoff’s current law gives (V − 2)/3 + V/4 + (V − 3)/6 = 0.",
+                "Solving gives V = 14/9 V and the magnitude of the current through 6 Ω is (3 − 14/9)/6 = 13/54 A.",
+                "The circuit gives heat I²Rt ≈ 34.77 J in 100 s, so α = 3477 to the nearest integer."
+              ],
+              "hi": [
+                "Right junction ko 0 V lo. Diagram mein batteries ke positive terminals 2 V aur 3 V par hain. Central junction ke potential V ke liye Kirchhoff current law: (V − 2)/3 + V/4 + (V − 3)/6 = 0.",
+                "Solve karne par V = 14/9 V hai. 6 Ω se current ka magnitude (3 − 14/9)/6 = 13/54 A hai.",
+                "Circuit se 100 s mein heat I²Rt ≈ 34.77 J hai, toh nearest integer α = 3477."
+              ]
+            },
+            "expectedOptionId": "3477"
+          },
+          "figureDependent": true
+        },
+        {
+          "id": "6952782182",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Wave Optics",
+          "prompt": "Question 47",
+          "options": [],
+          "sourcePrompt": true,
+          "responseType": "integer",
+          "promptCrop": [
+            16,
+            43.875,
+            528.495,
+            408.57,
+            610.905
+          ],
+          "promptAlt": "Original JEE Main numerical question 47 on Wave Optics",
+          "expectedNumericAnswer": 30,
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "The first ideal polarizer transmits half the unpolarized intensity, I₀/2. The solution rotates the polarization by θ without changing this intensity.",
+                "Malus’s law at the aligned analyser gives (I₀/2)cos²θ = 3I₀/8. The smaller rotation magnitude that satisfies cos²θ = 3/4 is 30°."
+              ],
+              "hi": [
+                "Pehla ideal polarizer unpolarized intensity ka aadha, I₀/2, transmit karta hai. Solution polarization ko θ se rotate karta hai aur intensity same rehti hai.",
+                "Aligned analyser par Malus law se (I₀/2)cos²θ = 3I₀/8 hai. cos²θ = 3/4 satisfy karne wala chhota rotation 30° hai."
+              ]
+            },
+            "expectedOptionId": "30"
+          }
+        },
+        {
+          "id": "6952782183",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Nuclei",
+          "prompt": "Question 48",
+          "options": [],
+          "sourcePrompt": true,
+          "responseType": "integer",
+          "promptCrop": [
+            17,
+            43.875,
+            29.116,
+            403.65,
+            103.531
+          ],
+          "promptAlt": "Original JEE Main numerical question 48 on Nuclei",
+          "expectedNumericAnswer": 6,
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "The reaction is ⁷Li + p → 2 ⁴He. Its mass decrease is 7.0183 + 1.008 − 2(4.004) = 0.0183 u, or 17.0373 MeV of energy per nucleus.",
+                "Using 7 g/mol for ⁷Li, the given mass is 1000/17.13 mol. Multiplying by 6.0 × 10²³ nuclei/mol and 17.0373 × 10⁶ eV per nucleus gives about 5.97 × 10³² eV.",
+                "The requested rounded coefficient is 6."
+              ],
+              "hi": [
+                "Reaction ⁷Li + p → 2 ⁴He hai. Mass 7.0183 + 1.008 − 2(4.004) = 0.0183 u kam hota hai, jo har nucleus par 17.0373 MeV hai.",
+                "⁷Li ke liye 7 g/mol lene par mass 1000/17.13 mol hai. Ise 6.0 × 10²³ nuclei/mol aur 17.0373 × 10⁶ eV per nucleus se multiply karo. Lagbhag 5.97 × 10³² eV hai.",
+                "Rounded coefficient 6 hai."
+              ]
+            },
+            "expectedOptionId": "6"
+          }
+        },
+        {
+          "id": "6952782184",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Electrostatics",
+          "prompt": "Question 49",
+          "options": [],
+          "sourcePrompt": true,
+          "responseType": "integer",
+          "promptCrop": [
+            17,
+            43.875,
+            244.366,
+            405.495,
+            286.186
+          ],
+          "promptAlt": "Original JEE Main numerical question 49 on Electrostatics",
+          "expectedNumericAnswer": 186,
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "A scalar with gradient E is F(x, y, z) = x² + y³ + 4z. Thus the work done by the electric field on charge q is q(Ffinal − Finitial).",
+                "The change in F is (25 − 0) + (1 − (−8)) + 4(2 − (−5)) = 62 V. For q = 3 C the work is 186 J."
+              ],
+              "hi": [
+                "E ka gradient dene wala scalar F(x, y, z) = x² + y³ + 4z hai. Electric field ka work q(Ffinal − Finitial) hai.",
+                "F ka change (25 − 0) + (1 − (−8)) + 4(2 − (−5)) = 62 V hai. q = 3 C par work 186 J hai."
+              ]
+            },
+            "expectedOptionId": "186"
+          }
+        },
+        {
+          "id": "6952782185",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Thermodynamics",
+          "prompt": "Question 50",
+          "options": [],
+          "sourcePrompt": true,
+          "responseType": "integer",
+          "promptCrop": [
+            17,
+            43.875,
+            427.021,
+            391.965,
+            482.986
+          ],
+          "promptAlt": "Original JEE Main numerical question 50 on Thermodynamics",
+          "expectedNumericAnswer": 600,
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "The volume decreases from 3 L to 1 L, a reduction of 2 × 10⁻³ m³.",
+                "The official value is obtained by treating 3 × 10⁵ Pa as the constant applied pressure and calculating Pext(Vinitial − Vfinal) = 600 J.",
+                "The question gives this number as the bulk modulus. Bulk modulus measures −V dP/dV, so it does not generally specify a constant applied pressure. An exact finite-compression calculation needs the pressure path."
+              ],
+              "hi": [
+                "Volume 3 L se 1 L ho jaata hai, ya 2 × 10⁻³ m³ kam hota hai.",
+                "Official value 3 × 10⁵ Pa ko constant applied pressure maan kar Pext(Vinitial − Vfinal) = 600 J se milti hai.",
+                "Question mein yeh number bulk modulus hai. Bulk modulus −V dP/dV batata hai, isliye aam taur par isse constant applied pressure fix nahi hota. Exact finite compression ke liye pressure path chahiye."
+              ]
+            },
+            "expectedOptionId": "600"
+          }
+        },
+        {
           "id": "6952782186",
           "reviewed": true,
           "subject": "Chemistry",
@@ -19855,6 +20190,169 @@
             "6952787744",
             "6952787745"
           ]
+        },
+        {
+          "id": "6952782206",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Structure of Atom",
+          "prompt": "Question 71",
+          "options": [],
+          "sourcePrompt": true,
+          "responseType": "integer",
+          "promptCrop": [
+            26,
+            43.875,
+            277.575,
+            396.27,
+            340.92
+          ],
+          "promptAlt": "Original JEE Main numerical question 71 on Structure of Atom",
+          "expectedNumericAnswer": 4,
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Adding the first two ionization enthalpies gives 520 + 7297 = 7817 kJ/mol for Li(g) → Li²⁺(g).",
+                "The sample contains 0.0035/7 = 0.0005 mol. Its energy is 7817 × 0.0005 = 3.9085 kJ, which rounds to 4 kJ.",
+                "The paper prints kJ/mol after the blank. For this sample calculation, the resulting energy unit is kJ."
+              ],
+              "hi": [
+                "Pehli do ionization enthalpies jodo: Li(g) → Li²⁺(g) ke liye 520 + 7297 = 7817 kJ/mol hai.",
+                "Sample mein 0.0035/7 = 0.0005 mol hai. Iski energy 7817 × 0.0005 = 3.9085 kJ hai, jo round karke 4 kJ hai.",
+                "Paper blank ke baad kJ/mol print karta hai. Sample ki total energy ki unit kJ hai."
+              ]
+            },
+            "expectedOptionId": "4"
+          }
+        },
+        {
+          "id": "6952782207",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Amines",
+          "prompt": "Question 72",
+          "options": [],
+          "sourcePrompt": true,
+          "responseType": "integer",
+          "promptCrop": [
+            26,
+            43.875,
+            481.755,
+            459.0,
+            607.215
+          ],
+          "promptAlt": "Original JEE Main numerical question 72 on Amines",
+          "expectedNumericAnswer": 21,
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Under the stated conditions, diazoaminobenzene rearranges to the yellow para-aminoazobenzene. Its structure has two benzene rings, one azo group and one amino group, giving C₁₂H₁₁N₃.",
+                "The molar mass is 144 + 11 + 42 = 197 g/mol. The nitrogen percentage is 100 × 42/197 ≈ 21.3%, which rounds to 21."
+              ],
+              "hi": [
+                "Di hui conditions mein diazoaminobenzene rearrange hokar yellow para-aminoazobenzene deta hai. Do benzene rings, ek azo group aur ek amino group se formula C₁₂H₁₁N₃ hai.",
+                "Molar mass 144 + 11 + 42 = 197 g/mol hai. Nitrogen percentage 100 × 42/197 ≈ 21.3% hai, jo round karke 21 hai."
+              ]
+            },
+            "expectedOptionId": "21"
+          },
+          "figureDependent": true
+        },
+        {
+          "id": "6952782208",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Alcohols, Phenols and Ethers",
+          "prompt": "Question 73",
+          "options": [],
+          "sourcePrompt": true,
+          "responseType": "integer",
+          "promptCrop": [
+            26,
+            43.875,
+            748.05,
+            404.265,
+            807.09
+          ],
+          "promptAlt": "Original JEE Main numerical question 73 on Alcohols, Phenols and Ethers",
+          "expectedNumericAnswer": 3,
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Heating phenol with zinc gives benzene in a 1:1 mole ratio. Phenol has molar mass 94 g/mol, so the sample contains 4.7/94 = 0.050 mol.",
+                "At 60% conversion, the benzene formed is 0.60 × 0.050 = 0.030 mol = 3 × 10⁻² mol."
+              ],
+              "hi": [
+                "Phenol ko zinc ke saath heat karne par 1:1 mole ratio mein benzene milta hai. Phenol ka molar mass 94 g/mol hai, toh 4.7/94 = 0.050 mol hai.",
+                "60% conversion par benzene 0.60 × 0.050 = 0.030 mol = 3 × 10⁻² mol banta hai."
+              ]
+            },
+            "expectedOptionId": "3"
+          }
+        },
+        {
+          "id": "6952782209",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chemical Kinetics",
+          "prompt": "Question 74",
+          "options": [],
+          "sourcePrompt": true,
+          "responseType": "integer",
+          "promptCrop": [
+            27,
+            43.875,
+            167.49,
+            407.955,
+            224.07
+          ],
+          "promptAlt": "Original JEE Main numerical question 74 on Chemical Kinetics",
+          "expectedNumericAnswer": 25,
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "For a first-order process, the amount halves after each half-life. Six hours is 6/3 = 2 half-lives.",
+                "The remaining percentage is 100 × (1/2)² = 25%."
+              ],
+              "hi": [
+                "First-order process mein har half-life par bacha amount aadha ho jaata hai. 6 hours mein 6/3 = 2 half-lives hain.",
+                "Bacha percentage 100 × (1/2)² = 25% hai."
+              ]
+            },
+            "expectedOptionId": "25"
+          }
+        },
+        {
+          "id": "6952782210",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Thermodynamics",
+          "prompt": "Question 75",
+          "options": [],
+          "sourcePrompt": true,
+          "responseType": "integer",
+          "promptCrop": [
+            27,
+            43.875,
+            364.905,
+            395.655,
+            428.865
+          ],
+          "promptAlt": "Original JEE Main numerical question 75 on Thermodynamics",
+          "expectedNumericAnswer": 34,
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Use ΔG° = −RT ln K. Here log₁₀ K = log₁₀(1.8) − 7 = 0.26 − 7, so ln K ≈ −15.50 and ΔG° ≈ 38.6 kJ/mol.",
+                "Then ΔS° = (ΔH° − ΔG°)/T ≈ (28.4 − 38.6) × 1000/300 ≈ −34 J K⁻¹ mol⁻¹. The required magnitude is 34."
+              ],
+              "hi": [
+                "ΔG° = −RT ln K lagao. Yahan log₁₀ K = log₁₀(1.8) − 7 = 0.26 − 7 hai, toh ln K ≈ −15.50 aur ΔG° ≈ 38.6 kJ/mol hai.",
+                "Phir ΔS° = (ΔH° − ΔG°)/T ≈ (28.4 − 38.6) × 1000/300 ≈ −34 J K⁻¹ mol⁻¹. Magnitude 34 hai."
+              ]
+            },
+            "expectedOptionId": "34"
+          }
         }
       ],
       "deferredQuestions": {}

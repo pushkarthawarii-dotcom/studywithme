@@ -223,9 +223,11 @@ function practice(catalog,root,original,partial){
   function questionView(moveFocus=false){
     const q=set[current],reveal=finished||checked.has(q.id);
     const bookmark=data.bookmarks.has(q.id);
+    const integer=q.responseType==='integer';
     root.innerHTML=`<section class="panel"><div class="questionbar"><span>${current+1} / ${set.length} · ${escape(q.subject)} · ${escape(q.chapter)} · <strong>${q.original?'Original Practice':q.demo?'DEMO':escape(q.year+' · '+q.shift)}</strong></span>${timed&&!finished?'<strong id="clock" role="timer"></strong>':''}<button class="button light" id="bookmark" aria-pressed="${bookmark}">${bookmark?'★ Saved':'☆ Bookmark'}</button></div>
       <h2 class="question-title math" tabindex="-1">${escape(q.prompt||'Use the question image below.')}</h2>${diagram(q.diagram,q.alt,q.sourcePrompt?'Enlarge question':'Enlarge diagram')}${q.questionImage?diagram(q.questionImage,'Original question '+q.officialId+' and numbered options from the booklet','Enlarge question'):''}
-      <div class="options" aria-label="Answer options">${q.options.map((option,i)=>`<button class="option ${reveal?(i===q.answer?'correct':i===selected[q.id]?'wrong':''):''}" data-option="${i}" aria-pressed="${selected[q.id]===i}" ${reveal?'disabled':''}><span>${label(i,q)}</span>${escape(option||(!q.optionDiagrams?.[i]?'Option '+label(i,q):''))}${q.optionDiagrams?.[i]?`<img class="option-image" src="${escape(q.optionDiagrams[i])}" alt="${escape(q.optionAlts?.[i]||'Source image for option '+label(i,q))}">`:''}</button>`).join('')}</div>
+      ${integer?`<div class="form"><label>Integer answer<input id="integer-answer" inputmode="numeric" maxlength="7" aria-describedby="integer-hint" value="${escape(selected[q.id])}" ${reveal?'readonly':''}></label><p id="integer-hint">${reveal?(selected[q.id]===undefined?'Skipped':selected[q.id]===q.answer?'Correct':'Incorrect'):'Enter a whole number.'}</p></div>`:
+      `<div class="options" aria-label="Answer options">${q.options.map((option,i)=>`<button class="option ${reveal?(i===q.answer?'correct':i===selected[q.id]?'wrong':''):''}" data-option="${i}" aria-pressed="${selected[q.id]===i}" ${reveal?'disabled':''}><span>${label(i,q)}</span>${escape(option||(!q.optionDiagrams?.[i]?'Option '+label(i,q):''))}${q.optionDiagrams?.[i]?`<img class="option-image" src="${escape(q.optionDiagrams[i])}" alt="${escape(q.optionAlts?.[i]||'Source image for option '+label(i,q))}">`:''}</button>`).join('')}</div>`}
       ${reveal?solution(q):''}
       <div class="actions"><button class="button light" id="previous" ${current===0?'disabled':''}>← Previous</button>${!timed&&!reveal?`<button class="button primary" id="check" ${selected[q.id]===undefined?'disabled':''}>Check answer</button>`:''}<button class="button light" id="next" ${current===set.length-1?'disabled':''}>Next →</button>${revisit?'<button class="button light" id="restart">Back to filters</button>':'<button class="button light" id="finish">'+(timed?'Submit test':'Finish set')+'</button>'}</div>
       ${timed&&!finished?`<div class="testgrid" aria-label="Jump to question">${set.map((item,i)=>`<button class="button light ${selected[item.id]!==undefined?'answered':''}" data-jump="${i}" aria-label="Question ${i+1}${selected[item.id]!==undefined?', answered':''}" ${i===current?'aria-current="step"':''}>${i+1}</button>`).join('')}</div>`:''}
@@ -244,6 +246,23 @@ function practice(catalog,root,original,partial){
       selected[q.id]=Number(btn.dataset.option);questionView();
       root.querySelector('[data-option="'+btn.dataset.option+'"]')?.focus();
     });
+    if(integer&&!reveal){
+      const input=$('#integer-answer'), check=$('#check');
+      input.oninput=()=>{
+        if(timed&&Date.now()>=deadline){finish();return;}
+        const value=input.value.trim().replace(/^−/,'-');
+        const valid=/^-?\d{1,6}$/.test(value);
+        if(valid)selected[q.id]=Number(value);else delete selected[q.id];
+        input.setAttribute('aria-invalid',String(Boolean(value&&!valid)));
+        if(check)check.disabled=!valid;
+        const jump=root.querySelector('[aria-current="step"]');
+        if(jump){
+          jump.classList.toggle('answered',valid);
+          jump.setAttribute('aria-label','Question '+(current+1)+(valid?', answered':''));
+        }
+      };
+      input.onkeydown=(event)=>{if(event.key==='Enter'&&check&&!check.disabled)check.click();};
+    }
     if($('#check'))$('#check').onclick=()=>{checked.add(q.id);record(q);questionView();root.querySelector('.solution button')?.focus();};
     $('#previous').onclick=()=>{current--;questionView(true);};
     $('#next').onclick=()=>{current++;questionView(true);};

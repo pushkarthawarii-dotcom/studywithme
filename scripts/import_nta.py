@@ -99,14 +99,18 @@ def discover(archive):
             yield {'exam': archive['exam'], 'url': url, 'title': title, 'kind': 'paper'}
 
 
-def final_key(document, paper):
+def final_key_section(document, paper):
     pages = [page.get_text(sort=True) for page in document]
     sections = [page for page in pages if re.search(paper['keySection'], page)
                 and re.search(paper.get('keyRegionPattern') or r'Place\s*:\s*'+re.escape(paper.get('keyRegion',''))+r'\b', page, re.I)]
     if len(sections) != 1:
         raise ValueError('Final key section is missing or ambiguous')
+    return sections[0]
+
+
+def final_key(document, paper):
     result = {}
-    for line in sections[0].splitlines():
+    for line in final_key_section(document, paper).splitlines():
         for question, option in re.findall(r'\b(\d{7,})\s+(\d{7,}|DROPPED)\b', line):
             if question in result and result[question] != option:
                 raise ValueError('Conflicting official answers for '+question)
@@ -114,6 +118,23 @@ def final_key(document, paper):
     if not result:
         raise ValueError('Final key requires a format adapter')
     return result
+
+
+def numeric_answers(document, key_document, paper):
+    content = '\n'.join(page.get_text() for page in document)
+    headers = list(HEADER.finditer(content))
+    kinds = {}
+    for index, header in enumerate(headers):
+        end = headers[index+1].start() if index+1 < len(headers) else len(content)
+        numeric = header[3] == 'SA' and bool(re.search(r'Response Type\s*:\s*Numeric\b', content[header.end():end], re.I))
+        kinds.setdefault(header[2], set()).add(numeric)
+    answers = {}
+    for line in final_key_section(key_document, paper).splitlines():
+        for cell in re.split(r' {2,}', line.strip()):
+            match = re.fullmatch(r'(\d{7,})\s+(-?\d{1,6})', cell)
+            if match and kinds.get(match[1]) == {True}:
+                answers.setdefault(match[1], set()).add(int(match[2]))
+    return {qid: values.pop() for qid, values in answers.items() if len(values) == 1}
 
 
 def booklet_key(document, paper):
@@ -257,8 +278,11 @@ def import_paper(paper, catalog, assets, seen):
                       if numbered else map_options(doc))
         mapped = {qid: next(iter(options)) for qid, options in candidates.items()
                   if len(options)==1 and key.get(qid) in next(iter(options))}
-        stats['mapped'] += len(mapped)
-        print(f'{paper["id"]}: {len(mapped)} unique MCQ IDs agree with final key')
+        numeric = (numeric_answers(doc, key_doc, paper)
+                   if not numbered and any(entry.get('responseType') == 'integer' for entry in paper.get('selection', []))
+                   else {})
+        stats['mapped'] += len(mapped) + len(numeric)
+        print(f'{paper["id"]}: {len(mapped)} MCQ and {len(numeric)} numerical IDs agree with final key')
         for qid in sorted(candidates.keys()-mapped.keys()):
             status = 'Official key marks question dropped' if key.get(qid) == 'DROPPED' else 'Ambiguous options or final-key mismatch'
             review.append({'paper':paper['id'], 'reason':status+' for '+qid})
@@ -273,23 +297,34 @@ def import_paper(paper, catalog, assets, seen):
             question_id = paper['id']+'-'+qid
             if question_id in seen:
                 continue
-            if (qid not in mapped or entry.get('reviewed') is not True or len(entry.get('options', [])) != 4
-                    or (numbered and str(entry.get('expectedOption')) != key[qid])):
+            integer = entry.get('responseType') == 'integer'
+            if integer:
+                verified = (qid in numeric and type(entry.get('expectedNumericAnswer')) is int
+                            and entry['expectedNumericAnswer'] == numeric[qid]
+                            and entry.get('promptCrop') and not entry.get('options'))
+            else:
+                verified = (qid in mapped and len(entry.get('options', [])) == 4
+                            and (not numbered or str(entry.get('expectedOption')) == key[qid]))
+            if entry.get('reviewed') is not True or not verified:
                 review.append({'paper':paper['id'], 'reason':'Extraction requires review for '+qid})
                 continue
-            options = mapped[qid]
+            options = mapped.get(qid, ())
             if 'expectedOptionIds' in entry and list(options) != entry['expectedOptionIds']:
                 review.append({'paper':paper['id'], 'reason':'Source option order requires review for '+qid})
                 continue
-            if entry.get('sourcePrompt') and (
+            if not integer and entry.get('sourcePrompt') and (
                     not entry.get('promptCrop') or not all(entry.get('optionCrops') or [])
                     or 'expectedOptionIds' not in entry):
                 review.append({'paper':paper['id'], 'reason':'Source crop or option order requires review for '+qid})
                 continue
-            question = dict(id=question_id, officialId=qid, officialAnswer=key[qid], answer=options.index(key[qid]),
+            official_answer = str(numeric[qid]) if integer else key[qid]
+            answer = numeric[qid] if integer else options.index(official_answer)
+            question = dict(id=question_id, officialId=qid, officialAnswer=official_answer, answer=answer,
                             optionIds=options, exams=[paper['exam']], year=paper['year'], shift=paper['shift'],
                             sourceUrl=paper['paperUrl'], keyUrl=paper['keyUrl'], permissionEvidence=paper['permission']['evidence'],
-                            subject=entry['subject'], chapter=entry['chapter'], prompt=entry['prompt'], options=entry['options'])
+                            subject=entry['subject'], chapter=entry['chapter'], prompt=entry['prompt'], options=entry.get('options', []))
+            if integer:
+                question['responseType'] = 'integer'
             try:
                 if entry.get('questionCrop'):
                     if not numbered or any(entry['options']):

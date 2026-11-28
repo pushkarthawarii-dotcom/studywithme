@@ -3,6 +3,7 @@ export function hasExplanation(question) {
 }
 
 export function answerLabel(index, question) {
+  if (question.responseType === 'integer') return String(index);
   return question.questionImage || question.numberedOptions ? String(index + 1) : String.fromCharCode(65 + index);
 }
 
