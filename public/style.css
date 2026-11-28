@@ -9,3 +9,5 @@
 .diagram-viewer{width:min(96vw,1120px);max-width:none;padding:0;border:1px solid var(--border);border-radius:14px;background:white;color:var(--navy)}.diagram-viewer::backdrop{background:#0e1526c9}
 .diagram-toolbar{display:flex;align-items:center;gap:8px;padding:10px;border-bottom:1px solid var(--border)}.diagram-toolbar output{min-width:3.25em;text-align:center}.diagram-toolbar .close-diagram{margin-left:auto}
 .diagram-stage{overflow:auto;max-height:68vh;min-height:140px;overscroll-behavior:contain;padding:12px}.diagram-stage img{display:block;max-width:none;height:auto}.paper-years{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}.paper-list{list-style:none;margin:0;padding:0}.paper-list li{display:flex;align-items:center;flex-wrap:wrap;gap:10px;justify-content:space-between;padding:10px 0;border-bottom:1px solid var(--border)}.paper-list li:last-child{border:0}.paper-list small{display:block;color:var(--muted);margin-top:4px}
+
+.demo-toggle{display:flex;align-items:center;gap:8px;margin:10px 0}.demo-toggle input{width:auto;margin:0;accent-color:#176951}

@@ -69,7 +69,6 @@ function solution(q){
     ${q.en?`<div class="tabs" aria-label="Solution language">${[['en','English'],['hi','Hinglish']].map(([key,value])=>`<button class="button light" data-lang="${key}" aria-pressed="${data.language===key}">${value}</button>`).join('')}</div>`:''}
     ${state}${q.en?`<p lang="${translated&&q.hi?'hi-Latn':'en'}">${escape(translated?localized:q.en)}</p>${diagram(q.solutionDiagram,q.solutionAlt)}`:q.solutionUrl?'':'<p>An explanation is unavailable for this question.</p>'}
     ${q.solutionUrl&&!q.en?`<p><a href="${escape(q.solutionUrl)}">${escape(q.attribution?'View solution on '+q.attribution:'View matched solution')} ↗</a></p>`:''}
-    ${q.sourceUrl?`<p><a href="${escape(q.sourceUrl)}">NTA paper</a> · <a href="${escape(q.keyUrl)}">Final key</a> · ID ${escape(q.officialId)}</p>`:''}
     <a href="/report?id=${encodeURIComponent(q.id)}">Report an error</a></section>`;
 }
 function language(container,render){
@@ -99,30 +98,42 @@ function practice(catalog,root){
   if(page==='/bookmarks')$('#practiceSubtitle').textContent='Review questions saved on this device.';
   if(page==='/revision')$('#practiceSubtitle').textContent='Retry questions you missed. A correct attempt clears the question from this set.';
   const pool=catalog.questions.filter(q=>page==='/bookmarks'?data.bookmarks.has(q.id):page==='/revision'?data.wrong.has(q.id):true);
-  const fields=[['exam','Exam'],['subject','Subject'],['chapter','Chapter'],['year','Year'],['shift','Shift / booklet']];
+  const fields=[['exam','Exam'],['year','Year'],['shift','Shift / booklet'],['subject','Subject'],['chapter','Chapter']];
   const filters=Object.fromEntries(fields.map(([key])=>[key,params.get(key)||'']));
+  let includeDemo=params.get('demo')==='1';
   let set=[],current=0,selected={},checked=new Set(),deadline=0,clock,finished=false,revisit=false;
   function values(q,key){return key==='exam'?q.exams:[String(q[key]??'')].filter(Boolean);}
-  function results(except){return pool.filter(q=>fields.every(([key])=>key===except||!filters[key]||values(q,key).includes(filters[key])));}
+  function eligible(){return pool.filter(q=>includeDemo||!q.demo||page!=='/practice');}
+  function results(){return eligible().filter(q=>fields.every(([key])=>!filters[key]||values(q,key).includes(filters[key])));}
+  function choices(index){
+    const [key]=fields[index];
+    return [...new Set(eligible().filter(q=>fields.slice(0,index).every(([parent])=>!filters[parent]||values(q,parent).includes(filters[parent]))).flatMap(q=>values(q,key)))];
+  }
   function catalogView(){
     clearInterval(clock);
     const matches=results();
     root.innerHTML=`<section class="panel">
-      <div class="filters">${fields.map(([key,title])=>{
-        const options=[...new Set([...results(key).flatMap(q=>values(q,key)),...(filters[key]?[filters[key]]:[])])].sort();
-        return `<label>${title}<select data-filter="${key}"><option value="">All</option>${options.map(val=>`<option ${filters[key]===val?'selected':''}>${escape(val)}</option>`).join('')}</select></label>`;
+      <div class="filters">${fields.map(([key,title],index)=>{
+        const options=[...new Set([...choices(index),...(filters[key]?[filters[key]]:[])])].sort();
+        if(key==='year')options.reverse();
+        return `<label>${title}<select aria-label="${title}" data-filter="${key}"><option value="">All</option>${options.map(val=>`<option ${filters[key]===val?'selected':''}>${escape(val)}</option>`).join('')}</select></label>`;
       }).join('')}</div>
-      <p>${matches.length} available · ${matches.filter(q=>q.demo).length} demo</p>
-      ${timed?'<label>Time limit<select id="duration"><option value="5">5 minutes</option><option value="10" selected>10 minutes</option><option value="20">20 minutes</option></select></label>':''}
-      <div class="actions"><button class="button primary" id="begin" ${matches.length?'':'disabled'}>${timed?'Start test':'Start practice'} →</button><button class="button light" id="reset">Reset filters</button></div>
+      ${page==='/practice'?`<label class="demo-toggle"><input id="show-demo" type="checkbox" ${includeDemo?'checked':''}> Include demo questions</label>`:''}
+      <p>${matches.length} available · ${matches.filter(q=>!q.demo).length} previous-year questions${matches.some(q=>q.demo)?' · '+matches.filter(q=>q.demo).length+' demo':''}</p>
+      ${timed?'<label>Time limit<select id="duration"><option value="5">5 minutes</option><option value="10" selected>10 minutes</option><option value="20">20 minutes</option><option value="60">60 minutes</option><option value="180">180 minutes</option></select></label>':''}
+      <div class="actions"><button class="button primary" id="begin" ${matches.length?'':'disabled'}>${timed?'Start test':'Start practice'} →</button><button class="button light" id="reset">Reset filters</button>${page==='/practice'?`<a class="button light" href="/practice?${new URLSearchParams({...Object.fromEntries(Object.entries(filters).filter(([,value])=>value)),...(timed?{}:{mode:'timed'}),...(includeDemo?{demo:'1'}:{})})}">${timed?'Switch to practice':'Use these filters for a timed test'}</a>`:''}</div>
     </section>${matches.length&&!timed?`<section class="panel"><h2>Questions</h2><ul class="catalog-list">${matches.map((q,i)=>`<li><button class="button light" data-open="${i}">${escape(q.chapter)} · ${q.demo?'Demo':escape(q.officialId)}</button></li>`).join('')}</ul></section>`:!matches.length?'<p>No questions match this set.</p>':''}`;
     root.querySelectorAll('[data-filter]').forEach(control=>control.onchange=()=>{
       filters[control.dataset.filter]=control.value;
       const key=control.dataset.filter;
-      fields.slice(fields.findIndex(([k])=>k===key)+1).forEach(([k])=>filters[k]='');
+      const changed=fields.findIndex(([field])=>field===key);
+      fields.forEach(([field],index)=>{
+        if(index>changed&&filters[field]&&!choices(index).includes(filters[field]))filters[field]='';
+      });
       catalogView();
       root.querySelector('[data-filter='+key+']')?.focus();
     });
+    if($('#show-demo'))$('#show-demo').onchange=event=>{includeDemo=event.target.checked;catalogView();$('#show-demo').focus();};
     $('#reset').onclick=()=>{fields.forEach(([key])=>filters[key]='');catalogView();};
     $('#begin').onclick=()=>start(matches,0,timed?Number($('#duration').value):0);
     root.querySelectorAll('[data-open]').forEach(button=>button.onclick=()=>start(matches,Number(button.dataset.open),0));

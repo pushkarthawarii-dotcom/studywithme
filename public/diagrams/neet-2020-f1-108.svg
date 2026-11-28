@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 265" role="img" aria-labelledby="title">
+  <title id="title">A 4 kg mass and a 6 kg mass attached over a pulley</title>
+  <rect width="320" height="265" rx="12" fill="white"/>
+  <g fill="none" stroke="#172339" stroke-width="3" stroke-linejoin="round">
+    <circle cx="160" cy="62" r="36"/>
+    <path d="M124 62v78m72-78v127"/>
+    <path d="M101 140h46v47h-46zm72 49h46v61h-46z"/>
+  </g>
+  <circle cx="160" cy="62" r="4" fill="#172339"/>
+  <g font-family="Arial, sans-serif" font-size="20" fill="#172339">
+    <text x="44" y="170">4 kg</text>
+    <text x="229" y="226">6 kg</text>
+  </g>
+</svg>

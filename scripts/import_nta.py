@@ -102,7 +102,7 @@ def discover(archive):
 def final_key(document, paper):
     pages = [page.get_text(sort=True) for page in document]
     sections = [page for page in pages if re.search(paper['keySection'], page)
-                and re.search(r'Place\s*:\s*'+re.escape(paper['keyRegion'])+r'\b', page, re.I)]
+                and re.search(paper.get('keyRegionPattern') or r'Place\s*:\s*'+re.escape(paper.get('keyRegion',''))+r'\b', page, re.I)]
     if len(sections) != 1:
         raise ValueError('Final key section is missing or ambiguous')
     result = {}
@@ -113,6 +113,27 @@ def final_key(document, paper):
             result[question] = option
     if not result:
         raise ValueError('Final key requires a format adapter')
+    return result
+
+
+def booklet_key(document, paper):
+    sections = [page.get_text(sort=True) for page in document]
+    sections = [section for section in sections
+                if re.search(r'BOOK\s*:\s*'+re.escape(paper['booklet'])+r'\b', section)
+                and re.search(paper['keySection'], section)]
+    if len(sections) != 1:
+        raise ValueError('Final key booklet is missing or ambiguous')
+    result = {}
+    for line in sections[0].splitlines():
+        values = line.split()
+        if len(values) != 12 or not all(value.isdecimal() for value in values):
+            continue
+        for number, answer in zip(values[::2], values[1::2]):
+            if number in result or not 1 <= int(number) <= 180 or not 1 <= int(answer) <= 4:
+                raise ValueError('Final key contains an inconsistent booklet row')
+            result[number] = answer
+    if len(result) != 180:
+        raise ValueError('Final key booklet requires a complete 180-question map')
     return result
 
 
@@ -220,8 +241,11 @@ def import_paper(paper, catalog, assets, seen):
     raw_key = fetch(paper['keyUrl'], official=True)
     review, stats = catalog['queue'], catalog['stats']
     with fitz.open(stream=raw_paper, filetype='pdf') as doc, fitz.open(stream=raw_key, filetype='pdf') as key_doc:
-        key = final_key(key_doc, paper)
-        candidates = map_options(doc)
+        numbered = paper.get('format') == 'neet-booklet-2020'
+        key = booklet_key(key_doc, paper) if numbered else final_key(key_doc, paper)
+        candidates = ({str(entry['id']): {('1','2','3','4')} for entry in paper.get('selection', [])
+                       if str(entry.get('expectedOption')) == key.get(str(entry['id']))}
+                      if numbered else map_options(doc))
         mapped = {qid: next(iter(options)) for qid, options in candidates.items()
                   if len(options)==1 and key.get(qid) in next(iter(options))}
         stats['mapped'] += len(mapped)
@@ -237,7 +261,8 @@ def import_paper(paper, catalog, assets, seen):
             question_id = paper['id']+'-'+qid
             if question_id in seen:
                 continue
-            if qid not in mapped or entry.get('reviewed') is not True or len(entry.get('options', [])) != 4:
+            if (qid not in mapped or entry.get('reviewed') is not True or len(entry.get('options', [])) != 4
+                    or (numbered and str(entry.get('expectedOption')) != key[qid])):
                 review.append({'paper':paper['id'], 'reason':'Extraction requires review for '+qid})
                 continue
             options = mapped[qid]

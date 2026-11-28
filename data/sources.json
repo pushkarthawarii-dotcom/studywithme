@@ -262,6 +262,656 @@
           "reviewedVector": "/diagrams/jee-347577592.svg"
         }
       ]
+    },
+    {
+      "id": "neet-2020-09-13-f1",
+      "exam": "NEET",
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "format": "neet-booklet-2020",
+      "booklet": "F1",
+      "paperUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "keySection": "EXAM DATE\\s*:\\s*13\\.09\\.2020",
+      "policyUrl": "https://neet.nta.nic.in/copyright-policy/",
+      "permission": {
+        "republish": true,
+        "evidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+        "paperSha256": "e06b65fd609677b503c951b6028e5550fea393bbdd5ede7b5ccf8dacd3c287c9",
+        "keySha256": "54280c1c2ef1684e444b521e7eca228c4cc792d7bbcf692cebca3dff53b729f9"
+      },
+      "selection": [
+        {
+          "id": "1",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Photosynthesis in Higher Plants",
+          "prompt": "In the light reaction, plastoquinone transfers electrons between which components?",
+          "options": [
+            "PS I and NADP⁺",
+            "PS I and ATP synthase",
+            "PS II and the cytochrome b₆f complex",
+            "The cytochrome b₆f complex and PS I"
+          ],
+          "expectedOption": 3
+        },
+        {
+          "id": "4",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Human Health and Disease",
+          "prompt": "Which statement about immunity is incorrect?",
+          "options": [
+            "Active immunity is quick and gives its full response immediately.",
+            "A fetus receives antibodies from its mother as passive immunity.",
+            "A host producing antibodies upon antigen exposure is an example of active immunity.",
+            "Direct administration of ready-made antibodies is passive immunity."
+          ],
+          "expectedOption": 1
+        },
+        {
+          "id": "5",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Principles of Inheritance and Variation",
+          "prompt": "Who experimentally verified the chromosomal theory of inheritance?",
+          "options": [
+            "Boveri",
+            "Morgan",
+            "Mendel",
+            "Sutton"
+          ],
+          "expectedOption": 2
+        },
+        {
+          "id": "9",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Reproductive Health",
+          "prompt": "In which assisted reproduction techniques are embryos transferred to help a woman conceive?",
+          "options": [
+            "ICSI and ZIFT",
+            "GIFT and ICSI",
+            "ZIFT and IUT",
+            "GIFT and ZIFT"
+          ],
+          "expectedOption": 3
+        },
+        {
+          "id": "10",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Biomolecules",
+          "prompt": "Which of the following is a basic amino acid?",
+          "options": [
+            "Lysine",
+            "Valine",
+            "Tyrosine",
+            "Glutamic acid"
+          ],
+          "expectedOption": 1
+        },
+        {
+          "id": "11",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Breathing and Exchange of Gases",
+          "prompt": "Which statement about oxygen transport is incorrect?",
+          "options": [
+            "A higher H⁺ concentration in the alveoli favours oxyhaemoglobin formation.",
+            "Low alveolar pCO₂ favours oxyhaemoglobin formation.",
+            "Oxygen binding to haemoglobin depends mainly on the partial pressure of oxygen.",
+            "The partial pressure of CO₂ can affect oxygen binding to haemoglobin."
+          ],
+          "expectedOption": 1
+        },
+        {
+          "id": "12",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Plant Kingdom",
+          "prompt": "Floridean starch has a structure similar to which substances?",
+          "options": [
+            "Mannitol and algin",
+            "Laminarin and cellulose",
+            "Starch and cellulose",
+            "Amylopectin and glycogen"
+          ],
+          "expectedOption": 4
+        },
+        {
+          "id": "15",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Reproductive Health",
+          "prompt": "Which option contains only sexually transmitted diseases?",
+          "options": [
+            "AIDS, malaria and filariasis",
+            "Cancer, AIDS and syphilis",
+            "Gonorrhoea, syphilis and genital herpes",
+            "Gonorrhoea, malaria and genital herpes"
+          ],
+          "expectedOption": 3
+        },
+        {
+          "id": "59",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Human Reproduction",
+          "prompt": "When is meiosis in the secondary oocyte completed?",
+          "options": [
+            "After zygote formation",
+            "At the time of fusion of a sperm with an ovum",
+            "Before ovulation",
+            "At the time of copulation"
+          ],
+          "expectedOption": 2
+        },
+        {
+          "id": "62",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Plant Kingdom",
+          "prompt": "In which of these plants are strobili or cones found?",
+          "options": [
+            "Marchantia",
+            "Equisetum",
+            "Salvinia",
+            "Pteris"
+          ],
+          "expectedOption": 2
+        },
+        {
+          "id": "64",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Ecosystem",
+          "prompt": "Which statement correctly compares gross and net primary productivity in an ecosystem?",
+          "options": [
+            "They are the same.",
+            "There is no relationship between them.",
+            "Gross primary productivity is always lower.",
+            "Gross primary productivity is always higher."
+          ],
+          "expectedOption": 4
+        },
+        {
+          "id": "69",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Structural Organisation in Animals",
+          "prompt": "Goblet cells in the alimentary canal are modified forms of which cells?",
+          "options": [
+            "Chondrocytes",
+            "Compound epithelial cells",
+            "Squamous epithelial cells",
+            "Columnar epithelial cells"
+          ],
+          "expectedOption": 4
+        },
+        {
+          "id": "72",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Biomolecules",
+          "prompt": "Which pair contains a substance with glycosidic bonds followed by one with peptide bonds?",
+          "options": [
+            "Cellulose, lecithin",
+            "Inulin, insulin",
+            "Chitin, cholesterol",
+            "Glycerol, trypsin"
+          ],
+          "expectedOption": 2
+        },
+        {
+          "id": "75",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Morphology of Flowering Plants",
+          "prompt": "Which plant has a half-inferior ovary?",
+          "options": [
+            "Sunflower",
+            "Plum",
+            "Brinjal",
+            "Mustard"
+          ],
+          "expectedOption": 2
+        },
+        {
+          "id": "97",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Semiconductor Electronics",
+          "prompt": "Which solids have a negative temperature coefficient of resistance?",
+          "options": [
+            "Semiconductors only",
+            "Insulators and semiconductors",
+            "Metals",
+            "Insulators only"
+          ],
+          "expectedOption": 2
+        },
+        {
+          "id": "98",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Semiconductor Electronics",
+          "prompt": "Which statement about transistor action is correct?",
+          "options": [
+            "The emitter and collector junctions are both forward biased.",
+            "The base must be very thin and lightly doped.",
+            "The base, emitter and collector have the same doping concentration.",
+            "The base, emitter and collector have the same size."
+          ],
+          "expectedOption": 2
+        },
+        {
+          "id": "99",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Units and Measurements",
+          "prompt": "A screw gauge has a least count of 0.01 mm and 50 circular-scale divisions. What is its pitch?",
+          "options": [
+            "0.5 mm",
+            "1.0 mm",
+            "0.01 mm",
+            "0.25 mm"
+          ],
+          "expectedOption": 1
+        },
+        {
+          "id": "100",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Oscillations",
+          "prompt": "What is the phase difference between displacement and acceleration in simple harmonic motion?",
+          "options": [
+            "π/2 rad",
+            "Zero",
+            "π rad",
+            "3π/2 rad"
+          ],
+          "expectedOption": 3
+        },
+        {
+          "id": "101",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Moving Charges and Magnetism",
+          "prompt": "A 50 cm long solenoid has 100 turns and carries 2.5 A. What is the magnetic field at its centre? Take μ₀ = 4π × 10⁻⁷ T m A⁻¹.",
+          "options": [
+            "6.28 × 10⁻⁵ T",
+            "3.14 × 10⁻⁵ T",
+            "6.28 × 10⁻⁴ T",
+            "3.14 × 10⁻⁴ T"
+          ],
+          "expectedOption": 3
+        },
+        {
+          "id": "102",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Motion in a Straight Line",
+          "prompt": "A ball is thrown vertically down from a tower at 20 m/s and reaches the ground at 80 m/s. Find the tower height for g = 10 m/s².",
+          "options": [
+            "320 m",
+            "300 m",
+            "360 m",
+            "340 m"
+          ],
+          "expectedOption": 2
+        },
+        {
+          "id": "103",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Current Electricity",
+          "prompt": "A resistor has yellow, violet, brown and gold bands. What are its resistance and tolerance?",
+          "options": [
+            "4.7 kΩ, 5%",
+            "470 Ω, 5%",
+            "470 kΩ, 5%",
+            "47 kΩ, 10%"
+          ],
+          "expectedOption": 2
+        },
+        {
+          "id": "106",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Thermodynamics",
+          "prompt": "Two cylinders of equal volume are joined by a stopcock. One contains an ideal gas at standard temperature and pressure, the other is evacuated, and the system is thermally insulated. How is the sudden free expansion classified?",
+          "options": [
+            "Isochoric",
+            "Isobaric",
+            "Isothermal",
+            "Adiabatic"
+          ],
+          "expectedOption": 4
+        },
+        {
+          "id": "107",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Atoms",
+          "prompt": "For which species is the Bohr model invalid?",
+          "options": [
+            "Deuterium atom",
+            "Singly ionised neon (Ne⁺)",
+            "Hydrogen atom",
+            "Singly ionised helium (He⁺)"
+          ],
+          "expectedOption": 2
+        },
+        {
+          "id": "108",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Laws of Motion",
+          "prompt": "A 4 kg mass and a 6 kg mass are tied to the ends of a massless string passing over a frictionless pulley, as shown. What is the magnitude of the system’s acceleration in terms of g?",
+          "options": [
+            "g/5",
+            "g/10",
+            "g",
+            "g/2"
+          ],
+          "expectedOption": 1,
+          "figureDependent": true,
+          "reviewedVector": "/diagrams/neet-2020-f1-108.svg",
+          "promptAlt": "The 4 kg mass hangs on the left and the 6 kg mass hangs lower on the right, with a string passing over the pulley.",
+          "originalSolution": {
+            "english": "The heavier mass descends and the lighter mass rises. The net force along the motion is (6 − 4)g. Both masses accelerate, so divide by 6 + 4 to get a = 2g/10 = g/5.",
+            "hinglish": "6 kg ka mass neeche aur 4 kg ka mass upar jaata hai. Motion ki direction mein net force (6 − 4)g hai. Dono masses accelerate karte hain, isliye 6 + 4 se divide karo: a = 2g/10 = g/5."
+          }
+        },
+        {
+          "id": "109",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Electrostatic Potential and Capacitance",
+          "prompt": "The electric potential is 5 V throughout a region of volume 0.2 m³. What is the electric field magnitude there?",
+          "options": [
+            "1 N/C",
+            "5 N/C",
+            "Zero",
+            "0.5 N/C"
+          ],
+          "expectedOption": 3
+        },
+        {
+          "id": "158",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Electrochemistry",
+          "prompt": "What is produced at the platinum anode during electrolysis of dilute sulfuric acid?",
+          "options": [
+            "Hydrogen sulfide gas",
+            "Sulfur dioxide gas",
+            "Hydrogen gas",
+            "Oxygen gas"
+          ],
+          "expectedOption": 4
+        },
+        {
+          "id": "159",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "The p-Block Elements",
+          "prompt": "Which statement about carbon monoxide is incorrect?",
+          "options": [
+            "Carboxyhaemoglobin is less stable than oxyhaemoglobin.",
+            "Carbon monoxide is formed during incomplete combustion.",
+            "Carbon monoxide forms carboxyhaemoglobin.",
+            "Carbon monoxide reduces the oxygen-carrying capacity of blood."
+          ],
+          "expectedOption": 1
+        },
+        {
+          "id": "160",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Electrochemistry",
+          "prompt": "How many faradays are required to obtain 20 g of calcium from molten CaCl₂? Use 40 g/mol for the molar mass of calcium.",
+          "options": [
+            "3",
+            "4",
+            "1",
+            "2"
+          ],
+          "expectedOption": 3
+        },
+        {
+          "id": "162",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Redox Reactions",
+          "prompt": "How does the oxidation number of carbon change in CH₄ + 4Cl₂ → CCl₄ + 4HCl?",
+          "options": [
+            "−4 to +4",
+            "0 to −4",
+            "+4 to +4",
+            "0 to +4"
+          ],
+          "expectedOption": 1
+        },
+        {
+          "id": "163",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Hydrocarbons",
+          "prompt": "Which alkane cannot be prepared in good yield by the Wurtz reaction?",
+          "options": [
+            "n-Heptane",
+            "n-Butane",
+            "n-Hexane",
+            "2,3-Dimethylbutane"
+          ],
+          "expectedOption": 1
+        },
+        {
+          "id": "164",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Biomolecules",
+          "prompt": "What does sucrose yield on hydrolysis?",
+          "options": [
+            "α-D-glucose and β-D-fructose",
+            "α-D-fructose and β-D-fructose",
+            "β-D-glucose and α-D-fructose",
+            "α-D-glucose and β-D-glucose"
+          ],
+          "expectedOption": 1
+        },
+        {
+          "id": "166",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Equilibrium",
+          "prompt": "Hydrogen chloride is passed through a solution of CaCl₂, MgCl₂ and NaCl. Which compound crystallises?",
+          "options": [
+            "Only MgCl₂",
+            "NaCl, MgCl₂ and CaCl₂",
+            "Both MgCl₂ and CaCl₂",
+            "Only NaCl"
+          ],
+          "expectedOption": 4
+        }
+      ]
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic",
+      "exam": "JEE Main",
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "paperUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "keySection": "Exam Date\\s*:\\s*05\\.04\\.2026\\s+Exam Shift\\s*:\\s*First",
+      "keyRegionPattern": "For Centers in India",
+      "policyUrl": "https://jeemain.nta.nic.in/copyright-policy/",
+      "permission": {
+        "republish": true,
+        "evidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+        "paperSha256": "20a14808d521007d48289171297030a4ac18710abc180bb7e3b2d23e2a0a19fb",
+        "keySha256": "07c89e20741c17f14a000501d6f79055d09834692de0dcb792bf237b77e1c7f9"
+      },
+      "selection": [
+        {
+          "id": "695278301",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Quadratic Equations",
+          "prompt": "Let a, b ∈ ℂ, and let α and β be the roots of x² + ax + b = 0. If β − α = √11 and β² − α² = 3i√11, find (β³ − α³)².",
+          "options": [
+            "160",
+            "176",
+            "194",
+            "187"
+          ]
+        },
+        {
+          "id": "695278302",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Sequences and Series",
+          "prompt": "The sum of the first n terms of an arithmetic progression is 3n² + 5n. What is the sum of squares of its first 10 terms?",
+          "options": [
+            "10220",
+            "12860",
+            "15220",
+            "19780"
+          ]
+        },
+        {
+          "id": "695278310",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Circles",
+          "prompt": "P is a point on x² + y² − 6x − 8y + 21 = 0. What is the maximum distance of P from the vertex of the parabola x² + 6x + y + 13 = 0?",
+          "options": [
+            "8",
+            "10",
+            "12",
+            "9"
+          ]
+        },
+        {
+          "id": "695278311",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Straight Lines",
+          "prompt": "In an equilateral triangle PQR, P is (3, 5) and QR lies on x + y = 4. If the orthocentre is (α, β), what is 9(α + β)?",
+          "options": [
+            "16",
+            "27",
+            "36",
+            "48"
+          ]
+        },
+        {
+          "id": "695278312",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Trigonometric Equations",
+          "prompt": "Find the sum of all integer values of p for which 3sin²x + 12cos x − 3 = p has at least one real solution.",
+          "options": [
+            "−54",
+            "−60",
+            "−75",
+            "−84"
+          ]
+        },
+        {
+          "id": "695278328",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Gravitation",
+          "prompt": "What is the approximate percentage change in g from 16 km below Earth’s surface to 16 km above it? Use 6400 km for Earth’s radius.",
+          "options": [
+            "0.12%",
+            "0.25%",
+            "0.50%",
+            "0.75%"
+          ]
+        },
+        {
+          "id": "695278337",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Electromagnetic Waves",
+          "prompt": "A displacement current of 4.0 A is set up between the plates of a 6 μF capacitor. The potential difference changes at approximately α × 10⁶ V/s. Find α.",
+          "options": [
+            "0.58",
+            "0.67",
+            "0.82",
+            "0.75"
+          ]
+        },
+        {
+          "id": "695278339",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Wave Optics",
+          "prompt": "The fringe width in Young’s double-slit experiment is 2.4 μm. What is the fringe width if the experiment is performed in a medium with refractive index 1.2?",
+          "options": [
+            "1.2 μm",
+            "2 μm",
+            "2.4 μm",
+            "2.88 μm"
+          ]
+        },
+        {
+          "id": "695278340",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Ray Optics",
+          "prompt": "Light travels at 2.12 × 10⁸ m/s through an equilateral prism. Find the angle of minimum deviation.",
+          "options": [
+            "45°",
+            "30°",
+            "28°",
+            "58°"
+          ]
+        },
+        {
+          "id": "695278341",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Dual Nature of Radiation and Matter",
+          "prompt": "Light of wavelength 331 nm produces photoelectrons with a stopping potential of 0.2 V. The work function is α × 10⁻¹⁹ J. Find α using h = 6.62 × 10⁻³⁴ J s, e = 1.6 × 10⁻¹⁹ C and c = 3 × 10⁸ m/s.",
+          "options": [
+            "3.68",
+            "4.68",
+            "5.68",
+            "2.68"
+          ]
+        },
+        {
+          "id": "695278352",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Structure of Atom",
+          "prompt": "Arrange the orbitals in increasing energy for a many-electron atom. The labels give (n, l, m): A (3, 2, +1), B (4, 0, 0), C (6, 1, 0), D (5, 1, +1), E (2, 1, +1).",
+          "options": [
+            "C < D < B < A < E",
+            "B < A < E < C < D",
+            "E < C < D < B < A",
+            "E < B < A < D < C"
+          ]
+        },
+        {
+          "id": "695278354",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Solutions",
+          "prompt": "Find the mole fraction of water in a 10% by mass aqueous urea solution. The atomic molar masses of H, O, C and N are 1, 16, 12 and 14 g/mol respectively.",
+          "options": [
+            "0.825",
+            "0.032",
+            "0.867",
+            "0.967"
+          ]
+        }
+      ]
     }
   ]
 }
