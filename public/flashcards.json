@@ -1,0 +1,170 @@
+{
+  "Physics": [
+    [
+      "Newton's second law",
+      "F = ma"
+    ],
+    [
+      "Kinetic energy",
+      "½mv²"
+    ],
+    [
+      "Momentum",
+      "p = mv"
+    ],
+    [
+      "Work by constant force",
+      "W = Fs cos θ"
+    ],
+    [
+      "Ohm's law",
+      "V = IR"
+    ],
+    [
+      "Electric power",
+      "P = VI"
+    ],
+    [
+      "Capacitance",
+      "C = Q/V"
+    ],
+    [
+      "Photon energy",
+      "E = hf"
+    ],
+    [
+      "Wave speed",
+      "v = fλ"
+    ],
+    [
+      "Centripetal acceleration",
+      "v²/r"
+    ]
+  ],
+  "Chemistry": [
+    [
+      "Ideal gas law",
+      "PV = nRT"
+    ],
+    [
+      "Molarity",
+      "Moles of solute per litre of solution"
+    ],
+    [
+      "pH definition",
+      "−log₁₀(aH⁺)"
+    ],
+    [
+      "Avogadro constant",
+      "6.02214076 × 10²³ mol⁻¹"
+    ],
+    [
+      "Oxidation",
+      "Loss of electrons"
+    ],
+    [
+      "Reduction",
+      "Gain of electrons"
+    ],
+    [
+      "First-order half-life",
+      "ln 2 / k"
+    ],
+    [
+      "Hess's law",
+      "Enthalpy change is independent of reaction path"
+    ],
+    [
+      "Isotopes",
+      "Same atomic number, different mass numbers"
+    ],
+    [
+      "Faraday constant",
+      "Approximately 96485 C/mol"
+    ]
+  ],
+  "Mathematics": [
+    [
+      "Derivative of sin x",
+      "cos x"
+    ],
+    [
+      "Derivative of ln x",
+      "1/x, x > 0"
+    ],
+    [
+      "Integral of cos x",
+      "sin x + C"
+    ],
+    [
+      "Quadratic roots",
+      "(−b ± √(b²−4ac))/(2a)"
+    ],
+    [
+      "AP nth term",
+      "a + (n−1)d"
+    ],
+    [
+      "GP nth term",
+      "arⁿ⁻¹"
+    ],
+    [
+      "Dot product",
+      "|a||b| cos θ"
+    ],
+    [
+      "Conditional probability",
+      "P(A∩B)/P(B), P(B)>0"
+    ],
+    [
+      "Circle area",
+      "πr²"
+    ],
+    [
+      "Derivative of eˣ",
+      "eˣ"
+    ]
+  ],
+  "Biology": [
+    [
+      "Site of glycolysis",
+      "Cytosol"
+    ],
+    [
+      "Site of Krebs cycle in eukaryotes",
+      "Mitochondrial matrix"
+    ],
+    [
+      "Functional unit of kidney",
+      "Nephron"
+    ],
+    [
+      "DNA base pairing",
+      "A–T and G–C"
+    ],
+    [
+      "RNA base replacing thymine",
+      "Uracil"
+    ],
+    [
+      "Site of translation",
+      "Ribosomes"
+    ],
+    [
+      "Insulin-producing cells",
+      "Pancreatic beta cells"
+    ],
+    [
+      "Water transport in plants",
+      "Xylem"
+    ],
+    [
+      "Sugar transport in plants",
+      "Phloem"
+    ],
+    [
+      "Basic unit of heredity",
+      "Gene"
+    ]
+  ]
+}
