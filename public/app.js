@@ -36,10 +36,10 @@ function solution(q){
   const translated=data.language==='hi';
   const localized=q.hi||q.en;
   const state=translated&&q.en&&!q.hi?'<p>Hinglish is pending review. The English explanation is shown below.</p>':'';
-  return `<section class="solution"><strong>${q.demo?'Demo answer':'Official answer'} · ${label(q.answer)}</strong>
-    <div class="tabs" aria-label="Solution language">${[['en','English'],['hi','Hinglish']].map(([key,value])=>`<button class="button light" data-lang="${key}" aria-pressed="${data.language===key}">${value}</button>`).join('')}</div>
+  return `<section class="solution"><strong>${q.demo?'Demo answer':'Official answer'} · ${label(q.answer)}${q.options[q.answer]?' · '+escape(q.options[q.answer]):''}</strong>
+    ${q.en?`<div class="tabs" aria-label="Solution language">${[['en','English'],['hi','Hinglish']].map(([key,value])=>`<button class="button light" data-lang="${key}" aria-pressed="${data.language===key}">${value}</button>`).join('')}</div>`:''}
     ${state}${q.en?`<p lang="${translated&&q.hi?'hi-Latn':'en'}">${escape(translated?localized:q.en)}</p>${diagram(q.solutionDiagram,q.solutionAlt)}`:q.solutionUrl?'':'<p>An explanation is unavailable for this question.</p>'}
-    ${q.solutionUrl?`<p><a href="${escape(q.solutionUrl)}">${escape(q.attribution||'Matched solution source')} ↗</a></p>`:''}
+    ${q.solutionUrl?`<p><a href="${escape(q.solutionUrl)}">${escape(q.attribution?'View solution on '+q.attribution:'View matched solution')} ↗</a></p>`:''}
     ${q.sourceUrl?`<p><a href="${escape(q.sourceUrl)}">NTA paper</a> · <a href="${escape(q.keyUrl)}">Final key</a> · ID ${escape(q.officialId)}</p>`:''}
     <a href="/report?id=${encodeURIComponent(q.id)}">Report an error</a></section>`;
 }

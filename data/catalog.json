@@ -1,18 +1,337 @@
 {
-  "questions": [],
+  "questions": [
+    {
+      "id": "jee-2025-04-03-1-domestic-347577532",
+      "officialId": "347577532",
+      "officialAnswer": "3475771812",
+      "answer": 2,
+      "optionIds": [
+        "3475771810",
+        "3475771811",
+        "3475771812",
+        "3475771813"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Sequences and Series",
+      "prompt": "The sum 1 + 3 + 11 + 25 + 45 + 71 + … up to 20 terms is equal to",
+      "options": [
+        "6982",
+        "7130",
+        "7240",
+        "8124"
+      ]
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577539",
+      "officialId": "347577539",
+      "officialAnswer": "3475771838",
+      "answer": 0,
+      "optionIds": [
+        "3475771838",
+        "3475771839",
+        "3475771840",
+        "3475771841"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Three-Dimensional Geometry",
+      "prompt": "Line L₁ passes through the point (1, 2, 3) and is parallel to the z-axis. Line L₂ passes through the point (λ, 5, 6) and is parallel to the y-axis. Let the shortest distance between the two lines be 3 for λ = λ₁, λ₂, where λ₂ < λ₁. Then the square of the distance of the point (λ₁, λ₂, 7) from the line L₁ is",
+      "options": [
+        "25",
+        "32",
+        "37",
+        "40"
+      ]
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577551",
+      "officialId": "347577551",
+      "officialAnswer": "3475771874",
+      "answer": 3,
+      "optionIds": [
+        "3475771871",
+        "3475771872",
+        "3475771873",
+        "3475771874"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Units and Measurements",
+      "prompt": "A person measures the masses of three particles as 435.42 g, 226.3 g and 0.125 g. According to the rules for arithmetic operations with significant figures, what is the sum of the masses?",
+      "options": [
+        "661.845 g",
+        "662 g",
+        "661.84 g",
+        "661.8 g"
+      ],
+      "solutionPermission": {
+        "evidence": null,
+        "reuse": "unclear"
+      },
+      "solutionUrl": "https://cracku.in/42-a-person-measures-mass-of-3-different-particles-as-x-nta-jee-main-2025-april-03-shift-1",
+      "attribution": "Cracku"
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577557",
+      "officialId": "347577557",
+      "officialAnswer": "3475771897",
+      "answer": 2,
+      "optionIds": [
+        "3475771895",
+        "3475771896",
+        "3475771897",
+        "3475771898"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Mechanical Properties of Fluids",
+      "prompt": "Consider a completely full cylindrical water tank of height 1.6 m and cross-sectional area 0.5 m². It has a small hole in its side at a height of 90 cm from the bottom. Assume the cross-sectional area of the hole is negligible compared with that of the water tank. If a load of 50 kg is applied to the top surface of the water, what is the velocity of the water coming out at the instant the hole is opened? (g = 10 m/s²)",
+      "options": [
+        "2 m/s",
+        "3 m/s",
+        "4 m/s",
+        "5 m/s"
+      ]
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577559",
+      "officialId": "347577559",
+      "officialAnswer": "3475771904",
+      "answer": 1,
+      "optionIds": [
+        "3475771903",
+        "3475771904",
+        "3475771905",
+        "3475771906"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Thermodynamics",
+      "prompt": "A gas is kept in a container with thermally non-conducting walls. Initially the gas has a volume of 800 cm³ and a temperature of 27°C. What is the change in temperature when the gas is adiabatically compressed to 200 cm³? Take γ = 1.5, where γ is the ratio of specific heats at constant pressure and at constant volume.",
+      "options": [
+        "600 K",
+        "300 K",
+        "327 K",
+        "522 K"
+      ]
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577564",
+      "officialId": "347577564",
+      "officialAnswer": "3475771925",
+      "answer": 2,
+      "optionIds": [
+        "3475771923",
+        "3475771924",
+        "3475771925",
+        "3475771926"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Electrostatics",
+      "prompt": "The electrostatic potential on the surface of a uniformly charged spherical shell of radius R = 10 cm is 120 V. What is the potential at the centre of the shell, at a distance r = 5 cm from the centre, and at a distance r = 15 cm from the centre, respectively?",
+      "options": [
+        "40 V, 40 V, 80 V",
+        "0 V, 120 V, 40 V",
+        "120 V, 120 V, 80 V",
+        "0 V, 0 V, 80 V"
+      ],
+      "solutionPermission": {
+        "evidence": null,
+        "reuse": "unclear"
+      },
+      "solutionUrl": "https://pyqs.wegenz.in/main/paper/jee-main-2025-3-apr-shift-1/63/",
+      "attribution": "Wegenz"
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577567",
+      "officialId": "347577567",
+      "officialAnswer": "3475771938",
+      "answer": 3,
+      "optionIds": [
+        "3475771935",
+        "3475771936",
+        "3475771937",
+        "3475771938"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Ray Optics",
+      "prompt": "The radii of curvature for a thin convex lens are 10 cm and 15 cm respectively. The focal length of the lens is 12 cm. What is the refractive index of the lens material?",
+      "options": [
+        "1.2",
+        "1.8",
+        "1.4",
+        "1.5"
+      ],
+      "solutionPermission": {
+        "evidence": null,
+        "reuse": "unclear"
+      },
+      "solutionUrl": "https://cracku.in/43-the-radii-of-curvature-for-a-thin-convex-lens-are--x-nta-jee-main-2025-april-03-shift-1",
+      "attribution": "Cracku"
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577579",
+      "officialId": "347577579",
+      "officialAnswer": "3475771970",
+      "answer": 2,
+      "optionIds": [
+        "3475771968",
+        "3475771969",
+        "3475771970",
+        "3475771971"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "prompt": "Two moles each of ethylene glycol and glucose are dissolved in 500 g of water. What is the boiling point of the resulting solution? The ebullioscopic constant of water is 0.52 K kg mol⁻¹.",
+      "options": [
+        "379.2 K",
+        "277.3 K",
+        "377.3 K",
+        "375.3 K"
+      ]
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577583",
+      "officialId": "347577583",
+      "officialAnswer": "3475771985",
+      "answer": 1,
+      "optionIds": [
+        "3475771984",
+        "3475771985",
+        "3475771986",
+        "3475771987"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "prompt": "In a reaction A + B → C, the initial concentrations are related by [A]₀ = 8[B]₀. The half-lives of A and B are 10 min and 40 min respectively. If they start to disappear at the same time and both follow first-order kinetics, when will their concentrations be equal?",
+      "options": [
+        "20 min",
+        "40 min",
+        "60 min",
+        "80 min"
+      ],
+      "solutionPermission": {
+        "evidence": null,
+        "reuse": "unclear"
+      },
+      "solutionUrl": "https://pyqs.wegenz.in/main/paper/jee-main-2025-3-apr-shift-1/9/",
+      "attribution": "Wegenz"
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577592",
+      "officialId": "347577592",
+      "officialAnswer": "3475772021",
+      "answer": 1,
+      "optionIds": [
+        "3475772020",
+        "3475772021",
+        "3475772022",
+        "3475772023"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "prompt": "The least acidic compound among the following is:",
+      "options": [
+        "B",
+        "D",
+        "C",
+        "A"
+      ],
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577592.png",
+      "alt": "Four compounds labeled (A) 3-ethoxyphenol, (B) benzenesulfonic acid, (C) butanoic acid, and (D) ethyl propiolate.",
+      "solutionPermission": {
+        "evidence": null,
+        "reuse": "unclear"
+      },
+      "solutionUrl": "https://www.compasslearning.in/pyq/question/7908/jee-main-2025-general-organic-chemistry",
+      "attribution": "Compass Learning"
+    }
+  ],
   "queue": [
     {
       "paper": "jee-2025-04-03-1-domestic",
       "reason": "Official key marks question dropped for 347577562"
-    },
-    {
-      "paper": "jee-2025-04-03-1-domestic",
-      "reason": "Paper and final-key permission pending or document changed"
     }
   ],
   "stats": {
     "mapped": 59,
-    "matched": 0,
+    "matched": 5,
     "republishable": 0,
     "translationReview": 0
   },
