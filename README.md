@@ -18,6 +18,6 @@ Use Node.js 22+ and run `npm run build`. Serve `dist/` with a static server that
 
 ## Paper archive and diagram review
 
-The Past papers index uses `data/papers.json`. It links to original NTA PDFs where matched and to archive PDFs for other editions. A paper link makes the full PDF available separately from imported interactive questions. The 2010–2012 entries are AIEEE.
+The Past papers index uses `data/papers.json` for JEE Main/AIEEE and `data/neet-papers.json` for NEET/AIPMT. Both archives cover 2010–2026. Paper links open PDFs separately from imported interactive questions.
 
 Use `reviewedVector` in an approved question to prefer a reviewed SVG under `public/diagrams/`. Compare its structures, labels and scale against the official source crop before publishing. The viewer enlarges the rendered asset up to 400%. For an independently written solution, store English and Roman Hinglish in `originalSolution.english` and `originalSolution.hinglish`. Original explanations take precedence over third-party solution links.
