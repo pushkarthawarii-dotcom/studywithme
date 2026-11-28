@@ -16242,6 +16242,3622 @@
         "695278293": "Diagram or extraction requires review",
         "695278295": "Diagram or extraction requires review"
       }
+    },
+    {
+      "id": "jee-2026-04-06-1-domestic",
+      "exam": "JEE Main",
+      "year": 2026,
+      "shift": "6 Apr · Shift 1 · Domestic",
+      "paperUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092007095665.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "keySection": "Exam Date\\s*:\\s*06\\.04\\.2026\\s+Exam Shift\\s*:\\s*First",
+      "keyRegionPattern": "For Centers in India",
+      "policyUrl": "https://jeemain.nta.nic.in/copyright-policy/",
+      "permission": {
+        "republish": true,
+        "evidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+        "paperSha256": "a95fbbd91673783722fe98e0455860fac1585135d2e84e31f147cbd893226eeb",
+        "keySha256": "07c89e20741c17f14a000501d6f79055d09834692de0dcb792bf237b77e1c7f9"
+      },
+      "selection": [
+        {
+          "id": "6952782136",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Relations and Functions",
+          "prompt": "Question 1",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            0,
+            43.875,
+            575.85,
+            369.21,
+            625.665
+          ],
+          "promptAlt": "Original JEE Main question 1 on Relations and Functions",
+          "optionCrops": [
+            [
+              0,
+              98.61,
+              642.27,
+              107.835,
+              653.34
+            ],
+            [
+              0,
+              98.61,
+              670.56,
+              107.22,
+              681.63
+            ],
+            [
+              0,
+              98.61,
+              698.85,
+              113.37,
+              709.92
+            ],
+            [
+              0,
+              98.61,
+              727.14,
+              113.37,
+              738.21
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787496",
+            "6952787497",
+            "6952787498",
+            "6952787499"
+          ]
+        },
+        {
+          "id": "6952782137",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Conic Sections",
+          "prompt": "Question 2",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            1,
+            43.875,
+            29.115,
+            406.11,
+            88.155
+          ],
+          "promptAlt": "Original JEE Main question 2 on Conic Sections",
+          "optionCrops": [
+            [
+              1,
+              98.61,
+              104.76,
+              108.45,
+              115.83
+            ],
+            [
+              1,
+              98.61,
+              133.05,
+              108.45,
+              144.12
+            ],
+            [
+              1,
+              98.61,
+              161.34,
+              107.835,
+              172.41
+            ],
+            [
+              1,
+              98.61,
+              189.63,
+              113.37,
+              200.7
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787500",
+            "6952787501",
+            "6952787502",
+            "6952787503"
+          ]
+        },
+        {
+          "id": "6952782138",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Conic Sections",
+          "prompt": "Question 3",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            1,
+            43.875,
+            259.125,
+            393.81,
+            337.845
+          ],
+          "promptAlt": "Original JEE Main question 3 on Conic Sections",
+          "optionCrops": [
+            [
+              1,
+              98.61,
+              354.45,
+              113.37,
+              365.52
+            ],
+            [
+              1,
+              98.61,
+              382.74,
+              113.37,
+              393.81
+            ],
+            [
+              1,
+              98.61,
+              411.03,
+              113.37,
+              422.1
+            ],
+            [
+              1,
+              98.61,
+              439.32,
+              113.37,
+              450.39
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787504",
+            "6952787505",
+            "6952787506",
+            "6952787507"
+          ]
+        },
+        {
+          "id": "6952782139",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Complex Numbers",
+          "prompt": "Question 4",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            1,
+            43.875,
+            508.815,
+            381.51,
+            551.865
+          ],
+          "promptAlt": "Original JEE Main question 4 on Complex Numbers",
+          "optionCrops": [
+            [
+              1,
+              98.61,
+              568.47,
+              119.52,
+              579.54
+            ],
+            [
+              1,
+              98.61,
+              596.76,
+              114.6,
+              607.83
+            ],
+            [
+              1,
+              98.61,
+              625.05,
+              125.67,
+              638.58
+            ],
+            [
+              1,
+              98.61,
+              655.8,
+              123.825,
+              670.56
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787508",
+            "6952787509",
+            "6952787510",
+            "6952787511"
+          ]
+        },
+        {
+          "id": "6952782140",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Sequences and Series",
+          "prompt": "Question 5",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            1,
+            43.875,
+            728.985,
+            220.995,
+            743.745
+          ],
+          "promptAlt": "Original JEE Main question 5 on Sequences and Series",
+          "optionCrops": [
+            [
+              1,
+              98.61,
+              760.35,
+              124.44,
+              771.42
+            ],
+            [
+              2,
+              98.61,
+              29.73,
+              124.44,
+              40.8
+            ],
+            [
+              2,
+              98.61,
+              58.02,
+              124.44,
+              69.09
+            ],
+            [
+              2,
+              98.61,
+              86.31,
+              124.44,
+              97.38
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787512",
+            "6952787513",
+            "6952787514",
+            "6952787515"
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Leave 1³ on its own and group the rest as (2k + 1)³ − (2k)³ for k = 1 to 7.",
+                "Each pair expands to 12k² + 6k + 1. Since the sums of k² and k are 140 and 28, the result is 1 + 12 × 140 + 6 × 28 + 7 = 1856."
+              ],
+              "hi": [
+                "1³ ko alag rakho. Baaki ko k = 1 se 7 tak (2k + 1)³ − (2k)³ pairs mein likho.",
+                "Har pair 12k² + 6k + 1 hai. k² ka sum 140 aur k ka sum 28 hai, toh result 1 + 12 × 140 + 6 × 28 + 7 = 1856."
+              ]
+            },
+            "expectedOptionId": "6952787513"
+          }
+        },
+        {
+          "id": "6952782141",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Sequences and Series",
+          "prompt": "Question 6",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            2,
+            43.875,
+            155.805,
+            405.495,
+            209.925
+          ],
+          "promptAlt": "Original JEE Main question 6 on Sequences and Series",
+          "optionCrops": [
+            [
+              2,
+              98.61,
+              226.53,
+              113.37,
+              251.745
+            ],
+            [
+              2,
+              98.61,
+              268.965,
+              112.755,
+              292.95
+            ],
+            [
+              2,
+              98.61,
+              310.17,
+              113.37,
+              335.385
+            ],
+            [
+              2,
+              98.61,
+              352.605,
+              113.37,
+              377.82
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787516",
+            "6952787517",
+            "6952787518",
+            "6952787519"
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Let a be the first AP term and GP ratio. Let d be the common AP difference and first GP term. The two sums give 5(2a + 9d) = 160 and d(1 + a) = 8.",
+                "The AP equation gives a = (32 − 9d)/2. Substituting in the GP equation gives 9d² − 34d + 16 = 0.",
+                "Both roots are real and give valid pairs of sequences. Their sum is 34/9 by Viète’s relation."
+              ],
+              "hi": [
+                "AP ka first term aur GP ratio a lo. AP difference aur GP ka first term d lo. Dono sums se 5(2a + 9d) = 160 aur d(1 + a) = 8 milta hai.",
+                "AP equation se a = (32 − 9d)/2 hai. GP equation mein rakho, toh 9d² − 34d + 16 = 0 milta hai.",
+                "Dono roots real hain aur valid sequence pairs dete hain. Viète relation se unka sum 34/9 hai."
+              ]
+            },
+            "expectedOptionId": "6952787516"
+          }
+        },
+        {
+          "id": "6952782142",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Permutations and Combinations",
+          "prompt": "Question 7",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            2,
+            43.875,
+            436.245,
+            399.345,
+            476.835
+          ],
+          "promptAlt": "Original JEE Main question 7 on Permutations and Combinations",
+          "optionCrops": [
+            [
+              2,
+              98.61,
+              493.44,
+              124.44,
+              504.51
+            ],
+            [
+              2,
+              98.61,
+              521.73,
+              124.44,
+              532.8
+            ],
+            [
+              2,
+              98.61,
+              550.02,
+              124.44,
+              561.09
+            ],
+            [
+              2,
+              98.61,
+              578.31,
+              124.44,
+              589.38
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787520",
+            "6952787521",
+            "6952787522",
+            "6952787523"
+          ]
+        },
+        {
+          "id": "6952782143",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Binomial Theorem",
+          "prompt": "Question 8",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            2,
+            43.875,
+            647.805,
+            345.225,
+            678.555
+          ],
+          "promptAlt": "Original JEE Main question 8 on Binomial Theorem",
+          "optionCrops": [
+            [
+              2,
+              98.61,
+              695.16,
+              106.605,
+              706.23
+            ],
+            [
+              2,
+              98.61,
+              723.45,
+              112.755,
+              749.28
+            ],
+            [
+              2,
+              98.61,
+              766.5,
+              113.37,
+              791.1
+            ],
+            [
+              3,
+              98.61,
+              29.73,
+              114.6,
+              57.405
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787524",
+            "6952787525",
+            "6952787526",
+            "6952787527"
+          ]
+        },
+        {
+          "id": "6952782144",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Statistics",
+          "prompt": "Question 9",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            3,
+            43.875,
+            115.83,
+            398.115,
+            176.1
+          ],
+          "promptAlt": "Original JEE Main question 9 on Statistics",
+          "optionCrops": [
+            [
+              3,
+              98.61,
+              192.705,
+              115.83,
+              203.775
+            ],
+            [
+              3,
+              98.61,
+              220.995,
+              115.83,
+              232.065
+            ],
+            [
+              3,
+              98.61,
+              249.285,
+              116.445,
+              260.355
+            ],
+            [
+              3,
+              98.61,
+              277.575,
+              115.83,
+              288.645
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787528",
+            "6952787529",
+            "6952787530",
+            "6952787531"
+          ]
+        },
+        {
+          "id": "6952782145",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Probability",
+          "prompt": "Question 10",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            3,
+            43.875,
+            347.07,
+            406.725,
+            398.73
+          ],
+          "promptAlt": "Original JEE Main question 10 on Probability",
+          "optionCrops": [
+            [
+              3,
+              98.61,
+              415.335,
+              107.22,
+              426.405
+            ],
+            [
+              3,
+              98.61,
+              443.625,
+              108.45,
+              454.695
+            ],
+            [
+              3,
+              98.61,
+              471.915,
+              107.835,
+              482.985
+            ],
+            [
+              3,
+              98.61,
+              500.205,
+              108.45,
+              511.275
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787532",
+            "6952787533",
+            "6952787534",
+            "6952787535"
+          ]
+        },
+        {
+          "id": "6952782146",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Conic Sections",
+          "prompt": "Question 11",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            3,
+            43.875,
+            569.7,
+            391.35,
+            654.57
+          ],
+          "promptAlt": "Original JEE Main question 11 on Conic Sections",
+          "optionCrops": [
+            [
+              3,
+              98.61,
+              671.175,
+              113.37,
+              682.245
+            ],
+            [
+              3,
+              98.61,
+              699.465,
+              113.37,
+              710.535
+            ],
+            [
+              3,
+              98.61,
+              727.755,
+              113.37,
+              738.825
+            ],
+            [
+              3,
+              98.61,
+              756.045,
+              113.37,
+              767.115
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787536",
+            "6952787537",
+            "6952787538",
+            "6952787539"
+          ]
+        },
+        {
+          "id": "6952782147",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Conic Sections",
+          "prompt": "Question 12",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            4,
+            43.875,
+            55.56,
+            401.19,
+            99.84
+          ],
+          "promptAlt": "Original JEE Main question 12 on Conic Sections",
+          "optionCrops": [
+            [
+              4,
+              98.61,
+              116.445,
+              108.45,
+              144.12
+            ],
+            [
+              4,
+              98.61,
+              161.34,
+              108.45,
+              188.4
+            ],
+            [
+              4,
+              98.61,
+              205.62,
+              112.14,
+              231.45
+            ],
+            [
+              4,
+              98.61,
+              248.67,
+              112.755,
+              275.73
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787540",
+            "6952787541",
+            "6952787542",
+            "6952787543"
+          ]
+        },
+        {
+          "id": "6952782148",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Trigonometric Equations",
+          "prompt": "Question 13",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            4,
+            43.875,
+            334.155,
+            407.34,
+            373.515
+          ],
+          "promptAlt": "Original JEE Main question 13 on Trigonometric Equations",
+          "optionCrops": [
+            [
+              4,
+              98.61,
+              390.12,
+              108.45,
+              401.19
+            ],
+            [
+              4,
+              98.61,
+              418.41,
+              108.45,
+              429.48
+            ],
+            [
+              4,
+              98.61,
+              446.7,
+              107.835,
+              457.77
+            ],
+            [
+              4,
+              98.61,
+              474.99,
+              108.45,
+              486.06
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787544",
+            "6952787545",
+            "6952787546",
+            "6952787547"
+          ]
+        },
+        {
+          "id": "6952782149",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Trigonometric Equations",
+          "prompt": "Question 14",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            4,
+            43.875,
+            544.485,
+            244.365,
+            613.365
+          ],
+          "promptAlt": "Original JEE Main question 14 on Trigonometric Equations",
+          "optionCrops": [
+            [
+              4,
+              98.61,
+              629.97,
+              120.75,
+              654.57
+            ],
+            [
+              4,
+              98.61,
+              671.79,
+              121.365,
+              697.005
+            ],
+            [
+              4,
+              98.61,
+              714.225,
+              113.985,
+              739.44
+            ],
+            [
+              4,
+              98.61,
+              756.66,
+              113.985,
+              781.875
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787548",
+            "6952787549",
+            "6952787550",
+            "6952787551"
+          ]
+        },
+        {
+          "id": "6952782150",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Three-Dimensional Geometry",
+          "prompt": "Question 15",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            5,
+            43.875,
+            55.56,
+            399.96,
+            151.5
+          ],
+          "promptAlt": "Original JEE Main question 15 on Three-Dimensional Geometry",
+          "optionCrops": [
+            [
+              5,
+              98.61,
+              168.105,
+              113.37,
+              179.175
+            ],
+            [
+              5,
+              98.61,
+              196.395,
+              113.37,
+              207.465
+            ],
+            [
+              5,
+              98.61,
+              224.685,
+              112.14,
+              235.755
+            ],
+            [
+              5,
+              98.61,
+              252.975,
+              113.37,
+              264.045
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787552",
+            "6952787553",
+            "6952787554",
+            "6952787555"
+          ]
+        },
+        {
+          "id": "6952782151",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Three-Dimensional Geometry",
+          "prompt": "Question 16",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            5,
+            43.875,
+            322.47,
+            302.175,
+            434.4
+          ],
+          "promptAlt": "Original JEE Main question 16 on Three-Dimensional Geometry",
+          "optionCrops": [
+            [
+              5,
+              98.61,
+              451.005,
+              126.285,
+              478.065
+            ],
+            [
+              5,
+              98.61,
+              495.285,
+              123.21,
+              520.5
+            ],
+            [
+              5,
+              98.61,
+              537.72,
+              124.44,
+              565.395
+            ],
+            [
+              5,
+              98.61,
+              582.615,
+              123.21,
+              608.445
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787556",
+            "6952787557",
+            "6952787558",
+            "6952787559"
+          ]
+        },
+        {
+          "id": "6952782152",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Limits and Continuity",
+          "prompt": "Question 17",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            5,
+            43.875,
+            666.87,
+            207.465,
+            701.31
+          ],
+          "promptAlt": "Original JEE Main question 17 on Limits and Continuity",
+          "optionCrops": [
+            [
+              5,
+              98.61,
+              717.915,
+              107.835,
+              728.985
+            ],
+            [
+              5,
+              98.61,
+              746.205,
+              107.22,
+              757.275
+            ],
+            [
+              5,
+              98.61,
+              774.495,
+              108.45,
+              785.565
+            ],
+            [
+              6,
+              98.61,
+              29.73,
+              108.45,
+              40.8
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787560",
+            "6952787561",
+            "6952787562",
+            "6952787563"
+          ]
+        },
+        {
+          "id": "6952782153",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Integral Calculus",
+          "prompt": "Question 18",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            6,
+            43.875,
+            99.225,
+            278.19,
+            145.35
+          ],
+          "promptAlt": "Original JEE Main question 18 on Integral Calculus",
+          "optionCrops": [
+            [
+              6,
+              98.61,
+              161.955,
+              130.59,
+              173.025
+            ],
+            [
+              6,
+              98.61,
+              190.245,
+              130.59,
+              201.315
+            ],
+            [
+              6,
+              98.61,
+              218.535,
+              130.59,
+              229.605
+            ],
+            [
+              6,
+              98.61,
+              246.825,
+              130.59,
+              257.895
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787564",
+            "6952787565",
+            "6952787566",
+            "6952787567"
+          ]
+        },
+        {
+          "id": "6952782154",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Applications of Integrals",
+          "prompt": "Question 19",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            6,
+            43.875,
+            316.32,
+            340.305,
+            333.54
+          ],
+          "promptAlt": "Original JEE Main question 19 on Applications of Integrals",
+          "optionCrops": [
+            [
+              6,
+              98.61,
+              350.145,
+              107.835,
+              361.215
+            ],
+            [
+              6,
+              98.61,
+              378.435,
+              108.45,
+              389.505
+            ],
+            [
+              6,
+              98.61,
+              406.725,
+              113.37,
+              417.795
+            ],
+            [
+              6,
+              98.61,
+              435.015,
+              113.37,
+              446.085
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787568",
+            "6952787569",
+            "6952787570",
+            "6952787571"
+          ]
+        },
+        {
+          "id": "6952782155",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Relations and Functions",
+          "prompt": "Question 20",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            6,
+            43.875,
+            504.51,
+            404.88,
+            604.14
+          ],
+          "promptAlt": "Original JEE Main question 20 on Relations and Functions",
+          "optionCrops": [
+            [
+              6,
+              98.61,
+              620.745,
+              149.655,
+              651.495
+            ],
+            [
+              6,
+              98.61,
+              668.715,
+              146.58,
+              700.08
+            ],
+            [
+              6,
+              98.61,
+              717.3,
+              157.65,
+              734.52
+            ],
+            [
+              6,
+              98.61,
+              751.74,
+              156.42,
+              786.18
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787572",
+            "6952787573",
+            "6952787574",
+            "6952787575"
+          ]
+        },
+        {
+          "id": "6952782161",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Units and Measurements",
+          "prompt": "Question 26",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            9,
+            43.875,
+            55.56,
+            393.195,
+            109.68
+          ],
+          "promptAlt": "Original JEE Main question 26 on Units and Measurements",
+          "optionCrops": [
+            [
+              9,
+              98.61,
+              126.285,
+              131.82,
+              137.355
+            ],
+            [
+              9,
+              98.61,
+              154.575,
+              131.82,
+              165.645
+            ],
+            [
+              9,
+              98.61,
+              182.865,
+              131.82,
+              193.935
+            ],
+            [
+              9,
+              98.61,
+              211.155,
+              131.82,
+              222.225
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787581",
+            "6952787582",
+            "6952787583",
+            "6952787584"
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "The cylinder density is ρ = 4m/(πld²). For the first-order maximum uncertainty, add the fractional uncertainties with the powers as weights.",
+                "The percentage uncertainty is 100(0.02/97.42 + 0.05/8.35 + 2 × 0.02/20.20) ≈ 0.82%."
+              ],
+              "hi": [
+                "Cylinder density ρ = 4m/(πld²) hai. First-order maximum uncertainty ke liye fractional uncertainties add karo aur har term ko uski power se multiply karo.",
+                "Percentage uncertainty 100(0.02/97.42 + 0.05/8.35 + 2 × 0.02/20.20) ≈ 0.82% hai."
+              ]
+            },
+            "expectedOptionId": "6952787582"
+          }
+        },
+        {
+          "id": "6952782162",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Units and Measurements",
+          "prompt": "Question 27",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            9,
+            43.875,
+            280.65,
+            400.575,
+            340.92
+          ],
+          "promptAlt": "Original JEE Main question 27 on Units and Measurements",
+          "optionCrops": [
+            [
+              9,
+              98.61,
+              357.525,
+              163.8,
+              374.745
+            ],
+            [
+              9,
+              98.61,
+              391.965,
+              169.95,
+              409.185
+            ],
+            [
+              9,
+              98.61,
+              426.405,
+              156.42,
+              443.625
+            ],
+            [
+              9,
+              98.61,
+              460.845,
+              163.8,
+              478.065
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787585",
+            "6952787586",
+            "6952787587",
+            "6952787588"
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "The sum x + B is meaningful only when [B] = L. The factor √x has dimension L¹ᐟ².",
+                "Rearrange the given formula to A = V(x + B)/√x. Thus [A] = ML²T⁻² × L/L¹ᐟ² = ML⁵ᐟ²T⁻².",
+                "Multiplying by [B] gives [AB] = ML⁷ᐟ²T⁻²."
+              ],
+              "hi": [
+                "x + B add ho sakta hai agar [B] = L ho. √x ki dimension L¹ᐟ² hai.",
+                "Formula rearrange karo: A = V(x + B)/√x. Isliye [A] = ML²T⁻² × L/L¹ᐟ² = ML⁵ᐟ²T⁻².",
+                "[B] se multiply karo, toh [AB] = ML⁷ᐟ²T⁻² milta hai."
+              ]
+            },
+            "expectedOptionId": "6952787588"
+          }
+        },
+        {
+          "id": "6952782163",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Work, Energy and Power",
+          "prompt": "Question 28",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            9,
+            43.875,
+            536.49,
+            404.88,
+            593.07
+          ],
+          "promptAlt": "Original JEE Main question 28 on Work, Energy and Power",
+          "optionCrops": [
+            [
+              9,
+              98.61,
+              609.675,
+              130.59,
+              620.745
+            ],
+            [
+              9,
+              98.61,
+              637.965,
+              130.59,
+              649.035
+            ],
+            [
+              9,
+              98.61,
+              666.255,
+              130.59,
+              677.325
+            ],
+            [
+              9,
+              98.61,
+              694.545,
+              130.59,
+              705.615
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787589",
+            "6952787590",
+            "6952787591",
+            "6952787592"
+          ]
+        },
+        {
+          "id": "6952782164",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Laws of Motion",
+          "prompt": "Question 29",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            10,
+            43.875,
+            29.115,
+            406.11,
+            300.33
+          ],
+          "promptAlt": "Original JEE Main question 29 on Laws of Motion",
+          "optionCrops": [
+            [
+              10,
+              98.61,
+              316.935,
+              121.365,
+              328.005
+            ],
+            [
+              10,
+              98.61,
+              345.225,
+              121.98,
+              356.295
+            ],
+            [
+              10,
+              98.61,
+              373.515,
+              106.605,
+              384.585
+            ],
+            [
+              10,
+              98.61,
+              401.805,
+              115.83,
+              412.875
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787593",
+            "6952787594",
+            "6952787595",
+            "6952787596"
+          ],
+          "figureDependent": true
+        },
+        {
+          "id": "6952782165",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Mechanical Properties of Solids",
+          "prompt": "Question 30",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            10,
+            43.875,
+            471.299,
+            390.735,
+            532.799
+          ],
+          "promptAlt": "Original JEE Main question 30 on Mechanical Properties of Solids",
+          "optionCrops": [
+            [
+              10,
+              98.61,
+              549.405,
+              121.98,
+              560.475
+            ],
+            [
+              10,
+              98.61,
+              577.695,
+              121.98,
+              588.765
+            ],
+            [
+              10,
+              98.61,
+              605.984,
+              121.98,
+              617.055
+            ],
+            [
+              10,
+              98.61,
+              634.275,
+              121.98,
+              645.345
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787597",
+            "6952787598",
+            "6952787599",
+            "6952787600"
+          ]
+        },
+        {
+          "id": "6952782166",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "System of Particles and Rotational Motion",
+          "prompt": "Question 31",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            10,
+            43.875,
+            703.77,
+            403.65,
+            770.19
+          ],
+          "promptAlt": "Original JEE Main question 31 on System of Particles and Rotational Motion",
+          "optionCrops": [
+            [
+              10,
+              98.61,
+              786.795,
+              177.33,
+              799.095
+            ],
+            [
+              11,
+              98.61,
+              29.73,
+              177.33,
+              43.26
+            ],
+            [
+              11,
+              98.61,
+              60.48,
+              171.18,
+              72.78
+            ],
+            [
+              11,
+              98.61,
+              90.0,
+              182.25,
+              103.53
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787601",
+            "6952787602",
+            "6952787603",
+            "6952787604"
+          ]
+        },
+        {
+          "id": "6952782167",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Work, Energy and Power",
+          "prompt": "Question 32",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            11,
+            43.875,
+            163.185,
+            399.345,
+            301.56
+          ],
+          "promptAlt": "Original JEE Main question 32 on Work, Energy and Power",
+          "optionCrops": [
+            [
+              11,
+              98.61,
+              318.165,
+              107.835,
+              329.235
+            ],
+            [
+              11,
+              98.61,
+              346.455,
+              108.45,
+              357.525
+            ],
+            [
+              11,
+              98.61,
+              374.745,
+              107.22,
+              385.815
+            ],
+            [
+              11,
+              98.61,
+              403.035,
+              108.45,
+              414.105
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787605",
+            "6952787606",
+            "6952787607",
+            "6952787608"
+          ],
+          "figureDependent": true
+        },
+        {
+          "id": "6952782168",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "System of Particles and Rotational Motion",
+          "prompt": "Question 33",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            11,
+            43.875,
+            472.53,
+            401.19,
+            574.005
+          ],
+          "promptAlt": "Original JEE Main question 33 on System of Particles and Rotational Motion",
+          "optionCrops": [
+            [
+              11,
+              98.61,
+              590.61,
+              149.655,
+              624.435
+            ],
+            [
+              11,
+              98.61,
+              641.655,
+              142.275,
+              673.635
+            ],
+            [
+              11,
+              98.61,
+              690.855,
+              122.595,
+              706.23
+            ],
+            [
+              11,
+              98.61,
+              723.45,
+              135.51,
+              738.21
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787609",
+            "6952787610",
+            "6952787611",
+            "6952787612"
+          ],
+          "figureDependent": true
+        },
+        {
+          "id": "6952782169",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Mechanical Properties of Solids",
+          "prompt": "Question 34",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            12,
+            43.875,
+            29.115,
+            405.495,
+            95.535
+          ],
+          "promptAlt": "Original JEE Main question 34 on Mechanical Properties of Solids",
+          "optionCrops": [
+            [
+              12,
+              98.61,
+              112.14,
+              115.83,
+              123.21
+            ],
+            [
+              12,
+              98.61,
+              140.43,
+              121.98,
+              151.5
+            ],
+            [
+              12,
+              98.61,
+              168.72,
+              120.75,
+              179.79
+            ],
+            [
+              12,
+              98.61,
+              197.01,
+              121.365,
+              208.08
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787613",
+            "6952787614",
+            "6952787615",
+            "6952787616"
+          ]
+        },
+        {
+          "id": "6952782170",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Kinetic Theory",
+          "prompt": "Question 35",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            12,
+            43.875,
+            266.505,
+            404.265,
+            320.625
+          ],
+          "promptAlt": "Original JEE Main question 35 on Kinetic Theory",
+          "optionCrops": [
+            [
+              12,
+              98.61,
+              337.23,
+              119.52,
+              348.3
+            ],
+            [
+              12,
+              98.61,
+              365.52,
+              119.52,
+              376.59
+            ],
+            [
+              12,
+              98.61,
+              393.81,
+              113.37,
+              404.88
+            ],
+            [
+              12,
+              98.61,
+              422.1,
+              118.29,
+              433.17
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787617",
+            "6952787618",
+            "6952787619",
+            "6952787620"
+          ]
+        },
+        {
+          "id": "6952782171",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Wave Optics",
+          "prompt": "Question 36",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            12,
+            43.875,
+            491.595,
+            404.265,
+            545.715
+          ],
+          "promptAlt": "Original JEE Main question 36 on Wave Optics",
+          "optionCrops": [
+            [
+              12,
+              98.61,
+              562.32,
+              107.22,
+              573.39
+            ],
+            [
+              12,
+              98.61,
+              590.61,
+              108.45,
+              601.68
+            ],
+            [
+              12,
+              98.61,
+              618.9,
+              115.83,
+              630.585
+            ],
+            [
+              12,
+              98.61,
+              647.805,
+              116.445,
+              659.49
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787621",
+            "6952787622",
+            "6952787623",
+            "6952787624"
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Convert path differences λ/3 and λ/6 into phase differences 2π/3 and π/3 using φ = 2πΔ/λ.",
+                "With the usual equal incident intensities I₀, the interference intensity is 4I₀cos²(φ/2). This gives I₀ at A and 3I₀ at B, so I(A)/I(B) = 1/3.",
+                "The equal-intensity assumption is needed for this ratio. The path differences alone do not determine it for unequal beam intensities."
+              ],
+              "hi": [
+                "φ = 2πΔ/λ se path differences λ/3 aur λ/6 ko phase differences 2π/3 aur π/3 mein badlo.",
+                "Dono incident intensities equal I₀ maan kar I = 4I₀cos²(φ/2) lagao. A par I₀, B par 3I₀ milta hai, isliye I(A)/I(B) = 1/3.",
+                "Is ratio ke liye equal intensity ki assumption chahiye. Beams unequal hon toh sirf path difference se ratio fix nahi hota."
+              ]
+            },
+            "expectedOptionId": "6952787623"
+          }
+        },
+        {
+          "id": "6952782172",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Oscillations",
+          "prompt": "Question 37",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            12,
+            43.875,
+            717.915,
+            383.97,
+            778.185
+          ],
+          "promptAlt": "Original JEE Main question 37 on Oscillations",
+          "optionCrops": [
+            [
+              13,
+              98.61,
+              29.73,
+              116.445,
+              41.415
+            ],
+            [
+              13,
+              98.61,
+              58.635,
+              116.445,
+              70.32
+            ],
+            [
+              13,
+              98.61,
+              87.54,
+              116.445,
+              99.225
+            ],
+            [
+              13,
+              98.61,
+              116.445,
+              116.445,
+              128.13
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787625",
+            "6952787626",
+            "6952787627",
+            "6952787628"
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Since the motion starts at x = A, write x = A cos(ωt). On the first crossing of A/√2, the phase is ωt = π/4.",
+                "Use ω = 2π/T. The elapsed time is t = T/8 = 5/8 s."
+              ],
+              "hi": [
+                "Motion x = A se start hota hai, toh x = A cos(ωt) likho. Pehli baar A/√2 par phase ωt = π/4 hai.",
+                "ω = 2π/T lagao. Elapsed time t = T/8 = 5/8 s hai."
+              ]
+            },
+            "expectedOptionId": "6952787627"
+          }
+        },
+        {
+          "id": "6952782173",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Electrostatics",
+          "prompt": "Question 38",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            13,
+            43.875,
+            186.555,
+            391.965,
+            243.135
+          ],
+          "promptAlt": "Original JEE Main question 38 on Electrostatics",
+          "optionCrops": [
+            [
+              13,
+              98.61,
+              259.74,
+              121.365,
+              270.81
+            ],
+            [
+              13,
+              98.61,
+              288.03,
+              121.365,
+              299.1
+            ],
+            [
+              13,
+              98.61,
+              316.32,
+              121.98,
+              327.39
+            ],
+            [
+              13,
+              98.61,
+              344.61,
+              115.83,
+              355.68
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787629",
+            "6952787630",
+            "6952787631",
+            "6952787632"
+          ]
+        },
+        {
+          "id": "6952782174",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Semiconductor Electronics",
+          "prompt": "Question 39",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            13,
+            43.875,
+            414.105,
+            407.955,
+            582.0
+          ],
+          "promptAlt": "Original JEE Main question 39 on Semiconductor Electronics",
+          "optionCrops": [
+            [
+              13,
+              98.61,
+              598.605,
+              108.45,
+              609.675
+            ],
+            [
+              13,
+              98.61,
+              626.895,
+              107.835,
+              637.965
+            ],
+            [
+              13,
+              98.61,
+              655.185,
+              108.45,
+              666.255
+            ],
+            [
+              13,
+              98.61,
+              683.475,
+              107.22,
+              694.545
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787633",
+            "6952787634",
+            "6952787635",
+            "6952787636"
+          ],
+          "figureDependent": true
+        },
+        {
+          "id": "6952782175",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Electromagnetic Waves",
+          "prompt": "Question 40",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            14,
+            43.875,
+            29.115,
+            382.125,
+            97.995
+          ],
+          "promptAlt": "Original JEE Main question 40 on Electromagnetic Waves",
+          "optionCrops": [
+            [
+              14,
+              98.61,
+              114.6,
+              113.985,
+              141.66
+            ],
+            [
+              14,
+              98.61,
+              158.88,
+              112.14,
+              173.64
+            ],
+            [
+              14,
+              98.61,
+              190.86,
+              115.83,
+              217.305
+            ],
+            [
+              14,
+              98.61,
+              234.525,
+              114.6,
+              262.815
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787637",
+            "6952787638",
+            "6952787639",
+            "6952787640"
+          ]
+        },
+        {
+          "id": "6952782176",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Ray Optics",
+          "prompt": "A spherical interface of radius R separates media of refractive indices 1 and 1.4. A point source is placed at a distance 4R in front of the interface, as shown. Find the magnitude of the image magnification.",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "promptAlt": "The point source P lies 4R to the left of the convex surface, in the medium with index 1. The centre of curvature lies R to the right in the medium with index 1.4.",
+          "optionCrops": [
+            [
+              14,
+              98.61,
+              460.23,
+              121.98,
+              471.3
+            ],
+            [
+              14,
+              98.61,
+              488.52,
+              121.365,
+              499.59
+            ],
+            [
+              14,
+              98.61,
+              516.81,
+              121.98,
+              527.88
+            ],
+            [
+              14,
+              98.61,
+              545.1,
+              121.365,
+              556.17
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787641",
+            "6952787642",
+            "6952787643",
+            "6952787644"
+          ],
+          "figureDependent": true,
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "With positive distances measured to the right, u = −4R and the curvature radius is +R. Apply refraction at a spherical surface: n₂/v − n₁/u = (n₂ − n₁)/R.",
+                "Substitute n₁ = 1 and n₂ = 1.4 to get 1.4/v + 1/(4R) = 0.4/R. Solving gives v = 28R/3.",
+                "The magnitude of transverse magnification is ",
+                "n₁v/(n₂u)",
+                " = 5/3, or 1.666… . The matching official option is written as 1.66."
+              ],
+              "hi": [
+                "Right direction positive lo, toh u = −4R aur curvature radius +R hai. Spherical surface refraction formula n₂/v − n₁/u = (n₂ − n₁)/R lagao.",
+                "n₁ = 1 aur n₂ = 1.4 rakho: 1.4/v + 1/(4R) = 0.4/R. Solve karne par v = 28R/3 milta hai.",
+                "Transverse magnification ka magnitude ",
+                "n₁v/(n₂u)",
+                " = 5/3, ya 1.666… hai. Matching official option 1.66 likha hai."
+              ]
+            },
+            "expectedOptionId": "6952787641"
+          },
+          "reviewedVector": "/diagrams/jee-6952782176.svg"
+        },
+        {
+          "id": "6952782177",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Moving Charges and Magnetism",
+          "prompt": "Question 42",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            14,
+            43.875,
+            614.595,
+            395.655,
+            673.635
+          ],
+          "promptAlt": "Original JEE Main question 42 on Moving Charges and Magnetism",
+          "optionCrops": [
+            [
+              14,
+              98.61,
+              690.24,
+              121.98,
+              701.31
+            ],
+            [
+              14,
+              98.61,
+              718.53,
+              154.575,
+              733.29
+            ],
+            [
+              14,
+              98.61,
+              750.51,
+              118.905,
+              761.58
+            ],
+            [
+              14,
+              98.61,
+              778.8,
+              154.575,
+              793.56
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787645",
+            "6952787646",
+            "6952787647",
+            "6952787648"
+          ]
+        },
+        {
+          "id": "6952782178",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Electromagnetic Induction",
+          "prompt": "Question 43",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            15,
+            43.875,
+            69.09,
+            405.495,
+            197.01
+          ],
+          "promptAlt": "Original JEE Main question 43 on Electromagnetic Induction",
+          "optionCrops": [
+            [
+              15,
+              98.61,
+              213.615,
+              115.83,
+              225.3
+            ],
+            [
+              15,
+              98.61,
+              242.52,
+              116.445,
+              254.205
+            ],
+            [
+              15,
+              98.61,
+              271.425,
+              115.83,
+              283.11
+            ],
+            [
+              15,
+              98.61,
+              300.33,
+              115.83,
+              312.63
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787649",
+            "6952787650",
+            "6952787651",
+            "6952787652"
+          ],
+          "figureDependent": true
+        },
+        {
+          "id": "6952782179",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Atoms",
+          "prompt": "Question 44",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            15,
+            43.875,
+            371.055,
+            407.955,
+            401.805
+          ],
+          "promptAlt": "Original JEE Main question 44 on Atoms",
+          "optionCrops": [
+            [
+              15,
+              98.61,
+              418.41,
+              146.58,
+              430.71
+            ],
+            [
+              15,
+              98.61,
+              447.93,
+              140.43,
+              459.615
+            ],
+            [
+              15,
+              98.61,
+              476.835,
+              140.43,
+              488.52
+            ],
+            [
+              15,
+              98.61,
+              505.74,
+              146.58,
+              518.04
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787653",
+            "6952787654",
+            "6952787655",
+            "6952787656"
+          ]
+        },
+        {
+          "id": "6952782180",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Alternating Current",
+          "prompt": "Question 45",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            15,
+            43.875,
+            576.465,
+            389.505,
+            636.735
+          ],
+          "promptAlt": "Original JEE Main question 45 on Alternating Current",
+          "optionCrops": [
+            [
+              15,
+              98.61,
+              653.34,
+              115.83,
+              664.41
+            ],
+            [
+              15,
+              98.61,
+              681.63,
+              121.365,
+              692.7
+            ],
+            [
+              15,
+              98.61,
+              709.92,
+              115.83,
+              720.99
+            ],
+            [
+              15,
+              98.61,
+              738.21,
+              115.83,
+              749.28
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787657",
+            "6952787658",
+            "6952787659",
+            "6952787660"
+          ]
+        },
+        {
+          "id": "6952782186",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Mole Concept",
+          "prompt": "Question 51",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            18,
+            43.875,
+            55.56,
+            358.755,
+            86.31
+          ],
+          "promptAlt": "Original JEE Main question 51 on Mole Concept",
+          "optionCrops": [
+            [
+              18,
+              98.61,
+              102.915,
+              123.21,
+              113.985
+            ],
+            [
+              18,
+              98.61,
+              131.205,
+              131.82,
+              145.965
+            ],
+            [
+              18,
+              98.61,
+              163.185,
+              131.82,
+              177.945
+            ],
+            [
+              18,
+              98.61,
+              195.165,
+              126.9,
+              209.925
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787666",
+            "6952787667",
+            "6952787668",
+            "6952787669"
+          ]
+        },
+        {
+          "id": "6952782187",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Structure of Atom",
+          "prompt": "Question 52",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            18,
+            43.875,
+            268.35,
+            379.05,
+            299.1
+          ],
+          "promptAlt": "Original JEE Main question 52 on Structure of Atom",
+          "optionCrops": [
+            [
+              18,
+              98.61,
+              315.705,
+              113.985,
+              341.535
+            ],
+            [
+              18,
+              98.61,
+              358.755,
+              118.29,
+              382.74
+            ],
+            [
+              18,
+              98.61,
+              399.96,
+              109.065,
+              424.56
+            ],
+            [
+              18,
+              98.61,
+              441.78,
+              114.6,
+              468.225
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787670",
+            "6952787671",
+            "6952787672",
+            "6952787673"
+          ]
+        },
+        {
+          "id": "6952782188",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Structure of Atom",
+          "prompt": "Question 53",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            18,
+            43.875,
+            526.65,
+            324.315,
+            668.1
+          ],
+          "promptAlt": "Original JEE Main question 53 on Structure of Atom",
+          "optionCrops": [
+            [
+              18,
+              98.61,
+              684.705,
+              197.625,
+              697.62
+            ],
+            [
+              18,
+              98.61,
+              714.84,
+              197.625,
+              727.755
+            ],
+            [
+              18,
+              98.61,
+              744.975,
+              197.625,
+              757.89
+            ],
+            [
+              18,
+              98.61,
+              775.11,
+              197.625,
+              788.025
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787674",
+            "6952787675",
+            "6952787676",
+            "6952787677"
+          ]
+        },
+        {
+          "id": "6952782189",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chemical Bonding and Molecular Structure",
+          "prompt": "Question 54",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            19,
+            43.875,
+            69.09,
+            399.96,
+            121.98
+          ],
+          "promptAlt": "Original JEE Main question 54 on Chemical Bonding and Molecular Structure",
+          "optionCrops": [
+            [
+              19,
+              98.61,
+              138.585,
+              152.73,
+              152.73
+            ],
+            [
+              19,
+              98.61,
+              169.95,
+              139.2,
+              182.25
+            ],
+            [
+              19,
+              98.61,
+              199.47,
+              153.345,
+              213.0
+            ],
+            [
+              19,
+              98.61,
+              230.22,
+              139.2,
+              242.52
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787678",
+            "6952787679",
+            "6952787680",
+            "6952787681"
+          ]
+        },
+        {
+          "id": "6952782190",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Thermodynamics",
+          "prompt": "Question 55",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            19,
+            43.875,
+            300.945,
+            385.815,
+            423.945
+          ],
+          "promptAlt": "Original JEE Main question 55 on Thermodynamics",
+          "optionCrops": [
+            [
+              19,
+              98.61,
+              440.55,
+              212.385,
+              456.54
+            ],
+            [
+              19,
+              98.61,
+              473.76,
+              212.385,
+              489.75
+            ],
+            [
+              19,
+              98.61,
+              506.97,
+              212.385,
+              522.96
+            ],
+            [
+              19,
+              98.61,
+              540.18,
+              212.385,
+              556.17
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787682",
+            "6952787683",
+            "6952787684",
+            "6952787685"
+          ]
+        },
+        {
+          "id": "6952782191",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Solutions",
+          "prompt": "Question 56",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            19,
+            43.875,
+            614.595,
+            406.725,
+            652.725
+          ],
+          "promptAlt": "Original JEE Main question 56 on Solutions",
+          "optionCrops": [
+            [
+              19,
+              98.61,
+              669.33,
+              123.21,
+              680.4
+            ],
+            [
+              19,
+              98.61,
+              697.62,
+              123.21,
+              708.69
+            ],
+            [
+              19,
+              98.61,
+              725.91,
+              123.21,
+              736.98
+            ],
+            [
+              19,
+              98.61,
+              754.2,
+              123.21,
+              765.27
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787686",
+            "6952787687",
+            "6952787688",
+            "6952787689"
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "By Raoult’s law the vapour pressure of a solution with a nonvolatile solute is P = X(solvent)P°. The solvent mole fraction is 1/(1 + 0.25) = 0.80.",
+                "So P/P° = 0.80, which is 80% of the pure solvent’s vapour pressure."
+              ],
+              "hi": [
+                "Raoult law se nonvolatile solute wale solution ka vapour pressure P = X(solvent)P° hai. Solvent ka mole fraction 1/(1 + 0.25) = 0.80 hai.",
+                "Isliye P/P° = 0.80, ya pure solvent ke vapour pressure ka 80%."
+              ]
+            },
+            "expectedOptionId": "6952787689"
+          }
+        },
+        {
+          "id": "6952782192",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Equilibrium",
+          "prompt": "Question 57",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            20,
+            43.875,
+            55.559,
+            406.725,
+            152.729
+          ],
+          "promptAlt": "Original JEE Main question 57 on Equilibrium",
+          "optionCrops": [
+            [
+              20,
+              98.61,
+              169.334,
+              152.73,
+              181.634
+            ],
+            [
+              20,
+              98.61,
+              198.854,
+              152.115,
+              212.384
+            ],
+            [
+              20,
+              98.61,
+              229.604,
+              152.73,
+              241.904
+            ],
+            [
+              20,
+              98.61,
+              259.124,
+              152.73,
+              272.654
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787690",
+            "6952787691",
+            "6952787692",
+            "6952787693"
+          ]
+        },
+        {
+          "id": "6952782193",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Electrochemistry",
+          "prompt": "Question 58",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            20,
+            43.875,
+            331.079,
+            398.115,
+            479.909
+          ],
+          "promptAlt": "Original JEE Main question 58 on Electrochemistry",
+          "optionCrops": [
+            [
+              20,
+              98.61,
+              496.514,
+              182.25,
+              532.184
+            ],
+            [
+              20,
+              98.61,
+              549.404,
+              179.79,
+              589.379
+            ],
+            [
+              20,
+              98.61,
+              606.599,
+              187.17,
+              641.039
+            ],
+            [
+              20,
+              98.61,
+              658.259,
+              172.41,
+              694.544
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787694",
+            "6952787695",
+            "6952787696",
+            "6952787697"
+          ]
+        },
+        {
+          "id": "6952782194",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "The p-Block Elements",
+          "prompt": "Question 59",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            21,
+            43.875,
+            29.115,
+            401.19,
+            173.025
+          ],
+          "promptAlt": "Original JEE Main question 59 on The p-Block Elements",
+          "optionCrops": [
+            [
+              21,
+              98.61,
+              189.63,
+              290.49,
+              201.93
+            ],
+            [
+              21,
+              98.61,
+              219.15,
+              294.18,
+              231.45
+            ],
+            [
+              21,
+              98.61,
+              248.67,
+              291.72,
+              260.97
+            ],
+            [
+              21,
+              98.61,
+              278.19,
+              291.72,
+              290.49
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787698",
+            "6952787699",
+            "6952787700",
+            "6952787701"
+          ]
+        },
+        {
+          "id": "6952782195",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "The d- and f-Block Elements",
+          "prompt": "Question 60",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            21,
+            43.875,
+            348.915,
+            395.655,
+            491.595
+          ],
+          "promptAlt": "Original JEE Main question 60 on The d- and f-Block Elements",
+          "optionCrops": [
+            [
+              21,
+              98.61,
+              508.2,
+              165.03,
+              522.96
+            ],
+            [
+              21,
+              98.61,
+              540.18,
+              179.175,
+              554.94
+            ],
+            [
+              21,
+              98.61,
+              572.16,
+              165.03,
+              586.92
+            ],
+            [
+              21,
+              98.61,
+              604.14,
+              177.945,
+              618.9
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787702",
+            "6952787703",
+            "6952787704",
+            "6952787705"
+          ]
+        },
+        {
+          "id": "6952782196",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Coordination Compounds",
+          "prompt": "Question 61",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            22,
+            43.875,
+            29.115,
+            302.79,
+            184.095
+          ],
+          "promptAlt": "Original JEE Main question 61 on Coordination Compounds",
+          "optionCrops": [
+            [
+              22,
+              98.61,
+              200.7,
+              197.625,
+              213.615
+            ],
+            [
+              22,
+              98.61,
+              230.835,
+              197.625,
+              243.75
+            ],
+            [
+              22,
+              98.61,
+              260.97,
+              197.625,
+              273.885
+            ],
+            [
+              22,
+              98.61,
+              291.105,
+              197.625,
+              304.02
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787706",
+            "6952787707",
+            "6952787708",
+            "6952787709"
+          ]
+        },
+        {
+          "id": "6952782197",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Coordination Compounds",
+          "prompt": "Question 62",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            22,
+            43.875,
+            362.445,
+            385.2,
+            485.445
+          ],
+          "promptAlt": "Original JEE Main question 62 on Coordination Compounds",
+          "optionCrops": [
+            [
+              22,
+              98.61,
+              502.05,
+              177.33,
+              516.81
+            ],
+            [
+              22,
+              98.61,
+              534.03,
+              162.57,
+              548.79
+            ],
+            [
+              22,
+              98.61,
+              566.01,
+              163.185,
+              580.77
+            ],
+            [
+              22,
+              98.61,
+              597.99,
+              175.485,
+              612.75
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787710",
+            "6952787711",
+            "6952787712",
+            "6952787713"
+          ]
+        },
+        {
+          "id": "6952782198",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Purification and Characterisation of Organic Compounds",
+          "prompt": "Question 63",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            22,
+            43.875,
+            671.175,
+            406.11,
+            716.685
+          ],
+          "promptAlt": "Original JEE Main question 63 on Purification and Characterisation of Organic Compounds",
+          "optionCrops": [
+            [
+              22,
+              98.61,
+              733.29,
+              121.98,
+              744.36
+            ],
+            [
+              22,
+              98.61,
+              761.58,
+              121.98,
+              772.65
+            ],
+            [
+              23,
+              98.61,
+              29.73,
+              121.98,
+              40.8
+            ],
+            [
+              23,
+              98.61,
+              58.02,
+              121.98,
+              69.09
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787714",
+            "6952787715",
+            "6952787716",
+            "6952787717"
+          ]
+        },
+        {
+          "id": "6952782199",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "General Organic Chemistry",
+          "prompt": "Question 64",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            23,
+            43.875,
+            127.515,
+            403.65,
+            252.975
+          ],
+          "promptAlt": "Original JEE Main question 64 on General Organic Chemistry",
+          "optionCrops": [
+            [
+              23,
+              98.61,
+              269.58,
+              290.49,
+              281.88
+            ],
+            [
+              23,
+              98.61,
+              299.1,
+              294.18,
+              311.4
+            ],
+            [
+              23,
+              98.61,
+              328.62,
+              291.72,
+              340.92
+            ],
+            [
+              23,
+              98.61,
+              358.14,
+              291.72,
+              370.44
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787718",
+            "6952787719",
+            "6952787720",
+            "6952787721"
+          ]
+        },
+        {
+          "id": "6952782200",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Hydrocarbons",
+          "prompt": "Question 65",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            23,
+            43.875,
+            428.865,
+            404.88,
+            545.715
+          ],
+          "promptAlt": "Original JEE Main question 65 on Hydrocarbons",
+          "optionCrops": [
+            [
+              23,
+              98.61,
+              562.32,
+              290.49,
+              574.62
+            ],
+            [
+              23,
+              98.61,
+              591.84,
+              294.18,
+              604.14
+            ],
+            [
+              23,
+              98.61,
+              621.36,
+              291.72,
+              633.66
+            ],
+            [
+              23,
+              98.61,
+              650.88,
+              291.72,
+              663.18
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787722",
+            "6952787723",
+            "6952787724",
+            "6952787725"
+          ]
+        },
+        {
+          "id": "6952782201",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Haloalkanes and Haloarenes",
+          "prompt": "Question 66",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            24,
+            43.875,
+            29.115,
+            401.19,
+            154.575
+          ],
+          "promptAlt": "Original JEE Main question 66 on Haloalkanes and Haloarenes",
+          "optionCrops": [
+            [
+              24,
+              98.61,
+              171.18,
+              290.49,
+              183.48
+            ],
+            [
+              24,
+              98.61,
+              200.7,
+              294.18,
+              213.0
+            ],
+            [
+              24,
+              98.61,
+              230.22,
+              291.72,
+              242.52
+            ],
+            [
+              24,
+              98.61,
+              259.74,
+              291.72,
+              272.04
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787726",
+            "6952787727",
+            "6952787728",
+            "6952787729"
+          ]
+        },
+        {
+          "id": "6952782202",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Alcohols, Phenols and Ethers",
+          "prompt": "Question 67",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            24,
+            43.875,
+            330.465,
+            248.055,
+            396.885
+          ],
+          "promptAlt": "Original JEE Main question 67 on Alcohols, Phenols and Ethers",
+          "optionCrops": [
+            [
+              24,
+              98.61,
+              413.49,
+              180.405,
+              461.46
+            ],
+            [
+              24,
+              98.61,
+              478.68,
+              181.635,
+              528.495
+            ],
+            [
+              24,
+              98.61,
+              545.715,
+              192.705,
+              602.91
+            ],
+            [
+              24,
+              98.61,
+              620.13,
+              224.07,
+              675.48
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787730",
+            "6952787731",
+            "6952787732",
+            "6952787733"
+          ],
+          "figureDependent": true
+        },
+        {
+          "id": "6952782203",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Amines",
+          "prompt": "Question 68",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            24,
+            43.875,
+            733.905,
+            379.665,
+            775.725
+          ],
+          "promptAlt": "Original JEE Main question 68 on Amines",
+          "optionCrops": [
+            [
+              25,
+              98.61,
+              29.73,
+              167.49,
+              40.8
+            ],
+            [
+              25,
+              98.61,
+              58.02,
+              168.72,
+              69.09
+            ],
+            [
+              25,
+              98.61,
+              86.31,
+              168.105,
+              97.38
+            ],
+            [
+              25,
+              98.61,
+              114.6,
+              168.105,
+              125.67
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787734",
+            "6952787735",
+            "6952787736",
+            "6952787737"
+          ]
+        },
+        {
+          "id": "6952782204",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Biomolecules",
+          "prompt": "Question 69",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            25,
+            43.875,
+            184.095,
+            302.79,
+            325.545
+          ],
+          "promptAlt": "Original JEE Main question 69 on Biomolecules",
+          "optionCrops": [
+            [
+              25,
+              98.61,
+              342.15,
+              199.47,
+              355.065
+            ],
+            [
+              25,
+              98.61,
+              372.285,
+              197.625,
+              385.2
+            ],
+            [
+              25,
+              98.61,
+              402.42,
+              197.625,
+              415.335
+            ],
+            [
+              25,
+              98.61,
+              432.555,
+              199.47,
+              445.47
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787738",
+            "6952787739",
+            "6952787740",
+            "6952787741"
+          ]
+        },
+        {
+          "id": "6952782205",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Biomolecules",
+          "prompt": "Question 70",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            25,
+            43.875,
+            503.895,
+            324.315,
+            667.485
+          ],
+          "promptAlt": "Original JEE Main question 70 on Biomolecules",
+          "optionCrops": [
+            [
+              25,
+              98.61,
+              684.09,
+              197.625,
+              697.005
+            ],
+            [
+              25,
+              98.61,
+              714.225,
+              197.625,
+              727.14
+            ],
+            [
+              25,
+              98.61,
+              744.36,
+              199.47,
+              757.275
+            ],
+            [
+              25,
+              98.61,
+              774.495,
+              197.625,
+              787.41
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952787742",
+            "6952787743",
+            "6952787744",
+            "6952787745"
+          ]
+        }
+      ],
+      "deferredQuestions": {}
     }
   ]
 }

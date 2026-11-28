@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 166" role="img" aria-labelledby="title description">
+  <title id="title">Refraction at a spherical surface</title>
+  <desc id="description">A point source P is 4R to the left of a convex surface. The centre of curvature is to the right, at radius R. The refractive indices are 1 on the left and 1.4 on the right.</desc>
+  <rect width="440" height="166" fill="white"/>
+  <g fill="none" stroke="#172438" stroke-width="1.8">
+    <path d="M12 84H356" stroke-dasharray="8 5"/>
+    <path d="M302 32A56 56 0 0 0 302 136" stroke-width="2.8"/>
+    <path d="M44 69H268M55 63L44 69l11 6m202-12 11 6-11 6"/>
+    <path d="M324 84L284 45"/>
+  </g>
+  <g fill="#172438">
+    <circle cx="44" cy="84" r="4"/>
+    <circle cx="324" cy="84" r="4"/>
+    <g font-family="sans-serif" font-size="21">
+      <text x="39" y="110">P</text>
+      <text x="139" y="60">4R</text>
+      <text x="307" y="59">R</text>
+      <text x="104" y="141">n₁ = 1</text>
+      <text x="343" y="141">n₂ = 1.4</text>
+    </g>
+  </g>
+</svg>

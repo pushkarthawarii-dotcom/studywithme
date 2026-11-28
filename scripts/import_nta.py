@@ -278,9 +278,12 @@ def import_paper(paper, catalog, assets, seen):
                 review.append({'paper':paper['id'], 'reason':'Extraction requires review for '+qid})
                 continue
             options = mapped[qid]
+            if 'expectedOptionIds' in entry and list(options) != entry['expectedOptionIds']:
+                review.append({'paper':paper['id'], 'reason':'Source option order requires review for '+qid})
+                continue
             if entry.get('sourcePrompt') and (
                     not entry.get('promptCrop') or not all(entry.get('optionCrops') or [])
-                    or list(options) != entry.get('expectedOptionIds')):
+                    or 'expectedOptionIds' not in entry):
                 review.append({'paper':paper['id'], 'reason':'Source crop or option order requires review for '+qid})
                 continue
             question = dict(id=question_id, officialId=qid, officialAnswer=key[qid], answer=options.index(key[qid]),
