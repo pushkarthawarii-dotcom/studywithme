@@ -142,3 +142,6 @@
 }
 @media(hover:hover) and (prefers-reduced-motion:no-preference){#flashcards .chapter-tile:hover,#flashcards .sticky-grid .sticky-note:hover{transform:translateY(-3px);box-shadow:0 8px 20px #00000012}}
 @media(max-width:540px){#flashcards .revision-toolbar{padding:13px;border-radius:16px}#flashcards .revision-subjects{gap:6px}#flashcards .revision-subjects button{padding:9px 12px}#flashcards .chapter-tile{grid-template-columns:30px minmax(0,1fr) auto;padding:10px}}
+
+/* Unified Nunito typography */
+:root,body,button,input,select,textarea,h1,h2,h3,.brand,.mobilebrand,.brand small,.metricrow strong,.formula,#flashcards,#flashcards .notes-heading,#flashcards .revision-sectionhead h2,#flashcards .sticky-grid .sticky-note,#flashcards .sticky-note h3{font-family:Nunito,system-ui,sans-serif}
