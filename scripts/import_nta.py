@@ -205,6 +205,8 @@ def read_solution(entry, question, paper, review, stats):
         else:
             review.append({'paper':paper['id'], 'reason':'Original explanation requires review for '+question['officialId']})
     record = entry.get('solution') or {}
+    if entry.get('questionCrop') and not record:
+        return
     if not record:
         if question.get('en'):
             return
@@ -271,7 +273,11 @@ def import_paper(paper, catalog, assets, seen):
                             sourceUrl=paper['paperUrl'], keyUrl=paper['keyUrl'], permissionEvidence=paper['permission']['evidence'],
                             subject=entry['subject'], chapter=entry['chapter'], prompt=entry['prompt'], options=entry['options'])
             try:
-                if entry.get('figureDependent') and not (entry.get('reviewedVector') or entry.get('promptCrop') or entry.get('optionCrops')):
+                if entry.get('questionCrop'):
+                    if not numbered or any(entry['options']):
+                        raise ValueError('Booklet image requires numbered choices without separate option text')
+                    question['questionImage'] = crop(doc, entry['questionCrop'], question_id+'-question', assets)
+                if entry.get('figureDependent') and not (entry.get('reviewedVector') or entry.get('promptCrop') or entry.get('optionCrops') or entry.get('questionCrop')):
                     raise ValueError('Figure-dependent question is missing its source crop')
                 if entry.get('reviewedVector'):
                     vector = entry['reviewedVector']
@@ -325,6 +331,7 @@ def main():
         temporary.write_text(json.dumps(catalog, ensure_ascii=False, indent=2)+'\n')
         temporary.replace(output)
         referenced = {Path(q['diagram']).name for q in catalog['questions'] if q.get('diagram')}
+        referenced.update(Path(q['questionImage']).name for q in catalog['questions'] if q.get('questionImage'))
         referenced.update(Path(path).name for q in catalog['questions'] for path in q.get('optionDiagrams', []) if path)
         for image in destination.glob('*.png'):
             if image.name not in referenced:

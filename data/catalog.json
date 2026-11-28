@@ -363,6 +363,66 @@
       ]
     },
     {
+      "id": "neet-2020-09-13-f1-2",
+      "officialId": "2",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Biotechnology: Principles and Processes",
+      "prompt": "Booklet F1 · Question 2",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-2-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-3",
+      "officialId": "3",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Biotechnology: Principles and Processes",
+      "prompt": "Booklet F1 · Question 3",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-3-question.png"
+    },
+    {
       "id": "neet-2020-09-13-f1-4",
       "officialId": "4",
       "officialAnswer": "1",
@@ -419,6 +479,96 @@
         "Mendel",
         "Sutton"
       ]
+    },
+    {
+      "id": "neet-2020-09-13-f1-6",
+      "officialId": "6",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Mineral Nutrition",
+      "prompt": "Booklet F1 · Question 6",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-6-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-7",
+      "officialId": "7",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Biotechnology: Principles and Processes",
+      "prompt": "Booklet F1 · Question 7",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-7-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-8",
+      "officialId": "8",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Molecular Basis of Inheritance",
+      "prompt": "Booklet F1 · Question 8",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-8-question.png"
     },
     {
       "id": "neet-2020-09-13-f1-9",
@@ -537,6 +687,66 @@
       ]
     },
     {
+      "id": "neet-2020-09-13-f1-13",
+      "officialId": "13",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Strategies for Enhancement in Food Production",
+      "prompt": "Booklet F1 · Question 13",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-13-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-14",
+      "officialId": "14",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Chemical Coordination and Integration",
+      "prompt": "Booklet F1 · Question 14",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-14-question.png"
+    },
+    {
       "id": "neet-2020-09-13-f1-15",
       "officialId": "15",
       "officialAnswer": "3",
@@ -564,6 +774,1296 @@
         "Gonorrhoea, syphilis and genital herpes",
         "Gonorrhoea, malaria and genital herpes"
       ]
+    },
+    {
+      "id": "neet-2020-09-13-f1-16",
+      "officialId": "16",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Biotechnology: Principles and Processes",
+      "prompt": "Booklet F1 · Question 16",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-16-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-17",
+      "officialId": "17",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Morphology of Flowering Plants",
+      "prompt": "Booklet F1 · Question 17",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-17-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-18",
+      "officialId": "18",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Biotechnology and Its Applications",
+      "prompt": "Booklet F1 · Question 18",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-18-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-19",
+      "officialId": "19",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Mineral Nutrition",
+      "prompt": "Booklet F1 · Question 19",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-19-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-20",
+      "officialId": "20",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Plant Growth and Development",
+      "prompt": "Booklet F1 · Question 20",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-20-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-21",
+      "officialId": "21",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Sexual Reproduction in Flowering Plants",
+      "prompt": "Booklet F1 · Question 21",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-21-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-22",
+      "officialId": "22",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Plant Growth and Development",
+      "prompt": "Booklet F1 · Question 22",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-22-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-23",
+      "officialId": "23",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Animal Kingdom",
+      "prompt": "Booklet F1 · Question 23",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-23-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-24",
+      "officialId": "24",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Microbes in Human Welfare",
+      "prompt": "Booklet F1 · Question 24",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-24-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-25",
+      "officialId": "25",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Locomotion and Movement",
+      "prompt": "Booklet F1 · Question 25",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-25-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-26",
+      "officialId": "26",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Biotechnology: Principles and Processes",
+      "prompt": "Booklet F1 · Question 26",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-26-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-27",
+      "officialId": "27",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Animal Kingdom",
+      "prompt": "Booklet F1 · Question 27",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-27-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-28",
+      "officialId": "28",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Structural Organisation in Animals",
+      "prompt": "Booklet F1 · Question 28",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-28-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-29",
+      "officialId": "29",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Biodiversity and Conservation",
+      "prompt": "Booklet F1 · Question 29",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-29-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-30",
+      "officialId": "30",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Cell: The Unit of Life",
+      "prompt": "Booklet F1 · Question 30",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-30-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-31",
+      "officialId": "31",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Plant Kingdom",
+      "prompt": "Booklet F1 · Question 31",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-31-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-32",
+      "officialId": "32",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Biomolecules",
+      "prompt": "Booklet F1 · Question 32",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-32-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-33",
+      "officialId": "33",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Cell Cycle and Cell Division",
+      "prompt": "Booklet F1 · Question 33",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-33-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-34",
+      "officialId": "34",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Principles of Inheritance and Variation",
+      "prompt": "Booklet F1 · Question 34",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-34-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-35",
+      "officialId": "35",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Structural Organisation in Animals",
+      "prompt": "Booklet F1 · Question 35",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-35-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-36",
+      "officialId": "36",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Cell Cycle and Cell Division",
+      "prompt": "Booklet F1 · Question 36",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-36-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-37",
+      "officialId": "37",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Cell: The Unit of Life",
+      "prompt": "Booklet F1 · Question 37",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-37-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-38",
+      "officialId": "38",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Excretory Products and Their Elimination",
+      "prompt": "Booklet F1 · Question 38",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-38-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-39",
+      "officialId": "39",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Anatomy of Flowering Plants",
+      "prompt": "Booklet F1 · Question 39",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-39-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-40",
+      "officialId": "40",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Molecular Basis of Inheritance",
+      "prompt": "Booklet F1 · Question 40",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-40-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-41",
+      "officialId": "41",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Biotechnology and Its Applications",
+      "prompt": "Booklet F1 · Question 41",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-41-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-42",
+      "officialId": "42",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Evolution",
+      "prompt": "Booklet F1 · Question 42",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-42-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-43",
+      "officialId": "43",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Photosynthesis in Higher Plants",
+      "prompt": "Booklet F1 · Question 43",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-43-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-44",
+      "officialId": "44",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Human Health and Disease",
+      "prompt": "Booklet F1 · Question 44",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-44-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-45",
+      "officialId": "45",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Anatomy of Flowering Plants",
+      "prompt": "Booklet F1 · Question 45",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-45-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-46",
+      "officialId": "46",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Biological Classification",
+      "prompt": "Booklet F1 · Question 46",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-46-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-47",
+      "officialId": "47",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Human Health and Disease",
+      "prompt": "Booklet F1 · Question 47",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-47-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-48",
+      "officialId": "48",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Principles of Inheritance and Variation",
+      "prompt": "Booklet F1 · Question 48",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-48-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-49",
+      "officialId": "49",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Biodiversity and Conservation",
+      "prompt": "Booklet F1 · Question 49",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-49-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-50",
+      "officialId": "50",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Organisms and Populations",
+      "prompt": "Booklet F1 · Question 50",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-50-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-51",
+      "officialId": "51",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Sexual Reproduction in Flowering Plants",
+      "prompt": "Booklet F1 · Question 51",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-51-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-52",
+      "officialId": "52",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Body Fluids and Circulation",
+      "prompt": "Booklet F1 · Question 52",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-52-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-53",
+      "officialId": "53",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Principles of Inheritance and Variation",
+      "prompt": "Booklet F1 · Question 53",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-53-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-54",
+      "officialId": "54",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Respiration in Plants",
+      "prompt": "Booklet F1 · Question 54",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-54-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-55",
+      "officialId": "55",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Biomolecules",
+      "prompt": "Booklet F1 · Question 55",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-55-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-56",
+      "officialId": "56",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Evolution",
+      "prompt": "Booklet F1 · Question 56",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-56-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-57",
+      "officialId": "57",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Cell Cycle and Cell Division",
+      "prompt": "Booklet F1 · Question 57",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-57-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-58",
+      "officialId": "58",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Biomolecules",
+      "prompt": "Booklet F1 · Question 58",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-58-question.png"
     },
     {
       "id": "neet-2020-09-13-f1-59",
@@ -595,6 +2095,66 @@
       ]
     },
     {
+      "id": "neet-2020-09-13-f1-60",
+      "officialId": "60",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Biotechnology and Its Applications",
+      "prompt": "Booklet F1 · Question 60",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-60-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-61",
+      "officialId": "61",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Environmental Issues",
+      "prompt": "Booklet F1 · Question 61",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-61-question.png"
+    },
+    {
       "id": "neet-2020-09-13-f1-62",
       "officialId": "62",
       "officialAnswer": "2",
@@ -622,6 +2182,36 @@
         "Salvinia",
         "Pteris"
       ]
+    },
+    {
+      "id": "neet-2020-09-13-f1-63",
+      "officialId": "63",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Evolution",
+      "prompt": "Booklet F1 · Question 63",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-63-question.png"
     },
     {
       "id": "neet-2020-09-13-f1-64",
@@ -653,6 +2243,126 @@
       ]
     },
     {
+      "id": "neet-2020-09-13-f1-65",
+      "officialId": "65",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Ecosystem",
+      "prompt": "Booklet F1 · Question 65",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-65-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-66",
+      "officialId": "66",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Chemical Coordination and Integration",
+      "prompt": "Booklet F1 · Question 66",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-66-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-67",
+      "officialId": "67",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Breathing and Exchange of Gases",
+      "prompt": "Booklet F1 · Question 67",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-67-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-68",
+      "officialId": "68",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Morphology of Flowering Plants",
+      "prompt": "Booklet F1 · Question 68",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-68-question.png"
+    },
+    {
       "id": "neet-2020-09-13-f1-69",
       "officialId": "69",
       "officialAnswer": "4",
@@ -680,6 +2390,66 @@
         "Squamous epithelial cells",
         "Columnar epithelial cells"
       ]
+    },
+    {
+      "id": "neet-2020-09-13-f1-70",
+      "officialId": "70",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Environmental Issues",
+      "prompt": "Booklet F1 · Question 70",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-70-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-71",
+      "officialId": "71",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Animal Kingdom",
+      "prompt": "Booklet F1 · Question 71",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-71-question.png"
     },
     {
       "id": "neet-2020-09-13-f1-72",
@@ -711,6 +2481,66 @@
       ]
     },
     {
+      "id": "neet-2020-09-13-f1-73",
+      "officialId": "73",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Human Reproduction",
+      "prompt": "Booklet F1 · Question 73",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-73-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-74",
+      "officialId": "74",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Molecular Basis of Inheritance",
+      "prompt": "Booklet F1 · Question 74",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-74-question.png"
+    },
+    {
       "id": "neet-2020-09-13-f1-75",
       "officialId": "75",
       "officialAnswer": "2",
@@ -738,6 +2568,636 @@
         "Brinjal",
         "Mustard"
       ]
+    },
+    {
+      "id": "neet-2020-09-13-f1-76",
+      "officialId": "76",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Cell Cycle and Cell Division",
+      "prompt": "Booklet F1 · Question 76",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-76-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-77",
+      "officialId": "77",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Human Reproduction",
+      "prompt": "Booklet F1 · Question 77",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-77-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-78",
+      "officialId": "78",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Digestion and Absorption",
+      "prompt": "Booklet F1 · Question 78",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-78-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-79",
+      "officialId": "79",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Body Fluids and Circulation",
+      "prompt": "Booklet F1 · Question 79",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-79-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-80",
+      "officialId": "80",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Sexual Reproduction in Flowering Plants",
+      "prompt": "Booklet F1 · Question 80",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-80-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-81",
+      "officialId": "81",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Biotechnology and Its Applications",
+      "prompt": "Booklet F1 · Question 81",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-81-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-82",
+      "officialId": "82",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Molecular Basis of Inheritance",
+      "prompt": "Booklet F1 · Question 82",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-82-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-83",
+      "officialId": "83",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Evolution",
+      "prompt": "Booklet F1 · Question 83",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-83-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-84",
+      "officialId": "84",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Animal Kingdom",
+      "prompt": "Booklet F1 · Question 84",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-84-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-85",
+      "officialId": "85",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Microbes in Human Welfare",
+      "prompt": "Booklet F1 · Question 85",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-85-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-86",
+      "officialId": "86",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Plant Growth and Development",
+      "prompt": "Booklet F1 · Question 86",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-86-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-87",
+      "officialId": "87",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Neural Control and Coordination",
+      "prompt": "Booklet F1 · Question 87",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-87-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-88",
+      "officialId": "88",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Digestion and Absorption",
+      "prompt": "Booklet F1 · Question 88",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-88-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-89",
+      "officialId": "89",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Excretory Products and Their Elimination",
+      "prompt": "Booklet F1 · Question 89",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-89-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-90",
+      "officialId": "90",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Biology",
+      "chapter": "Transport in Plants",
+      "prompt": "Booklet F1 · Question 90",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-90-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-91",
+      "officialId": "91",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Electrostatic Potential and Capacitance",
+      "prompt": "Booklet F1 · Question 91",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-91-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-92",
+      "officialId": "92",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Alternating Current",
+      "prompt": "Booklet F1 · Question 92",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-92-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-93",
+      "officialId": "93",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Dual Nature of Radiation and Matter",
+      "prompt": "Booklet F1 · Question 93",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-93-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-94",
+      "officialId": "94",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Units and Measurements",
+      "prompt": "Booklet F1 · Question 94",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-94-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-95",
+      "officialId": "95",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Dual Nature of Radiation and Matter",
+      "prompt": "Booklet F1 · Question 95",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-95-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-96",
+      "officialId": "96",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Electrostatic Potential and Capacitance",
+      "prompt": "Booklet F1 · Question 96",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-96-question.png"
     },
     {
       "id": "neet-2020-09-13-f1-97",
@@ -943,6 +3403,66 @@
       ]
     },
     {
+      "id": "neet-2020-09-13-f1-104",
+      "officialId": "104",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Wave Optics",
+      "prompt": "Booklet F1 · Question 104",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-104-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-105",
+      "officialId": "105",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Ray Optics",
+      "prompt": "Booklet F1 · Question 105",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-105-question.png"
+    },
+    {
       "id": "neet-2020-09-13-f1-106",
       "officialId": "106",
       "officialAnswer": "4",
@@ -1064,6 +3584,1446 @@
       ]
     },
     {
+      "id": "neet-2020-09-13-f1-110",
+      "officialId": "110",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Nuclei",
+      "prompt": "Booklet F1 · Question 110",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-110-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-111",
+      "officialId": "111",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Nuclei",
+      "prompt": "Booklet F1 · Question 111",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-111-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-112",
+      "officialId": "112",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Kinetic Theory",
+      "prompt": "Booklet F1 · Question 112",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-112-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-113",
+      "officialId": "113",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Mechanical Properties of Solids",
+      "prompt": "Booklet F1 · Question 113",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-113-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-114",
+      "officialId": "114",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Electrostatic Potential and Capacitance",
+      "prompt": "Booklet F1 · Question 114",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-114-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-115",
+      "officialId": "115",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Units and Measurements",
+      "prompt": "Booklet F1 · Question 115",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-115-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-116",
+      "officialId": "116",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Gravitation",
+      "prompt": "Booklet F1 · Question 116",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-116-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-117",
+      "officialId": "117",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Semiconductor Electronics",
+      "prompt": "Booklet F1 · Question 117",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-117-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-118",
+      "officialId": "118",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Wave Optics",
+      "prompt": "Booklet F1 · Question 118",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-118-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-119",
+      "officialId": "119",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Mechanical Properties of Fluids",
+      "prompt": "Booklet F1 · Question 119",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-119-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-120",
+      "officialId": "120",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Kinetic Theory",
+      "prompt": "Booklet F1 · Question 120",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-120-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-121",
+      "officialId": "121",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Magnetism and Matter",
+      "prompt": "Booklet F1 · Question 121",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-121-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-122",
+      "officialId": "122",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "System of Particles and Rotational Motion",
+      "prompt": "Booklet F1 · Question 122",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-122-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-123",
+      "officialId": "123",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Kinetic Theory",
+      "prompt": "Booklet F1 · Question 123",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-123-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-124",
+      "officialId": "124",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Wave Optics",
+      "prompt": "Booklet F1 · Question 124",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-124-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-125",
+      "officialId": "125",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Electromagnetic Waves",
+      "prompt": "Booklet F1 · Question 125",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-125-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-126",
+      "officialId": "126",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Electromagnetic Waves",
+      "prompt": "Booklet F1 · Question 126",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-126-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-127",
+      "officialId": "127",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Current Electricity",
+      "prompt": "Booklet F1 · Question 127",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-127-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-128",
+      "officialId": "128",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Thermal Properties of Matter",
+      "prompt": "Booklet F1 · Question 128",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-128-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-129",
+      "officialId": "129",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Current Electricity",
+      "prompt": "Booklet F1 · Question 129",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-129-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-130",
+      "officialId": "130",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Semiconductor Electronics",
+      "prompt": "Booklet F1 · Question 130",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-130-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-131",
+      "officialId": "131",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Alternating Current",
+      "prompt": "Booklet F1 · Question 131",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-131-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-132",
+      "officialId": "132",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Units and Measurements",
+      "prompt": "Booklet F1 · Question 132",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-132-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-133",
+      "officialId": "133",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Current Electricity",
+      "prompt": "Booklet F1 · Question 133",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-133-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-134",
+      "officialId": "134",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Waves",
+      "prompt": "Booklet F1 · Question 134",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-134-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-135",
+      "officialId": "135",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "System of Particles and Rotational Motion",
+      "prompt": "Booklet F1 · Question 135",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-135-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-136",
+      "officialId": "136",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "prompt": "Booklet F1 · Question 136",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-136-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-137",
+      "officialId": "137",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Surface Chemistry",
+      "prompt": "Booklet F1 · Question 137",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-137-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-138",
+      "officialId": "138",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "General Organic Chemistry",
+      "prompt": "Booklet F1 · Question 138",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-138-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-139",
+      "officialId": "139",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "prompt": "Booklet F1 · Question 139",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-139-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-140",
+      "officialId": "140",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "The p-Block Elements",
+      "prompt": "Booklet F1 · Question 140",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-140-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-141",
+      "officialId": "141",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "prompt": "Booklet F1 · Question 141",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-141-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-142",
+      "officialId": "142",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "The s-Block Elements",
+      "prompt": "Booklet F1 · Question 142",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-142-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-143",
+      "officialId": "143",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Biomolecules",
+      "prompt": "Booklet F1 · Question 143",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-143-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-144",
+      "officialId": "144",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+      "prompt": "Booklet F1 · Question 144",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-144-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-145",
+      "officialId": "145",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "prompt": "Booklet F1 · Question 145",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-145-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-146",
+      "officialId": "146",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chemistry in Everyday Life",
+      "prompt": "Booklet F1 · Question 146",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-146-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-147",
+      "officialId": "147",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Some Basic Concepts of Chemistry",
+      "prompt": "Booklet F1 · Question 147",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-147-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-148",
+      "officialId": "148",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Classification of Elements and Periodicity",
+      "prompt": "Booklet F1 · Question 148",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-148-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-149",
+      "officialId": "149",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Amines",
+      "prompt": "Booklet F1 · Question 149",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-149-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-150",
+      "officialId": "150",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Purification and Characterisation of Organic Compounds",
+      "prompt": "Booklet F1 · Question 150",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-150-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-151",
+      "officialId": "151",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "States of Matter",
+      "prompt": "Booklet F1 · Question 151",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-151-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-152",
+      "officialId": "152",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Structure of Atom",
+      "prompt": "Booklet F1 · Question 152",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-152-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-153",
+      "officialId": "153",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "prompt": "Booklet F1 · Question 153",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-153-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-154",
+      "officialId": "154",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding and Molecular Structure",
+      "prompt": "Booklet F1 · Question 154",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-154-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-155",
+      "officialId": "155",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "prompt": "Booklet F1 · Question 155",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-155-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-156",
+      "officialId": "156",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Thermodynamics",
+      "prompt": "Booklet F1 · Question 156",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-156-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-157",
+      "officialId": "157",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Equilibrium",
+      "prompt": "Booklet F1 · Question 157",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-157-question.png"
+    },
+    {
       "id": "neet-2020-09-13-f1-158",
       "officialId": "158",
       "officialAnswer": "4",
@@ -1149,6 +5109,36 @@
         "1",
         "2"
       ]
+    },
+    {
+      "id": "neet-2020-09-13-f1-161",
+      "officialId": "161",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Haloalkanes and Haloarenes",
+      "prompt": "Booklet F1 · Question 161",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-161-question.png"
     },
     {
       "id": "neet-2020-09-13-f1-162",
@@ -1238,6 +5228,36 @@
       ]
     },
     {
+      "id": "neet-2020-09-13-f1-165",
+      "officialId": "165",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "The d- and f-Block Elements",
+      "prompt": "Booklet F1 · Question 165",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-165-question.png"
+    },
+    {
       "id": "neet-2020-09-13-f1-166",
       "officialId": "166",
       "officialAnswer": "4",
@@ -1265,6 +5285,426 @@
         "Both MgCl₂ and CaCl₂",
         "Only NaCl"
       ]
+    },
+    {
+      "id": "neet-2020-09-13-f1-167",
+      "officialId": "167",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "The p-Block Elements",
+      "prompt": "Booklet F1 · Question 167",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-167-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-168",
+      "officialId": "168",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chemical Kinetics",
+      "prompt": "Booklet F1 · Question 168",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-168-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-169",
+      "officialId": "169",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "The d- and f-Block Elements",
+      "prompt": "Booklet F1 · Question 169",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-169-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-170",
+      "officialId": "170",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Hydrogen",
+      "prompt": "Booklet F1 · Question 170",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-170-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-171",
+      "officialId": "171",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "prompt": "Booklet F1 · Question 171",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-171-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-172",
+      "officialId": "172",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Alcohols, Phenols and Ethers",
+      "prompt": "Booklet F1 · Question 172",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-172-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-173",
+      "officialId": "173",
+      "officialAnswer": "4",
+      "answer": 3,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Coordination Compounds",
+      "prompt": "Booklet F1 · Question 173",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-173-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-174",
+      "officialId": "174",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Solutions",
+      "prompt": "Booklet F1 · Question 174",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-174-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-175",
+      "officialId": "175",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "The p-Block Elements",
+      "prompt": "Booklet F1 · Question 175",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-175-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-176",
+      "officialId": "176",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "General Principles and Processes of Isolation of Elements",
+      "prompt": "Booklet F1 · Question 176",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-176-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-177",
+      "officialId": "177",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Polymers",
+      "prompt": "Booklet F1 · Question 177",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-177-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-178",
+      "officialId": "178",
+      "officialAnswer": "3",
+      "answer": 2,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "The Solid State",
+      "prompt": "Booklet F1 · Question 178",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-178-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-179",
+      "officialId": "179",
+      "officialAnswer": "1",
+      "answer": 0,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Hydrocarbons",
+      "prompt": "Booklet F1 · Question 179",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-179-question.png"
+    },
+    {
+      "id": "neet-2020-09-13-f1-180",
+      "officialId": "180",
+      "officialAnswer": "2",
+      "answer": 1,
+      "optionIds": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "exams": [
+        "NEET"
+      ],
+      "year": 2020,
+      "shift": "13 Sep · Booklet F1",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2022/02/2022021671.pdf",
+      "keyUrl": "https://nta.ac.in/Download/Notice/Notice_20201016104324.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chemical Bonding and Molecular Structure",
+      "prompt": "Booklet F1 · Question 180",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-180-question.png"
     },
     {
       "id": "jee-2026-04-05-1-domestic-695278301",
@@ -1622,7 +6062,7 @@
     }
   ],
   "stats": {
-    "mapped": 151,
+    "mapped": 299,
     "matched": 5,
     "republishable": 0,
     "translationReview": 0

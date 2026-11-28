@@ -8,7 +8,7 @@ const stored=(key,fallback)=>{
 };
 const save=(key,value)=>{try{localStorage.setItem('swm:'+key,JSON.stringify(value));}catch{}};
 const data={attempts:stored('attempts',[]),bookmarks:new Set(stored('bookmarks',[])),wrong:new Set(stored('wrong',[])),language:stored('language','en')};
-const label=index=>String.fromCharCode(65+index);
+const label=(index, question)=>question.questionImage?String(index+1):String.fromCharCode(65+index);
 const viewer=$('.diagram-viewer');
 const stage=viewer.querySelector('.diagram-stage');
 const largeImage=stage.querySelector('img');
@@ -65,7 +65,7 @@ function solution(q){
   const translated=data.language==='hi';
   const localized=q.hi||q.en;
   const state=translated&&q.en&&!q.hi?'<p>Hinglish is pending review. The English explanation is shown below.</p>':'';
-  return `<section class="solution"><strong>${q.demo?'Demo answer':'Official answer'} · ${label(q.answer)}${q.options[q.answer]?' · '+escape(q.options[q.answer]):''}</strong>
+  return `<section class="solution"><strong>${q.demo?'Demo answer':'Official answer'} · ${label(q.answer,q)}${q.options[q.answer]?' · '+escape(q.options[q.answer]):''}</strong>
     ${q.en?`<div class="tabs" aria-label="Solution language">${[['en','English'],['hi','Hinglish']].map(([key,value])=>`<button class="button light" data-lang="${key}" aria-pressed="${data.language===key}">${value}</button>`).join('')}</div>`:''}
     ${state}${q.en?`<p lang="${translated&&q.hi?'hi-Latn':'en'}">${escape(translated?localized:q.en)}</p>${diagram(q.solutionDiagram,q.solutionAlt)}`:q.solutionUrl?'':'<p>An explanation is unavailable for this question.</p>'}
     ${q.solutionUrl&&!q.en?`<p><a href="${escape(q.solutionUrl)}">${escape(q.attribution?'View solution on '+q.attribution:'View matched solution')} ↗</a></p>`:''}
@@ -172,8 +172,8 @@ function practice(catalog,root){
     const q=set[current],reveal=finished||checked.has(q.id);
     const bookmark=data.bookmarks.has(q.id);
     root.innerHTML=`<section class="panel"><div class="questionbar"><span>${current+1} / ${set.length} · ${escape(q.subject)} · ${escape(q.chapter)} · <strong>${q.demo?'DEMO':escape(q.year+' · '+q.shift)}</strong></span>${timed&&!finished?'<strong id="clock" role="timer"></strong>':''}<button class="button light" id="bookmark" aria-pressed="${bookmark}">${bookmark?'★ Saved':'☆ Bookmark'}</button></div>
-      <h2 class="question-title math" tabindex="-1">${escape(q.prompt||'Use the question image below.')}</h2>${diagram(q.diagram,q.alt)}
-      <div class="options" aria-label="Answer options">${q.options.map((option,i)=>`<button class="option ${reveal?(i===q.answer?'correct':i===selected[q.id]?'wrong':''):''}" data-option="${i}" aria-pressed="${selected[q.id]===i}" ${reveal?'disabled':''}><span>${label(i)}</span>${escape(option||'Option '+label(i))}${q.optionDiagrams?.[i]?`<img class="option-image" src="${escape(q.optionDiagrams[i])}" alt="${escape(q.optionAlts?.[i]||'Source image for option '+label(i))}">`:''}</button>`).join('')}</div>
+      <h2 class="question-title math" tabindex="-1">${escape(q.prompt||'Use the question image below.')}</h2>${diagram(q.diagram,q.alt)}${q.questionImage?diagram(q.questionImage,'Original question '+q.officialId+' and numbered options from the booklet','Enlarge question'):''}
+      <div class="options" aria-label="Answer options">${q.options.map((option,i)=>`<button class="option ${reveal?(i===q.answer?'correct':i===selected[q.id]?'wrong':''):''}" data-option="${i}" aria-pressed="${selected[q.id]===i}" ${reveal?'disabled':''}><span>${label(i,q)}</span>${escape(option||'Option '+label(i,q))}${q.optionDiagrams?.[i]?`<img class="option-image" src="${escape(q.optionDiagrams[i])}" alt="${escape(q.optionAlts?.[i]||'Source image for option '+label(i,q))}">`:''}</button>`).join('')}</div>
       ${reveal?solution(q):''}
       <div class="actions"><button class="button light" id="previous" ${current===0?'disabled':''}>← Previous</button>${!timed&&!reveal?`<button class="button primary" id="check" ${selected[q.id]===undefined?'disabled':''}>Check answer</button>`:''}<button class="button light" id="next" ${current===set.length-1?'disabled':''}>Next →</button>${revisit?'<button class="button light" id="restart">Back to filters</button>':'<button class="button light" id="finish">'+(timed?'Submit test':'Finish set')+'</button>'}</div>
       ${timed&&!finished?`<div class="testgrid" aria-label="Jump to question">${set.map((item,i)=>`<button class="button light ${selected[item.id]!==undefined?'answered':''}" data-jump="${i}" aria-label="Question ${i+1}${selected[item.id]!==undefined?', answered':''}" ${i===current?'aria-current="step"':''}>${i+1}</button>`).join('')}</div>`:''}

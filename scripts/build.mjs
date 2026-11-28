@@ -46,9 +46,19 @@ for(const q of questions.filter(q=>!q.demo)){
   page('/solutions/'+q.id,q.chapter+' · '+q.exams[0],`<section class="panel"><h1>${esc(q.chapter)}</h1><p>${esc(q.prompt)}</p>${diagram(q.diagram,q.alt)}<p>Official answer: ${esc(q.options[q.answer]||String.fromCharCode(65+q.answer))}</p><div id="publicSolution" data-id="${esc(q.id)}"><section class="solution">${q.en?`<p>${esc(q.en)}</p>`:''}${q.solutionDiagram?`<img class="diagram" src="${esc(q.solutionDiagram)}" alt="${esc(q.solutionAlt)}">`:''}${q.solutionUrl&&!q.en?`<a href="${esc(q.solutionUrl)}">${esc(q.attribution||'Matched solution source')} ↗</a>`:''}</section></div>${ad?`<aside class="notice">Sponsored · <a href="${esc(ad.url)}" rel="sponsored">${esc(ad.label)}</a></aside>`:''}</section>`);
 }
 for(const [path,qs] of chapters) {
-  verifiedChapterPaths.push([path, qs[0].chapter, qs[0].exams[0]]);
+  verifiedChapterPaths.push({path, chapter:qs[0].chapter, exam:qs[0].exams[0], subject:qs[0].subject, count:qs.length});
   page(path,qs[0].chapter+' · '+qs[0].exams[0],`<h1>${esc(qs[0].chapter)}</h1><p>${esc(qs[0].exams[0])} · ${esc(qs[0].subject)} · ${qs.length} questions</p><a class="button primary" href="/practice?exam=${encodeURIComponent(qs[0].exams[0])}&subject=${encodeURIComponent(qs[0].subject)}&chapter=${encodeURIComponent(qs[0].chapter)}">Practice this chapter</a> <a class="button light" href="/practice?mode=timed&exam=${encodeURIComponent(qs[0].exams[0])}&subject=${encodeURIComponent(qs[0].subject)}&chapter=${encodeURIComponent(qs[0].chapter)}">Timed chapter test</a>${ad?`<aside class="notice">Sponsored · <a href="${esc(ad.url)}" rel="sponsored">${esc(ad.label)}</a></aside>`:''}<ul>${qs.filter(q=>q.en||q.solutionUrl).map(q=>`<li><a href="/solutions/${esc(q.id)}">Solution for question ${esc(q.officialId)}</a></li>`).join('')}</ul>`);
 }
-page('/chapters','Chapters',`<h1>Practice by chapter</h1>${verifiedChapterPaths.length?'<ul>'+verifiedChapterPaths.map(([path,name,exam])=>'<li><a href="'+esc(path)+'">'+esc(name)+' · '+esc(exam)+'</a></li>').join('')+'</ul>':'<p>Official chapter pages will appear as papers are cleared for republication.</p>'}<p><a href="/practice">Browse the demo question bank →</a></p>`);
+const lessonGroups=new Map();
+for(const lesson of verifiedChapterPaths){
+  const key=lesson.exam+' · '+lesson.subject;
+  if(!lessonGroups.has(key))lessonGroups.set(key,[]);
+  lessonGroups.get(key).push(lesson);
+}
+page('/chapters','Chapters',`<h1>Practice by chapter</h1><p>Choose a chapter to practice previous-year questions or start a timed test.</p>
+${[...lessonGroups].sort(([a],[b])=>a.localeCompare(b)).map(([group,lessons])=>`<section class="panel">
+  <h2>${esc(group)}</h2>
+  <ul class="catalog-list">${lessons.sort((a,b)=>a.chapter.localeCompare(b.chapter)).map(lesson=>`<li><a href="${esc(lesson.path)}">${esc(lesson.chapter)}</a> · ${lesson.count} ${lesson.count===1?'question':'questions'}</li>`).join('')}</ul>
+</section>`).join('')}`);
 writeFileSync('dist/sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${indexed.map(p=>`<url><loc>${esc(site+p)}</loc></url>`).join('')}</urlset>`);
 writeFileSync('dist/robots.txt',`User-agent: *\nSitemap: ${site}/sitemap.xml\n`);

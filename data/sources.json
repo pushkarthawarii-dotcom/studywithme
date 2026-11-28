@@ -296,6 +296,48 @@
           "expectedOption": 3
         },
         {
+          "id": "2",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Biotechnology: Principles and Processes",
+          "prompt": "Booklet F1 · Question 2",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            1,
+            52.2,
+            187.92,
+            305.28,
+            289.44
+          ]
+        },
+        {
+          "id": "3",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Biotechnology: Principles and Processes",
+          "prompt": "Booklet F1 · Question 3",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            1,
+            52.2,
+            291.6,
+            305.28,
+            460.08
+          ]
+        },
+        {
           "id": "4",
           "reviewed": true,
           "subject": "Biology",
@@ -322,6 +364,69 @@
             "Sutton"
           ],
           "expectedOption": 2
+        },
+        {
+          "id": "6",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Mineral Nutrition",
+          "prompt": "Booklet F1 · Question 6",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            1,
+            309.6,
+            83.52,
+            562.68,
+            305.64
+          ]
+        },
+        {
+          "id": "7",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Biotechnology: Principles and Processes",
+          "prompt": "Booklet F1 · Question 7",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            1,
+            309.6,
+            307.8,
+            562.68,
+            415.08
+          ]
+        },
+        {
+          "id": "8",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Molecular Basis of Inheritance",
+          "prompt": "Booklet F1 · Question 8",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            1,
+            309.6,
+            417.24,
+            562.68,
+            523.8
+          ]
         },
         {
           "id": "9",
@@ -380,6 +485,48 @@
           "expectedOption": 4
         },
         {
+          "id": "13",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Strategies for Enhancement in Food Production",
+          "prompt": "Booklet F1 · Question 13",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            2,
+            52.2,
+            317.88,
+            305.28,
+            426.96
+          ]
+        },
+        {
+          "id": "14",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Chemical Coordination and Integration",
+          "prompt": "Booklet F1 · Question 14",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            2,
+            52.2,
+            429.12,
+            305.28,
+            636.84
+          ]
+        },
+        {
           "id": "15",
           "reviewed": true,
           "subject": "Biology",
@@ -392,6 +539,909 @@
             "Gonorrhoea, malaria and genital herpes"
           ],
           "expectedOption": 3
+        },
+        {
+          "id": "16",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Biotechnology: Principles and Processes",
+          "prompt": "Booklet F1 · Question 16",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            2,
+            309.6,
+            83.52,
+            562.68,
+            245.16
+          ]
+        },
+        {
+          "id": "17",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Morphology of Flowering Plants",
+          "prompt": "Booklet F1 · Question 17",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            2,
+            309.6,
+            247.32,
+            562.68,
+            341.28
+          ]
+        },
+        {
+          "id": "18",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Biotechnology and Its Applications",
+          "prompt": "Booklet F1 · Question 18",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            2,
+            309.6,
+            343.44,
+            562.68,
+            629.64
+          ]
+        },
+        {
+          "id": "19",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Mineral Nutrition",
+          "prompt": "Booklet F1 · Question 19",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            2,
+            309.6,
+            631.8,
+            562.68,
+            727.56
+          ]
+        },
+        {
+          "id": "20",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Plant Growth and Development",
+          "prompt": "Booklet F1 · Question 20",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            3,
+            52.2,
+            83.52,
+            305.28,
+            233.64
+          ]
+        },
+        {
+          "id": "21",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Sexual Reproduction in Flowering Plants",
+          "prompt": "Booklet F1 · Question 21",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            3,
+            52.2,
+            235.8,
+            305.28,
+            370.44
+          ]
+        },
+        {
+          "id": "22",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Plant Growth and Development",
+          "prompt": "Booklet F1 · Question 22",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            3,
+            52.2,
+            372.6,
+            305.28,
+            488.52
+          ]
+        },
+        {
+          "id": "23",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Animal Kingdom",
+          "prompt": "Booklet F1 · Question 23",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            3,
+            52.2,
+            490.68,
+            305.28,
+            618.84
+          ]
+        },
+        {
+          "id": "24",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Microbes in Human Welfare",
+          "prompt": "Booklet F1 · Question 24",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            3,
+            52.2,
+            621.0,
+            305.28,
+            731.52
+          ]
+        },
+        {
+          "id": "25",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Locomotion and Movement",
+          "prompt": "Booklet F1 · Question 25",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            3,
+            309.6,
+            83.52,
+            562.68,
+            298.44
+          ]
+        },
+        {
+          "id": "26",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Biotechnology: Principles and Processes",
+          "prompt": "Booklet F1 · Question 26",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            3,
+            309.6,
+            300.6,
+            562.68,
+            404.64
+          ]
+        },
+        {
+          "id": "27",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Animal Kingdom",
+          "prompt": "Booklet F1 · Question 27",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            3,
+            309.6,
+            406.8,
+            562.68,
+            581.4
+          ]
+        },
+        {
+          "id": "28",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Structural Organisation in Animals",
+          "prompt": "Booklet F1 · Question 28",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            3,
+            309.6,
+            583.56,
+            562.68,
+            723.6
+          ]
+        },
+        {
+          "id": "29",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Biodiversity and Conservation",
+          "prompt": "Booklet F1 · Question 29",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            4,
+            52.2,
+            83.52,
+            305.28,
+            189.0
+          ]
+        },
+        {
+          "id": "30",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Cell: The Unit of Life",
+          "prompt": "Booklet F1 · Question 30",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            4,
+            52.2,
+            191.16,
+            305.28,
+            296.28
+          ]
+        },
+        {
+          "id": "31",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Plant Kingdom",
+          "prompt": "Booklet F1 · Question 31",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            4,
+            52.2,
+            298.44,
+            305.28,
+            403.92
+          ]
+        },
+        {
+          "id": "32",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Biomolecules",
+          "prompt": "Booklet F1 · Question 32",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            4,
+            52.2,
+            406.08,
+            305.28,
+            511.2
+          ]
+        },
+        {
+          "id": "33",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Cell Cycle and Cell Division",
+          "prompt": "Booklet F1 · Question 33",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            4,
+            52.2,
+            513.36,
+            305.28,
+            618.84
+          ]
+        },
+        {
+          "id": "34",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Principles of Inheritance and Variation",
+          "prompt": "Booklet F1 · Question 34",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            4,
+            52.2,
+            621.0,
+            305.28,
+            727.92
+          ]
+        },
+        {
+          "id": "35",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Structural Organisation in Animals",
+          "prompt": "Booklet F1 · Question 35",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            4,
+            309.6,
+            83.52,
+            562.68,
+            208.08
+          ]
+        },
+        {
+          "id": "36",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Cell Cycle and Cell Division",
+          "prompt": "Booklet F1 · Question 36",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            4,
+            309.6,
+            210.24,
+            562.68,
+            444.24
+          ]
+        },
+        {
+          "id": "37",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Cell: The Unit of Life",
+          "prompt": "Booklet F1 · Question 37",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            4,
+            309.6,
+            446.4,
+            562.68,
+            587.16
+          ]
+        },
+        {
+          "id": "38",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Excretory Products and Their Elimination",
+          "prompt": "Booklet F1 · Question 38",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            4,
+            309.6,
+            589.32,
+            562.68,
+            725.76
+          ]
+        },
+        {
+          "id": "39",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Anatomy of Flowering Plants",
+          "prompt": "Booklet F1 · Question 39",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            5,
+            52.2,
+            83.52,
+            305.28,
+            271.08
+          ]
+        },
+        {
+          "id": "40",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Molecular Basis of Inheritance",
+          "prompt": "Booklet F1 · Question 40",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            5,
+            52.2,
+            273.24,
+            305.28,
+            386.64
+          ]
+        },
+        {
+          "id": "41",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Biotechnology and Its Applications",
+          "prompt": "Booklet F1 · Question 41",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            5,
+            52.2,
+            388.8,
+            305.28,
+            641.88
+          ]
+        },
+        {
+          "id": "42",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Evolution",
+          "prompt": "Booklet F1 · Question 42",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            5,
+            52.2,
+            644.04,
+            305.28,
+            730.08
+          ]
+        },
+        {
+          "id": "43",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Photosynthesis in Higher Plants",
+          "prompt": "Booklet F1 · Question 43",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            5,
+            309.6,
+            83.52,
+            562.68,
+            191.88
+          ]
+        },
+        {
+          "id": "44",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Human Health and Disease",
+          "prompt": "Booklet F1 · Question 44",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            5,
+            309.6,
+            194.04,
+            562.68,
+            298.08
+          ]
+        },
+        {
+          "id": "45",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Anatomy of Flowering Plants",
+          "prompt": "Booklet F1 · Question 45",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            5,
+            309.6,
+            300.24,
+            562.68,
+            431.28
+          ]
+        },
+        {
+          "id": "46",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Biological Classification",
+          "prompt": "Booklet F1 · Question 46",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            5,
+            309.6,
+            433.44,
+            562.68,
+            525.96
+          ]
+        },
+        {
+          "id": "47",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Human Health and Disease",
+          "prompt": "Booklet F1 · Question 47",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            5,
+            309.6,
+            528.12,
+            562.68,
+            727.56
+          ]
+        },
+        {
+          "id": "48",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Principles of Inheritance and Variation",
+          "prompt": "Booklet F1 · Question 48",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            6,
+            52.2,
+            83.52,
+            305.28,
+            207.36
+          ]
+        },
+        {
+          "id": "49",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Biodiversity and Conservation",
+          "prompt": "Booklet F1 · Question 49",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            6,
+            52.2,
+            209.52,
+            305.28,
+            311.04
+          ]
+        },
+        {
+          "id": "50",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Organisms and Populations",
+          "prompt": "Booklet F1 · Question 50",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            6,
+            52.2,
+            313.2,
+            305.28,
+            414.72
+          ]
+        },
+        {
+          "id": "51",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Sexual Reproduction in Flowering Plants",
+          "prompt": "Booklet F1 · Question 51",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            6,
+            52.2,
+            416.88,
+            305.28,
+            518.04
+          ]
+        },
+        {
+          "id": "52",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Body Fluids and Circulation",
+          "prompt": "Booklet F1 · Question 52",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            6,
+            52.2,
+            520.2,
+            305.28,
+            610.56
+          ]
+        },
+        {
+          "id": "53",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Principles of Inheritance and Variation",
+          "prompt": "Booklet F1 · Question 53",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            6,
+            52.2,
+            612.72,
+            305.28,
+            726.48
+          ]
+        },
+        {
+          "id": "54",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Respiration in Plants",
+          "prompt": "Booklet F1 · Question 54",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            6,
+            309.6,
+            83.52,
+            562.68,
+            187.56
+          ]
+        },
+        {
+          "id": "55",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Biomolecules",
+          "prompt": "Booklet F1 · Question 55",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            6,
+            309.6,
+            189.72,
+            562.68,
+            405.0
+          ]
+        },
+        {
+          "id": "56",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Evolution",
+          "prompt": "Booklet F1 · Question 56",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            6,
+            309.6,
+            407.16,
+            562.68,
+            622.8
+          ]
+        },
+        {
+          "id": "57",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Cell Cycle and Cell Division",
+          "prompt": "Booklet F1 · Question 57",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            6,
+            309.6,
+            624.96,
+            562.68,
+            727.56
+          ]
+        },
+        {
+          "id": "58",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Biomolecules",
+          "prompt": "Booklet F1 · Question 58",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            7,
+            52.2,
+            83.52,
+            305.28,
+            184.32
+          ]
         },
         {
           "id": "59",
@@ -408,6 +1458,48 @@
           "expectedOption": 2
         },
         {
+          "id": "60",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Biotechnology and Its Applications",
+          "prompt": "Booklet F1 · Question 60",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            7,
+            52.2,
+            300.6,
+            305.28,
+            446.76
+          ]
+        },
+        {
+          "id": "61",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Environmental Issues",
+          "prompt": "Booklet F1 · Question 61",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            7,
+            52.2,
+            448.92,
+            305.28,
+            554.04
+          ]
+        },
+        {
           "id": "62",
           "reviewed": true,
           "subject": "Biology",
@@ -420,6 +1512,27 @@
             "Pteris"
           ],
           "expectedOption": 2
+        },
+        {
+          "id": "63",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Evolution",
+          "prompt": "Booklet F1 · Question 63",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            7,
+            52.2,
+            641.16,
+            305.28,
+            730.8
+          ]
         },
         {
           "id": "64",
@@ -436,6 +1549,90 @@
           "expectedOption": 4
         },
         {
+          "id": "65",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Ecosystem",
+          "prompt": "Booklet F1 · Question 65",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            7,
+            309.6,
+            252.36,
+            562.68,
+            459.0
+          ]
+        },
+        {
+          "id": "66",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Chemical Coordination and Integration",
+          "prompt": "Booklet F1 · Question 66",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            7,
+            309.6,
+            461.16,
+            562.68,
+            559.8
+          ]
+        },
+        {
+          "id": "67",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Breathing and Exchange of Gases",
+          "prompt": "Booklet F1 · Question 67",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            7,
+            309.6,
+            561.96,
+            562.68,
+            729.36
+          ]
+        },
+        {
+          "id": "68",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Morphology of Flowering Plants",
+          "prompt": "Booklet F1 · Question 68",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            8,
+            52.2,
+            83.52,
+            305.28,
+            182.52
+          ]
+        },
+        {
           "id": "69",
           "reviewed": true,
           "subject": "Biology",
@@ -448,6 +1645,48 @@
             "Columnar epithelial cells"
           ],
           "expectedOption": 4
+        },
+        {
+          "id": "70",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Environmental Issues",
+          "prompt": "Booklet F1 · Question 70",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            8,
+            52.2,
+            285.48,
+            305.28,
+            395.64
+          ]
+        },
+        {
+          "id": "71",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Animal Kingdom",
+          "prompt": "Booklet F1 · Question 71",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            8,
+            52.2,
+            397.8,
+            305.28,
+            635.4
+          ]
         },
         {
           "id": "72",
@@ -464,6 +1703,48 @@
           "expectedOption": 2
         },
         {
+          "id": "73",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Human Reproduction",
+          "prompt": "Booklet F1 · Question 73",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            8,
+            309.6,
+            83.52,
+            562.68,
+            318.96
+          ]
+        },
+        {
+          "id": "74",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Molecular Basis of Inheritance",
+          "prompt": "Booklet F1 · Question 74",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            8,
+            309.6,
+            321.12,
+            562.68,
+            445.32
+          ]
+        },
+        {
           "id": "75",
           "reviewed": true,
           "subject": "Biology",
@@ -476,6 +1757,447 @@
             "Mustard"
           ],
           "expectedOption": 2
+        },
+        {
+          "id": "76",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Cell Cycle and Cell Division",
+          "prompt": "Booklet F1 · Question 76",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            8,
+            309.6,
+            528.84,
+            562.68,
+            635.04
+          ]
+        },
+        {
+          "id": "77",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Human Reproduction",
+          "prompt": "Booklet F1 · Question 77",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            8,
+            309.6,
+            637.2,
+            562.68,
+            729.72
+          ]
+        },
+        {
+          "id": "78",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Digestion and Absorption",
+          "prompt": "Booklet F1 · Question 78",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            9,
+            52.2,
+            83.52,
+            305.28,
+            189.72
+          ]
+        },
+        {
+          "id": "79",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Body Fluids and Circulation",
+          "prompt": "Booklet F1 · Question 79",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            9,
+            52.2,
+            191.88,
+            305.28,
+            457.92
+          ]
+        },
+        {
+          "id": "80",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Sexual Reproduction in Flowering Plants",
+          "prompt": "Booklet F1 · Question 80",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            9,
+            52.2,
+            460.08,
+            305.28,
+            631.44
+          ]
+        },
+        {
+          "id": "81",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Biotechnology and Its Applications",
+          "prompt": "Booklet F1 · Question 81",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            9,
+            52.2,
+            633.6,
+            305.28,
+            729.36
+          ]
+        },
+        {
+          "id": "82",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Molecular Basis of Inheritance",
+          "prompt": "Booklet F1 · Question 82",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            9,
+            309.6,
+            83.52,
+            562.68,
+            163.08
+          ]
+        },
+        {
+          "id": "83",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Evolution",
+          "prompt": "Booklet F1 · Question 83",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            9,
+            309.6,
+            165.24,
+            562.68,
+            255.96
+          ]
+        },
+        {
+          "id": "84",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Animal Kingdom",
+          "prompt": "Booklet F1 · Question 84",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            9,
+            309.6,
+            258.12,
+            562.68,
+            480.6
+          ]
+        },
+        {
+          "id": "85",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Microbes in Human Welfare",
+          "prompt": "Booklet F1 · Question 85",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            9,
+            309.6,
+            482.76,
+            562.68,
+            730.44
+          ]
+        },
+        {
+          "id": "86",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Plant Growth and Development",
+          "prompt": "Booklet F1 · Question 86",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            10,
+            52.2,
+            83.52,
+            305.28,
+            176.76
+          ]
+        },
+        {
+          "id": "87",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Neural Control and Coordination",
+          "prompt": "Booklet F1 · Question 87",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            10,
+            52.2,
+            178.92,
+            305.28,
+            447.48
+          ]
+        },
+        {
+          "id": "88",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Digestion and Absorption",
+          "prompt": "Booklet F1 · Question 88",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            10,
+            52.2,
+            449.64,
+            305.28,
+            531.72
+          ]
+        },
+        {
+          "id": "89",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Excretory Products and Their Elimination",
+          "prompt": "Booklet F1 · Question 89",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            10,
+            52.2,
+            533.88,
+            305.28,
+            627.12
+          ]
+        },
+        {
+          "id": "90",
+          "reviewed": true,
+          "subject": "Biology",
+          "chapter": "Transport in Plants",
+          "prompt": "Booklet F1 · Question 90",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            10,
+            52.2,
+            629.28,
+            305.28,
+            728.28
+          ]
+        },
+        {
+          "id": "91",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Electrostatic Potential and Capacitance",
+          "prompt": "Booklet F1 · Question 91",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            10,
+            309.6,
+            85.32,
+            562.68,
+            257.76
+          ]
+        },
+        {
+          "id": "92",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Alternating Current",
+          "prompt": "Booklet F1 · Question 92",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            10,
+            309.6,
+            259.92,
+            562.68,
+            422.28
+          ]
+        },
+        {
+          "id": "93",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Dual Nature of Radiation and Matter",
+          "prompt": "Booklet F1 · Question 93",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            10,
+            309.6,
+            424.44,
+            562.68,
+            538.2
+          ]
+        },
+        {
+          "id": "94",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Units and Measurements",
+          "prompt": "Booklet F1 · Question 94",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            10,
+            309.6,
+            540.36,
+            562.68,
+            619.92
+          ]
+        },
+        {
+          "id": "95",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Dual Nature of Radiation and Matter",
+          "prompt": "Booklet F1 · Question 95",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            10,
+            309.6,
+            622.08,
+            562.68,
+            731.16
+          ]
+        },
+        {
+          "id": "96",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Electrostatic Potential and Capacitance",
+          "prompt": "Booklet F1 · Question 96",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            11,
+            52.2,
+            83.52,
+            305.28,
+            223.56
+          ]
         },
         {
           "id": "97",
@@ -576,6 +2298,48 @@
           "expectedOption": 2
         },
         {
+          "id": "104",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Wave Optics",
+          "prompt": "Booklet F1 · Question 104",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            11,
+            309.6,
+            473.76,
+            562.68,
+            546.84
+          ]
+        },
+        {
+          "id": "105",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Ray Optics",
+          "prompt": "Booklet F1 · Question 105",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            11,
+            309.6,
+            549.0,
+            562.68,
+            732.24
+          ]
+        },
+        {
           "id": "106",
           "reviewed": true,
           "subject": "Physics",
@@ -639,6 +2403,1014 @@
           "expectedOption": 3
         },
         {
+          "id": "110",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Nuclei",
+          "prompt": "Booklet F1 · Question 110",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            12,
+            309.6,
+            81.68,
+            562.68,
+            196.56
+          ]
+        },
+        {
+          "id": "111",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Nuclei",
+          "prompt": "Booklet F1 · Question 111",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            12,
+            309.6,
+            198.72,
+            562.68,
+            266.04
+          ]
+        },
+        {
+          "id": "112",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Kinetic Theory",
+          "prompt": "Booklet F1 · Question 112",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            12,
+            309.6,
+            268.2,
+            562.68,
+            417.24
+          ]
+        },
+        {
+          "id": "113",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Mechanical Properties of Solids",
+          "prompt": "Booklet F1 · Question 113",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            12,
+            309.6,
+            419.4,
+            562.68,
+            584.28
+          ]
+        },
+        {
+          "id": "114",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Electrostatic Potential and Capacitance",
+          "prompt": "Booklet F1 · Question 114",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            12,
+            309.6,
+            586.44,
+            562.68,
+            726.12
+          ]
+        },
+        {
+          "id": "115",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Units and Measurements",
+          "prompt": "Booklet F1 · Question 115",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            13,
+            52.2,
+            83.52,
+            305.28,
+            166.32
+          ]
+        },
+        {
+          "id": "116",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Gravitation",
+          "prompt": "Booklet F1 · Question 116",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            13,
+            52.2,
+            168.48,
+            305.28,
+            264.24
+          ]
+        },
+        {
+          "id": "117",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Semiconductor Electronics",
+          "prompt": "Booklet F1 · Question 117",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            13,
+            52.2,
+            266.4,
+            305.28,
+            621.36
+          ]
+        },
+        {
+          "id": "118",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Wave Optics",
+          "prompt": "Booklet F1 · Question 118",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            13,
+            52.2,
+            623.52,
+            305.28,
+            726.84
+          ]
+        },
+        {
+          "id": "119",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Mechanical Properties of Fluids",
+          "prompt": "Booklet F1 · Question 119",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            13,
+            309.6,
+            83.52,
+            562.68,
+            206.64
+          ]
+        },
+        {
+          "id": "120",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Kinetic Theory",
+          "prompt": "Booklet F1 · Question 120",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            13,
+            309.6,
+            208.8,
+            562.68,
+            315.36
+          ]
+        },
+        {
+          "id": "121",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Magnetism and Matter",
+          "prompt": "Booklet F1 · Question 121",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            13,
+            309.6,
+            317.52,
+            562.68,
+            437.04
+          ]
+        },
+        {
+          "id": "122",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "System of Particles and Rotational Motion",
+          "prompt": "Booklet F1 · Question 122",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            13,
+            309.6,
+            439.2,
+            562.68,
+            576.72
+          ]
+        },
+        {
+          "id": "123",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Kinetic Theory",
+          "prompt": "Booklet F1 · Question 123",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            13,
+            309.6,
+            578.88,
+            562.68,
+            731.16
+          ]
+        },
+        {
+          "id": "124",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Wave Optics",
+          "prompt": "Booklet F1 · Question 124",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            14,
+            52.2,
+            83.52,
+            305.28,
+            184.68
+          ]
+        },
+        {
+          "id": "125",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Electromagnetic Waves",
+          "prompt": "Booklet F1 · Question 125",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            14,
+            52.2,
+            186.84,
+            305.28,
+            306.72
+          ]
+        },
+        {
+          "id": "126",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Electromagnetic Waves",
+          "prompt": "Booklet F1 · Question 126",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            14,
+            52.2,
+            308.88,
+            305.28,
+            423.0
+          ]
+        },
+        {
+          "id": "127",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Current Electricity",
+          "prompt": "Booklet F1 · Question 127",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            14,
+            52.2,
+            425.16,
+            305.28,
+            727.92
+          ]
+        },
+        {
+          "id": "128",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Thermal Properties of Matter",
+          "prompt": "Booklet F1 · Question 128",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            14,
+            309.6,
+            85.32,
+            562.68,
+            264.96
+          ]
+        },
+        {
+          "id": "129",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Current Electricity",
+          "prompt": "Booklet F1 · Question 129",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            14,
+            309.6,
+            267.12,
+            562.68,
+            411.48
+          ]
+        },
+        {
+          "id": "130",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Semiconductor Electronics",
+          "prompt": "Booklet F1 · Question 130",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            14,
+            309.6,
+            413.64,
+            562.68,
+            519.12
+          ]
+        },
+        {
+          "id": "131",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Alternating Current",
+          "prompt": "Booklet F1 · Question 131",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            14,
+            309.6,
+            521.28,
+            562.68,
+            631.44
+          ]
+        },
+        {
+          "id": "132",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Units and Measurements",
+          "prompt": "Booklet F1 · Question 132",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            14,
+            309.6,
+            633.6,
+            562.68,
+            725.04
+          ]
+        },
+        {
+          "id": "133",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Current Electricity",
+          "prompt": "Booklet F1 · Question 133",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            15,
+            52.2,
+            83.52,
+            305.28,
+            209.52
+          ]
+        },
+        {
+          "id": "134",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Waves",
+          "prompt": "Booklet F1 · Question 134",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            15,
+            52.2,
+            211.68,
+            305.28,
+            360.72
+          ]
+        },
+        {
+          "id": "135",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "System of Particles and Rotational Motion",
+          "prompt": "Booklet F1 · Question 135",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            15,
+            52.2,
+            362.88,
+            305.28,
+            518.4
+          ]
+        },
+        {
+          "id": "136",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+          "prompt": "Booklet F1 · Question 136",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            15,
+            52.2,
+            520.56,
+            305.28,
+            630.72
+          ]
+        },
+        {
+          "id": "137",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Surface Chemistry",
+          "prompt": "Booklet F1 · Question 137",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            15,
+            52.2,
+            632.88,
+            305.28,
+            727.92
+          ]
+        },
+        {
+          "id": "138",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "General Organic Chemistry",
+          "prompt": "Booklet F1 · Question 138",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            15,
+            309.6,
+            83.52,
+            562.68,
+            195.12
+          ]
+        },
+        {
+          "id": "139",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Thermodynamics",
+          "prompt": "Booklet F1 · Question 139",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            15,
+            309.6,
+            197.28,
+            562.68,
+            298.08
+          ]
+        },
+        {
+          "id": "140",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "The p-Block Elements",
+          "prompt": "Booklet F1 · Question 140",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            15,
+            309.6,
+            300.24,
+            562.68,
+            509.76
+          ]
+        },
+        {
+          "id": "141",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Alcohols, Phenols and Ethers",
+          "prompt": "Booklet F1 · Question 141",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            15,
+            309.6,
+            511.92,
+            562.68,
+            612.36
+          ]
+        },
+        {
+          "id": "142",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "The s-Block Elements",
+          "prompt": "Booklet F1 · Question 142",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            15,
+            309.6,
+            614.52,
+            562.68,
+            729.72
+          ]
+        },
+        {
+          "id": "143",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Biomolecules",
+          "prompt": "Booklet F1 · Question 143",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            16,
+            52.2,
+            83.52,
+            305.28,
+            214.92
+          ]
+        },
+        {
+          "id": "144",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Aldehydes, Ketones and Carboxylic Acids",
+          "prompt": "Booklet F1 · Question 144",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            16,
+            52.2,
+            217.08,
+            305.28,
+            722
+          ]
+        },
+        {
+          "id": "145",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Coordination Compounds",
+          "prompt": "Booklet F1 · Question 145",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            16,
+            309.6,
+            85.32,
+            562.68,
+            253.08
+          ]
+        },
+        {
+          "id": "146",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chemistry in Everyday Life",
+          "prompt": "Booklet F1 · Question 146",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            16,
+            309.6,
+            255.24,
+            562.68,
+            374.4
+          ]
+        },
+        {
+          "id": "147",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Some Basic Concepts of Chemistry",
+          "prompt": "Booklet F1 · Question 147",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            16,
+            309.6,
+            376.56,
+            562.68,
+            507.24
+          ]
+        },
+        {
+          "id": "148",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Classification of Elements and Periodicity",
+          "prompt": "Booklet F1 · Question 148",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            16,
+            309.6,
+            509.4,
+            562.68,
+            726.48
+          ]
+        },
+        {
+          "id": "149",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Amines",
+          "prompt": "Booklet F1 · Question 149",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            17,
+            52.2,
+            85.32,
+            305.28,
+            496.8
+          ]
+        },
+        {
+          "id": "150",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Purification and Characterisation of Organic Compounds",
+          "prompt": "Booklet F1 · Question 150",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            17,
+            52.2,
+            498.96,
+            305.28,
+            589.68
+          ]
+        },
+        {
+          "id": "151",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "States of Matter",
+          "prompt": "Booklet F1 · Question 151",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            17,
+            52.2,
+            591.84,
+            305.28,
+            727.2
+          ]
+        },
+        {
+          "id": "152",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Structure of Atom",
+          "prompt": "Booklet F1 · Question 152",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            17,
+            309.6,
+            85.32,
+            562.68,
+            182.88
+          ]
+        },
+        {
+          "id": "153",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chemical Kinetics",
+          "prompt": "Booklet F1 · Question 153",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            17,
+            309.6,
+            185.04,
+            562.68,
+            287.28
+          ]
+        },
+        {
+          "id": "154",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chemical Bonding and Molecular Structure",
+          "prompt": "Booklet F1 · Question 154",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            17,
+            309.6,
+            289.44,
+            562.68,
+            377.64
+          ]
+        },
+        {
+          "id": "155",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Thermodynamics",
+          "prompt": "Booklet F1 · Question 155",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            17,
+            309.6,
+            379.8,
+            562.68,
+            532.8
+          ]
+        },
+        {
+          "id": "156",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Thermodynamics",
+          "prompt": "Booklet F1 · Question 156",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            17,
+            309.6,
+            534.96,
+            562.68,
+            626.4
+          ]
+        },
+        {
+          "id": "157",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Equilibrium",
+          "prompt": "Booklet F1 · Question 157",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            17,
+            309.6,
+            628.56,
+            562.68,
+            725.76
+          ]
+        },
+        {
           "id": "158",
           "reviewed": true,
           "subject": "Chemistry",
@@ -679,6 +3451,27 @@
             "2"
           ],
           "expectedOption": 3
+        },
+        {
+          "id": "161",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Haloalkanes and Haloarenes",
+          "prompt": "Booklet F1 · Question 161",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            18,
+            52.2,
+            447.84,
+            305.28,
+            615.96
+          ]
         },
         {
           "id": "162",
@@ -723,6 +3516,27 @@
           "expectedOption": 1
         },
         {
+          "id": "165",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "The d- and f-Block Elements",
+          "prompt": "Booklet F1 · Question 165",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            18,
+            309.6,
+            354.6,
+            562.68,
+            596.16
+          ]
+        },
+        {
           "id": "166",
           "reviewed": true,
           "subject": "Chemistry",
@@ -735,6 +3549,300 @@
             "Only NaCl"
           ],
           "expectedOption": 4
+        },
+        {
+          "id": "167",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "The p-Block Elements",
+          "prompt": "Booklet F1 · Question 167",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            19,
+            52.2,
+            83.52,
+            305.28,
+            259.2
+          ]
+        },
+        {
+          "id": "168",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chemical Kinetics",
+          "prompt": "Booklet F1 · Question 168",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            19,
+            52.2,
+            261.36,
+            305.28,
+            347.76
+          ]
+        },
+        {
+          "id": "169",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "The d- and f-Block Elements",
+          "prompt": "Booklet F1 · Question 169",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            19,
+            52.2,
+            349.92,
+            305.28,
+            435.96
+          ]
+        },
+        {
+          "id": "170",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Hydrogen",
+          "prompt": "Booklet F1 · Question 170",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            19,
+            52.2,
+            438.12,
+            305.28,
+            644.76
+          ]
+        },
+        {
+          "id": "171",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Solutions",
+          "prompt": "Booklet F1 · Question 171",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            19,
+            52.2,
+            646.92,
+            305.28,
+            730.08
+          ]
+        },
+        {
+          "id": "172",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Alcohols, Phenols and Ethers",
+          "prompt": "Booklet F1 · Question 172",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            19,
+            309.6,
+            85.32,
+            562.68,
+            480.6
+          ]
+        },
+        {
+          "id": "173",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Coordination Compounds",
+          "prompt": "Booklet F1 · Question 173",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 4,
+          "questionCrop": [
+            19,
+            309.6,
+            482.76,
+            562.68,
+            602.28
+          ]
+        },
+        {
+          "id": "174",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Solutions",
+          "prompt": "Booklet F1 · Question 174",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            19,
+            309.6,
+            604.44,
+            562.68,
+            728.64
+          ]
+        },
+        {
+          "id": "175",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "The p-Block Elements",
+          "prompt": "Booklet F1 · Question 175",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            20,
+            52.2,
+            83.52,
+            305.28,
+            214.2
+          ]
+        },
+        {
+          "id": "176",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "General Principles and Processes of Isolation of Elements",
+          "prompt": "Booklet F1 · Question 176",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            20,
+            52.2,
+            216.36,
+            305.28,
+            399.24
+          ]
+        },
+        {
+          "id": "177",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Polymers",
+          "prompt": "Booklet F1 · Question 177",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            20,
+            52.2,
+            401.4,
+            305.28,
+            529.2
+          ]
+        },
+        {
+          "id": "178",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "The Solid State",
+          "prompt": "Booklet F1 · Question 178",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 3,
+          "questionCrop": [
+            20,
+            52.2,
+            531.36,
+            305.28,
+            729.72
+          ]
+        },
+        {
+          "id": "179",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Hydrocarbons",
+          "prompt": "Booklet F1 · Question 179",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 1,
+          "questionCrop": [
+            20,
+            309.6,
+            85.32,
+            562.68,
+            485.64
+          ]
+        },
+        {
+          "id": "180",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chemical Bonding and Molecular Structure",
+          "prompt": "Booklet F1 · Question 180",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "expectedOption": 2,
+          "questionCrop": [
+            20,
+            309.6,
+            487.8,
+            562.68,
+            633.96
+          ]
         }
       ]
     },
