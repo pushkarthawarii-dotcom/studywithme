@@ -403,224 +403,320 @@
       "Binomial names use genus and specific epithet.",
       "Taxonomy | Hierarchy: species, genus, family, order, class, phylum/division, kingdom.",
       "Nomenclature | Genus capitalized; specific epithet lowercase; both italicized.",
-      "Tools | Herbarium preserves specimens; botanical gardens maintain living collections."
+      "Tools | Herbarium preserves specimens; botanical gardens maintain living collections.",
+      "Taxonomic ranks | Family groups related genera; order groups related families; higher ranks generally share fewer characteristics.",
+      "Species concept | Biological species are potentially interbreeding populations reproductively isolated from others; this concept has limits for asexual organisms.",
+      "Examples | Homo sapiens belongs to Hominidae, Primates, Mammalia and Chordata; Mangifera indica belongs to Anacardiaceae."
     ],
     "Biological Classification": [
       "Five-kingdom classification: Monera, Protista, Fungi, Plantae, Animalia.",
       "Viruses are acellular and replicate using host machinery.",
       "Monera | Bacteria lack membrane-bound nucleus; archaea differ in membrane and wall composition.",
       "Protista | Unicellular eukaryotes include diatoms, dinoflagellates and protozoans.",
-      "Fungi | Chitin walls; absorptive nutrition; sexual reproduction may involve plasmogamy, karyogamy and meiosis."
+      "Fungi | Chitin walls; absorptive nutrition; sexual reproduction may involve plasmogamy, karyogamy and meiosis.",
+      "Bacterial shapes | Cocci spherical; bacilli rod-shaped; vibrios comma-shaped; spirilla spiral.",
+      "Protist examples | Euglena has mixotrophic nutrition; diatoms possess silica walls; dinoflagellates may cause red tides.",
+      "Fungal groups | Phycomycetes include Rhizopus; ascomycetes include yeast; basidiomycetes include mushrooms; lichens associate fungi with photosynthetic partners."
     ],
     "Plant Kingdom": [
       "Bryophytes have dominant gametophytes; vascular plants have dominant sporophytes.",
       "Angiosperms exhibit double fertilization.",
       "Algae | Green algae chlorophyll a,b; brown algae fucoxanthin; red algae phycoerythrin.",
       "Pteridophytes | Vascular cryptogams; spores produce gametophytes.",
-      "Gymnosperms | Naked ovules and seeds; pollen delivers male gametes."
+      "Gymnosperms | Naked ovules and seeds; pollen delivers male gametes.",
+      "Life cycles | Haplontic: dominant haploid phase; diplontic: dominant diploid phase; haplodiplontic: multicellular phases of both.",
+      "Bryophytes | Liverworts and mosses require water for fertilization; sporophyte depends on gametophyte.",
+      "Heterospory | Selaginella and Salvinia produce microspores and megaspores; heterospory is associated with evolution of seed habit."
     ],
     "Animal Kingdom": [
       "Chordates have a notochord at some developmental stage.",
       "Arthropods possess jointed appendages and chitinous exoskeleton.",
       "Nonchordates | Porifera canal system; cnidarians cnidocytes; annelids segmented body; molluscs mantle.",
       "Chordates | Dorsal hollow nerve cord, pharyngeal slits and postanal tail at some stage.",
-      "Vertebrates | Fish gills; amphibians moist skin; reptiles scales; birds feathers; mammals mammary glands."
+      "Vertebrates | Fish gills; amphibians moist skin; reptiles scales; birds feathers; mammals mammary glands.",
+      "Body plans | Radial symmetry in cnidarians; bilateral symmetry in most higher animals; diploblastic vs triploblastic germ layers.",
+      "Coelom | Platyhelminthes acoelomate; aschelminthes pseudocoelomate; annelids true coelomate.",
+      "Examples | Echinoderms have water vascular system; adult radial and larval bilateral symmetry; hemichordates possess stomochord."
     ],
     "Morphology of Flowering Plants": [
       "Roots absorb and anchor; stems support and transport.",
       "Flower whorls: calyx, corolla, androecium, gynoecium.",
       "Roots | Tap root common in dicots; fibrous root common in monocots.",
       "Leaves | Reticulate venation common in dicots; parallel in monocots.",
-      "Flowers | Aestivation describes arrangement in bud; placentation describes ovule arrangement; fruit develops from ovary."
+      "Flowers | Aestivation describes arrangement in bud; placentation describes ovule arrangement; fruit develops from ovary.",
+      "Root modifications | Carrot stores food; banyan prop roots support branches; Rhizophora pneumatophores aid gas exchange.",
+      "Stem and leaf modifications | Potato is stem tuber; ginger rhizome; pea leaf tendrils aid climbing; cactus spines reduce water loss.",
+      "Floral families | Fabaceae typically vexillary aestivation and diadelphous stamens; Solanaceae typically five epipetalous stamens; Liliaceae typically trimerous flowers."
     ],
     "Anatomy of Flowering Plants": [
       "Xylem transports water/minerals; phloem transports assimilates.",
       "Dicot stems typically have vascular bundles in a ring.",
       "Tissues | Meristems divide; parenchyma storage; collenchyma flexible support; sclerenchyma rigid support.",
       "Vascular tissue | Xylem vessels/tracheids conduct water; sieve tubes conduct sugars.",
-      "Secondary growth | Vascular cambium produces secondary xylem inward and phloem outward."
+      "Secondary growth | Vascular cambium produces secondary xylem inward and phloem outward.",
+      "Root anatomy | Endodermis has Casparian strips; pericycle gives rise to lateral roots; root xylem typically exarch.",
+      "Stem anatomy | Dicot vascular bundles generally open; monocot bundles scattered and closed; stem xylem typically endarch.",
+      "Leaf anatomy | Dorsiventral leaves commonly have palisade and spongy mesophyll; monocot leaves often isobilateral with bulliform cells."
     ],
     "Structural Organisation in Animals": [
       "Epithelial tissue covers surfaces; connective tissue supports.",
       "Muscle contracts; nervous tissue transmits signals.",
       "Epithelium | Squamous thin; cuboidal secretion; columnar absorption; ciliated moves material.",
       "Connective tissue | Bone, cartilage, blood and adipose have distinct matrices.",
-      "Muscles | Skeletal striated voluntary; smooth nonstriated; cardiac striated involuntary."
+      "Muscles | Skeletal striated voluntary; smooth nonstriated; cardiac striated involuntary.",
+      "Frog circulation | Three-chambered heart with two atria and one ventricle; nucleated RBCs.",
+      "Frog respiration | Cutaneous, buccopharyngeal and pulmonary respiration; skin especially important in water.",
+      "Frog systems | Cloaca receives digestive, urinary and reproductive products; kidneys excrete nitrogenous wastes; fertilization generally external."
     ],
     "Cell: Unit of Life": [
       "Prokaryotes lack a membrane-bound nucleus.",
       "Ribosomes synthesize proteins; mitochondria produce ATP by oxidative phosphorylation.",
       "Organelles | Golgi modifies and sorts; ER synthesizes proteins/lipids; lysosomes digest.",
       "Membrane | Fluid mosaic model; selective permeability; active transport requires energy.",
-      "Nucleus | Chromatin contains DNA and proteins; nucleolus assembles ribosomal subunits."
+      "Nucleus | Chromatin contains DNA and proteins; nucleolus assembles ribosomal subunits.",
+      "Prokaryotic structures | Nucleoid, plasmids, 70S ribosomes; many bacteria have cell wall and glycocalyx.",
+      "Organelle details | Mitochondria and chloroplasts have double membranes and their own DNA; chloroplast grana contain stacked thylakoids.",
+      "Cytoskeleton | Microtubules, microfilaments and intermediate filaments support shape and movement; typical motile eukaryotic cilia have 9+2 axoneme."
     ],
     "Biomolecules": [
       "Enzymes lower activation energy, not reaction equilibrium.",
       "Proteins are amino acid polymers; nucleic acids are nucleotide polymers.",
       "Carbohydrates | Monosaccharides form polysaccharides through glycosidic bonds.",
       "Lipids | Triglycerides contain glycerol and fatty acids; phospholipids form membranes.",
-      "Enzymes | Activity depends on temperature, pH and substrate concentration; competitive inhibitors compete for active site."
+      "Enzymes | Activity depends on temperature, pH and substrate concentration; competitive inhibitors compete for active site.",
+      "Nucleic acids | Nucleotide = base + pentose + phosphate; nucleoside lacks phosphate; phosphodiester bonds join nucleotides.",
+      "Protein structure | Primary amino acid sequence; secondary α-helix or β-sheet; tertiary folding; quaternary subunit assembly.",
+      "Enzyme cofactors | Prosthetic groups tightly bound; coenzymes organic; metal ions can assist catalysis; apoenzyme plus cofactor forms holoenzyme."
     ],
     "Cell Cycle and Division": [
       "DNA replicates in S phase.",
       "Meiosis I separates homologues; meiosis II separates sister chromatids.",
       "Mitosis | Prophase, metaphase, anaphase, telophase; maintains chromosome number.",
       "Meiosis | Crossing over in pachytene; homologues separate in anaphase I.",
-      "Cell cycle | G₁ growth; S replication; G₂ preparation; M division."
+      "Cell cycle | G₁ growth; S replication; G₂ preparation; M division.",
+      "Prophase I | Leptotene condensation; zygotene synapsis; pachytene crossing over; diplotene chiasmata; diakinesis terminalization.",
+      "Chromosome counts | DNA amount doubles in S phase without changing chromosome number; sister chromatids separate in mitotic anaphase.",
+      "Significance | Mitosis supports growth and repair; meiosis reduces chromosome number and creates variation."
     ],
     "Photosynthesis": [
       "Light reactions occur in thylakoids; Calvin cycle in stroma.",
       "C₄ initial fixation uses PEP carboxylase; reduces photorespiration.",
       "Pigments | Chlorophyll a primary pigment; accessory pigments broaden absorption.",
       "Light reactions | PSII splits water; electron transport builds proton gradient; PSI supports NADPH formation.",
-      "Calvin cycle | RuBisCO fixes CO₂; ATP and NADPH support reduction and RuBP regeneration."
+      "Calvin cycle | RuBisCO fixes CO₂; ATP and NADPH support reduction and RuBP regeneration.",
+      "Photophosphorylation | Cyclic flow uses PSI and produces ATP; noncyclic flow uses both photosystems and produces ATP, NADPH and O₂.",
+      "C₄ pathway | PEP fixes CO₂ in mesophyll; four-carbon acids deliver CO₂ to bundle sheath; Kranz anatomy common.",
+      "Limiting factors | Light, CO₂, temperature and water affect rate; photorespiration increases when RuBisCO oxygenation is favored."
     ],
     "Respiration in Plants": [
       "Glycolysis occurs in cytosol; Krebs cycle in mitochondrial matrix.",
       "Oxygen is terminal electron acceptor in aerobic respiration.",
       "Glycolysis | One glucose yields two pyruvate, net two ATP and two NADH.",
       "Fermentation | Regenerates NAD⁺; yeast produces ethanol and CO₂.",
-      "ETC | Inner mitochondrial membrane; proton gradient drives ATP synthase."
+      "ETC | Inner mitochondrial membrane; proton gradient drives ATP synthase.",
+      "Link reaction | Pyruvate converted to acetyl-CoA with CO₂ and NADH formation in mitochondrial matrix.",
+      "Krebs cycle | Per acetyl-CoA: 3 NADH, 1 FADH₂, 1 GTP/ATP and 2 CO₂.",
+      "Respiratory quotient | RQ=CO₂ released/O₂ consumed; carbohydrates about 1, fats below 1; respiration is amphibolic."
     ],
     "Plant Growth and Development": [
       "Auxin promotes cell elongation; ABA promotes stomatal closure.",
       "Gibberellins promote stem elongation; ethylene promotes fruit ripening.",
       "Growth | Meristematic, elongation and maturation phases; sigmoid growth curve.",
       "Hormones | Cytokinins promote cell division; auxin supports apical dominance.",
-      "Development | Photoperiod and temperature influence flowering in many plants."
+      "Development | Photoperiod and temperature influence flowering in many plants.",
+      "Growth rates | Arithmetic growth Lt=L₀+rt; exponential growth Wt=W₀eʳᵗ.",
+      "Differentiation | Cells mature for specialized roles; dedifferentiation restores division capacity; redifferentiation yields specialized cells.",
+      "Hormone applications | GA promotes bolting; cytokinins delay senescence; ABA supports dormancy; ethylene promotes ripening."
     ],
     "Breathing and Exchange of Gases": [
       "Gas exchange occurs by diffusion across alveolar surfaces.",
       "Most oxygen is transported bound to haemoglobin.",
       "Ventilation | Diaphragm contracts during inspiration; thoracic volume increases.",
       "Volumes | Tidal volume about 500 mL in healthy resting adult; vital capacity=IRV+TV+ERV.",
-      "Transport | Most CO₂ transported as bicarbonate; oxygen binding affected by pH and CO₂."
+      "Transport | Most CO₂ transported as bicarbonate; oxygen binding affected by pH and CO₂.",
+      "Lung volumes | IRV about 2500–3000 mL; ERV about 1000–1100 mL; residual volume about 1100–1200 mL; values vary.",
+      "Oxygen dissociation | Higher CO₂, H⁺ and temperature favor oxygen unloading; curve is sigmoid.",
+      "Regulation and disorders | Medullary respiratory centres regulate breathing; asthma narrows airways; emphysema damages alveolar walls."
     ],
     "Body Fluids and Circulation": [
       "Human heart has four chambers; SA node initiates normal heartbeat.",
       "Cardiac output=heart rate×stroke volume.",
       "Blood | RBC transport oxygen; WBC immunity; platelets clotting.",
       "Cardiac cycle | Atrial systole, ventricular systole, joint diastole; valves prevent backflow.",
-      "ECG | P atrial depolarization; QRS ventricular depolarization; T ventricular repolarization."
+      "ECG | P atrial depolarization; QRS ventricular depolarization; T ventricular repolarization.",
+      "Blood groups | ABO antigens on RBCs and corresponding plasma antibodies; Rh incompatibility can affect pregnancy.",
+      "Double circulation | Pulmonary circuit heart–lungs–heart; systemic circuit heart–body–heart; separates oxygenated and deoxygenated blood.",
+      "Lymph and disorders | Lymph returns tissue fluid and transports absorbed fats; hypertension, coronary artery disease and heart failure are distinct conditions."
     ],
     "Excretory Products and Elimination": [
       "Nephron is functional unit of kidney.",
       "ADH increases water reabsorption in collecting ducts.",
       "Urine formation | Glomerular filtration, tubular reabsorption and secretion.",
       "Loop of Henle | Countercurrent mechanism helps maintain medullary osmotic gradient.",
-      "Hormones | Aldosterone increases sodium reabsorption; ANF promotes sodium excretion."
+      "Hormones | Aldosterone increases sodium reabsorption; ANF promotes sodium excretion.",
+      "Nitrogenous wastes | Ammonotelic aquatic animals excrete ammonia; ureotelic mammals urea; uricotelic birds uric acid.",
+      "Nephron segments | PCT major reabsorption; descending limb water permeable; ascending limb transports salts and is relatively water impermeable.",
+      "Regulation | Renin–angiotensin–aldosterone system supports blood pressure; micturition involves neural reflex; dialysis removes wastes in renal failure."
     ],
     "Locomotion and Movement": [
       "Actin and myosin slide during muscle contraction.",
       "Calcium binds troponin in skeletal muscle.",
       "Sarcomere | Between Z lines; A band remains constant during contraction; I band and H zone shorten.",
       "Skeleton | Axial and appendicular divisions; joints permit different movements.",
-      "Disorders | Myasthenia gravis affects neuromuscular transmission; osteoporosis reduces bone strength."
+      "Disorders | Myasthenia gravis affects neuromuscular transmission; osteoporosis reduces bone strength.",
+      "Muscle contraction | Ca²⁺ exposes actin binding sites via troponin; ATP binding detaches myosin; ATP hydrolysis resets head.",
+      "Skeleton counts | Typical adult skeleton 206 bones: 80 axial and 126 appendicular.",
+      "Joint examples | Ball-and-socket shoulder; hinge elbow; pivot atlas–axis; saddle thumb; synovial joints contain fluid."
     ],
     "Neural Control and Coordination": [
       "Action potentials involve voltage-gated ion channels.",
       "Chemical synapses transmit signals using neurotransmitters.",
       "Neuron | Dendrites receive signals; axon conducts impulses; myelin speeds conduction.",
       "CNS | Cerebrum higher functions; cerebellum coordination; medulla vital autonomic functions.",
-      "Reflex | Receptor, sensory neuron, integration centre, motor neuron, effector."
+      "Reflex | Receptor, sensory neuron, integration centre, motor neuron, effector.",
+      "Membrane potential | Resting neuron interior negative; Na⁺ influx depolarizes; K⁺ efflux repolarizes.",
+      "Brain divisions | Thalamus sensory relay; hypothalamus homeostasis; midbrain visual/auditory reflexes; pons connects regions.",
+      "Peripheral system | Somatic controls skeletal muscle; autonomic regulates organs; sympathetic and parasympathetic often have opposing effects."
     ],
     "Chemical Coordination and Integration": [
       "Insulin lowers blood glucose; glucagon raises it.",
       "Thyroid hormones regulate metabolism; ADH conserves water.",
       "Pituitary | GH growth; TSH thyroid stimulation; ACTH adrenal cortex stimulation; FSH/LH gonadal regulation.",
       "Adrenal | Cortex produces steroid hormones; medulla catecholamines.",
-      "Feedback | Negative feedback regulates many endocrine axes."
+      "Feedback | Negative feedback regulates many endocrine axes.",
+      "Pancreas | Alpha cells glucagon; beta cells insulin; both regulate glucose homeostasis.",
+      "Other glands | Parathyroid hormone raises blood calcium; calcitonin lowers it; pineal melatonin regulates circadian rhythms.",
+      "Hormone action | Peptide hormones commonly act via membrane receptors; steroid hormones commonly via intracellular receptors; disorders include diabetes and hypothyroidism."
     ],
     "Sexual Reproduction in Flowering Plants": [
       "Double fertilization forms diploid zygote and usually triploid endosperm.",
       "Pollen tube delivers male gametes to embryo sac.",
       "Gametes | Pollen develops from microspores; embryo sac commonly seven cells and eight nuclei.",
       "Pollination | Self or cross; agents include wind, water and animals.",
-      "Seed | Ovule becomes seed; ovary usually becomes fruit; apomixis forms seeds without fertilization."
+      "Seed | Ovule becomes seed; ovary usually becomes fruit; apomixis forms seeds without fertilization.",
+      "Anther | Microspore mother cells undergo meiosis; tapetum nourishes developing pollen; exine contains sporopollenin.",
+      "Embryo sac | Egg apparatus: egg and two synergids; three antipodals; central cell contains two polar nuclei.",
+      "Outbreeding and seed | Dichogamy and self-incompatibility reduce selfing; albuminous seeds retain endosperm; polyembryony means multiple embryos."
     ],
     "Human Reproduction": [
       "Fertilization usually occurs in ampullary–isthmic junction.",
       "LH surge triggers ovulation; corpus luteum secretes progesterone.",
       "Male system | Seminiferous tubules produce sperm; Leydig cells secrete testosterone.",
       "Female cycle | FSH supports follicles; LH surge triggers ovulation; progesterone supports endometrium.",
-      "Pregnancy | Implantation in uterus; placenta exchanges materials and secretes hormones."
+      "Pregnancy | Implantation in uterus; placenta exchanges materials and secretes hormones.",
+      "Gametogenesis | Spermatogenesis produces four haploid spermatids per primary spermatocyte; oogenesis produces one functional ovum and polar bodies.",
+      "Hormonal control | GnRH stimulates FSH/LH; Sertoli cells support sperm development; hCG maintains early corpus luteum.",
+      "Development | Cleavage forms morula then blastocyst; trophoblast contributes to placenta; oxytocin supports uterine contractions; prolactin supports milk production."
     ],
     "Reproductive Health": [
       "Condoms reduce risk of many sexually transmitted infections.",
       "Contraceptive methods act through different mechanisms.",
       "Contraception | Barrier, hormonal, intrauterine and surgical methods.",
       "STIs | Prevention includes condoms, testing and appropriate treatment.",
-      "ART | IVF fertilizes outside body; embryo transfer follows suitable clinical protocols."
+      "ART | IVF fertilizes outside body; embryo transfer follows suitable clinical protocols.",
+      "IUDs | Copper devices impair sperm function; hormone-releasing devices alter cervical mucus and uterine environment.",
+      "Assisted reproduction | ZIFT transfers zygote or early embryo into fallopian tube; IUT transfers later embryo into uterus; ICSI injects sperm into oocyte.",
+      "Public health | Prenatal sex selection is prohibited in India; reproductive health includes education, maternal care and STI prevention."
     ],
     "Principles of Inheritance and Variation": [
       "Mendelian monohybrid F₂ ratio: 3:1 with complete dominance.",
       "Independent assortment applies to unlinked genes.",
       "Crosses | Test cross with homozygous recessive reveals genotype; dihybrid 9:3:3:1 under independent assortment and complete dominance.",
       "Exceptions | Incomplete dominance gives 1:2:1 phenotype; codominance in AB blood group.",
-      "Linkage | Linked genes tend to inherit together; recombination can separate them."
+      "Linkage | Linked genes tend to inherit together; recombination can separate them.",
+      "Mendel laws | Segregation separates alleles; dominance describes heterozygote phenotype; independent assortment applies to unlinked loci.",
+      "Sex determination | XX/XY in humans; ZZ/ZW in birds; haplodiploidy in honeybees.",
+      "Genetic disorders | Haemophilia and red-green colour blindness commonly X-linked recessive; sickle-cell disease autosomal recessive; Down syndrome trisomy 21."
     ],
     "Molecular Basis of Inheritance": [
       "DNA replication is semiconservative.",
       "Transcription makes RNA; translation makes polypeptide.",
       "DNA | Antiparallel strands; A–T two hydrogen bonds; G–C three.",
       "Gene expression | RNA polymerase transcribes; codons specify amino acids; AUG common start; UAA/UAG/UGA stop.",
-      "Regulation | Lac operon inducible; lactose-derived inducer relieves repression."
+      "Regulation | Lac operon inducible; lactose-derived inducer relieves repression.",
+      "Replication | DNA polymerase synthesizes 5′→3′; leading strand continuous; lagging strand Okazaki fragments joined by ligase.",
+      "Transcription | Template read 3′→5′; eukaryotic pre-mRNA undergoes capping, splicing and polyadenylation.",
+      "Experiments | Griffith transformation; Avery–MacLeod–McCarty DNA transforming principle; Hershey–Chase phage DNA; Meselson–Stahl semiconservative replication."
     ],
     "Evolution": [
       "Natural selection acts on heritable variation.",
       "Hardy–Weinberg: p²+2pq+q²=1 under equilibrium assumptions.",
       "Evidence | Fossils, homologous structures and molecular similarities support evolution.",
       "Mechanisms | Mutation, recombination, gene flow, drift and selection change populations.",
-      "Speciation | Reproductive isolation can lead to new species."
+      "Speciation | Reproductive isolation can lead to new species.",
+      "Selection types | Stabilizing favors intermediate; directional favors one extreme; disruptive favors both extremes.",
+      "Adaptive radiation | Diversification from common ancestor into niches; Darwin's finches are classic example.",
+      "Evolutionary history | Homology indicates shared ancestry; analogy often convergent evolution; genetic drift stronger in small populations."
     ],
     "Human Health and Disease": [
       "Antibodies are produced by plasma cells.",
       "Vaccination induces immune memory; antibiotics do not treat viruses.",
       "Immunity | Innate barriers and cells; adaptive B and T lymphocytes; memory supports faster secondary response.",
       "Diseases | Malaria caused by Plasmodium; AIDS by HIV; typhoid by Salmonella Typhi.",
-      "Cancer | Uncontrolled cell growth; malignant tumours may invade and metastasize."
+      "Cancer | Uncontrolled cell growth; malignant tumours may invade and metastasize.",
+      "Antibody structure | Two heavy and two light chains; IgA in secretions; IgE associated with allergy; IgG major serum immunoglobulin.",
+      "Pathogens | Amoebiasis Entamoeba histolytica; ascariasis Ascaris; filariasis Wuchereria; ringworm fungi.",
+      "Disease mechanisms | HIV targets CD4 cells; malaria mosquito vector female Anopheles; vaccination builds adaptive memory; avoid tobacco and substance misuse."
     ],
     "Microbes in Human Welfare": [
       "Lactobacillus helps form curd; yeast ferments sugars.",
       "Methanogens contribute to biogas production.",
       "Industrial products | Yeast produces ethanol; microbes produce organic acids and antibiotics.",
       "Sewage | Primary physical treatment; secondary microbial treatment reduces BOD.",
-      "Agriculture | Rhizobium fixes nitrogen symbiotically; mycorrhiza improves nutrient uptake."
+      "Agriculture | Rhizobium fixes nitrogen symbiotically; mycorrhiza improves nutrient uptake.",
+      "Household microbes | LAB acidifies milk; yeast leavens bread; Propionibacterium contributes to Swiss cheese holes.",
+      "Industrial examples | Aspergillus niger citric acid; Acetobacter acetic acid; Penicillium penicillin; Monascus statins.",
+      "Biocontrol | Bacillus thuringiensis targets susceptible insects; Trichoderma can suppress plant pathogens; baculoviruses can be species-specific."
     ],
     "Biotechnology: Principles and Processes": [
       "Restriction enzymes cut specific DNA sequences; ligase joins DNA.",
       "PCR amplifies target DNA using primers and thermostable polymerase.",
       "Tools | Restriction enzymes recognize specific sequences; vectors need origin, selectable marker and cloning site.",
       "Workflow | Isolate DNA, cut, ligate, transform, select and express.",
-      "PCR | Denaturation, annealing, extension; gel electrophoresis separates DNA mainly by size."
+      "PCR | Denaturation, annealing, extension; gel electrophoresis separates DNA mainly by size.",
+      "Restriction enzymes | EcoRI recognizes GAATTC and generates sticky ends; ligase forms phosphodiester bonds.",
+      "Vectors | ori controls replication; selectable markers identify transformants; insertional inactivation can distinguish recombinants.",
+      "Production | Bioreactors maintain controlled conditions; downstream processing separates, purifies and formulates products."
     ],
     "Biotechnology and its Applications": [
       "Bt crops express insecticidal proteins from Bacillus thuringiensis.",
       "Recombinant DNA technology enables production of human insulin.",
       "Medicine | Recombinant insulin; gene therapy aims to correct or compensate for genetic defects.",
       "Agriculture | RNA interference can silence target genes; Bt proteins act against susceptible pests.",
-      "Ethics | Biosafety assessment and informed consent matter."
+      "Ethics | Biosafety assessment and informed consent matter.",
+      "Bt mechanism | Protoxin activated in alkaline gut of susceptible insects; active toxin damages gut epithelium.",
+      "Diagnostics | PCR detects target nucleic acid; ELISA uses antigen–antibody interaction.",
+      "Transgenic animals | Used in gene-function studies, disease models, product development and safety testing; biosafety and ethics required."
     ],
     "Organisms and Populations": [
       "Exponential growth: dN/dt=rN; logistic: rN(1−N/K).",
       "Mutualism benefits both partners; competition harms both.",
       "Adaptations | Desert organisms conserve water; acclimatization adjusts physiology.",
       "Population | Density changes through births, deaths, immigration and emigration.",
-      "Interactions | Predation and parasitism benefit one and harm another; commensalism benefits one without significant effect on other."
+      "Interactions | Predation and parasitism benefit one and harm another; commensalism benefits one without significant effect on other.",
+      "Growth models | Exponential J-shaped curve; logistic S-shaped curve; K carrying capacity.",
+      "Life history | Age pyramids indicate expanding, stable or declining populations; natality and mortality affect growth.",
+      "Examples | Orchid on mango commensalism; fig and pollinating wasp mutualism; brood parasitism in cuckoo."
     ],
     "Ecosystem": [
       "NPP=GPP−respiration.",
       "Energy flows through trophic levels; nutrients cycle.",
       "Productivity | GPP total fixation; NPP available for growth and consumers.",
       "Decomposition | Fragmentation, leaching, catabolism, humification and mineralization.",
-      "Pyramids | Energy pyramid upright; biomass pyramid may invert in aquatic ecosystems."
+      "Pyramids | Energy pyramid upright; biomass pyramid may invert in aquatic ecosystems.",
+      "Food chains | Grazing starts with producers; detritus chain starts with dead organic matter; food webs interconnect chains.",
+      "Energy transfer | Approximate 10% trophic transfer rule; actual efficiencies vary; energy lost as heat.",
+      "Decomposition factors | Warm moist conditions generally accelerate decomposition; lignin-rich material decomposes slowly; mineralization releases inorganic nutrients."
     ],
     "Biodiversity and Conservation": [
       "In situ conservation protects species in natural habitats.",
       "Ex situ conservation includes seed banks and captive breeding.",
       "Diversity | Genetic, species and ecosystem diversity; species richness often higher in tropics.",
       "Threats | Habitat loss, overexploitation, invasive species and coextinctions.",
-      "Conservation | Protected areas and biodiversity hotspots prioritize habitat and species protection."
+      "Conservation | Protected areas and biodiversity hotspots prioritize habitat and species protection.",
+      "Species–area relationship | S=CAᶻ; log S=log C+z log A; slope z varies with scale and taxa.",
+      "Diversity importance | Ecosystem functioning, resilience, resources and cultural value; redundancy can buffer some disturbances.",
+      "Conservation examples | Sacred groves, national parks and wildlife sanctuaries are in situ; cryopreservation and botanical gardens ex situ."
     ]
   }
 }
