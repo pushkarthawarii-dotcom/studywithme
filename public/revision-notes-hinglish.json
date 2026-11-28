@@ -38,6 +38,113 @@
       "SHM energy | E=½kA²; v=±ω√(A²−x²); x=A cos(ωt+φ).",
       "Standing waves | Dono ends fixed string: fn=nv/(2L); closed pipe mein sirf odd harmonics, fn=nv/(4L).",
       "Beats | Beat frequency = |f₁−f₂|; ideal gas mein sound speed = √(γP/ρ)."
+    ],
+    "Rotational Motion": [
+      "τ=Iα fixed-axis rotation ke liye; L=Iω.",
+      "Krot=½Iω²; bina slipping rolling: v=Rω.",
+      "Moment of inertia | Ring MR²; disc MR²/2; solid sphere 2MR²/5; centre ke about rod ML²/12.",
+      "Axis theorems | I=Icm+Md²; planar lamina Iz=Ix+Iy.",
+      "Angular kinematics | Constant α ke liye ω=ω₀+αt; θ=ω₀t+½αt²."
+    ],
+    "Gravitation": [
+      "F=GMm/r²; U=−GMm/r.",
+      "Circular orbit speed=√(GM/r); escape speed=√(2GM/r).",
+      "Gravity variation | g=GM/r²; surface ke paas g(h)≈g₀(1−2h/R).",
+      "Satellites | T=2π√(r³/GM); total orbital energy=−GMm/(2r).",
+      "Kepler | Barabar time mein barabar areas sweep hote hain; T²∝a³."
+    ],
+    "Properties of Solids and Liquids": [
+      "Stress=F/A; Young modulus=stress/strain.",
+      "Continuity: Av=constant; Bernoulli: P+½ρv²+ρgh=constant.",
+      "Fluids | Buoyant force=ρfluid Vdisplaced g; gauge pressure=ρgh.",
+      "Viscosity | Stokes force=6πηrv; terminal speed=2r²(ρs−ρf)g/(9η).",
+      "Surface tension | Excess pressure: drop 2S/r; soap bubble 4S/r; capillary rise=2S cosθ/(ρgr).",
+      "Elasticity | Bulk modulus=−ΔP/(ΔV/V); elastic energy density=½ stress×strain."
+    ],
+    "Thermodynamics": [
+      "ΔU=Q−W (W gas dwara kiya gaya work); PV=nRT.",
+      "Carnot efficiency=1−Tc/Th (kelvin).",
+      "Processes | Isothermal ideal gas mein ΔU=0; reversible adiabatic process mein Q=0 aur PVᵞ=constant.",
+      "Heat | Q=mcΔT; latent heat Q=mL; ideal gas ke per mole Cp−Cv=R.",
+      "Second law | Heat apne aap cold se hot body mein nahi jaati; isolated system ki entropy kabhi kam nahi hoti."
+    ],
+    "Kinetic Theory": [
+      "P=⅓ρvrms²; vrms=√(3RT/M).",
+      "Mean translational kinetic energy=3kBT/2.",
+      "Degrees of freedom | Active quadratic modes wali ideal gas ke liye U=f nRT/2; Cv=fR/2; γ=1+2/f.",
+      "Speeds | Most probable √(2RT/M); mean √(8RT/πM); rms √(3RT/M).",
+      "Gas pressure | Molecular collisions container ki walls ko momentum transfer karte hain."
+    ],
+    "Electrostatics": [
+      "F=kq₁q₂/r²; E=F/q; V=kq/r.",
+      "C=Q/V; capacitor energy=½CV²; parallel plate C=εA/d.",
+      "Gauss law | Closed surface se electric flux=Qenclosed/ε₀; electrostatic equilibrium mein conductor ke andar E=0.",
+      "Dipole | p=qd; torque=pE sinθ; U=−pE cosθ.",
+      "Capacitors | Parallel mein C add hote hain; series mein reciprocal C add hote hain; energy=Q²/(2C)."
+    ],
+    "Current Electricity": [
+      "V=IR; R=ρl/A; P=VI=I²R.",
+      "Kirchhoff: junction par charge conservation; closed loop mein voltage sum=0.",
+      "Circuits | Series mein resistance add hota hai; parallel mein reciprocal resistance add hota hai.",
+      "Cells | Discharge ke time terminal voltage=ε−Ir; load ko maximum power jab R=r.",
+      "Drift | I=neAvd; typical metals ki resistivity temperature ke saath badhti hai.",
+      "Wheatstone | Balanced bridge P/Q=R/S."
+    ],
+    "Magnetic Effects of Current and Magnetism": [
+      "F=qvB sinθ; wire F=BIl sinθ.",
+      "Long straight wire B=μ₀I/(2πr); circular orbit r=mv/(|q|B).",
+      "Fields | Solenoid B≈μ₀nI; loop ke centre par B=μ₀NI/(2R).",
+      "Torque | Current loop τ=NIAB sinθ; magnetic moment=NIA.",
+      "Magnetic materials | Diamagnetic χ<0; paramagnetic χ>0; ferromagnets strong magnetization aur hysteresis dikhate hain."
+    ],
+    "Electromagnetic Induction and AC": [
+      "ε=−N dΦ/dt; Lenz law flux change ko oppose karta hai.",
+      "XL=ωL; XC=1/(ωC); series resonance ω=1/√LC.",
+      "AC circuits | Z=√(R²+(XL−XC)²); Irms=I₀/√2; average power=VrmsIrms cosφ.",
+      "Inductance | ε=−L dI/dt; stored energy=½LI².",
+      "Transformer | Ideal Vs/Vp=Ns/Np; Is/Ip=Np/Ns."
+    ],
+    "Electromagnetic Waves": [
+      "c=1/√(μ₀ε₀); c=fλ.",
+      "Badhti frequency ka order: radio, microwave, IR, visible, UV, X-ray, gamma.",
+      "Properties | Transverse E aur B fields ek dusre ke perpendicular hain; vacuum mein E₀/B₀=c.",
+      "Spectrum uses | Microwaves: radar; IR: thermal imaging; UV: sterilization; X-rays: imaging.",
+      "Energy | Intensity field amplitude ke square ke proportional hoti hai."
+    ],
+    "Optics": [
+      "Mirror: 1/f=1/v+1/u; thin lens: 1/f=1/v−1/u (Cartesian signs).",
+      "YDSE fringe width=λD/d; Snell: n₁sinθ₁=n₂sinθ₂.",
+      "Ray optics | Lens power=1/f (f metres mein); contact mein thin lenses ki powers add hoti hain; critical angle sin C=n₂/n₁ jab n₁>n₂.",
+      "Wave optics | Constructive path difference=mλ; destructive=(m+½)λ; single slit minima a sinθ=mλ.",
+      "Instruments | Relaxed eye ke liye simple microscope angular magnification D/f; telescope magnitude fo/fe."
+    ],
+    "Dual Nature": [
+      "E=hf; Kmax=hf−φ.",
+      "de Broglie wavelength=h/p.",
+      "Photoelectric effect | Threshold f₀=φ/h; stopping potential eVs=Kmax; intensity photocurrent ko affect karti hai.",
+      "Matter waves | Rest se V potential se accelerate hue electron ke liye λ=h/√(2meV), nonrelativistic case mein.",
+      "Photons | Momentum=h/λ; energy=hc/λ."
+    ],
+    "Atoms and Nuclei": [
+      "Hydrogen En=−13.6/n² eV.",
+      "N=N₀e⁻λt; half-life=ln2/λ; binding energy=Δmc².",
+      "Bohr model | Hydrogen-like ions ke liye rn=n²a₀/Z; En=−13.6Z²/n² eV.",
+      "Spectra | Emission ke liye 1/λ=RZ²(1/n₁²−1/n₂²), n₂>n₁.",
+      "Nuclear physics | Activity=λN; mean life=1/λ; fission heavy nuclei ko todta hai; fusion light nuclei ko jodta hai."
+    ],
+    "Electronic Devices": [
+      "Forward bias junction barrier kam karta hai; reverse bias badhata hai.",
+      "AND: dono inputs high; OR: kam se kam ek high; NOT: inversion.",
+      "Semiconductors | Intrinsic mein electrons aur holes barabar; n-type mein majority electrons; p-type mein majority holes.",
+      "Diodes | Rectifier AC ko pulsating DC mein convert karta hai; Zener reverse breakdown mein voltage regulate karta hai.",
+      "Optoelectronics | LED forward bias mein light emit karta hai; photodiode aam taur par reverse biased hota hai."
+    ],
+    "Experimental Skills": [
+      "Least count instrument ka sabse chhota increment hai; zero error check karo.",
+      "Graph slope ki units vertical quantity ki units divided by horizontal quantity ki units hoti hain.",
+      "Measurements | Common direct vernier mein least count=1 MSD−1 VSD; screw gauge LC=pitch/divisions.",
+      "Graphs | Intercept aur slope ko units ke saath interpret karo; random error kam karne ke liye readings repeat karo.",
+      "Precautions | Parallax avoid karo; zero correction lagao; appropriate significant figures report karo."
     ]
   }
 }
