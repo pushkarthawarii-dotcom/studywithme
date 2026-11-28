@@ -1,6 +1,6 @@
 # StudyWithMe
 
-A mobile-first JEE Main and NEET practice workspace. Practice, timed tests, bookmarks and revision work without accounts, AI APIs or paid translation. Progress stays in the current browser. The included ten original demo questions are labeled in the student UI.
+A mobile-first JEE Main and NEET practice workspace. Practice, timed tests, bookmarks and revision work without accounts, AI APIs or paid translation. Progress stays in the current browser. Every published exam-wise lesson includes a separate 500-question Original Practice bank with English and Roman Hinglish steps. Official PYQs, Original Practice and the small opt-in demo set remain visibly distinct.
 
 ## Run locally
 
@@ -28,4 +28,4 @@ Worked solutions can declare `originalSolution.expectedOptionId` and parallel or
 
 ## Original Practice
 
-Approved chapter banks in `data/original.mjs` use deterministic, checked problem templates. A bank generates 500 questions with bilingual worked steps, per exam/subject/chapter, at build time. Original questions have stable IDs and a separate practice and test entry point. They carry no exam year or official-key label. The build rejects duplicate prompts, ambiguous choices and incomplete language pairs. Add a chapter through reviewed templates rather than relabeling generated questions as PYQs.
+Chapter banks in `data/original.mjs` and `data/original-complete.mjs` use deterministic, checked problem templates. A bank generates 500 questions with bilingual worked steps, per exam/subject/chapter, at build time. Original questions have stable IDs and a separate practice and test entry point. They carry no exam year or official-key label. The build rejects duplicate prompts, ambiguous choices and incomplete language pairs.
