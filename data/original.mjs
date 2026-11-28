@@ -1,4 +1,5 @@
 import { physicsDefinitions } from './original-physics.mjs';
+import { completeDefinitions } from './original-complete.mjs';
 const bankSize = 500;
 const round = (value) => Number(value.toFixed(6));
 function item(prompt, result, alternatives, unit, en, hi) {
@@ -215,8 +216,10 @@ const definitions = [
   { subject:'Chemistry', chapter:'Chemical Kinetics', exams:['JEE Main','NEET'], templates:kinetics },
 ];
 
-export function originalLessons(slug) {
-  return definitions.flatMap(({subject,chapter,exams,templates}) => exams.map((exam, examIndex) => {
+export function originalLessons(slug, officialQuestions=[]) {
+  const explicit=definitions.flatMap(({subject,chapter,exams})=>exams.map(exam=>({exam,subject,chapter})));
+  const allDefinitions=[...definitions,...completeDefinitions(officialQuestions,explicit,item)];
+  return allDefinitions.flatMap(({subject,chapter,exams,templates}) => exams.map((exam, examIndex) => {
     const id=[exam,subject,chapter].map(slug).join('--');
     const seen=new Set();
     const questions=Array.from({length:bankSize}, (_,index)=>{

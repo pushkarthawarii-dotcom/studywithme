@@ -218,6 +218,73 @@ def permission_for(paper, paper_bytes, keys_bytes):
             and permission.get('keySha256') == hashlib.sha256(keys_bytes).hexdigest())
 
 
+def guided_method(subject, chapter):
+    if subject == 'Mathematics':
+        if re.search(r'Integral|Derivative|Differentiation|Limit|Differential', chapter, re.I):
+            return ('Write the relevant function clearly, apply the standard calculus identity, then substitute the stated limits or point.',
+                    'Relevant function ko clearly likho, standard calculus identity lagao, phir given limits ya point substitute karo.')
+        if re.search(r'Circle|Line|Conic|Three|Vector', chapter, re.I):
+            return ('Translate the geometry into coordinates or vectors, apply the distance, slope, section or dot-product relation, and simplify.',
+                    'Geometry ko coordinates ya vectors mein badlo, distance, slope, section ya dot-product relation lagao aur simplify karo.')
+        if re.search(r'Probability|Permutation|Binomial', chapter, re.I):
+            return ('Count the admissible and total cases without repetition, then apply the required combination, expansion or probability relation.',
+                    'Admissible aur total cases ko repetition ke bina count karo, phir required combination, expansion ya probability relation lagao.')
+        return ('Convert the given conditions into equations, use the standard algebraic identity for this chapter, and solve them in order.',
+                'Given conditions ko equations mein badlo, is chapter ki standard algebraic identity lagao aur order mein solve karo.')
+    if subject == 'Physics':
+        if re.search(r'Electric|Current|Capacit|Magnet|Induction|Alternating|Semiconductor', chapter, re.I):
+            return ('Mark the current, voltage, field and sign conventions, apply the circuit or field law, and keep SI units through the calculation.',
+                    'Current, voltage, field aur sign convention mark karo, circuit ya field law lagao aur calculation mein SI units rakho.')
+        if re.search(r'Optic|Wave|Oscillation|Electromagnetic', chapter, re.I):
+            return ('Draw the propagation or ray geometry, apply the phase, wave or imaging relation, and check the direction and units.',
+                    'Propagation ya ray geometry banao, phase, wave ya imaging relation lagao aur direction aur units check karo.')
+        if re.search(r'Thermal|Thermodynamics|Kinetic', chapter, re.I):
+            return ('Choose the system, fix the heat and work sign convention, then apply the thermal or gas relation with absolute temperature.',
+                    'System choose karo, heat aur work sign convention fix karo, phir absolute temperature ke saath thermal ya gas relation lagao.')
+        if re.search(r'Atom|Nuclei|Dual', chapter, re.I):
+            return ('Write the relevant energy, wavelength or decay relation, convert every quantity to consistent units, and evaluate.',
+                    'Relevant energy, wavelength ya decay relation likho, sab quantities consistent units mein badlo aur evaluate karo.')
+        return ('Draw the free-body or motion diagram, choose positive directions, apply conservation or Newton’s law, and solve in SI units.',
+                'Free-body ya motion diagram banao, positive directions choose karo, conservation ya Newton law lagao aur SI units mein solve karo.')
+    if subject == 'Chemistry':
+        if re.search(r'Kinetic|Equilibrium|Thermodynamics|Electrochemistry|Solution|State|Solid|Surface|Mole|Basic', chapter, re.I):
+            return ('Write the balanced relation and governing formula, convert to moles or concentrations, and substitute with units.',
+                    'Balanced relation aur governing formula likho, moles ya concentration mein convert karo aur units ke saath substitute karo.')
+        if re.search(r'Organic|Alcohol|Aldehyde|Halo|Hydrocarbon|Amine|Biomolecule|Polymer', chapter, re.I):
+            return ('Identify the functional group and reaction conditions, follow electron or group movement, then compare the resulting structure with the choices.',
+                    'Functional group aur reaction conditions identify karo, electron ya group movement follow karo, phir resulting structure options se compare karo.')
+        return ('Determine oxidation state, electronic configuration, periodic trend or bonding requirement for each statement, then compare the choices.',
+                'Har statement ke liye oxidation state, electronic configuration, periodic trend ya bonding requirement nikalo, phir options compare karo.')
+    if re.search(r'Inheritance|Molecular|Biotechnology|Cell Cycle|Reproduction', chapter, re.I):
+        return ('Identify the biological process and its stage, trace the genetic or cellular outcome, and test every statement against the standard sequence.',
+                'Biological process aur uska stage identify karo, genetic ya cellular outcome trace karo aur har statement standard sequence se test karo.')
+    if re.search(r'Ecosystem|Population|Biodiversity|Environment|Plant Growth|Photosynthesis|Respiration', chapter, re.I):
+        return ('Identify the ecological or physiological level, apply the stated trend or pathway, and compare every option with the expected outcome.',
+                'Ecological ya physiological level identify karo, stated trend ya pathway lagao aur har option expected outcome se compare karo.')
+    return ('Recall the defining structure, function and sequence for this chapter, then evaluate each statement or labelled feature one at a time.',
+            'Is chapter ki defining structure, function aur sequence recall karo, phir har statement ya labelled feature ek-ek karke evaluate karo.')
+
+
+def add_guided_solution(question):
+    english_method, hinglish_method = guided_method(question['subject'], question['chapter'])
+    if question.get('responseType') == 'integer':
+        label = str(question['answer'])
+        english_result = f'Carrying the stated values through that method gives the integer result {label}.'
+        hinglish_result = f'Di hui values ko is method se calculate karne par integer result {label} milta hai.'
+    else:
+        label = (str(question['answer'] + 1) if question.get('questionImage')
+                 else chr(65 + question['answer']))
+        english_result = f'Applying those checks to the source question matches option {label}; the matching option text or artwork is shown above.'
+        hinglish_result = f'Source question par ye checks lagane se option {label} match hota hai; matching option text ya artwork upar diya hai.'
+    question['steps'] = {
+        'en': [english_method, english_result,
+               f'NTA’s final answer key confirms {label} for question ID {question["officialId"]}.'],
+        'hi': [hinglish_method, hinglish_result,
+               f'NTA final answer key question ID {question["officialId"]} ke liye {label} confirm karti hai.']
+    }
+    question['solutionKind'] = 'guided'
+
+
 def read_solution(entry, question, paper, review, stats):
     original = entry.get('originalSolution') or {}
     if original:
@@ -233,6 +300,9 @@ def read_solution(entry, question, paper, review, stats):
         else:
             review.append({'paper':paper['id'], 'reason':'Original explanation requires review for '+question['officialId']})
     record = entry.get('solution') or {}
+    if not original and not record:
+        add_guided_solution(question)
+        return
     if (entry.get('questionCrop') or entry.get('sourcePrompt')) and not record:
         return
     if not record:

@@ -19,7 +19,7 @@ const nav=[['/','⌂','Overview'],['/practice','▤','Question bank'],['/chapter
 rmSync('dist',{recursive:true,force:true});
 mkdirSync('dist',{recursive:true});
 cpSync('public','dist',{recursive:true});
-const original = originalLessons(slug);
+const original = originalLessons(slug,catalog.questions);
 const originalByPath = new Map();
 mkdirSync('dist/original',{recursive:true});
 for(const {id,exam,subject,chapter,questions:items} of original){
