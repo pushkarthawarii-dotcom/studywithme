@@ -490,6 +490,226 @@
       "Prophase I | Leptotene condensation; zygotene synapsis; pachytene crossing over; diplotene chiasmata; diakinesis terminalization.",
       "Chromosome counts | S phase mein DNA amount double hota hai, chromosome number nahi badalta; mitotic anaphase mein sister chromatids separate.",
       "Significance | Mitosis growth aur repair mein help karta hai; meiosis chromosome number kam karta hai aur variation banata hai."
+    ],
+    "Photosynthesis": [
+      "Light reactions thylakoids mein aur Calvin cycle stroma mein hota hai.",
+      "C₄ initial fixation PEP carboxylase se hota hai; photorespiration kam hoti hai.",
+      "Pigments | Chlorophyll a primary pigment hai; accessory pigments absorption range badhate hain.",
+      "Light reactions | PSII water split karta hai; electron transport proton gradient banata hai; PSI NADPH formation mein help karta hai.",
+      "Calvin cycle | RuBisCO CO₂ fix karta hai; ATP aur NADPH reduction aur RuBP regeneration mein help karte hain.",
+      "Photophosphorylation | Cyclic flow PSI use karke ATP banata hai; noncyclic flow dono photosystems use karke ATP, NADPH aur O₂ banata hai.",
+      "C₄ pathway | PEP mesophyll mein CO₂ fix karta hai; four-carbon acids bundle sheath tak CO₂ pahunchate hain; Kranz anatomy common hai.",
+      "Limiting factors | Light, CO₂, temperature aur water rate ko affect karte hain; RuBisCO oxygenation favor hone par photorespiration badhti hai."
+    ],
+    "Respiration in Plants": [
+      "Glycolysis cytosol mein aur Krebs cycle mitochondrial matrix mein hota hai.",
+      "Aerobic respiration mein oxygen terminal electron acceptor hai.",
+      "Glycolysis | Ek glucose se do pyruvate, net do ATP aur do NADH milte hain.",
+      "Fermentation | NAD⁺ regenerate hota hai; yeast ethanol aur CO₂ banata hai.",
+      "ETC | Inner mitochondrial membrane mein; proton gradient ATP synthase chalata hai.",
+      "Link reaction | Mitochondrial matrix mein pyruvate acetyl-CoA mein convert hota hai aur CO₂ aur NADH bante hain.",
+      "Krebs cycle | Har acetyl-CoA se 3 NADH, 1 FADH₂, 1 GTP/ATP aur 2 CO₂.",
+      "Respiratory quotient | RQ=CO₂ released/O₂ consumed; carbohydrates lagbhag 1, fats 1 se kam; respiration amphibolic hai."
+    ],
+    "Plant Growth and Development": [
+      "Auxin cell elongation promote karta hai; ABA stomatal closure promote karta hai.",
+      "Gibberellins stem elongation aur ethylene fruit ripening promote karte hain.",
+      "Growth | Meristematic, elongation aur maturation phases; sigmoid growth curve.",
+      "Hormones | Cytokinins cell division promote karte hain; auxin apical dominance support karta hai.",
+      "Development | Kai plants mein photoperiod aur temperature flowering affect karte hain.",
+      "Growth rates | Arithmetic growth Lt=L₀+rt; exponential growth Wt=W₀eʳᵗ.",
+      "Differentiation | Cells specialized roles ke liye mature hote hain; dedifferentiation division capacity restore karta hai; redifferentiation specialized cells banata hai.",
+      "Hormone applications | GA bolting promote karta hai; cytokinins senescence delay karte hain; ABA dormancy support karta hai; ethylene ripening promote karta hai."
+    ],
+    "Breathing and Exchange of Gases": [
+      "Alveolar surfaces par diffusion se gas exchange hota hai.",
+      "Most oxygen haemoglobin se bound hokar transport hoti hai.",
+      "Ventilation | Inspiration mein diaphragm contract karta hai; thoracic volume badhta hai.",
+      "Volumes | Healthy resting adult mein tidal volume lagbhag 500 mL; vital capacity=IRV+TV+ERV.",
+      "Transport | Most CO₂ bicarbonate ke form mein transport hoti hai; oxygen binding pH aur CO₂ se affect hoti hai.",
+      "Lung volumes | IRV lagbhag 2500–3000 mL; ERV lagbhag 1000–1100 mL; residual volume lagbhag 1100–1200 mL; values vary karti hain.",
+      "Oxygen dissociation | Higher CO₂, H⁺ aur temperature oxygen unloading favor karte hain; curve sigmoid hai.",
+      "Regulation and disorders | Medullary respiratory centres breathing regulate karte hain; asthma airways narrow karta hai; emphysema alveolar walls damage karta hai."
+    ],
+    "Body Fluids and Circulation": [
+      "Human heart mein four chambers hain; SA node normal heartbeat start karta hai.",
+      "Cardiac output=heart rate×stroke volume.",
+      "Blood | RBC oxygen transport; WBC immunity; platelets clotting.",
+      "Cardiac cycle | Atrial systole, ventricular systole, joint diastole; valves backflow rokte hain.",
+      "ECG | P atrial depolarization; QRS ventricular depolarization; T ventricular repolarization.",
+      "Blood groups | RBCs par ABO antigens aur plasma mein corresponding antibodies; Rh incompatibility pregnancy affect kar sakti hai.",
+      "Double circulation | Pulmonary circuit heart–lungs–heart; systemic circuit heart–body–heart; oxygenated aur deoxygenated blood separate rehta hai.",
+      "Lymph and disorders | Lymph tissue fluid return karta hai aur absorbed fats transport karta hai; hypertension, coronary artery disease aur heart failure alag conditions hain."
+    ],
+    "Excretory Products and Elimination": [
+      "Nephron kidney ki functional unit hai.",
+      "ADH collecting ducts mein water reabsorption badhata hai.",
+      "Urine formation | Glomerular filtration, tubular reabsorption aur secretion.",
+      "Loop of Henle | Countercurrent mechanism medullary osmotic gradient maintain karne mein help karta hai.",
+      "Hormones | Aldosterone sodium reabsorption badhata hai; ANF sodium excretion promote karta hai.",
+      "Nitrogenous wastes | Ammonotelic aquatic animals ammonia excrete karte hain; ureotelic mammals urea; uricotelic birds uric acid.",
+      "Nephron segments | PCT major reabsorption; descending limb water permeable; ascending limb salts transport karta hai aur relatively water impermeable hai.",
+      "Regulation | Renin–angiotensin–aldosterone system blood pressure support karta hai; micturition neural reflex hai; renal failure mein dialysis wastes remove karta hai."
+    ],
+    "Locomotion and Movement": [
+      "Muscle contraction mein actin aur myosin slide karte hain.",
+      "Skeletal muscle mein calcium troponin se bind karta hai.",
+      "Sarcomere | Z lines ke beech; contraction mein A band constant rehta hai; I band aur H zone shorten hote hain.",
+      "Skeleton | Axial aur appendicular divisions; joints alag movements allow karte hain.",
+      "Disorders | Myasthenia gravis neuromuscular transmission affect karta hai; osteoporosis bone strength kam karta hai.",
+      "Muscle contraction | Ca²⁺ troponin ke through actin binding sites expose karta hai; ATP binding myosin detach karti hai; ATP hydrolysis head reset karta hai.",
+      "Skeleton counts | Typical adult skeleton mein 206 bones: 80 axial aur 126 appendicular.",
+      "Joint examples | Ball-and-socket shoulder; hinge elbow; pivot atlas–axis; saddle thumb; synovial joints mein fluid hota hai."
+    ],
+    "Neural Control and Coordination": [
+      "Action potentials mein voltage-gated ion channels involve hote hain.",
+      "Chemical synapses neurotransmitters se signals transmit karte hain.",
+      "Neuron | Dendrites signals receive karte hain; axon impulses conduct karta hai; myelin conduction speed badhata hai.",
+      "CNS | Cerebrum higher functions; cerebellum coordination; medulla vital autonomic functions.",
+      "Reflex | Receptor, sensory neuron, integration centre, motor neuron, effector.",
+      "Membrane potential | Resting neuron ka interior negative; Na⁺ influx depolarize karta hai; K⁺ efflux repolarize karta hai.",
+      "Brain divisions | Thalamus sensory relay; hypothalamus homeostasis; midbrain visual/auditory reflexes; pons regions connect karta hai.",
+      "Peripheral system | Somatic skeletal muscle control karta hai; autonomic organs regulate karta hai; sympathetic aur parasympathetic effects aksar opposite hote hain."
+    ],
+    "Chemical Coordination and Integration": [
+      "Insulin blood glucose kam karta hai; glucagon badhata hai.",
+      "Thyroid hormones metabolism regulate karte hain; ADH water conserve karta hai.",
+      "Pituitary | GH growth; TSH thyroid stimulation; ACTH adrenal cortex stimulation; FSH/LH gonadal regulation.",
+      "Adrenal | Cortex steroid hormones banata hai; medulla catecholamines.",
+      "Feedback | Negative feedback kai endocrine axes regulate karta hai.",
+      "Pancreas | Alpha cells glucagon; beta cells insulin; dono glucose homeostasis regulate karte hain.",
+      "Other glands | Parathyroid hormone blood calcium badhata hai; calcitonin kam karta hai; pineal melatonin circadian rhythms regulate karta hai.",
+      "Hormone action | Peptide hormones commonly membrane receptors se act karte hain; steroid hormones intracellular receptors se; disorders mein diabetes aur hypothyroidism shamil hain."
+    ],
+    "Sexual Reproduction in Flowering Plants": [
+      "Double fertilization se diploid zygote aur usually triploid endosperm banta hai.",
+      "Pollen tube male gametes embryo sac tak pahunchati hai.",
+      "Gametes | Pollen microspores se develop hota hai; embryo sac commonly seven cells aur eight nuclei wala hai.",
+      "Pollination | Self ya cross; agents wind, water aur animals hain.",
+      "Seed | Ovule seed banta hai; ovary usually fruit banti hai; apomixis mein fertilization ke bina seeds bante hain.",
+      "Anther | Microspore mother cells meiosis karti hain; tapetum developing pollen ko nourish karta hai; exine mein sporopollenin hai.",
+      "Embryo sac | Egg apparatus: egg aur do synergids; teen antipodals; central cell mein do polar nuclei.",
+      "Outbreeding and seed | Dichogamy aur self-incompatibility selfing kam karte hain; albuminous seeds endosperm retain karte hain; polyembryony matlab multiple embryos."
+    ],
+    "Human Reproduction": [
+      "Fertilization usually ampullary–isthmic junction mein hota hai.",
+      "LH surge ovulation trigger karta hai; corpus luteum progesterone secrete karta hai.",
+      "Male system | Seminiferous tubules sperm banate hain; Leydig cells testosterone secrete karte hain.",
+      "Female cycle | FSH follicles support karta hai; LH surge ovulation trigger karta hai; progesterone endometrium support karta hai.",
+      "Pregnancy | Implantation uterus mein; placenta materials exchange karta hai aur hormones secrete karta hai.",
+      "Gametogenesis | Spermatogenesis mein har primary spermatocyte se four haploid spermatids; oogenesis mein ek functional ovum aur polar bodies bante hain.",
+      "Hormonal control | GnRH FSH/LH stimulate karta hai; Sertoli cells sperm development support karte hain; hCG early corpus luteum maintain karta hai.",
+      "Development | Cleavage se morula phir blastocyst banta hai; trophoblast placenta mein contribute karta hai; oxytocin uterine contractions aur prolactin milk production support karta hai."
+    ],
+    "Reproductive Health": [
+      "Condoms kai sexually transmitted infections ka risk kam karte hain.",
+      "Contraceptive methods alag mechanisms se act karte hain.",
+      "Contraception | Barrier, hormonal, intrauterine aur surgical methods.",
+      "STIs | Prevention mein condoms, testing aur appropriate treatment shamil hain.",
+      "ART | IVF mein fertilization body ke bahar hota hai; embryo transfer suitable clinical protocols follow karta hai.",
+      "IUDs | Copper devices sperm function impair karte hain; hormone-releasing devices cervical mucus aur uterine environment badalte hain.",
+      "Assisted reproduction | ZIFT zygote ya early embryo fallopian tube mein transfer karta hai; IUT later embryo uterus mein; ICSI sperm oocyte mein inject karta hai.",
+      "Public health | India mein prenatal sex selection prohibited hai; reproductive health mein education, maternal care aur STI prevention shamil hain."
+    ],
+    "Principles of Inheritance and Variation": [
+      "Complete dominance mein Mendelian monohybrid F₂ ratio 3:1 hai.",
+      "Independent assortment unlinked genes par apply hota hai.",
+      "Crosses | Homozygous recessive ke saath test cross genotype reveal karta hai; independent assortment aur complete dominance mein dihybrid 9:3:3:1.",
+      "Exceptions | Incomplete dominance mein 1:2:1 phenotype; AB blood group mein codominance.",
+      "Linkage | Linked genes saath inherit hone ki tendency rakhte hain; recombination unhe separate kar sakta hai.",
+      "Mendel laws | Segregation alleles separate karta hai; dominance heterozygote phenotype describe karta hai; independent assortment unlinked loci par apply hota hai.",
+      "Sex determination | Humans XX/XY; birds ZZ/ZW; honeybees mein haplodiploidy.",
+      "Genetic disorders | Haemophilia aur red-green colour blindness commonly X-linked recessive; sickle-cell disease autosomal recessive; Down syndrome trisomy 21."
+    ],
+    "Molecular Basis of Inheritance": [
+      "DNA replication semiconservative hai.",
+      "Transcription RNA banata hai; translation polypeptide banata hai.",
+      "DNA | Antiparallel strands; A–T do hydrogen bonds; G–C teen.",
+      "Gene expression | RNA polymerase transcription karta hai; codons amino acids specify karte hain; AUG common start; UAA/UAG/UGA stop.",
+      "Regulation | Lac operon inducible hai; lactose-derived inducer repression hatata hai.",
+      "Replication | DNA polymerase 5′→3′ synthesize karta hai; leading strand continuous; lagging strand ke Okazaki fragments ligase jodta hai.",
+      "Transcription | Template 3′→5′ read hota hai; eukaryotic pre-mRNA mein capping, splicing aur polyadenylation hoti hai.",
+      "Experiments | Griffith transformation; Avery–MacLeod–McCarty DNA transforming principle; Hershey–Chase phage DNA; Meselson–Stahl semiconservative replication."
+    ],
+    "Evolution": [
+      "Natural selection heritable variation par act karta hai.",
+      "Hardy–Weinberg: equilibrium assumptions mein p²+2pq+q²=1.",
+      "Evidence | Fossils, homologous structures aur molecular similarities evolution support karte hain.",
+      "Mechanisms | Mutation, recombination, gene flow, drift aur selection populations badalte hain.",
+      "Speciation | Reproductive isolation se new species ban sakti hain.",
+      "Selection types | Stabilizing intermediate favor karta hai; directional ek extreme; disruptive dono extremes.",
+      "Adaptive radiation | Common ancestor se alag niches mein diversification; Darwin's finches classic example hain.",
+      "Evolutionary history | Homology shared ancestry indicate karta hai; analogy aksar convergent evolution; small populations mein genetic drift stronger hota hai."
+    ],
+    "Human Health and Disease": [
+      "Antibodies plasma cells banate hain.",
+      "Vaccination immune memory induce karta hai; antibiotics viruses treat nahi karte.",
+      "Immunity | Innate barriers aur cells; adaptive B aur T lymphocytes; memory faster secondary response support karti hai.",
+      "Diseases | Malaria Plasmodium se; AIDS HIV se; typhoid Salmonella Typhi se.",
+      "Cancer | Uncontrolled cell growth; malignant tumours invade aur metastasize kar sakte hain.",
+      "Antibody structure | Do heavy aur do light chains; IgA secretions mein; IgE allergy se associated; IgG major serum immunoglobulin.",
+      "Pathogens | Amoebiasis Entamoeba histolytica; ascariasis Ascaris; filariasis Wuchereria; ringworm fungi.",
+      "Disease mechanisms | HIV CD4 cells target karta hai; malaria vector female Anopheles mosquito; vaccination adaptive memory banata hai; tobacco aur substance misuse avoid karo."
+    ],
+    "Microbes in Human Welfare": [
+      "Lactobacillus curd banane mein help karta hai; yeast sugars ferment karta hai.",
+      "Methanogens biogas production mein contribute karte hain.",
+      "Industrial products | Yeast ethanol banata hai; microbes organic acids aur antibiotics banate hain.",
+      "Sewage | Primary physical treatment; secondary microbial treatment BOD kam karta hai.",
+      "Agriculture | Rhizobium symbiotically nitrogen fix karta hai; mycorrhiza nutrient uptake improve karta hai.",
+      "Household microbes | LAB milk acidify karta hai; yeast bread leaven karta hai; Propionibacterium Swiss cheese ke holes mein contribute karta hai.",
+      "Industrial examples | Aspergillus niger citric acid; Acetobacter acetic acid; Penicillium penicillin; Monascus statins.",
+      "Biocontrol | Bacillus thuringiensis susceptible insects target karta hai; Trichoderma plant pathogens suppress kar sakta hai; baculoviruses species-specific ho sakte hain."
+    ],
+    "Biotechnology: Principles and Processes": [
+      "Restriction enzymes specific DNA sequences cut karte hain; ligase DNA jodta hai.",
+      "PCR primers aur thermostable polymerase se target DNA amplify karta hai.",
+      "Tools | Restriction enzymes specific sequences recognize karte hain; vectors ko origin, selectable marker aur cloning site chahiye.",
+      "Workflow | DNA isolate karo, cut, ligate, transform, select aur express karo.",
+      "PCR | Denaturation, annealing, extension; gel electrophoresis DNA mainly size ke basis par separate karta hai.",
+      "Restriction enzymes | EcoRI GAATTC recognize karke sticky ends banata hai; ligase phosphodiester bonds banata hai.",
+      "Vectors | ori replication control karta hai; selectable markers transformants identify karte hain; insertional inactivation recombinants distinguish kar sakta hai.",
+      "Production | Bioreactors controlled conditions maintain karte hain; downstream processing products separate, purify aur formulate karta hai."
+    ],
+    "Biotechnology and its Applications": [
+      "Bt crops Bacillus thuringiensis ke insecticidal proteins express karte hain.",
+      "Recombinant DNA technology se human insulin production possible hai.",
+      "Medicine | Recombinant insulin; gene therapy genetic defects correct ya compensate karne ka aim rakhti hai.",
+      "Agriculture | RNA interference target genes silence kar sakta hai; Bt proteins susceptible pests par act karte hain.",
+      "Ethics | Biosafety assessment aur informed consent important hain.",
+      "Bt mechanism | Susceptible insects ke alkaline gut mein protoxin activate hota hai; active toxin gut epithelium damage karta hai.",
+      "Diagnostics | PCR target nucleic acid detect karta hai; ELISA antigen–antibody interaction use karta hai.",
+      "Transgenic animals | Gene-function studies, disease models, product development aur safety testing mein use hote hain; biosafety aur ethics zaroori hain."
+    ],
+    "Organisms and Populations": [
+      "Exponential growth: dN/dt=rN; logistic: rN(1−N/K).",
+      "Mutualism mein dono partners ko benefit; competition mein dono ko harm.",
+      "Adaptations | Desert organisms water conserve karte hain; acclimatization physiology adjust karta hai.",
+      "Population | Births, deaths, immigration aur emigration se density badalti hai.",
+      "Interactions | Predation aur parasitism mein ek ko benefit aur doosre ko harm; commensalism mein ek ko benefit aur doosre par significant effect nahi.",
+      "Growth models | Exponential J-shaped curve; logistic S-shaped curve; K carrying capacity.",
+      "Life history | Age pyramids expanding, stable ya declining populations indicate karte hain; natality aur mortality growth affect karte hain.",
+      "Examples | Mango par orchid commensalism; fig aur pollinating wasp mutualism; cuckoo mein brood parasitism."
+    ],
+    "Ecosystem": [
+      "NPP=GPP−respiration.",
+      "Energy trophic levels se flow karti hai; nutrients cycle karte hain.",
+      "Productivity | GPP total fixation; NPP growth aur consumers ke liye available hai.",
+      "Decomposition | Fragmentation, leaching, catabolism, humification aur mineralization.",
+      "Pyramids | Energy pyramid upright; aquatic ecosystems mein biomass pyramid inverted ho sakta hai.",
+      "Food chains | Grazing producers se start hoti hai; detritus chain dead organic matter se; food webs chains connect karte hain.",
+      "Energy transfer | Approximate 10% trophic transfer rule; actual efficiencies vary karti hain; energy heat ke form mein lost hoti hai.",
+      "Decomposition factors | Warm moist conditions generally decomposition tez karti hain; lignin-rich material slowly decompose hota hai; mineralization inorganic nutrients release karta hai."
+    ],
+    "Biodiversity and Conservation": [
+      "In situ conservation natural habitats mein species protect karta hai.",
+      "Ex situ conservation mein seed banks aur captive breeding shamil hain.",
+      "Diversity | Genetic, species aur ecosystem diversity; tropics mein species richness aksar zyada hoti hai.",
+      "Threats | Habitat loss, overexploitation, invasive species aur coextinctions.",
+      "Conservation | Protected areas aur biodiversity hotspots habitat aur species protection prioritize karte hain.",
+      "Species–area relationship | S=CAᶻ; log S=log C+z log A; slope z scale aur taxa ke saath vary karta hai.",
+      "Diversity importance | Ecosystem functioning, resilience, resources aur cultural value; redundancy kuch disturbances buffer kar sakti hai.",
+      "Conservation examples | Sacred groves, national parks aur wildlife sanctuaries in situ hain; cryopreservation aur botanical gardens ex situ hain."
     ]
   }
 }
