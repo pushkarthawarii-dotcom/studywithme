@@ -14,7 +14,7 @@ const contact=/^https:\/\//.test(process.env.CONTACT_URL || '') ? process.env.CO
 const ad=process.env.AD_SPONSOR_LABEL && /^https:\/\//.test(process.env.AD_SPONSOR_URL || '') ? {label:process.env.AD_SPONSOR_LABEL,url:process.env.AD_SPONSOR_URL} : null;
 const esc=(text)=>String(text??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const slug=text=>text.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const nav=[['/','⌂','Overview'],['/practice','▤','Question bank'],['/chapters','▧','Chapters'],['/practice?mode=timed','◷','Timed tests'],['/bookmarks','♧','Bookmarks'],['/revision','↻','Revision'],['/performance','▥','Performance'],['/flashcards','▤','Flashcards'],['/planner','✓','Study planner']];
+const nav=[['/','⌂','Overview'],['/practice','▤','Question bank'],['/chapters','▧','Chapters'],['/practice?mode=timed','◷','Timed tests'],['/bookmarks','♧','Bookmarks'],['/revision','↻','Revision'],['/performance','▥','Performance'],['/flashcards','▤','Quick notes'],['/planner','✓','Study planner']];
 rmSync('dist',{recursive:true,force:true});
 mkdirSync('dist',{recursive:true});
 cpSync('public','dist',{recursive:true});
@@ -39,7 +39,7 @@ page('/contact','Contact',`<h1>Contact</h1><p>For project questions or feedback,
 page('/report','Report an error',`<h1>Report an error</h1><p>Include the question ID, source when available, and what should be corrected. GitHub issues are public.</p><form id="report" class="panel"><label>Question ID<input name="question" maxlength="150"></label><label>What needs correcting?<textarea name="details" required maxlength="1500" rows="5"></textarea></label><button class="button primary">Continue to GitHub ↗</button></form>`,{index:false});
 page('/editor','Editor queue',`<h1>Editor queue</h1><p>Public summary of the import. Editors with repository access can review workflow artifacts and update the source configuration.</p><div class="metricrow">${[['Matched solutions','matched'],['Republishable solutions','republishable'],['Translations needing review','translationReview']].map(([label,key])=>`<article><div><strong>${Number(catalog.stats[key]||0)}</strong><span>${label}</span></div></article>`).join('')}</div><div class="panel"><h2>Import status</h2><p>${catalog.stats.mapped||0} IDs mapped to the final key · ${catalog.questions.length} official questions published</p>${catalog.queue.map(item=>`<p>${esc(item.paper)} · ${esc(item.reason)}</p>`).join('')}<p><a href="https://github.com/pushkarthawarii-dotcom/studywithme/actions">Workflow runs ↗</a> · <a href="https://github.com/pushkarthawarii-dotcom/studywithme/edit/main/data/sources.json">Review source configuration ↗</a></p></div>`,{index:false});
 page('/performance','Performance', '<h1>Performance</h1><div id="performance"></div>',{index:false});
-page('/flashcards','Flashcards','<h1>Flashcards</h1><div id="flashcards"></div>');
+page('/flashcards','Quick revision notes','<h1>Quick revision notes</h1><p>Chapter-wise formulas and essential concepts for JEE and NEET.</p><div id="flashcards"></div>');
 page('/planner','Study planner','<h1>Study planner</h1><div id="planner"></div>',{index:false});
 const chapters=new Map();
 for(const q of questions.filter(q=>!q.demo)){
