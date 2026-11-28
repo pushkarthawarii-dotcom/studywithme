@@ -21,3 +21,5 @@ Use Node.js 22+ and run `npm run build`. Serve `dist/` with a static server that
 Practice and timed tests share the imported catalog and filter by exam, year, booklet or shift, subject and chapter. Demo questions are opt-in. Historical paper URL manifests are retained for research. Student navigation leads directly to practice.
 
 Use `reviewedVector` in an approved question to prefer a reviewed SVG under `public/diagrams/`. Compare its structures, labels and scale against the official source crop before publishing. The viewer enlarges the rendered asset up to 400%. For an independently written solution, store English and Roman Hinglish in `originalSolution.english` and `originalSolution.hinglish`. Original explanations take precedence over third-party solution links.
+
+For approved JEE formats with typeset mathematics embedded as images, a reviewed `sourcePrompt` entry can use the original prompt and four separate option crops. Record the ordered option IDs in `expectedOptionIds`. The importer checks that order against the official paper and grades using the final key. Use `deferredQuestions` for items that need a figure redraw or further extraction review.

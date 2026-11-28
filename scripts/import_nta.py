@@ -107,7 +107,7 @@ def final_key(document, paper):
         raise ValueError('Final key section is missing or ambiguous')
     result = {}
     for line in sections[0].splitlines():
-        for question, option in re.findall(r'\b(\d{8,})\s+(\d{8,}|DROPPED)\b', line):
+        for question, option in re.findall(r'\b(\d{7,})\s+(\d{7,}|DROPPED)\b', line):
             if question in result and result[question] != option:
                 raise ValueError('Conflicting official answers for '+question)
             result[question] = option
@@ -205,7 +205,7 @@ def read_solution(entry, question, paper, review, stats):
         else:
             review.append({'paper':paper['id'], 'reason':'Original explanation requires review for '+question['officialId']})
     record = entry.get('solution') or {}
-    if entry.get('questionCrop') and not record:
+    if (entry.get('questionCrop') or entry.get('sourcePrompt')) and not record:
         return
     if not record:
         if question.get('en'):
@@ -258,6 +258,9 @@ def import_paper(paper, catalog, assets, seen):
         if not permission_for(paper, raw_paper, raw_key):
             review.append({'paper':paper['id'], 'reason':'Paper and final-key permission pending or document changed'})
             return
+        for qid, reason in paper.get('deferredQuestions', {}).items():
+            if qid in mapped:
+                review.append({'paper':paper['id'], 'reason':reason+' for '+qid})
         for entry in paper.get('selection', []):
             qid = str(entry['id'])
             question_id = paper['id']+'-'+qid
@@ -268,6 +271,11 @@ def import_paper(paper, catalog, assets, seen):
                 review.append({'paper':paper['id'], 'reason':'Extraction requires review for '+qid})
                 continue
             options = mapped[qid]
+            if entry.get('sourcePrompt') and (
+                    not entry.get('promptCrop') or not all(entry.get('optionCrops') or [])
+                    or list(options) != entry.get('expectedOptionIds')):
+                review.append({'paper':paper['id'], 'reason':'Source crop or option order requires review for '+qid})
+                continue
             question = dict(id=question_id, officialId=qid, officialAnswer=key[qid], answer=options.index(key[qid]),
                             optionIds=options, exams=[paper['exam']], year=paper['year'], shift=paper['shift'],
                             sourceUrl=paper['paperUrl'], keyUrl=paper['keyUrl'], permissionEvidence=paper['permission']['evidence'],
@@ -286,6 +294,8 @@ def import_paper(paper, catalog, assets, seen):
                     question.update(diagram=vector, alt=entry['promptAlt'], diagramOrigin='Vector redrawn from the official PDF')
                 elif entry.get('promptCrop'):
                     question.update(diagram=crop(doc, entry['promptCrop'], question_id, assets), alt=entry['promptAlt'])
+                    if entry.get('sourcePrompt'):
+                        question['sourcePrompt'] = True
                 if entry.get('optionCrops'):
                     if len(entry['optionCrops']) != 4:
                         raise ValueError('Incomplete option crops')
