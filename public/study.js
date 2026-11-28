@@ -14,19 +14,24 @@ if($('#flashcards')){
  const root=$('#flashcards');
  try{
  const response=await fetch('/revision-notes.json');if(!response.ok)throw Error();const notes=await response.json();
- let subject=Object.keys(notes)[0],chapter='',query='',language=get('notesLanguage','en');let hinglish={};try{const res=await fetch('/revision-notes-hinglish.json');if(res.ok)hinglish=await res.json()}catch{}
- root.innerHTML='<section class="panel notes-controls"><label>Subject<select id="noteSubject">'+Object.keys(notes).map(s=>'<option>'+esc(s)+'</option>').join('')+'</select></label><label>Language<select id="noteLanguage"><option value="en">English</option><option value="hi">Hinglish</option></select></label><label>Search chapters or formulas<input id="noteSearch" type="search" placeholder="Search revision notes"></label></section><div id="noteContent"></div>';
+ let subject=Object.keys(notes)[0],chapter='',query='',language=get('notesLanguage','en')==='hi'?'hi':'en';let hinglish={};try{const res=await fetch('/revision-notes-hinglish.json');if(res.ok)hinglish=await res.json()}catch{}
+ const subjects=Object.keys(notes),total=subjects.reduce((sum,s)=>sum+Object.keys(notes[s]).length,0);
+ root.innerHTML='<section class="revision-toolbar"><div class="revision-topline"><div><span class="revision-kicker">REVISION LIBRARY</span><p>'+total+' chapters · JEE & NEET</p></div><div class="revision-language" role="group" aria-label="Notes language"><button data-lang="en">English</button><button data-lang="hi">Hinglish</button></div></div><div class="revision-subjects" role="group" aria-label="Subject">'+subjects.map(s=>'<button data-subject="'+esc(s)+'">'+esc(s)+'</button>').join('')+'</div><label class="revision-search"><span aria-hidden="true">⌕</span><input id="noteSearch" type="search" aria-label="Search chapters or formulas" placeholder="Search chapters or formulas"></label></section><div id="noteContent"></div>';
  const target=$('#noteContent');
+ function itemsFor(name){return language==='hi'&&hinglish[subject]?.[name]?.length===notes[subject][name].length?hinglish[subject][name]:notes[subject][name]}
  function render(){
- const entries=Object.entries(notes[subject]).filter(([name,items])=>(name+' '+items.join(' ')).toLowerCase().includes(query.toLowerCase()));
+ root.querySelectorAll('[data-lang]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.lang===language)));
+ root.querySelectorAll('[data-subject]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.subject===subject)));
+ const entries=Object.entries(notes[subject]).filter(([name,items])=>(name+' '+items.join(' ')+' '+itemsFor(name).join(' ')).toLowerCase().includes(query.trim().toLowerCase()));
  if(chapter&&notes[subject][chapter]){
- target.innerHTML='<button class="button light" id="backNotes">← All chapters</button><h2 class="notes-heading">'+esc(chapter)+'</h2>'+(language==='hi'&&hinglish[subject]?.[chapter]?.length!==notes[subject][chapter].length?'<p>Hinglish translation not available yet. Showing English notes.</p>':'')+'<div class="sticky-grid">'+(language==='hi'&&hinglish[subject]?.[chapter]?.length===notes[subject][chapter].length?hinglish[subject][chapter]:notes[subject][chapter]).map((item,i)=>{const parts=item.split(' | ');const title=parts.length>1?parts.shift():('Revision point '+(i+1));const body=parts.length?parts.join(' | '):item;return '<article class="sticky-note"><h3>'+esc(title)+'</h3><ul>'+body.split('; ').map(line=>'<li>'+esc(line)+'</li>').join('')+'</ul></article>'}).join('')+'</div>';
+ target.innerHTML='<div class="revision-breadcrumb"><button id="backNotes">← All chapters</button><span>'+esc(subject)+' / '+itemsFor(chapter).length+' notes</span></div><h2 class="notes-heading">'+esc(chapter)+'</h2>'+(language==='hi'&&hinglish[subject]?.[chapter]?.length!==notes[subject][chapter].length?'<p>Hinglish translation not available yet. Showing English notes.</p>':'')+'<div class="sticky-grid">'+itemsFor(chapter).map((item,i)=>{const parts=item.split(' | ');const title=parts.length>1?parts.shift():('Revision point '+(i+1));const body=parts.length?parts.join(' | '):item;return '<article class="sticky-note"><h3>'+esc(title)+'</h3><ul>'+body.split('; ').map(line=>'<li>'+esc(line)+'</li>').join('')+'</ul></article>'}).join('')+'</div>';
  $('#backNotes').onclick=()=>{chapter='';render()};return;
  }
- target.innerHTML='<p>'+entries.length+' chapters · Quick revision essentials</p><div class="chapter-grid">'+entries.map(([name,items],i)=>'<button class="chapter-tile" data-note="'+i+'"><strong>'+esc(name)+'</strong><small>'+items.length+' key points · Open notes →</small></button>').join('')+'</div>';
+ target.innerHTML='<div class="revision-sectionhead"><h2>'+esc(subject)+'</h2><span>'+entries.length+' chapters</span></div>'+(entries.length?'<div class="chapter-grid">'+entries.map(([name,items],i)=>'<button class="chapter-tile" data-note="'+i+'"><span class="chapter-index">'+String(Object.keys(notes[subject]).indexOf(name)+1).padStart(2,'0')+'</span><strong>'+esc(name)+'</strong><small>'+items.length+' revision notes <span aria-hidden="true">↗</span></small></button>').join('')+'</div>':'<p class="revision-empty">No matching chapters. Try another search.</p>');
  target.querySelectorAll('[data-note]').forEach(el=>el.onclick=()=>{chapter=entries[Number(el.dataset.note)][0];render()});
  }
- $('#noteLanguage').value=language;$('#noteLanguage').onchange=e=>{language=e.target.value;put('notesLanguage',language);render()};$('#noteSubject').onchange=e=>{subject=e.target.value;chapter='';render()};
+ root.querySelectorAll('[data-lang]').forEach(el=>el.onclick=()=>{language=el.dataset.lang;put('notesLanguage',language);render()});
+ root.querySelectorAll('[data-subject]').forEach(el=>el.onclick=()=>{subject=el.dataset.subject;chapter='';render()});
  $('#noteSearch').oninput=e=>{query=e.target.value;chapter='';render()};render();
  }catch{root.textContent='Revision notes could not load. Please refresh.'}
 }
