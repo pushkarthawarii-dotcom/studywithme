@@ -13,220 +13,388 @@
     ],
     "Kinematics": [
       "Constant acceleration: v=u+at; s=ut+½at²; v²=u²+2as.",
-      "Projectile on level ground: R=u²sin(2θ)/g; H=u²sin²θ/(2g)."
+      "Projectile on level ground: R=u²sin(2θ)/g; H=u²sin²θ/(2g).",
+      "Graphs | Slope of x–t gives velocity; slope of v–t gives acceleration; area under v–t gives displacement.",
+      "Projectile | Time of flight=2u sinθ/g; horizontal velocity=u cosθ; vertical velocity=u sinθ−gt.",
+      "Relative motion | vAB=vA−vB; average velocity=displacement/time."
     ],
     "Laws of Motion": [
       "Fnet=ma; impulse=Δp.",
-      "Static friction ≤ μsN; kinetic friction=μkN."
+      "Static friction ≤ μsN; kinetic friction=μkN.",
+      "Newton's laws | Inertia; net force changes momentum; action and reaction act on different bodies.",
+      "Circular motion | Fnet toward centre=mv²/r; centrifugal force is a rotating-frame pseudo force.",
+      "Incline | Components of weight: mg sinθ along slope and mg cosθ normal."
     ],
     "Work, Energy and Power": [
       "W=Fs cosθ; K=½mv²; Wnet=ΔK.",
-      "P=F·v; spring potential=½kx²."
+      "P=F·v; spring potential=½kx².",
+      "Conservation | Mechanical energy conserved when only conservative forces do work.",
+      "Collisions | Momentum conserved in isolated system; kinetic energy conserved only in elastic collision.",
+      "Potential energy | F=−dU/dx; stable equilibrium at local minimum of U."
     ],
     "Rotational Motion": [
       "τ=Iα for fixed-axis rotation; L=Iω.",
-      "Krot=½Iω²; rolling without slipping: v=Rω."
+      "Krot=½Iω²; rolling without slipping: v=Rω.",
+      "Moment of inertia | Ring MR²; disc MR²/2; solid sphere 2MR²/5; rod about centre ML²/12.",
+      "Axis theorems | I=Icm+Md²; planar lamina Iz=Ix+Iy.",
+      "Angular kinematics | ω=ω₀+αt; θ=ω₀t+½αt² for constant α."
     ],
     "Gravitation": [
       "F=GMm/r²; U=−GMm/r.",
-      "Circular orbit speed=√(GM/r); escape speed=√(2GM/r)."
+      "Circular orbit speed=√(GM/r); escape speed=√(2GM/r).",
+      "Gravity variation | g=GM/r²; near surface g(h)≈g₀(1−2h/R).",
+      "Satellites | T=2π√(r³/GM); total orbital energy=−GMm/(2r).",
+      "Kepler | Equal areas in equal times; T²∝a³."
     ],
     "Properties of Solids and Liquids": [
       "Stress=F/A; Young modulus=stress/strain.",
-      "Continuity: Av=constant; Bernoulli: P+½ρv²+ρgh=constant."
+      "Continuity: Av=constant; Bernoulli: P+½ρv²+ρgh=constant.",
+      "Fluids | Buoyant force=ρfluid Vdisplaced g; gauge pressure=ρgh.",
+      "Viscosity | Stokes force=6πηrv; terminal speed=2r²(ρs−ρf)g/(9η).",
+      "Surface tension | Excess pressure: drop 2S/r; soap bubble 4S/r; capillary rise=2S cosθ/(ρgr).",
+      "Elasticity | Bulk modulus=−ΔP/(ΔV/V); elastic energy density=½ stress×strain."
     ],
     "Thermodynamics": [
       "ΔU=Q−W (W by gas); PV=nRT.",
-      "Carnot efficiency=1−Tc/Th (kelvin)."
+      "Carnot efficiency=1−Tc/Th (kelvin).",
+      "Processes | Isothermal ideal gas ΔU=0; adiabatic Q=0 and PVᵞ=constant for reversible process.",
+      "Heat | Q=mcΔT; latent heat Q=mL; Cp−Cv=R per mole of ideal gas.",
+      "Second law | Heat cannot spontaneously flow from cold to hot; entropy of isolated system never decreases."
     ],
     "Kinetic Theory": [
       "P=⅓ρvrms²; vrms=√(3RT/M).",
-      "Mean translational kinetic energy=3kBT/2."
+      "Mean translational kinetic energy=3kBT/2.",
+      "Degrees of freedom | U=f nRT/2; Cv=fR/2; γ=1+2/f for ideal gas with active quadratic modes.",
+      "Speeds | Most probable √(2RT/M); mean √(8RT/πM); rms √(3RT/M).",
+      "Gas pressure | Molecular collisions transfer momentum to container walls."
     ],
     "Oscillations and Waves": [
       "SHM: a=−ω²x; spring T=2π√(m/k).",
-      "Small-angle pendulum T=2π√(l/g); wave speed=fλ."
+      "Small-angle pendulum T=2π√(l/g); wave speed=fλ.",
+      "SHM energy | E=½kA²; v=±ω√(A²−x²); x=A cos(ωt+φ).",
+      "Standing waves | String fixed ends: fn=nv/(2L); closed pipe: odd harmonics only, fn=nv/(4L).",
+      "Beats | Beat frequency=",
+      "f₁−f₂ | ; sound speed in ideal gas=√(γP/ρ)."
     ],
     "Electrostatics": [
       "F=kq₁q₂/r²; E=F/q; V=kq/r.",
-      "C=Q/V; capacitor energy=½CV²; parallel plate C=εA/d."
+      "C=Q/V; capacitor energy=½CV²; parallel plate C=εA/d.",
+      "Gauss law | Electric flux through closed surface=Qenclosed/ε₀; conductor interior E=0 in electrostatic equilibrium.",
+      "Dipole | p=qd; torque=pE sinθ; U=−pE cosθ.",
+      "Capacitors | Parallel C adds; series reciprocal C adds; energy=Q²/(2C)."
     ],
     "Current Electricity": [
       "V=IR; R=ρl/A; P=VI=I²R.",
-      "Kirchhoff: charge conservation at junctions; voltage sum around loop=0."
+      "Kirchhoff: charge conservation at junctions; voltage sum around loop=0.",
+      "Circuits | Series resistance adds; parallel reciprocal resistance adds.",
+      "Cells | Terminal voltage during discharge=ε−Ir; maximum power to load when R=r.",
+      "Drift | I=neAvd; resistivity of typical metals rises with temperature.",
+      "Wheatstone | Balanced bridge P/Q=R/S."
     ],
     "Magnetic Effects of Current and Magnetism": [
       "F=qvB sinθ; wire F=BIl sinθ.",
-      "Long straight wire B=μ₀I/(2πr); circular orbit r=mv/(|q|B)."
+      "Long straight wire B=μ₀I/(2πr); circular orbit r=mv/(|q|B).",
+      "Fields | Solenoid B≈μ₀nI; loop centre B=μ₀NI/(2R).",
+      "Torque | Current loop τ=NIAB sinθ; magnetic moment=NIA.",
+      "Magnetic materials | Diamagnetic χ<0; paramagnetic χ>0; ferromagnets show strong magnetization and hysteresis."
     ],
     "Electromagnetic Induction and AC": [
       "ε=−N dΦ/dt; Lenz law opposes flux change.",
-      "XL=ωL; XC=1/(ωC); series resonance ω=1/√LC."
+      "XL=ωL; XC=1/(ωC); series resonance ω=1/√LC.",
+      "AC circuits | Z=√(R²+(XL−XC)²); Irms=I₀/√2; average power=VrmsIrms cosφ.",
+      "Inductance | ε=−L dI/dt; stored energy=½LI².",
+      "Transformer | Ideal Vs/Vp=Ns/Np; Is/Ip=Np/Ns."
     ],
     "Electromagnetic Waves": [
       "c=1/√(μ₀ε₀); c=fλ.",
-      "Increasing frequency: radio, microwave, IR, visible, UV, X-ray, gamma."
+      "Increasing frequency: radio, microwave, IR, visible, UV, X-ray, gamma.",
+      "Properties | Transverse E and B fields mutually perpendicular; E₀/B₀=c in vacuum.",
+      "Spectrum uses | Microwaves: radar; IR: thermal imaging; UV: sterilization; X-rays: imaging.",
+      "Energy | Intensity proportional to squared field amplitude."
     ],
     "Optics": [
       "Mirror: 1/f=1/v+1/u; thin lens: 1/f=1/v−1/u (Cartesian signs).",
-      "YDSE fringe width=λD/d; Snell: n₁sinθ₁=n₂sinθ₂."
+      "YDSE fringe width=λD/d; Snell: n₁sinθ₁=n₂sinθ₂.",
+      "Ray optics | Lens power=1/f in metres; thin lenses in contact powers add; critical angle sin C=n₂/n₁ for n₁>n₂.",
+      "Wave optics | Constructive path difference=mλ; destructive=(m+½)λ; single slit minima a sinθ=mλ.",
+      "Instruments | Simple microscope angular magnification D/f for relaxed eye; telescope magnitude fo/fe."
     ],
     "Dual Nature": [
       "E=hf; Kmax=hf−φ.",
-      "de Broglie wavelength=h/p."
+      "de Broglie wavelength=h/p.",
+      "Photoelectric effect | Threshold f₀=φ/h; stopping potential eVs=Kmax; intensity affects photocurrent.",
+      "Matter waves | Electron accelerated from rest through V: λ=h/√(2meV) nonrelativistically.",
+      "Photons | Momentum=h/λ; energy=hc/λ."
     ],
     "Atoms and Nuclei": [
       "Hydrogen En=−13.6/n² eV.",
-      "N=N₀e⁻λt; half-life=ln2/λ; binding energy=Δmc²."
+      "N=N₀e⁻λt; half-life=ln2/λ; binding energy=Δmc².",
+      "Bohr model | rn=n²a₀/Z; En=−13.6Z²/n² eV for hydrogen-like ions.",
+      "Spectra | 1/λ=RZ²(1/n₁²−1/n₂²) for emission n₂>n₁.",
+      "Nuclear physics | Activity=λN; mean life=1/λ; fission splits heavy nuclei; fusion joins light nuclei."
     ],
     "Electronic Devices": [
       "Forward bias reduces junction barrier; reverse bias increases it.",
-      "AND: both inputs high; OR: at least one high; NOT: inversion."
+      "AND: both inputs high; OR: at least one high; NOT: inversion.",
+      "Semiconductors | Intrinsic electrons and holes equal; n-type majority electrons; p-type majority holes.",
+      "Diodes | Rectifier converts AC to pulsating DC; Zener regulates voltage in reverse breakdown.",
+      "Optoelectronics | LED emits light under forward bias; photodiode commonly reverse biased."
     ],
     "Experimental Skills": [
       "Least count is smallest instrument increment; check zero error.",
-      "Graph slope carries units of vertical quantity divided by horizontal quantity."
+      "Graph slope carries units of vertical quantity divided by horizontal quantity.",
+      "Measurements | Vernier least count=1 MSD−1 VSD for common direct vernier; screw gauge LC=pitch/divisions.",
+      "Graphs | Intercept and slope must be interpreted with units; repeat readings to reduce random error.",
+      "Precautions | Avoid parallax; account for zero correction; report appropriate significant figures."
     ]
   },
   "Chemistry": {
     "Some Basic Concepts": [
       "n=m/M; N=nNA; molarity=n/V(L).",
-      "Limiting reagent gives smallest product amount by stoichiometry."
+      "Limiting reagent gives smallest product amount by stoichiometry.",
+      "Concentration | Molality=moles solute/kg solvent; mole fraction=component moles/total moles.",
+      "Stoichiometry | Balance equation first; percentage yield=actual/theoretical×100.",
+      "Composition | Empirical formula gives simplest ratio; molecular formula is integer multiple."
     ],
     "Atomic Structure": [
       "λ=h/p; ΔxΔp≥ℏ/2.",
-      "Orbitals per shell=n²; maximum electrons=2n²."
+      "Orbitals per shell=n²; maximum electrons=2n².",
+      "Quantum numbers | n shell; l=0…n−1; mₗ=−l…+l; spin ±½.",
+      "Electronic configuration | Aufbau, Pauli and Hund rules; Cr and Cu have common configuration exceptions.",
+      "Hydrogen-like ions | En=−13.6Z²/n² eV; emission occurs on downward transition."
     ],
     "Chemical Bonding": [
       "Formal charge=valence−nonbonding−½bonding electrons.",
-      "Bond order=(bonding−antibonding electrons)/2."
+      "Bond order=(bonding−antibonding electrons)/2.",
+      "VSEPR | AX₂ linear; AX₃ trigonal planar; AX₄ tetrahedral; NH₃ pyramidal; H₂O bent.",
+      "Hybridization | sp linear; sp² planar; sp³ tetrahedral electron geometry.",
+      "Polarity | Molecular dipole depends on geometry; hydrogen bonding affects boiling point."
     ],
     "Chemical Thermodynamics": [
       "ΔU=q+w; expansion work w=−PextΔV.",
-      "ΔG=ΔH−TΔS; spontaneous at constant T,P if ΔG<0."
+      "ΔG=ΔH−TΔS; spontaneous at constant T,P if ΔG<0.",
+      "Enthalpy | ΔH=ΔU+ΔngRT for ideal gas reaction; Hess law allows adding reaction enthalpies.",
+      "Entropy | ΔS=qrev/T for reversible isothermal transfer; gases generally have greater entropy than solids.",
+      "Equilibrium | ΔG°=−RT lnK; ΔG=ΔG°+RT lnQ."
     ],
     "Solutions": [
       "Raoult: pᵢ=xᵢpᵢ°; π=iCRT for dilute solutions.",
-      "ΔTb=iKb m; ΔTf=iKf m."
+      "ΔTb=iKb m; ΔTf=iKf m.",
+      "Colligative properties | Depend on number of solute particles; van't Hoff factor accounts for association/dissociation.",
+      "Henry law | p=KHx in common NCERT convention.",
+      "Nonideal solutions | Positive deviation: weaker unlike interactions; negative deviation: stronger unlike interactions."
     ],
     "Equilibrium": [
       "Kp=Kc(RT)^Δn for ideal gases.",
-      "pH=−log a(H⁺); at 25°C pH+pOH=14; buffer pH≈pKa+log(salt/acid)."
+      "pH=−log a(H⁺); at 25°C pH+pOH=14; buffer pH≈pKa+log(salt/acid).",
+      "Le Chatelier | Equilibrium shifts to oppose imposed change; catalyst does not change K.",
+      "Acid–base | KaKb=Kw for conjugate pair; weak acid [H⁺]≈√(KaC) under small dissociation.",
+      "Solubility | For AB salt Ksp=s² in pure water; common ion generally reduces solubility."
     ],
     "Redox and Electrochemistry": [
       "Oxidation loses electrons; reduction gains electrons.",
-      "Ecell=Ecathode−Eanode; ΔG=−nFE; E=E°−RT lnQ/(nF)."
+      "Ecell=Ecathode−Eanode; ΔG=−nFE; E=E°−RT lnQ/(nF).",
+      "Electrolysis | Deposited mass=molar mass×It/(nF).",
+      "Conductance | G=1/R; conductivity κ=G l/A; molar conductivity=κ/c in consistent units.",
+      "Cells | Anode oxidation; cathode reduction in both galvanic and electrolytic cells."
     ],
     "Chemical Kinetics": [
       "First order: ln([A]₀/[A])=kt; t½=ln2/k.",
-      "Arrhenius: k=Ae⁻ᴱᵃ/ᴿᵀ."
+      "Arrhenius: k=Ae⁻ᴱᵃ/ᴿᵀ.",
+      "Rate law | Rate=k[A]ᵐ[B]ⁿ; order=m+n; determined experimentally.",
+      "Zero order | [A]=[A]₀−kt; t½=[A]₀/(2k).",
+      "Activation energy | ln(k₂/k₁)=Ea/R(1/T₁−1/T₂)."
     ],
     "Periodicity": [
       "Across a period atomic radius generally decreases; ionization energy generally increases.",
-      "Down a group radius generally increases."
+      "Down a group radius generally increases.",
+      "Trends | Electronegativity generally increases across and decreases down; cations smaller than parent atoms.",
+      "Isoelectronic species | Radius decreases as nuclear charge increases.",
+      "Exceptions | First ionization energy Be>B and N>O due to subshell and pairing effects."
     ],
     "p-Block Elements": [
       "Inert pair effect can stabilize lower oxidation states in heavier p-block elements.",
-      "First members often differ due to small size and high electronegativity."
+      "First members often differ due to small size and high electronegativity.",
+      "Group trends | Group 13 often +3, heavier +1; group 14 often +4 and heavier +2.",
+      "Hydrides | NH₃ is basic; acidity of hydrogen halides increases HF to HI in water.",
+      "Halogens | F₂ strong oxidant; fluorine has −1 oxidation state in compounds."
     ],
     "d- and f-Block Elements": [
       "Transition metals commonly show variable oxidation states.",
-      "Lanthanoid contraction follows poor shielding by 4f electrons."
+      "Lanthanoid contraction follows poor shielding by 4f electrons.",
+      "Properties | Unpaired electrons cause paramagnetism; many d-block ions are coloured by electronic transitions.",
+      "Magnetic moment | Spin-only μ=√[n(n+2)] BM.",
+      "Oxidants | Permanganate and dichromate reduction products depend on medium."
     ],
     "Coordination Compounds": [
       "Coordination number counts donor atoms; oxidation state follows ligand charges.",
-      "Strong-field ligands can favor low-spin configurations in suitable complexes."
+      "Strong-field ligands can favor low-spin configurations in suitable complexes.",
+      "Isomerism | Linkage, ionization, coordination, geometrical and optical isomerism.",
+      "Crystal field | Octahedral t₂g lower than eg; tetrahedral splitting reversed.",
+      "Naming | Ligands before metal; anionic complex metal ends in -ate; oxidation state in Roman numerals."
     ],
     "Purification and Characterisation": [
       "Distillation separates by volatility; chromatography by differential partition/adsorption.",
-      "Crystallization exploits solubility differences."
+      "Crystallization exploits solubility differences.",
+      "Methods | Sublimation for sublimable solids; separating funnel for immiscible liquids.",
+      "Chromatography | Rf=distance solute/distance solvent front.",
+      "Element detection | Lassaigne fusion converts covalent N, S and halogens into ionic salts."
     ],
     "Organic Chemistry Basics": [
       "Electrophiles accept electron pairs; nucleophiles donate them.",
-      "Resonance delocalizes electrons; inductive effects act through σ bonds."
+      "Resonance delocalizes electrons; inductive effects act through σ bonds.",
+      "Effects | Hyperconjugation stabilizes many carbocations and substituted alkenes.",
+      "Intermediates | Carbocations electron deficient; carbanions electron rich; radicals have unpaired electron.",
+      "Isomerism | Structural vs stereoisomerism; enantiomers are nonsuperimposable mirror images."
     ],
     "Hydrocarbons": [
       "Alkenes undergo electrophilic addition; benzene favors substitution.",
-      "Peroxide anti-Markovnikov addition applies to HBr, not generally HCl or HI."
+      "Peroxide anti-Markovnikov addition applies to HBr, not generally HCl or HI.",
+      "Alkanes | Radical halogenation under light; combustion gives CO₂ and H₂O when complete.",
+      "Alkenes | Hydrogenation, hydration, ozonolysis; Markovnikov addition for typical HX addition.",
+      "Alkynes | Terminal alkynes weakly acidic; aromaticity requires cyclic conjugation and 4n+2 π electrons."
     ],
     "Halogen Compounds": [
       "SN2: one-step backside attack; SN1: carbocation intermediate.",
-      "SN2 favored by less hindered substrates and strong nucleophiles."
+      "SN2 favored by less hindered substrates and strong nucleophiles.",
+      "Reactions | Aqueous KOH favors substitution; alcoholic KOH favors elimination in suitable alkyl halides.",
+      "Aryl halides | Resonance and sp² carbon make ordinary SN1/SN2 difficult.",
+      "Stereochemistry | SN2 inversion; SN1 often partial or near racemization."
     ],
     "Oxygen Compounds": [
       "Primary alcohol oxidation can yield aldehyde then acid; secondary yields ketone.",
-      "Aldol requires an enolizable carbonyl donor; Cannizzaro involves non-enolizable aldehydes."
+      "Aldol requires an enolizable carbonyl donor; Cannizzaro involves non-enolizable aldehydes.",
+      "Alcohols and phenols | Phenol more acidic than ordinary alcohol due to phenoxide resonance.",
+      "Carbonyl tests | Tollens usually positive for aldehydes; iodoform for methyl ketones and suitable alcohols.",
+      "Acids | Electron-withdrawing groups increase carboxylic acid acidity; esterification is reversible."
     ],
     "Nitrogen Compounds": [
       "Amines are bases; basicity depends on solvent and structure.",
-      "Primary aromatic amines form diazonium salts with nitrous acid at 0–5°C."
+      "Primary aromatic amines form diazonium salts with nitrous acid at 0–5°C.",
+      "Amines | Carbylamine test for primary amines; aniline less basic than typical alkylamines.",
+      "Diazonium | Sandmeyer replaces diazonium with Cl, Br or CN using copper salts.",
+      "Coupling | Diazonium salts couple with activated aromatic rings to form azo dyes."
     ],
     "Biomolecules": [
       "Peptide bonds join amino acids; glycosidic bonds join sugars.",
-      "DNA uses thymine; RNA uses uracil."
+      "DNA uses thymine; RNA uses uracil.",
+      "Carbohydrates | Glucose reducing sugar; sucrose nonreducing; starch and glycogen storage polysaccharides.",
+      "Proteins | Primary sequence; secondary helix/sheet; tertiary folding; denaturation disrupts higher structure.",
+      "Vitamins | A,D,E,K fat soluble; B,C water soluble."
     ],
     "Practical Chemistry": [
       "Acid–base indicators change color over a pH range.",
-      "Qualitative analysis uses characteristic precipitates, colors and gas tests."
+      "Qualitative analysis uses characteristic precipitates, colors and gas tests.",
+      "Salt tests | Carbonate releases CO₂ with acid; chloride gives white AgCl soluble in dilute ammonia.",
+      "Titration | At equivalence, reacting amounts follow balanced equation; endpoint is indicator change.",
+      "Safety | Never taste chemicals; use appropriate protective equipment."
     ]
   },
   "Mathematics": {
     "Sets, Relations and Functions": [
       "n(A∪B)=n(A)+n(B)−n(A∩B).",
-      "Inverse exists for a bijection."
+      "Inverse exists for a bijection.",
+      "Sets | De Morgan: (A∪B)ᶜ=Aᶜ∩Bᶜ; power set has 2ⁿ elements.",
+      "Relations | Equivalence requires reflexive, symmetric and transitive.",
+      "Functions | Domain, codomain and range differ; composition order matters."
     ],
     "Complex Numbers and Quadratics": [
       "i²=−1; |z|²=z z̄.",
-      "Roots: (−b±√(b²−4ac))/(2a); sum=−b/a; product=c/a."
+      "Roots: (−b±√(b²−4ac))/(2a); sum=−b/a; product=c/a.",
+      "Complex form | z=r(cosθ+i sinθ); De Moivre gives powers and roots.",
+      "Quadratics | D=b²−4ac; real roots if D≥0; vertex x=−b/(2a).",
+      "Geometry | ",
+      "z−a | =r represents circle; argument gives direction."
     ],
     "Matrices and Determinants": [
       "A⁻¹=adj(A)/det(A), if det(A)≠0.",
-      "det(AB)=det(A)det(B)."
+      "det(AB)=det(A)det(B).",
+      "Matrix rules | AB generally differs from BA; (AB)ᵀ=BᵀAᵀ.",
+      "Determinants | Row swap reverses sign; equal rows give zero; adding multiple of another row preserves determinant.",
+      "Linear systems | Unique solution if coefficient determinant nonzero."
     ],
     "Permutations and Combinations": [
       "nPr=n!/(n−r)!; nCr=n!/[r!(n−r)!].",
-      "nCr=nC(n−r)."
+      "nCr=nC(n−r).",
+      "Counting | Multiplication rule for successive choices; addition for disjoint cases.",
+      "Repeated objects | Arrangements=n!/(p!q!…); circular distinct arrangements=(n−1)!.",
+      "Combinations | Pascal identity nCr=(n−1)Cr+(n−1)C(r−1)."
     ],
     "Binomial Theorem": [
       "General term T(r+1)=nCr aⁿ⁻ʳbʳ.",
-      "Sum of coefficients in (1+x)ⁿ=2ⁿ."
+      "Sum of coefficients in (1+x)ⁿ=2ⁿ.",
+      "Middle terms | n even: one middle term; n odd: two middle terms.",
+      "Coefficients | Alternating sum in (1+x)ⁿ is zero for n>0.",
+      "Independent term | Set exponent of variable in general term equal to zero."
     ],
     "Sequences and Series": [
       "AP: an=a+(n−1)d; Sn=n(a₁+an)/2.",
-      "GP: Sn=a(1−rⁿ)/(1−r); infinite sum=a/(1−r), |r|<1."
+      "GP: Sn=a(1−rⁿ)/(1−r); infinite sum=a/(1−r), |r|<1.",
+      "Series | Σk=n(n+1)/2; Σk²=n(n+1)(2n+1)/6; Σk³=[n(n+1)/2]².",
+      "Means | AM≥GM for nonnegative numbers.",
+      "GP | Common ratio r=an+1/an when denominator nonzero."
     ],
     "Limits, Continuity and Differentiability": [
       "lim sin x/x=1 as x→0 (radians).",
       "(uv)′=u′v+uv′; chain rule: (f∘g)′=f′(g)g′.",
-      "Stationary points satisfy f′=0 when differentiable; check sign changes."
+      "Stationary points satisfy f′=0 when differentiable; check sign changes.",
+      "Derivatives | (sin x)'=cos x; (cos x)'=−sin x; (ln x)'=1/x; (eˣ)'=eˣ.",
+      "Continuity | Left limit=right limit=function value; differentiability implies continuity.",
+      "Applications | Increasing if f′>0; decreasing if f′<0; tangent slope=f′; check endpoints for extrema."
     ],
     "Integral Calculus": [
       "∫xⁿdx=xⁿ⁺¹/(n+1)+C, n≠−1; ∫dx/x=ln|x|+C.",
-      "Integration by parts: ∫u dv=uv−∫v du."
+      "Integration by parts: ∫u dv=uv−∫v du.",
+      "Standard integrals | ∫sin x=−cos x+C; ∫eˣ=eˣ+C; ∫dx/(1+x²)=tan⁻¹x+C.",
+      "Definite integral | ∫aᵇ f(x)dx=∫aᵇ f(a+b−x)dx.",
+      "Area | Integrate upper minus lower curve; split where curves cross."
     ],
     "Differential Equations": [
       "Linear y′+Py=Q; integrating factor=e^(∫Pdx).",
-      "Separable: dy/g(y)=f(x)dx where g(y)≠0; check equilibrium solutions."
+      "Separable: dy/g(y)=f(x)dx where g(y)≠0; check equilibrium solutions.",
+      "Order and degree | Order highest derivative; degree power of highest derivative when polynomial in derivatives.",
+      "Homogeneous | For y′=F(y/x), substitute y=vx.",
+      "Linear solution | y·IF=∫Q·IF dx+C."
     ],
     "Coordinate Geometry": [
       "Line distance=|Ax+By+C|/√(A²+B²).",
-      "Circle: (x−h)²+(y−k)²=r²; parabola y²=4ax."
+      "Circle: (x−h)²+(y−k)²=r²; parabola y²=4ax.",
+      "Lines | Slope=(y₂−y₁)/(x₂−x₁); perpendicular slopes product −1 when finite.",
+      "Conics | Ellipse x²/a²+y²/b²=1; hyperbola x²/a²−y²/b²=1; eccentricity c/a.",
+      "Circle | Tangent at point perpendicular to radius; general equation x²+y²+2gx+2fy+c=0."
     ],
     "Three Dimensional Geometry": [
       "Distance=√(Δx²+Δy²+Δz²).",
-      "Direction cosines satisfy l²+m²+n²=1."
+      "Direction cosines satisfy l²+m²+n²=1.",
+      "Lines | Vector equation r=a+λb; angle between lines from direction-vector dot product.",
+      "Skew lines | Shortest distance=",
+      "(a₂−a₁)·(b₁×b₂) | /",
+      "b₁×b₂ | for nonparallel lines.",
+      "Section | Internal division uses weighted coordinates."
     ],
     "Vector Algebra": [
       "a·b=|a||b|cosθ; |a×b|=|a||b|sinθ.",
-      "Scalar triple product gives signed volume."
+      "Scalar triple product gives signed volume.",
+      "Vectors | Unit vector=a/",
+      "a | for nonzero a; projection on b=a·b/",
+      "b | .",
+      "Cross product | Parallel vectors cross to zero; triangle area=½",
+      "a×b | .",
+      "Coplanarity | Scalar triple product zero."
     ],
     "Statistics and Probability": [
       "P(A|B)=P(A∩B)/P(B), P(B)>0.",
-      "Variance=E(X²)−[E(X)]²; independent events multiply probabilities."
+      "Variance=E(X²)−[E(X)]²; independent events multiply probabilities.",
+      "Probability | P(A∪B)=P(A)+P(B)−P(A∩B); Bayes uses conditional probabilities.",
+      "Binomial | P(X=r)=nCr pʳ(1−p)ⁿ⁻ʳ; mean=np; variance=np(1−p).",
+      "Statistics | Standard deviation=√variance; mean=Σfx/Σf."
     ],
     "Trigonometry": [
       "sin²x+cos²x=1; sin2x=2sinxcosx.",
-      "cos2x=cos²x−sin²x; tan(A+B)=(tanA+tanB)/(1−tanA tanB)."
+      "cos2x=cos²x−sin²x; tan(A+B)=(tanA+tanB)/(1−tanA tanB).",
+      "Identities | 1+tan²x=sec²x; sin(A±B)=sinA cosB±cosA sinB.",
+      "Equations | sin x=sinα ⇒ x=nπ+(−1)ⁿα; cos x=cosα ⇒ x=2nπ±α.",
+      "Inverse | Principal ranges: arcsin [−π/2,π/2]; arccos [0,π]; arctan (−π/2,π/2)."
     ]
   },
   "Biology": {
