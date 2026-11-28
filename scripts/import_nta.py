@@ -177,8 +177,16 @@ def permission_for(paper, paper_bytes, keys_bytes):
 
 
 def read_solution(entry, question, paper, review, stats):
+    original = entry.get('originalSolution') or {}
+    if original:
+        if original.get('english') and original.get('hinglish'):
+            question.update(en=original['english'], hi=original['hinglish'])
+        else:
+            review.append({'paper':paper['id'], 'reason':'Original explanation requires review for '+question['officialId']})
     record = entry.get('solution') or {}
     if not record:
+        if question.get('en'):
+            return
         for url in search(entry['prompt'], paper, question['officialId']):
             review.append({'paper': paper['id'], 'reason': 'Unverified solution candidate for '+question['officialId'], 'url': url})
         return
@@ -191,6 +199,8 @@ def read_solution(entry, question, paper, review, stats):
         review.append({'paper':paper['id'], 'reason':'Solution evidence requires review for '+question['officialId']})
         return
     stats['matched'] += 1
+    if question.get('en'):
+        return
     question.update(solutionUrl=record['url'], attribution=record.get('attribution'))
     if record.get('reuse') != 'allowed' or not record.get('permissionEvidence') or not record.get('english'):
         return
@@ -236,9 +246,14 @@ def import_paper(paper, catalog, assets, seen):
                             sourceUrl=paper['paperUrl'], keyUrl=paper['keyUrl'], permissionEvidence=paper['permission']['evidence'],
                             subject=entry['subject'], chapter=entry['chapter'], prompt=entry['prompt'], options=entry['options'])
             try:
-                if entry.get('figureDependent') and not (entry.get('promptCrop') or entry.get('optionCrops')):
+                if entry.get('figureDependent') and not (entry.get('reviewedVector') or entry.get('promptCrop') or entry.get('optionCrops')):
                     raise ValueError('Figure-dependent question is missing its source crop')
-                if entry.get('promptCrop'):
+                if entry.get('reviewedVector'):
+                    vector = entry['reviewedVector']
+                    if not re.fullmatch(r'/diagrams/[a-z0-9-]+\.svg', vector) or not (ROOT/'public'/vector.lstrip('/')).is_file():
+                        raise ValueError('Reviewed diagram asset is unavailable')
+                    question.update(diagram=vector, alt=entry['promptAlt'], diagramOrigin='Vector redrawn from the official PDF')
+                elif entry.get('promptCrop'):
                     question.update(diagram=crop(doc, entry['promptCrop'], question_id, assets), alt=entry['promptAlt'])
                 if entry.get('optionCrops'):
                     if len(entry['optionCrops']) != 4:

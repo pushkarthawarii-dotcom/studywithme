@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 245" role="img" aria-labelledby="title">
+  <title id="title">Compounds A through D in the JEE Main acidity question</title>
+  <rect width="1040" height="245" rx="12" fill="#fff"/>
+  <defs>
+    <g id="benzene" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round">
+      <path d="M0 0 48 28V84L0 112-48 84V28Z"/>
+      <path d="M-33 30V77M4 95l31-18M3 16l33 19"/>
+    </g>
+  </defs>
+  <g color="#172339" fill="currentColor" font-family="Arial, sans-serif" font-size="24">
+    <use href="#benzene" x="114" y="57"/>
+    <use href="#benzene" x="357" y="57"/>
+    <g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M66 85 48 74M162 85l25-15M405 85l28-17M531 153v-52l43-26 44 27"/>
+      <path d="M794 110h40m0-7h50m-50 7h50m-50 7h50m0-7h45"/>
+    </g>
+    <text x="8" y="72">EtO</text><text x="190" y="75">OH</text>
+    <text x="440" y="72">SO₃H</text><text x="625" y="113">COOH</text>
+    <text x="720" y="118">EtO₂C</text><text x="939" y="118">H</text>
+    <g text-anchor="middle">
+      <text x="114" y="222">(A)</text><text x="357" y="222">(B)</text>
+      <text x="578" y="222">(C)</text><text x="850" y="222">(D)</text>
+    </g>
+  </g>
+</svg>

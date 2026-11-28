@@ -1,3 +1,4 @@
+import { diagram } from './diagram.js';
 const $=(selector)=>document.querySelector(selector);
 const params=new URLSearchParams(location.search);
 const page=document.body.dataset.page;
@@ -8,7 +9,35 @@ const stored=(key,fallback)=>{
 const save=(key,value)=>{try{localStorage.setItem('swm:'+key,JSON.stringify(value));}catch{}};
 const data={attempts:stored('attempts',[]),bookmarks:new Set(stored('bookmarks',[])),wrong:new Set(stored('wrong',[])),language:stored('language','en')};
 const label=index=>String.fromCharCode(65+index);
-const diagram=(src,alt)=>src?`<a href="${escape(src)}" target="_blank" rel="noopener"><img class="diagram" src="${escape(src)}" alt="${escape(alt)}"></a>`:'';
+const viewer=$('.diagram-viewer');
+const stage=viewer.querySelector('.diagram-stage');
+const largeImage=stage.querySelector('img');
+let zoom=1, trigger;
+function updateZoom(){
+  largeImage.style.width=Math.floor((stage.clientWidth-24)*zoom)+'px';
+  viewer.querySelector('output').textContent=Math.round(zoom*100)+'%';
+  viewer.querySelector('[data-zoom="-1"]').disabled=zoom===1;
+  viewer.querySelector('[data-zoom="1"]').disabled=zoom===4;
+}
+document.addEventListener('click',event=>{
+  const link=event.target.closest('[data-diagram]');
+  if(!link||event.defaultPrevented||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey)return;
+  event.preventDefault();
+  trigger=link;
+  largeImage.alt=link.querySelector('img').alt;
+  largeImage.src=link.href;
+  zoom=1;
+  viewer.showModal();
+  updateZoom();
+  stage.scrollTo(0,0);
+});
+viewer.querySelectorAll('[data-zoom]').forEach(button=>button.addEventListener('click',()=>{
+  zoom=Math.max(1,Math.min(4,zoom+Number(button.dataset.zoom)*.5));
+  updateZoom();
+  if(button.disabled)stage.focus();
+}));
+viewer.addEventListener('close',()=>trigger?.focus());
+window.addEventListener('resize',()=>{if(viewer.open)updateZoom();});
 const menu=$('.menu');
 menu.addEventListener('click',()=>{
   const open=$('.sidebar').classList.toggle('open');
@@ -39,7 +68,7 @@ function solution(q){
   return `<section class="solution"><strong>${q.demo?'Demo answer':'Official answer'} · ${label(q.answer)}${q.options[q.answer]?' · '+escape(q.options[q.answer]):''}</strong>
     ${q.en?`<div class="tabs" aria-label="Solution language">${[['en','English'],['hi','Hinglish']].map(([key,value])=>`<button class="button light" data-lang="${key}" aria-pressed="${data.language===key}">${value}</button>`).join('')}</div>`:''}
     ${state}${q.en?`<p lang="${translated&&q.hi?'hi-Latn':'en'}">${escape(translated?localized:q.en)}</p>${diagram(q.solutionDiagram,q.solutionAlt)}`:q.solutionUrl?'':'<p>An explanation is unavailable for this question.</p>'}
-    ${q.solutionUrl?`<p><a href="${escape(q.solutionUrl)}">${escape(q.attribution?'View solution on '+q.attribution:'View matched solution')} ↗</a></p>`:''}
+    ${q.solutionUrl&&!q.en?`<p><a href="${escape(q.solutionUrl)}">${escape(q.attribution?'View solution on '+q.attribution:'View matched solution')} ↗</a></p>`:''}
     ${q.sourceUrl?`<p><a href="${escape(q.sourceUrl)}">NTA paper</a> · <a href="${escape(q.keyUrl)}">Final key</a> · ID ${escape(q.officialId)}</p>`:''}
     <a href="/report?id=${encodeURIComponent(q.id)}">Report an error</a></section>`;
 }

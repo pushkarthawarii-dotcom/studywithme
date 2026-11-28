@@ -27,7 +27,9 @@
         "7130",
         "7240",
         "8124"
-      ]
+      ],
+      "en": "The consecutive differences are 2, 8, 14, 20 and 26, so aₙ₊₁ − aₙ = 6n − 4. With a₁ = 1, this gives aₙ = 3n² − 7n + 5.\nAdding n = 1 through 20 gives 3 × 2870 − 7 × 210 + 5 × 20 = 7240.",
+      "hi": "Consecutive differences 2, 8, 14, 20 aur 26 hain, isliye aₙ₊₁ − aₙ = 6n − 4. a₁ = 1 se aₙ = 3n² − 7n + 5 milta hai.\nn = 1 se 20 tak jodne par 3 × 2870 − 7 × 210 + 5 × 20 = 7240."
     },
     {
       "id": "jee-2025-04-03-1-domestic-347577539",
@@ -56,7 +58,9 @@
         "32",
         "37",
         "40"
-      ]
+      ],
+      "en": "The common perpendicular is parallel to the x-axis, so the shortest distance is |λ − 1|. Solving |λ − 1| = 3 gives λ₁ = 4 and λ₂ = −2.\nThe closest point to (4, −2, 7) on L₁ is (1, 2, 7). The squared distance is (4 − 1)² + (−2 − 2)² = 25.",
+      "hi": "Common perpendicular x-axis ke parallel hai, isliye shortest distance |λ − 1| hai. |λ − 1| = 3 solve karo to λ₁ = 4 aur λ₂ = −2 milte hain.\nL₁ par (4, −2, 7) ke sabse paas (1, 2, 7) hai. Distance ka square (4 − 1)² + (−2 − 2)² = 25 hai."
     },
     {
       "id": "jee-2025-04-03-1-domestic-347577551",
@@ -86,12 +90,12 @@
         "661.84 g",
         "661.8 g"
       ],
+      "en": "Add the measured masses before rounding: 435.42 g + 226.3 g + 0.125 g = 661.845 g. For addition, the result uses the fewest decimal places among the measurements. The 226.3 g reading has one decimal place, giving 661.8 g.",
+      "hi": "Pehle bina round kiye masses jodo: 435.42 g + 226.3 g + 0.125 g = 661.845 g. Addition mein sabse kam decimal places wali measurement dekho. 226.3 g mein ek decimal place hai, isliye result 661.8 g hai.",
       "solutionPermission": {
         "evidence": null,
         "reuse": "unclear"
-      },
-      "solutionUrl": "https://cracku.in/42-a-person-measures-mass-of-3-different-particles-as-x-nta-jee-main-2025-april-03-shift-1",
-      "attribution": "Cracku"
+      }
     },
     {
       "id": "jee-2025-04-03-1-domestic-347577557",
@@ -120,7 +124,9 @@
         "3 m/s",
         "4 m/s",
         "5 m/s"
-      ]
+      ],
+      "en": "The hole is 1.6 m − 0.90 m = 0.70 m below the surface. The load adds ΔP = Mg/A = 1000 Pa. Applying Bernoulli with water density 1000 kg/m³ and negligible surface speed gives v² = 2g(0.70 m) + 2ΔP/ρ = 16 m²/s². Hence v = 4 m/s.",
+      "hi": "Hole surface se 1.6 m − 0.90 m = 0.70 m neeche hai. Load se extra pressure ΔP = Mg/A = 1000 Pa milta hai. Water density 1000 kg/m³ lo aur surface speed negligible maan kar Bernoulli lagao: v² = 2g(0.70 m) + 2ΔP/ρ = 16 m²/s². Isliye v = 4 m/s."
     },
     {
       "id": "jee-2025-04-03-1-domestic-347577559",
@@ -149,7 +155,9 @@
         "300 K",
         "327 K",
         "522 K"
-      ]
+      ],
+      "en": "For adiabatic compression, TV^(γ − 1) is constant. The initial temperature is 300 K. Here γ − 1 = 0.5 and V₁/V₂ = 800/200 = 4, so T₂ = 300 K × √4 = 600 K. The temperature rises by 300 K.",
+      "hi": "Adiabatic compression mein TV^(γ − 1) constant rehta hai. Shuru ka temperature 300 K hai. Yahan γ − 1 = 0.5 aur V₁/V₂ = 800/200 = 4 hai. Isliye T₂ = 300 K × √4 = 600 K, aur temperature 300 K badhta hai."
     },
     {
       "id": "jee-2025-04-03-1-domestic-347577564",
@@ -179,12 +187,12 @@
         "120 V, 120 V, 80 V",
         "0 V, 0 V, 80 V"
       ],
+      "en": "The electric field inside a uniformly charged spherical shell is zero. Its interior potential is therefore constant at the surface value, 120 V, both at the centre and at 5 cm. Outside, the potential varies as 1/r. At 15 cm it is 120 V × 10/15 = 80 V.",
+      "hi": "Uniformly charged spherical shell ke andar electric field zero hota hai. Isliye centre aur 5 cm, dono par potential surface ke barabar 120 V hai. Shell ke bahar potential 1/r ke hisaab se badalta hai. 15 cm par 120 V × 10/15 = 80 V milta hai.",
       "solutionPermission": {
         "evidence": null,
         "reuse": "unclear"
-      },
-      "solutionUrl": "https://pyqs.wegenz.in/main/paper/jee-main-2025-3-apr-shift-1/63/",
-      "attribution": "Wegenz"
+      }
     },
     {
       "id": "jee-2025-04-03-1-domestic-347577567",
@@ -214,12 +222,12 @@
         "1.4",
         "1.5"
       ],
+      "en": "For light travelling left to right through a biconvex lens in air, take R₁ = +10 cm and R₂ = −15 cm. The lensmaker equation gives 1/12 = (n − 1)(1/10 + 1/15) = (n − 1)/6, with all lengths in cm. Thus n − 1 = 0.5 and n = 1.5.",
+      "hi": "Biconvex lens ke liye light left se right ja rahi ho to R₁ = +10 cm aur R₂ = −15 cm lo. Lensmaker equation mein cm use karo: 1/12 = (n − 1)(1/10 + 1/15) = (n − 1)/6. Isliye n − 1 = 0.5 aur n = 1.5.",
       "solutionPermission": {
         "evidence": null,
         "reuse": "unclear"
-      },
-      "solutionUrl": "https://cracku.in/43-the-radii-of-curvature-for-a-thin-convex-lens-are--x-nta-jee-main-2025-april-03-shift-1",
-      "attribution": "Cracku"
+      }
     },
     {
       "id": "jee-2025-04-03-1-domestic-347577579",
@@ -248,7 +256,9 @@
         "277.3 K",
         "377.3 K",
         "375.3 K"
-      ]
+      ],
+      "en": "Both solutes are nonelectrolytes, so their amounts add to 4 mol of dissolved particles. In 0.500 kg of water, the total molality is 8 mol/kg. The boiling-point elevation is 0.52 K kg mol⁻¹ × 8 mol/kg = 4.16 K. Adding it to 373.15 K gives 377.31 K, approximately 377.3 K.",
+      "hi": "Dono solutes nonelectrolytes hain, isliye dissolved particles ka total 4 mol hai. 0.500 kg paani mein total molality 8 mol/kg hai. Boiling point 0.52 K kg mol⁻¹ × 8 mol/kg = 4.16 K badhta hai. 373.15 K mein jodne par 377.31 K, ya lagbhag 377.3 K milta hai."
     },
     {
       "id": "jee-2025-04-03-1-domestic-347577583",
@@ -278,12 +288,12 @@
         "60 min",
         "80 min"
       ],
+      "en": "After 40 min, A has gone through four half-lives and B through one. Their remaining concentrations are [A]₀/16 and [B]₀/2. Since [A]₀ = 8[B]₀, these are equal. A decays faster than B, so their concentration ratio decreases continuously and reaches 1 only once.",
+      "hi": "40 min mein A ki chaar half-lives aur B ki ek half-life poori hoti hai. Bachi concentrations [A]₀/16 aur [B]₀/2 hain. [A]₀ = 8[B]₀ hone se dono barabar hain. A tez decay karta hai, isliye concentration ratio lagataar kam hota hai aur 1 sirf ek baar aata hai.",
       "solutionPermission": {
         "evidence": null,
         "reuse": "unclear"
-      },
-      "solutionUrl": "https://pyqs.wegenz.in/main/paper/jee-main-2025-3-apr-shift-1/9/",
-      "attribution": "Wegenz"
+      }
     },
     {
       "id": "jee-2025-04-03-1-domestic-347577592",
@@ -313,14 +323,15 @@
         "C",
         "A"
       ],
-      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577592.png",
+      "diagram": "/diagrams/jee-347577592.svg",
       "alt": "Four compounds labeled (A) 3-ethoxyphenol, (B) benzenesulfonic acid, (C) butanoic acid, and (D) ethyl propiolate.",
+      "diagramOrigin": "Vector redrawn from the official PDF",
+      "en": "Compare the proton each structure loses most readily. B loses a sulfonic acid proton and C a carboxylic acid proton. A loses its phenolic proton. Those three deprotonations place the charge on oxygen. D loses its terminal alkyne proton to form a carbon-centred conjugate base and is the weakest acid here. The compound is D, which is listed under answer option B.",
+      "hi": "Har structure mein sabse aasani se nikalne wala proton dekho. B se sulfonic acid ka proton, C se carboxylic acid ka proton aur A se phenolic proton nikalta hai. In teen cases mein negative charge oxygen par hota hai. D mein terminal alkyne ka proton nikalne par carbon-centred conjugate base banta hai, isliye yahan D sabse weak acid hai. Compound D answer option B mein diya hai.",
       "solutionPermission": {
         "evidence": null,
         "reuse": "unclear"
-      },
-      "solutionUrl": "https://www.compasslearning.in/pyq/question/7908/jee-main-2025-general-organic-chemistry",
-      "attribution": "Compass Learning"
+      }
     }
   ],
   "queue": [
