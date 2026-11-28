@@ -155,9 +155,9 @@ function practice(catalog,root){
   function record(q){
     if(selected[q.id]===undefined)return;
     const correct=selected[q.id]===q.answer;
-    data.attempts.push({id:q.id,correct});
+    data.attempts.push({id:q.id,correct,at:Date.now(),subject:q.subject,chapter:q.chapter,demo:!!q.demo});
     if(correct)data.wrong.delete(q.id);else data.wrong.add(q.id);
-    save('attempts',data.attempts);save('wrong',[...data.wrong]);
+    save('attempts',data.attempts);save('wrong',[...data.wrong]);window.dispatchEvent(new Event('swm-progress'));
   }
   function finish(){
     if(finished)return;
