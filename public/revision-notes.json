@@ -1,8 +1,15 @@
 {
   "Physics": {
     "Units and Measurements": [
-      "Dimensions: force [MLT⁻²]; energy [ML²T⁻²].",
-      "For products and powers, maximum fractional errors add with absolute exponents."
+      "Key terms | Physical quantity: measurable property; unit: standard of measurement; dimension: exponent of a base quantity.",
+      "SI base units | Length: m; mass: kg; time: s; current: A; temperature: K; amount: mol; luminous intensity: cd.",
+      "Base dimensions | Length L; mass M; time T; current I; temperature Θ; amount N; luminous intensity J.",
+      "Important formulas | Speed [LT⁻¹]; acceleration [LT⁻²]; force [MLT⁻²]; energy [ML²T⁻²]; power [ML²T⁻³]; pressure [ML⁻¹T⁻²]; density [ML⁻³].",
+      "Dimensional formula | [Q]=[MᵃLᵇTᶜIᵈΘᵉNᶠJᵍ]. Exponents depend on the physical quantity.",
+      "More examples | Momentum and impulse [MLT⁻¹]; angular momentum [ML²T⁻¹]; torque [ML²T⁻²]; viscosity [ML⁻¹T⁻¹]; surface tension [MT⁻²].",
+      "Applications | Check dimensional homogeneity; derive proportionalities; convert units. Cannot determine dimensionless numerical constants.",
+      "Conversions | 1 m=100 cm; 1 kg=1000 g; 1 h=3600 s; 1 N=1 kg·m/s²; 1 J=1 N·m; 1 Pa=1 N/m².",
+      "Errors and significant figures | For Q=AᵃBᵇ, maximum fractional error ≈ |a|ΔA/A+|b|ΔB/B. Addition: least decimal places; multiplication: least significant figures."
     ],
     "Kinematics": [
       "Constant acceleration: v=u+at; s=ut+½at²; v²=u²+2as.",
