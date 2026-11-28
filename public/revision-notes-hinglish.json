@@ -146,5 +146,147 @@
       "Graphs | Intercept aur slope ko units ke saath interpret karo; random error kam karne ke liye readings repeat karo.",
       "Precautions | Parallax avoid karo; zero correction lagao; appropriate significant figures report karo."
     ]
+  },
+  "Chemistry": {
+    "Some Basic Concepts": [
+      "n=m/M; N=nNA; molarity=n/V(L).",
+      "Limiting reagent stoichiometry ke hisaab se sabse kam product deta hai.",
+      "Concentration | Molality=moles solute/kg solvent; mole fraction=component moles/total moles.",
+      "Stoichiometry | Pehle equation balance karo; percentage yield=actual/theoretical×100.",
+      "Composition | Empirical formula simplest ratio deta hai; molecular formula uska integer multiple hai."
+    ],
+    "Atomic Structure": [
+      "λ=h/p; ΔxΔp≥ℏ/2.",
+      "Har shell mein orbitals=n²; maximum electrons=2n².",
+      "Quantum numbers | n shell; l=0…n−1; mₗ=−l…+l; spin ±½.",
+      "Electronic configuration | Aufbau, Pauli aur Hund rules; Cr aur Cu mein common configuration exceptions hain.",
+      "Hydrogen-like ions | En=−13.6Z²/n² eV; downward transition par emission hota hai."
+    ],
+    "Chemical Bonding": [
+      "Formal charge=valence−nonbonding−½bonding electrons.",
+      "Bond order=(bonding−antibonding electrons)/2.",
+      "VSEPR | AX₂ linear; AX₃ trigonal planar; AX₄ tetrahedral; NH₃ pyramidal; H₂O bent.",
+      "Hybridization | sp linear; sp² planar; sp³ tetrahedral electron geometry.",
+      "Polarity | Molecular dipole geometry par depend karta hai; hydrogen bonding boiling point ko affect karti hai."
+    ],
+    "Chemical Thermodynamics": [
+      "ΔU=q+w; expansion work w=−PextΔV.",
+      "ΔG=ΔH−TΔS; constant T,P par ΔG<0 ho to spontaneous.",
+      "Enthalpy | Ideal gas reaction ke liye ΔH=ΔU+ΔngRT; Hess law se reaction enthalpies add kar sakte hain.",
+      "Entropy | Reversible isothermal transfer ke liye ΔS=qrev/T; gases ki entropy aam taur par solids se zyada hoti hai.",
+      "Equilibrium | ΔG°=−RT lnK; ΔG=ΔG°+RT lnQ."
+    ],
+    "Solutions": [
+      "Raoult: pᵢ=xᵢpᵢ°; dilute solutions ke liye π=iCRT.",
+      "ΔTb=iKb m; ΔTf=iKf m.",
+      "Colligative properties | Solute particles ki sankhya par depend karti hain; van't Hoff factor association/dissociation ko account karta hai.",
+      "Henry law | Common NCERT convention mein p=KHx.",
+      "Nonideal solutions | Positive deviation: unlike interactions weaker; negative deviation: unlike interactions stronger."
+    ],
+    "Equilibrium": [
+      "Ideal gases ke liye Kp=Kc(RT)^Δn.",
+      "pH=−log a(H⁺); 25°C par pH+pOH=14; buffer pH≈pKa+log(salt/acid).",
+      "Le Chatelier | Equilibrium imposed change ko oppose karne ke liye shift hota hai; catalyst K nahi badalta.",
+      "Acid–base | Conjugate pair ke liye KaKb=Kw; weak acid mein small dissociation par [H⁺]≈√(KaC).",
+      "Solubility | Pure water mein AB salt ke liye Ksp=s²; common ion aam taur par solubility kam karta hai."
+    ],
+    "Redox and Electrochemistry": [
+      "Oxidation mein electrons lose hote hain; reduction mein gain.",
+      "Ecell=Ecathode−Eanode; ΔG=−nFE; E=E°−RT lnQ/(nF).",
+      "Electrolysis | Deposited mass=molar mass×It/(nF).",
+      "Conductance | G=1/R; conductivity κ=G l/A; consistent units mein molar conductivity=κ/c.",
+      "Cells | Galvanic aur electrolytic dono cells mein anode par oxidation aur cathode par reduction hota hai."
+    ],
+    "Chemical Kinetics": [
+      "First order: ln([A]₀/[A])=kt; t½=ln2/k.",
+      "Arrhenius: k=Ae⁻ᴱᵃ/ᴿᵀ.",
+      "Rate law | Rate=k[A]ᵐ[B]ⁿ; order=m+n; experiment se determine hota hai.",
+      "Zero order | [A]=[A]₀−kt; t½=[A]₀/(2k).",
+      "Activation energy | ln(k₂/k₁)=Ea/R(1/T₁−1/T₂)."
+    ],
+    "Periodicity": [
+      "Period mein aage badhne par atomic radius generally kam aur ionization energy zyada hoti hai.",
+      "Group mein neeche jaane par radius generally badhta hai.",
+      "Trends | Electronegativity generally across badhti aur down kam hoti hai; cations parent atoms se chhote hote hain.",
+      "Isoelectronic species | Nuclear charge badhne par radius kam hota hai.",
+      "Exceptions | Subshell aur pairing effects ke karan first ionization energy Be>B aur N>O."
+    ],
+    "p-Block Elements": [
+      "Inert pair effect heavier p-block elements mein lower oxidation states stabilize kar sakta hai.",
+      "Small size aur high electronegativity ke karan first members aksar alag hote hain.",
+      "Group trends | Group 13 aksar +3, heavier +1; group 14 aksar +4 aur heavier +2.",
+      "Hydrides | NH₃ basic hai; water mein hydrogen halides ki acidity HF se HI tak badhti hai.",
+      "Halogens | F₂ strong oxidant hai; compounds mein fluorine ki oxidation state −1 hoti hai."
+    ],
+    "d- and f-Block Elements": [
+      "Transition metals aam taur par variable oxidation states dikhate hain.",
+      "4f electrons ki poor shielding se lanthanoid contraction hota hai.",
+      "Properties | Unpaired electrons paramagnetism ka karan hain; electronic transitions se kai d-block ions coloured hote hain.",
+      "Magnetic moment | Spin-only μ=√[n(n+2)] BM.",
+      "Oxidants | Permanganate aur dichromate ke reduction products medium par depend karte hain."
+    ],
+    "Coordination Compounds": [
+      "Coordination number donor atoms ki sankhya hai; oxidation state ligand charges se nikalti hai.",
+      "Suitable complexes mein strong-field ligands low-spin configuration favor kar sakte hain.",
+      "Isomerism | Linkage, ionization, coordination, geometrical aur optical isomerism.",
+      "Crystal field | Octahedral mein t₂g, eg se lower hai; tetrahedral splitting reverse hoti hai.",
+      "Naming | Ligands metal se pehle; anionic complex mein metal ka naam -ate par end hota hai; oxidation state Roman numerals mein."
+    ],
+    "Purification and Characterisation": [
+      "Distillation volatility ke basis par separate karta hai; chromatography differential partition/adsorption se.",
+      "Crystallization solubility differences ka use karta hai.",
+      "Methods | Sublimable solids ke liye sublimation; immiscible liquids ke liye separating funnel.",
+      "Chromatography | Rf=distance solute/distance solvent front.",
+      "Element detection | Lassaigne fusion covalent N, S aur halogens ko ionic salts mein convert karta hai."
+    ],
+    "Organic Chemistry Basics": [
+      "Electrophiles electron pairs accept karte hain; nucleophiles donate karte hain.",
+      "Resonance electrons ko delocalize karta hai; inductive effects σ bonds se act karte hain.",
+      "Effects | Hyperconjugation kai carbocations aur substituted alkenes ko stabilize karta hai.",
+      "Intermediates | Carbocations electron deficient; carbanions electron rich; radicals mein unpaired electron hota hai.",
+      "Isomerism | Structural vs stereoisomerism; enantiomers nonsuperimposable mirror images hote hain."
+    ],
+    "Hydrocarbons": [
+      "Alkenes electrophilic addition karte hain; benzene substitution favor karta hai.",
+      "Peroxide anti-Markovnikov addition HBr ke liye hota hai, generally HCl ya HI ke liye nahi.",
+      "Alkanes | Light mein radical halogenation; complete combustion se CO₂ aur H₂O milte hain.",
+      "Alkenes | Hydrogenation, hydration, ozonolysis; typical HX addition mein Markovnikov rule.",
+      "Alkynes | Terminal alkynes weakly acidic; aromaticity ke liye cyclic conjugation aur 4n+2 π electrons chahiye."
+    ],
+    "Halogen Compounds": [
+      "SN2: one-step backside attack; SN1: carbocation intermediate.",
+      "Kam hindered substrates aur strong nucleophiles SN2 favor karte hain.",
+      "Reactions | Suitable alkyl halides mein aqueous KOH substitution aur alcoholic KOH elimination favor karta hai.",
+      "Aryl halides | Resonance aur sp² carbon ordinary SN1/SN2 ko difficult banate hain.",
+      "Stereochemistry | SN2 inversion; SN1 mein aksar partial ya near racemization."
+    ],
+    "Oxygen Compounds": [
+      "Primary alcohol oxidation se aldehyde phir acid mil sakta hai; secondary se ketone.",
+      "Aldol ke liye enolizable carbonyl donor chahiye; Cannizzaro non-enolizable aldehydes mein hota hai.",
+      "Alcohols and phenols | Phenoxide resonance ke karan phenol ordinary alcohol se zyada acidic hai.",
+      "Carbonyl tests | Tollens usually aldehydes ke liye positive; iodoform methyl ketones aur suitable alcohols ke liye.",
+      "Acids | Electron-withdrawing groups carboxylic acid acidity badhate hain; esterification reversible hai."
+    ],
+    "Nitrogen Compounds": [
+      "Amines bases hain; basicity solvent aur structure par depend karti hai.",
+      "Primary aromatic amines 0–5°C par nitrous acid ke saath diazonium salts banate hain.",
+      "Amines | Primary amines ke liye carbylamine test; aniline typical alkylamines se kam basic hai.",
+      "Diazonium | Sandmeyer copper salts se diazonium ko Cl, Br ya CN se replace karta hai.",
+      "Coupling | Diazonium salts activated aromatic rings se couple hokar azo dyes banate hain."
+    ],
+    "Biomolecules": [
+      "Peptide bonds amino acids ko jodte hain; glycosidic bonds sugars ko.",
+      "DNA mein thymine; RNA mein uracil.",
+      "Carbohydrates | Glucose reducing sugar; sucrose nonreducing; starch aur glycogen storage polysaccharides.",
+      "Proteins | Primary sequence; secondary helix/sheet; tertiary folding; denaturation higher structure disrupt karta hai.",
+      "Vitamins | A,D,E,K fat soluble; B,C water soluble."
+    ],
+    "Practical Chemistry": [
+      "Acid–base indicators pH range mein colour badalte hain.",
+      "Qualitative analysis characteristic precipitates, colours aur gas tests use karta hai.",
+      "Salt tests | Carbonate acid ke saath CO₂ release karta hai; chloride white AgCl deta hai jo dilute ammonia mein soluble hai.",
+      "Titration | Equivalence par reacting amounts balanced equation follow karte hain; endpoint indicator change hai.",
+      "Safety | Chemicals kabhi taste mat karo; appropriate protective equipment use karo."
+    ]
   }
 }
