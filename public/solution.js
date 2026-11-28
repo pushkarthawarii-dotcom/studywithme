@@ -1,0 +1,16 @@
+export function hasExplanation(question) {
+  return Boolean(question.steps?.en?.length || question.en);
+}
+
+export function renderExplanation(question, language = 'en') {
+  const escape = (value) => value.replace(/[&<>"']/g, (char) =>
+    ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+  const translated = language === 'hi' && Boolean(question.steps?.hi?.length || question.hi);
+  const key = translated ? 'hi' : 'en';
+  const lang = translated ? 'hi-Latn' : 'en';
+  const steps = question.steps?.[key];
+  if (steps?.length) {
+    return `<ol class="worked-steps" lang="${lang}">${steps.map(step => `<li>${escape(step)}</li>`).join('')}</ol>`;
+  }
+  return question[key] ? `<p class="solution-text" lang="${lang}">${escape(question[key])}</p>` : '';
+}

@@ -1,3 +1,4 @@
+import { hasExplanation, renderExplanation } from '../public/solution.js';
 import { diagram } from '../public/diagram.js';
 import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import demo from '../data/demo.mjs';
@@ -42,12 +43,12 @@ for(const q of questions.filter(q=>!q.demo)){
   const path='/chapters/'+slug(q.exams[0])+'/'+slug(q.subject)+'/'+slug(q.chapter);
   if(!chapters.has(path)) chapters.set(path,[]);
   chapters.get(path).push(q);
-  if(!q.en&&!q.solutionUrl)continue;
-  page('/solutions/'+q.id,q.chapter+' · '+q.exams[0],`<section class="panel"><h1>${esc(q.chapter)}</h1><p>${esc(q.prompt)}</p>${diagram(q.diagram,q.alt)}<p>Official answer: ${esc(q.options[q.answer]||String.fromCharCode(65+q.answer))}</p><div id="publicSolution" data-id="${esc(q.id)}"><section class="solution">${q.en?`<p>${esc(q.en)}</p>`:''}${q.solutionDiagram?`<img class="diagram" src="${esc(q.solutionDiagram)}" alt="${esc(q.solutionAlt)}">`:''}${q.solutionUrl&&!q.en?`<a href="${esc(q.solutionUrl)}">${esc(q.attribution||'Matched solution source')} ↗</a>`:''}</section></div>${ad?`<aside class="notice">Sponsored · <a href="${esc(ad.url)}" rel="sponsored">${esc(ad.label)}</a></aside>`:''}</section>`);
+  if(!hasExplanation(q)&&!q.solutionUrl)continue;
+  page('/solutions/'+q.id,q.chapter+' · '+q.exams[0],`<section class="panel"><h1>${esc(q.chapter)}</h1><p>${esc(q.prompt)}</p>${diagram(q.diagram,q.alt,q.sourcePrompt?'Enlarge question':'Enlarge diagram')}${diagram(q.questionImage,'Original question '+q.officialId,'Enlarge question')}<div id="publicSolution" data-id="${esc(q.id)}"><section class="solution"><h2>Worked solution</h2>${renderExplanation(q)}<p class="solution-answer">Official answer · ${esc(q.questionImage?String(q.answer+1):String.fromCharCode(65+q.answer))}${q.options[q.answer]?" · "+esc(q.options[q.answer]):""}</p>${q.solutionDiagram?`<img class="diagram" src="${esc(q.solutionDiagram)}" alt="${esc(q.solutionAlt)}">`:''}${q.solutionUrl&&!hasExplanation(q)?`<a href="${esc(q.solutionUrl)}">${esc(q.attribution||'Matched solution source')} ↗</a>`:''}</section></div>${ad?`<aside class="notice">Sponsored · <a href="${esc(ad.url)}" rel="sponsored">${esc(ad.label)}</a></aside>`:''}</section>`);
 }
 for(const [path,qs] of chapters) {
-  verifiedChapterPaths.push({path, chapter:qs[0].chapter, exam:qs[0].exams[0], subject:qs[0].subject, count:qs.length});
-  page(path,qs[0].chapter+' · '+qs[0].exams[0],`<h1>${esc(qs[0].chapter)}</h1><p>${esc(qs[0].exams[0])} · ${esc(qs[0].subject)} · ${qs.length} questions</p><a class="button primary" href="/practice?exam=${encodeURIComponent(qs[0].exams[0])}&subject=${encodeURIComponent(qs[0].subject)}&chapter=${encodeURIComponent(qs[0].chapter)}">Practice this chapter</a> <a class="button light" href="/practice?mode=timed&exam=${encodeURIComponent(qs[0].exams[0])}&subject=${encodeURIComponent(qs[0].subject)}&chapter=${encodeURIComponent(qs[0].chapter)}">Timed chapter test</a>${ad?`<aside class="notice">Sponsored · <a href="${esc(ad.url)}" rel="sponsored">${esc(ad.label)}</a></aside>`:''}<ul>${qs.filter(q=>q.en||q.solutionUrl).map(q=>`<li><a href="/solutions/${esc(q.id)}">Solution for question ${esc(q.officialId)}</a></li>`).join('')}</ul>`);
+  verifiedChapterPaths.push({path, chapter:qs[0].chapter, exam:qs[0].exams[0], subject:qs[0].subject, count:qs.length, solved:qs.filter(hasExplanation).length});
+  page(path,qs[0].chapter+' · '+qs[0].exams[0],`<h1>${esc(qs[0].chapter)}</h1><p>${esc(qs[0].exams[0])} · ${esc(qs[0].subject)} · ${qs.length} questions · ${qs.filter(hasExplanation).length} with worked solutions</p><a class="button primary" href="/practice?exam=${encodeURIComponent(qs[0].exams[0])}&subject=${encodeURIComponent(qs[0].subject)}&chapter=${encodeURIComponent(qs[0].chapter)}">Practice this chapter</a> <a class="button light" href="/practice?mode=timed&exam=${encodeURIComponent(qs[0].exams[0])}&subject=${encodeURIComponent(qs[0].subject)}&chapter=${encodeURIComponent(qs[0].chapter)}">Timed chapter test</a>${ad?`<aside class="notice">Sponsored · <a href="${esc(ad.url)}" rel="sponsored">${esc(ad.label)}</a></aside>`:''}<ul>${qs.filter(q=>hasExplanation(q)||q.solutionUrl).map(q=>`<li><a href="/solutions/${esc(q.id)}">Solution for question ${esc(q.officialId)}</a></li>`).join('')}</ul>`);
 }
 const lessonGroups=new Map();
 for(const lesson of verifiedChapterPaths){
@@ -58,7 +59,7 @@ for(const lesson of verifiedChapterPaths){
 page('/chapters','Chapters',`<h1>Practice by chapter</h1><p>Choose a chapter to practice previous-year questions or start a timed test.</p>
 ${[...lessonGroups].sort(([a],[b])=>a.localeCompare(b)).map(([group,lessons])=>`<section class="panel">
   <h2>${esc(group)}</h2>
-  <ul class="catalog-list">${lessons.sort((a,b)=>a.chapter.localeCompare(b.chapter)).map(lesson=>`<li><a href="${esc(lesson.path)}">${esc(lesson.chapter)}</a> · ${lesson.count} ${lesson.count===1?'question':'questions'}</li>`).join('')}</ul>
+  <ul class="catalog-list">${lessons.sort((a,b)=>a.chapter.localeCompare(b.chapter)).map(lesson=>`<li><a href="${esc(lesson.path)}">${esc(lesson.chapter)}</a> · ${lesson.count} ${lesson.count===1?'question':'questions'}${lesson.solved?' · '+lesson.solved+' solved':''}</li>`).join('')}</ul>
 </section>`).join('')}`);
 writeFileSync('dist/sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${indexed.map(p=>`<url><loc>${esc(site+p)}</loc></url>`).join('')}</urlset>`);
 writeFileSync('dist/robots.txt',`User-agent: *\nSitemap: ${site}/sitemap.xml\n`);

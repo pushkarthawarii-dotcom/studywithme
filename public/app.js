@@ -1,3 +1,4 @@
+import { hasExplanation, renderExplanation } from './solution.js';
 import { diagram } from './diagram.js';
 const $=(selector)=>document.querySelector(selector);
 const params=new URLSearchParams(location.search);
@@ -62,13 +63,13 @@ if($('#report')){
   });
 }
 function solution(q){
-  const translated=data.language==='hi';
-  const localized=q.hi||q.en;
-  const state=translated&&q.en&&!q.hi?'<p>Hinglish is pending review. The English explanation is shown below.</p>':'';
-  return `<section class="solution"><strong>${q.demo?'Demo answer':'Official answer'} · ${label(q.answer,q)}${q.options[q.answer]?' · '+escape(q.options[q.answer]):''}</strong>
-    ${q.en?`<div class="tabs" aria-label="Solution language">${[['en','English'],['hi','Hinglish']].map(([key,value])=>`<button class="button light" data-lang="${key}" aria-pressed="${data.language===key}">${value}</button>`).join('')}</div>`:''}
-    ${state}${q.en?`<p lang="${translated&&q.hi?'hi-Latn':'en'}">${escape(translated?localized:q.en)}</p>${diagram(q.solutionDiagram,q.solutionAlt)}`:q.solutionUrl?'':'<p>An explanation is unavailable for this question.</p>'}
-    ${q.solutionUrl&&!q.en?`<p><a href="${escape(q.solutionUrl)}">${escape(q.attribution?'View solution on '+q.attribution:'View matched solution')} ↗</a></p>`:''}
+  const available=hasExplanation(q);
+  const state=data.language==='hi'&&available&&!q.hi&&!q.steps?.hi?'<p>Hinglish is pending review. The English explanation is shown below.</p>':'';
+  return `<section class="solution"><h3>${available?'Worked solution':'Answer review'}</h3>
+    ${available?`<div class="tabs" aria-label="Solution language">${[['en','English'],['hi','Hinglish']].map(([key,value])=>`<button class="button light" data-lang="${key}" aria-pressed="${data.language===key}">${value}</button>`).join('')}</div>`:''}
+    ${state}${available?renderExplanation(q,data.language)+diagram(q.solutionDiagram,q.solutionAlt):q.solutionUrl?'':'<p>Worked solution pending.</p>'}
+    <p class="solution-answer"><strong>${q.demo?'Demo answer':'Official answer'} · ${label(q.answer,q)}${q.options[q.answer]?' · '+escape(q.options[q.answer]):''}</strong>${q.optionDiagrams?.[q.answer]?`<img class="answer-image" src="${escape(q.optionDiagrams[q.answer])}" alt="${escape('Correct option '+label(q.answer,q))}">`:''}</p>
+    ${q.solutionUrl&&!available?`<p><a href="${escape(q.solutionUrl)}">${escape(q.attribution?'View solution on '+q.attribution:'View matched solution')} ↗</a></p>`:''}
     <a href="/report?id=${encodeURIComponent(q.id)}">Report an error</a></section>`;
 }
 function language(container,render){
@@ -101,9 +102,10 @@ function practice(catalog,root){
   const fields=[['exam','Exam'],['year','Year'],['shift','Shift / booklet'],['subject','Subject'],['chapter','Chapter']];
   const filters=Object.fromEntries(fields.map(([key])=>[key,params.get(key)||'']));
   let includeDemo=params.get('demo')==='1';
+  let solvedOnly=params.get('solved')==='1';
   let set=[],current=0,selected={},checked=new Set(),deadline=0,clock,finished=false,revisit=false;
   function values(q,key){return key==='exam'?q.exams:[String(q[key]??'')].filter(Boolean);}
-  function eligible(){return pool.filter(q=>includeDemo||!q.demo||page!=='/practice');}
+  function eligible(){return pool.filter(q=>(includeDemo||!q.demo||page!=='/practice')&&(!solvedOnly||hasExplanation(q)));}
   function results(){return eligible().filter(q=>fields.every(([key])=>!filters[key]||values(q,key).includes(filters[key])));}
   function choices(index){
     const [key]=fields[index];
@@ -118,11 +120,11 @@ function practice(catalog,root){
         if(key==='year')options.reverse();
         return `<label>${title}<select aria-label="${title}" data-filter="${key}"><option value="">All</option>${options.map(val=>`<option ${filters[key]===val?'selected':''}>${escape(val)}</option>`).join('')}</select></label>`;
       }).join('')}</div>
-      ${page==='/practice'?`<label class="demo-toggle"><input id="show-demo" type="checkbox" ${includeDemo?'checked':''}> Include demo questions</label>`:''}
-      <p>${matches.length} available · ${matches.filter(q=>!q.demo).length} previous-year questions${matches.some(q=>q.demo)?' · '+matches.filter(q=>q.demo).length+' demo':''}</p>
+      ${page==='/practice'?`<label class="demo-toggle"><input id="show-demo" type="checkbox" ${includeDemo?'checked':''}> Include demo questions</label><label class="demo-toggle"><input id="solved-only" type="checkbox" ${solvedOnly?'checked':''}> Only questions with worked solutions</label>`:''}
+      <p>${matches.length} available · ${matches.filter(hasExplanation).length} with worked solutions${matches.some(q=>q.demo)?' · '+matches.filter(q=>q.demo).length+' demo':''}</p>
       ${timed?'<label>Time limit<select id="duration"><option value="5">5 minutes</option><option value="10" selected>10 minutes</option><option value="20">20 minutes</option><option value="60">60 minutes</option><option value="180">180 minutes</option></select></label>':''}
-      <div class="actions"><button class="button primary" id="begin" ${matches.length?'':'disabled'}>${timed?'Start test':'Start practice'} →</button><button class="button light" id="reset">Reset filters</button>${page==='/practice'?`<a class="button light" href="/practice?${new URLSearchParams({...Object.fromEntries(Object.entries(filters).filter(([,value])=>value)),...(timed?{}:{mode:'timed'}),...(includeDemo?{demo:'1'}:{})})}">${timed?'Switch to practice':'Use these filters for a timed test'}</a>`:''}</div>
-    </section>${matches.length&&!timed?`<section class="panel"><h2>Questions</h2><ul class="catalog-list">${matches.map((q,i)=>`<li><button class="button light" data-open="${i}">${escape(q.chapter)} · ${q.demo?'Demo':escape(q.officialId)}</button></li>`).join('')}</ul></section>`:!matches.length?'<p>No questions match this set.</p>':''}`;
+      <div class="actions"><button class="button primary" id="begin" ${matches.length?'':'disabled'}>${timed?'Start test':'Start practice'} →</button><button class="button light" id="reset">Reset filters</button>${page==='/practice'?`<a class="button light" href="/practice?${new URLSearchParams({...Object.fromEntries(Object.entries(filters).filter(([,value])=>value)),...(timed?{}:{mode:'timed'}),...(includeDemo?{demo:'1'}:{}),...(solvedOnly?{solved:'1'}:{})})}">${timed?'Switch to practice':'Use these filters for a timed test'}</a>`:''}</div>
+    </section>${matches.length&&!timed?`<section class="panel"><h2>Questions</h2><ul class="catalog-list">${matches.map((q,i)=>`<li><button class="button light" data-open="${i}">${escape(q.chapter)} · ${q.demo?'Demo':escape(q.officialId)}</button>${hasExplanation(q)?'<span class="question-worked">Worked solution</span>':''}</li>`).join('')}</ul></section>`:!matches.length?'<p>No questions match this set.</p>':''}`;
     root.querySelectorAll('[data-filter]').forEach(control=>control.onchange=()=>{
       filters[control.dataset.filter]=control.value;
       const key=control.dataset.filter;
@@ -134,6 +136,7 @@ function practice(catalog,root){
       root.querySelector('[data-filter='+key+']')?.focus();
     });
     if($('#show-demo'))$('#show-demo').onchange=event=>{includeDemo=event.target.checked;catalogView();$('#show-demo').focus();};
+    if($('#solved-only'))$('#solved-only').onchange=event=>{solvedOnly=event.target.checked;catalogView();$('#solved-only').focus();};
     $('#reset').onclick=()=>{fields.forEach(([key])=>filters[key]='');catalogView();};
     $('#begin').onclick=()=>start(matches,0,timed?Number($('#duration').value):0);
     root.querySelectorAll('[data-open]').forEach(button=>button.onclick=()=>start(matches,Number(button.dataset.open),0));

@@ -381,7 +381,22 @@
             "3475771807",
             "3475771808",
             "3475771809"
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "In a geometric progression, a₃a₅ = a₄². Positivity gives a₄ = √729 = 27.",
+                "Let r be the common ratio. Then a₂ = 27/r², and 27/r² + 27 = 111/4, giving r² = 36. Since the terms increase, take r = 6.",
+                "Work backwards: a₃ = 9/2, a₂ = 3/4 and a₁ = 1/8. Their sum is 43/8, so multiplying by 24 gives 129."
+              ],
+              "hi": [
+                "GP mein a₃a₅ = a₄² hota hai. Terms positive hain, toh a₄ = √729 = 27.",
+                "Common ratio r lo. a₂ = 27/r² hai, aur 27/r² + 27 = 111/4 se r² = 36 aata hai. Terms increasing hain, toh r = 6 lo.",
+                "Peechhe jao: a₃ = 9/2, a₂ = 3/4 aur a₁ = 1/8. Sum 43/8 hai, aur 24 se multiply karne par 129 aata hai."
+              ]
+            },
+            "expectedOptionId": "3475771807"
+          }
         },
         {
           "id": "347577532",
@@ -396,8 +411,19 @@
             "8124"
           ],
           "originalSolution": {
-            "english": "The consecutive differences are 2, 8, 14, 20 and 26, so aₙ₊₁ − aₙ = 6n − 4. With a₁ = 1, this gives aₙ = 3n² − 7n + 5.\nAdding n = 1 through 20 gives 3 × 2870 − 7 × 210 + 5 × 20 = 7240.",
-            "hinglish": "Consecutive differences 2, 8, 14, 20 aur 26 hain, isliye aₙ₊₁ − aₙ = 6n − 4. a₁ = 1 se aₙ = 3n² − 7n + 5 milta hai.\nn = 1 se 20 tak jodne par 3 × 2870 − 7 × 210 + 5 × 20 = 7240."
+            "expectedOptionId": "3475771812",
+            "steps": {
+              "en": [
+                "The consecutive differences are 2, 8, 14, 20 and 26, so aₙ₊₁ − aₙ = 6n − 4.",
+                "With a₁ = 1, this gives aₙ = 3n² − 7n + 5.",
+                "Adding n = 1 through 20 gives 3 × 2870 − 7 × 210 + 5 × 20 = 7240."
+              ],
+              "hi": [
+                "Consecutive differences 2, 8, 14, 20 aur 26 hain, isliye aₙ₊₁ − aₙ = 6n − 4.",
+                "a₁ = 1 se aₙ = 3n² − 7n + 5 milta hai.",
+                "n = 1 se 20 tak jodne par 3 × 2870 − 7 × 210 + 5 × 20 = 7240."
+              ]
+            }
           }
         },
         {
@@ -761,8 +787,21 @@
             "40"
           ],
           "originalSolution": {
-            "english": "The common perpendicular is parallel to the x-axis, so the shortest distance is |λ − 1|. Solving |λ − 1| = 3 gives λ₁ = 4 and λ₂ = −2.\nThe closest point to (4, −2, 7) on L₁ is (1, 2, 7). The squared distance is (4 − 1)² + (−2 − 2)² = 25.",
-            "hinglish": "Common perpendicular x-axis ke parallel hai, isliye shortest distance |λ − 1| hai. |λ − 1| = 3 solve karo to λ₁ = 4 aur λ₂ = −2 milte hain.\nL₁ par (4, −2, 7) ke sabse paas (1, 2, 7) hai. Distance ka square (4 − 1)² + (−2 − 2)² = 25 hai."
+            "expectedOptionId": "3475771838",
+            "steps": {
+              "en": [
+                "The common perpendicular is parallel to the x-axis, so the shortest distance is |λ − 1|.",
+                "Solving |λ − 1| = 3 gives λ₁ = 4 and λ₂ = −2.",
+                "The closest point to (4, −2, 7) on L₁ is (1, 2, 7).",
+                "The squared distance is (4 − 1)² + (−2 − 2)² = 25."
+              ],
+              "hi": [
+                "Common perpendicular x-axis ke parallel hai, isliye shortest distance |λ − 1| hai.",
+                "|λ − 1| = 3 solve karo to λ₁ = 4 aur λ₂ = −2 milte hain.",
+                "L₁ par (4, −2, 7) ke sabse paas (1, 2, 7) hai.",
+                "Distance ka square (4 − 1)² + (−2 − 2)² = 25 hai."
+              ]
+            }
           }
         },
         {
@@ -1135,8 +1174,19 @@
             "reuse": "unclear"
           },
           "originalSolution": {
-            "english": "Add the measured masses before rounding: 435.42 g + 226.3 g + 0.125 g = 661.845 g. For addition, the result uses the fewest decimal places among the measurements. The 226.3 g reading has one decimal place, giving 661.8 g.",
-            "hinglish": "Pehle bina round kiye masses jodo: 435.42 g + 226.3 g + 0.125 g = 661.845 g. Addition mein sabse kam decimal places wali measurement dekho. 226.3 g mein ek decimal place hai, isliye result 661.8 g hai."
+            "expectedOptionId": "3475771874",
+            "steps": {
+              "en": [
+                "Add the measured masses before rounding: 435.42 g + 226.3 g + 0.125 g = 661.845 g.",
+                "For addition, the result uses the fewest decimal places among the measurements.",
+                "The 226.3 g reading has one decimal place, giving 661.8 g."
+              ],
+              "hi": [
+                "Pehle bina round kiye masses jodo: 435.42 g + 226.3 g + 0.125 g = 661.845 g.",
+                "Addition mein sabse kam decimal places wali measurement dekho.",
+                "226.3 g mein ek decimal place hai, isliye result 661.8 g hai."
+              ]
+            }
           }
         },
         {
@@ -1195,7 +1245,22 @@
             "3475771876",
             "3475771877",
             "3475771878"
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Use G = Fr²/(m₁m₂) from Newton's law. Its dimensions are M⁻¹L³T⁻², so A pairs with IV.",
+                "Gravitational potential energy has dimensions ML²T⁻², so B pairs with III. Gravitational potential is energy per mass, L²T⁻², so C pairs with II.",
+                "Acceleration has dimensions LT⁻², so D pairs with I. The matching is A–IV, B–III, C–II, D–I."
+              ],
+              "hi": [
+                "Newton law se G = Fr²/(m₁m₂) lo. Dimensions M⁻¹L³T⁻² hain, toh A ka match IV hai.",
+                "Gravitational potential energy ke dimensions ML²T⁻² hain, toh B–III. Gravitational potential energy per mass hai, L²T⁻², toh C–II.",
+                "Acceleration ke dimensions LT⁻² hain, toh D–I. Final matching A–IV, B–III, C–II, D–I hai."
+              ]
+            },
+            "expectedOptionId": "3475771875"
+          }
         },
         {
           "id": "347577553",
@@ -1268,8 +1333,21 @@
             "5 m/s"
           ],
           "originalSolution": {
-            "english": "The hole is 1.6 m − 0.90 m = 0.70 m below the surface. The load adds ΔP = Mg/A = 1000 Pa. Applying Bernoulli with water density 1000 kg/m³ and negligible surface speed gives v² = 2g(0.70 m) + 2ΔP/ρ = 16 m²/s². Hence v = 4 m/s.",
-            "hinglish": "Hole surface se 1.6 m − 0.90 m = 0.70 m neeche hai. Load se extra pressure ΔP = Mg/A = 1000 Pa milta hai. Water density 1000 kg/m³ lo aur surface speed negligible maan kar Bernoulli lagao: v² = 2g(0.70 m) + 2ΔP/ρ = 16 m²/s². Isliye v = 4 m/s."
+            "expectedOptionId": "3475771897",
+            "steps": {
+              "en": [
+                "The hole is 1.6 m − 0.90 m = 0.70 m below the surface.",
+                "The load adds ΔP = Mg/A = 1000 Pa.",
+                "Applying Bernoulli with water density 1000 kg/m³ and negligible surface speed gives v² = 2g(0.70 m) + 2ΔP/ρ = 16 m²/s².",
+                "Hence v = 4 m/s."
+              ],
+              "hi": [
+                "Hole surface se 1.6 m − 0.90 m = 0.70 m neeche hai.",
+                "Load se extra pressure ΔP = Mg/A = 1000 Pa milta hai.",
+                "Water density 1000 kg/m³ lo aur surface speed negligible maan kar Bernoulli lagao: v² = 2g(0.70 m) + 2ΔP/ρ = 16 m²/s².",
+                "Isliye v = 4 m/s."
+              ]
+            }
           }
         },
         {
@@ -1343,8 +1421,21 @@
             "522 K"
           ],
           "originalSolution": {
-            "english": "For adiabatic compression, TV^(γ − 1) is constant. The initial temperature is 300 K. Here γ − 1 = 0.5 and V₁/V₂ = 800/200 = 4, so T₂ = 300 K × √4 = 600 K. The temperature rises by 300 K.",
-            "hinglish": "Adiabatic compression mein TV^(γ − 1) constant rehta hai. Shuru ka temperature 300 K hai. Yahan γ − 1 = 0.5 aur V₁/V₂ = 800/200 = 4 hai. Isliye T₂ = 300 K × √4 = 600 K, aur temperature 300 K badhta hai."
+            "expectedOptionId": "3475771904",
+            "steps": {
+              "en": [
+                "For adiabatic compression, TV^(γ − 1) is constant.",
+                "The initial temperature is 300 K.",
+                "Here γ − 1 = 0.5 and V₁/V₂ = 800/200 = 4, so T₂ = 300 K × √4 = 600 K.",
+                "The temperature rises by 300 K."
+              ],
+              "hi": [
+                "Adiabatic compression mein TV^(γ − 1) constant rehta hai.",
+                "Shuru ka temperature 300 K hai.",
+                "Yahan γ − 1 = 0.5 aur V₁/V₂ = 800/200 = 4 hai.",
+                "Isliye T₂ = 300 K × √4 = 600 K, aur temperature 300 K badhta hai."
+              ]
+            }
           }
         },
         {
@@ -1427,8 +1518,21 @@
             "reuse": "unclear"
           },
           "originalSolution": {
-            "english": "The electric field inside a uniformly charged spherical shell is zero. Its interior potential is therefore constant at the surface value, 120 V, both at the centre and at 5 cm. Outside, the potential varies as 1/r. At 15 cm it is 120 V × 10/15 = 80 V.",
-            "hinglish": "Uniformly charged spherical shell ke andar electric field zero hota hai. Isliye centre aur 5 cm, dono par potential surface ke barabar 120 V hai. Shell ke bahar potential 1/r ke hisaab se badalta hai. 15 cm par 120 V × 10/15 = 80 V milta hai."
+            "expectedOptionId": "3475771925",
+            "steps": {
+              "en": [
+                "The electric field inside a uniformly charged spherical shell is zero.",
+                "Its interior potential is therefore constant at the surface value, 120 V, both at the centre and at 5 cm.",
+                "Outside, the potential varies as 1/r.",
+                "At 15 cm it is 120 V × 10/15 = 80 V."
+              ],
+              "hi": [
+                "Uniformly charged spherical shell ke andar electric field zero hota hai.",
+                "Isliye centre aur 5 cm, dono par potential surface ke barabar 120 V hai.",
+                "Shell ke bahar potential 1/r ke hisaab se badalta hai.",
+                "15 cm par 120 V × 10/15 = 80 V milta hai."
+              ]
+            }
           }
         },
         {
@@ -1569,8 +1673,19 @@
             "reuse": "unclear"
           },
           "originalSolution": {
-            "english": "For light travelling left to right through a biconvex lens in air, take R₁ = +10 cm and R₂ = −15 cm. The lensmaker equation gives 1/12 = (n − 1)(1/10 + 1/15) = (n − 1)/6, with all lengths in cm. Thus n − 1 = 0.5 and n = 1.5.",
-            "hinglish": "Biconvex lens ke liye light left se right ja rahi ho to R₁ = +10 cm aur R₂ = −15 cm lo. Lensmaker equation mein cm use karo: 1/12 = (n − 1)(1/10 + 1/15) = (n − 1)/6. Isliye n − 1 = 0.5 aur n = 1.5."
+            "expectedOptionId": "3475771938",
+            "steps": {
+              "en": [
+                "For light travelling left to right through a biconvex lens in air, take R₁ = +10 cm and R₂ = −15 cm.",
+                "The lensmaker equation gives 1/12 = (n − 1)(1/10 + 1/15) = (n − 1)/6, with all lengths in cm.",
+                "Thus n − 1 = 0.5 and n = 1.5."
+              ],
+              "hi": [
+                "Biconvex lens ke liye light left se right ja rahi ho to R₁ = +10 cm aur R₂ = −15 cm lo.",
+                "Lensmaker equation mein cm use karo: 1/12 = (n − 1)(1/10 + 1/15) = (n − 1)/6.",
+                "Isliye n − 1 = 0.5 aur n = 1.5."
+              ]
+            }
           }
         },
         {
@@ -1876,8 +1991,21 @@
             "375.3 K"
           ],
           "originalSolution": {
-            "english": "Both solutes are nonelectrolytes, so their amounts add to 4 mol of dissolved particles. In 0.500 kg of water, the total molality is 8 mol/kg. The boiling-point elevation is 0.52 K kg mol⁻¹ × 8 mol/kg = 4.16 K. Adding it to 373.15 K gives 377.31 K, approximately 377.3 K.",
-            "hinglish": "Dono solutes nonelectrolytes hain, isliye dissolved particles ka total 4 mol hai. 0.500 kg paani mein total molality 8 mol/kg hai. Boiling point 0.52 K kg mol⁻¹ × 8 mol/kg = 4.16 K badhta hai. 373.15 K mein jodne par 377.31 K, ya lagbhag 377.3 K milta hai."
+            "expectedOptionId": "3475771970",
+            "steps": {
+              "en": [
+                "Both solutes are nonelectrolytes, so their amounts add to 4 mol of dissolved particles.",
+                "In 0.500 kg of water, the total molality is 8 mol/kg.",
+                "The boiling-point elevation is 0.52 K kg mol⁻¹ × 8 mol/kg = 4.16 K.",
+                "Adding it to 373.15 K gives 377.31 K, approximately 377.3 K."
+              ],
+              "hi": [
+                "Dono solutes nonelectrolytes hain, isliye dissolved particles ka total 4 mol hai.",
+                "0.500 kg paani mein total molality 8 mol/kg hai.",
+                "Boiling point 0.52 K kg mol⁻¹ × 8 mol/kg = 4.16 K badhta hai.",
+                "373.15 K mein jodne par 377.31 K, ya lagbhag 377.3 K milta hai."
+              ]
+            }
           }
         },
         {
@@ -2076,8 +2204,21 @@
             "reuse": "unclear"
           },
           "originalSolution": {
-            "english": "After 40 min, A has gone through four half-lives and B through one. Their remaining concentrations are [A]₀/16 and [B]₀/2. Since [A]₀ = 8[B]₀, these are equal. A decays faster than B, so their concentration ratio decreases continuously and reaches 1 only once.",
-            "hinglish": "40 min mein A ki chaar half-lives aur B ki ek half-life poori hoti hai. Bachi concentrations [A]₀/16 aur [B]₀/2 hain. [A]₀ = 8[B]₀ hone se dono barabar hain. A tez decay karta hai, isliye concentration ratio lagataar kam hota hai aur 1 sirf ek baar aata hai."
+            "expectedOptionId": "3475771985",
+            "steps": {
+              "en": [
+                "After 40 min, A has gone through four half-lives and B through one.",
+                "Their remaining concentrations are [A]₀/16 and [B]₀/2.",
+                "Since [A]₀ = 8[B]₀, these are equal.",
+                "A decays faster than B, so their concentration ratio decreases continuously and reaches 1 only once."
+              ],
+              "hi": [
+                "40 min mein A ki chaar half-lives aur B ki ek half-life poori hoti hai.",
+                "Bachi concentrations [A]₀/16 aur [B]₀/2 hain.",
+                "[A]₀ = 8[B]₀ hone se dono barabar hain.",
+                "A tez decay karta hai, isliye concentration ratio lagataar kam hota hai aur 1 sirf ek baar aata hai."
+              ]
+            }
           }
         },
         {
@@ -2344,8 +2485,23 @@
             "figureVerified": true
           },
           "originalSolution": {
-            "english": "Compare the proton each structure loses most readily. B loses a sulfonic acid proton and C a carboxylic acid proton. A loses its phenolic proton. Those three deprotonations place the charge on oxygen. D loses its terminal alkyne proton to form a carbon-centred conjugate base and is the weakest acid here. The compound is D, which is listed under answer option B.",
-            "hinglish": "Har structure mein sabse aasani se nikalne wala proton dekho. B se sulfonic acid ka proton, C se carboxylic acid ka proton aur A se phenolic proton nikalta hai. In teen cases mein negative charge oxygen par hota hai. D mein terminal alkyne ka proton nikalne par carbon-centred conjugate base banta hai, isliye yahan D sabse weak acid hai. Compound D answer option B mein diya hai."
+            "expectedOptionId": "3475772021",
+            "steps": {
+              "en": [
+                "Compare the proton each structure loses most readily.",
+                "B loses a sulfonic acid proton and C a carboxylic acid proton.",
+                "A loses its phenolic proton. Those three deprotonations place the charge on oxygen.",
+                "D loses its terminal alkyne proton to form a carbon-centred conjugate base and is the weakest acid here.",
+                "The compound is D, which is listed under answer option B."
+              ],
+              "hi": [
+                "Har structure mein sabse aasani se nikalne wala proton dekho.",
+                "B se sulfonic acid ka proton, C se carboxylic acid ka proton aur A se phenolic proton nikalta hai.",
+                "In teen cases mein negative charge oxygen par hota hai.",
+                "D mein terminal alkyne ka proton nikalne par carbon-centred conjugate base banta hai, isliye yahan D sabse weak acid hai.",
+                "Compound D answer option B mein diya hai."
+              ]
+            }
           },
           "reviewedVector": "/diagrams/jee-347577592.svg"
         },
@@ -2453,7 +2609,22 @@
             "PS II and the cytochrome b₆f complex",
             "The cytochrome b₆f complex and PS I"
           ],
-          "expectedOption": 3
+          "expectedOption": 3,
+          "originalSolution": {
+            "expectedOptionId": "3",
+            "steps": {
+              "en": [
+                "Follow the electron path immediately after photosystem II loses an electron.",
+                "Plastoquinone accepts electrons from PS II, becomes reduced, and carries them to the cytochrome b₆f complex.",
+                "Plastocyanin carries electrons farther downstream toward PS I, so that later link is not the plastoquinone step."
+              ],
+              "hi": [
+                "Photosystem II ke electron lose karne ke turant baad ka path dekho.",
+                "Plastoquinone PS II se electrons leta hai, reduce hota hai aur unhe cytochrome b₆f complex tak le jaata hai.",
+                "Uske baad PS I ki taraf electrons plastocyanin le jaata hai. Woh alag step hai."
+              ]
+            }
+          }
         },
         {
           "id": "2",
@@ -2509,7 +2680,22 @@
             "A host producing antibodies upon antigen exposure is an example of active immunity.",
             "Direct administration of ready-made antibodies is passive immunity."
           ],
-          "expectedOption": 1
+          "expectedOption": 1,
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "Active immunity happens when the individual's immune system makes its own antibodies after antigen exposure.",
+                "Making and expanding antibody-producing cells takes time, especially on first exposure.",
+                "Passive immunity supplies preformed antibodies immediately. Therefore the statement calling active immunity immediate is the incorrect one."
+              ],
+              "hi": [
+                "Active immunity mein antigen ke contact ke baad body khud antibodies banati hai.",
+                "Antibody banane wale cells ko badhne mein time lagta hai, khaaskar pehle exposure par.",
+                "Passive immunity mein ready-made antibodies milti hain. Isliye active immunity ko immediate kehna galat hai."
+              ]
+            }
+          }
         },
         {
           "id": "5",
@@ -2523,7 +2709,22 @@
             "Mendel",
             "Sutton"
           ],
-          "expectedOption": 2
+          "expectedOption": 2,
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "Sutton and Boveri proposed that chromosomes explain Mendelian inheritance.",
+                "Thomas Hunt Morgan tested this experimentally using fruit flies and observed that the white-eye trait tracked inheritance of the X chromosome.",
+                "Morgan therefore provided the experimental verification asked for."
+              ],
+              "hi": [
+                "Sutton aur Boveri ne chromosomes se Mendelian inheritance explain karne ka theory diya.",
+                "Morgan ne fruit flies par experiment kiya. White-eye trait X chromosome ke saath inherit hota dikha.",
+                "Isliye experimental verification Morgan ne diya."
+              ]
+            }
+          }
         },
         {
           "id": "6",
@@ -2600,7 +2801,22 @@
             "ZIFT and IUT",
             "GIFT and ZIFT"
           ],
-          "expectedOption": 3
+          "expectedOption": 3,
+          "originalSolution": {
+            "expectedOptionId": "3",
+            "steps": {
+              "en": [
+                "Identify what each procedure transfers. ZIFT transfers a zygote or an early embryo into a fallopian tube.",
+                "IUT transfers an embryo beyond the early cleavage stage into the uterus.",
+                "GIFT transfers gametes and ICSI injects sperm into an ovum. The transfer pair asked for is ZIFT and IUT."
+              ],
+              "hi": [
+                "Har procedure mein kya transfer hota hai, dekho. ZIFT zygote ya early embryo ko fallopian tube mein transfer karta hai.",
+                "IUT early cleavage stage ke baad wale embryo ko uterus mein transfer karta hai.",
+                "GIFT gametes transfer karta hai aur ICSI sperm ko ovum mein inject karta hai. Sahi pair ZIFT aur IUT hai."
+              ]
+            }
+          }
         },
         {
           "id": "10",
@@ -2614,7 +2830,22 @@
             "Tyrosine",
             "Glutamic acid"
           ],
-          "expectedOption": 1
+          "expectedOption": 1,
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "Classify the side chains by their groups. Lysine has an extra amino group in its side chain.",
+                "This group accepts a proton and is largely positively charged near physiological pH.",
+                "Valine and tyrosine lack a basic side-chain amino group, while glutamic acid has an acidic side chain. Choose lysine."
+              ],
+              "hi": [
+                "Side chains ke groups dekho. Lysine ki side chain mein ek extra amino group hai.",
+                "Yeh group proton accept karta hai aur physiological pH par zyada tar positive hota hai.",
+                "Valine aur tyrosine mein basic side-chain amino group nahi hai, aur glutamic acid acidic hai. Lysine choose karo."
+              ]
+            }
+          }
         },
         {
           "id": "11",
@@ -2628,7 +2859,22 @@
             "Oxygen binding to haemoglobin depends mainly on the partial pressure of oxygen.",
             "The partial pressure of CO₂ can affect oxygen binding to haemoglobin."
           ],
-          "expectedOption": 1
+          "expectedOption": 1,
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "In the alveoli, high pO₂ and low pCO₂ favour oxygen loading onto haemoglobin.",
+                "Increasing H⁺ lowers pH and reduces haemoglobin's oxygen affinity, shifting the dissociation curve right.",
+                "Higher H⁺ therefore favours oxygen release, so the statement that it favours oxyhaemoglobin formation is incorrect."
+              ],
+              "hi": [
+                "Alveoli mein high pO₂ aur low pCO₂ haemoglobin par oxygen loading ko favour karte hain.",
+                "H⁺ badhne se pH girta hai, haemoglobin ki oxygen affinity kam hoti hai aur dissociation curve right shift hota hai.",
+                "Isliye H⁺ badhne par oxygen release favour hota hai. Oxyhaemoglobin formation wali statement galat hai."
+              ]
+            }
+          }
         },
         {
           "id": "12",
@@ -2642,7 +2888,22 @@
             "Starch and cellulose",
             "Amylopectin and glycogen"
           ],
-          "expectedOption": 4
+          "expectedOption": 4,
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "Floridean starch is the storage carbohydrate in red algae.",
+                "Its structure is a branched glucose polymer. Of the options, amylopectin and glycogen are both branched glucose storage polysaccharides.",
+                "That structural similarity selects amylopectin and glycogen."
+              ],
+              "hi": [
+                "Floridean starch red algae ka storage carbohydrate hai.",
+                "Yeh branched glucose polymer hai. Options mein amylopectin aur glycogen dono branched glucose storage polysaccharides hain.",
+                "Isliye structural match amylopectin aur glycogen hai."
+              ]
+            }
+          }
         },
         {
           "id": "13",
@@ -2698,7 +2959,22 @@
             "Gonorrhoea, syphilis and genital herpes",
             "Gonorrhoea, malaria and genital herpes"
           ],
-          "expectedOption": 3
+          "expectedOption": 3,
+          "originalSolution": {
+            "expectedOptionId": "3",
+            "steps": {
+              "en": [
+                "Check each group for diseases transmitted by sexual contact.",
+                "Gonorrhoea and syphilis are bacterial sexually transmitted infections, and genital herpes is a viral one.",
+                "Malaria and filariasis are vector-borne, and cancer is not itself a sexually transmitted infection. Only the gonorrhoea–syphilis–herpes group qualifies."
+              ],
+              "hi": [
+                "Har group mein sexually transmitted infections dekho.",
+                "Gonorrhoea aur syphilis bacterial STIs hain aur genital herpes viral STI hai.",
+                "Malaria aur filariasis vectors se failte hain aur cancer khud STI nahi hai. Sirf gonorrhoea–syphilis–herpes wala group sahi hai."
+              ]
+            }
+          }
         },
         {
           "id": "16",
@@ -2740,7 +3016,22 @@
             247.32,
             562.68,
             341.28
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "3",
+            "steps": {
+              "en": [
+                "Ray florets are the outer florets of a sunflower head.",
+                "Sunflower florets have an epigynous arrangement: other floral parts arise above the ovary.",
+                "The ovary is therefore inferior, option 3."
+              ],
+              "hi": [
+                "Ray florets sunflower head ke outer florets hain.",
+                "Sunflower mein epigynous arrangement hai: baaki floral parts ovary ke upar se nikalte hain.",
+                "Isliye ovary inferior hai, option 3."
+              ]
+            }
+          }
         },
         {
           "id": "18",
@@ -2866,7 +3157,22 @@
             490.68,
             305.28,
             618.84
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "Bilateral symmetry means one plane divides the animal into mirrored halves. Acoelomate means there is no body cavity between gut and body wall.",
+                "Flatworms in Platyhelminthes meet both conditions. Annelids have a true coelom, and aschelminths have a pseudocoelom.",
+                "Choose Platyhelminthes, option 4."
+              ],
+              "hi": [
+                "Bilateral symmetry mein ek plane animal ko mirrored halves mein divide karta hai. Acoelomate mein gut aur body wall ke beech body cavity nahi hoti.",
+                "Platyhelminthes ke flatworms dono conditions meet karte hain. Annelids mein true coelom aur aschelminths mein pseudocoelom hota hai.",
+                "Platyhelminthes, option 4, choose karo."
+              ]
+            }
+          }
         },
         {
           "id": "24",
@@ -3013,7 +3319,22 @@
             191.16,
             305.28,
             296.28
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "A glycoprotein or glycolipid contains an attached carbohydrate group.",
+                "The Golgi apparatus modifies and sorts proteins and lipids received from the endoplasmic reticulum, including by adding or processing their carbohydrate groups.",
+                "Therefore Golgi bodies are the expected site, option 1."
+              ],
+              "hi": [
+                "Glycoprotein ya glycolipid mein attached carbohydrate group hota hai.",
+                "Golgi apparatus ER se aaye proteins aur lipids ko modify aur sort karta hai. Unke carbohydrate groups bhi add ya process karta hai.",
+                "Isliye expected site Golgi bodies hai, option 1."
+              ]
+            }
+          }
         },
         {
           "id": "31",
@@ -3055,7 +3376,22 @@
             406.08,
             305.28,
             511.2
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "The question asks for abundance across animals, including their connective tissues.",
+                "Collagen is the major structural protein in connective tissues such as skin, tendons and bone matrix.",
+                "Its widespread occurrence makes collagen the most abundant animal protein listed, option 4."
+              ],
+              "hi": [
+                "Question poore animal ki abundance poochta hai, connective tissues bhi count hote hain.",
+                "Collagen skin, tendons aur bone matrix jaise connective tissues ka major structural protein hai.",
+                "Itni widespread presence ki wajah se collagen, option 4, sahi hai."
+              ]
+            }
+          }
         },
         {
           "id": "33",
@@ -3076,7 +3412,22 @@
             513.36,
             305.28,
             618.84
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "The synaptonemal complex forms when homologous chromosomes pair in zygotene.",
+                "It is present during pachytene, when crossing over occurs.",
+                "In diplotene it disassembles. The homologues begin to separate but remain attached at chiasmata, so choose option 1."
+              ],
+              "hi": [
+                "Zygotene mein homologous chromosomes pair karte hain aur synaptonemal complex banta hai.",
+                "Pachytene mein complex present rehta hai aur crossing over hota hai.",
+                "Diplotene mein complex dissolve hota hai. Homologues separate hone lagte hain lekin chiasmata par jude rehte hain. Option 1 choose karo."
+              ]
+            }
+          }
         },
         {
           "id": "34",
@@ -3265,7 +3616,22 @@
             644.04,
             305.28,
             730.08
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "Penguins are birds and dolphins are mammals, so their lineages are distinct.",
+                "Swimming imposes similar functional demands, and both lineages independently evolved flipper-like structures.",
+                "Independent adaptation to a similar environment is convergent evolution, option 4."
+              ],
+              "hi": [
+                "Penguins birds hain aur dolphins mammals, toh unki lineages alag hain.",
+                "Swimming ki functional demands similar hain, isliye dono lineages ne independently flipper-like structures evolve kiye.",
+                "Similar environment mein independent adaptation convergent evolution hai, option 4."
+              ]
+            }
+          }
         },
         {
           "id": "43",
@@ -3433,7 +3799,22 @@
             313.2,
             305.28,
             414.72
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "Population attributes describe one population, such as its birth rate, death rate and sex ratio.",
+                "Species interaction describes a relationship between species, such as competition or predation.",
+                "It is therefore the item that is not a population attribute, option 2."
+              ],
+              "hi": [
+                "Population attributes ek population ko describe karte hain, jaise birth rate, death rate aur sex ratio.",
+                "Species interaction species ke beech ka relation hai, jaise competition ya predation.",
+                "Isliye yeh population attribute nahi hai, option 2."
+              ]
+            }
+          }
         },
         {
           "id": "51",
@@ -3475,7 +3856,22 @@
             520.2,
             305.28,
             610.56
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "The P wave represents atrial depolarisation.",
+                "The QRS complex is the main electrical signal from rapid ventricular depolarisation. Atrial repolarisation is normally masked by it.",
+                "Ventricular repolarisation is the T wave. For QRS choose option 1."
+              ],
+              "hi": [
+                "P wave atrial depolarisation dikhati hai.",
+                "QRS complex rapid ventricular depolarisation ka signal hai. Atrial repolarisation aam taur par iske andar mask ho jaati hai.",
+                "T wave ventricular repolarisation hai. QRS ke liye option 1 choose karo."
+              ]
+            }
+          }
         },
         {
           "id": "53",
@@ -3517,7 +3913,22 @@
             83.52,
             562.68,
             187.56
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "Substrate-level phosphorylation directly couples a reaction to nucleotide phosphorylation.",
+                "In one turn of the citric acid cycle this occurs in the succinyl-CoA to succinate step, yielding one GTP or ATP equivalent.",
+                "Other energy-conserving steps generate reduced cofactors, not a second directly phosphorylated nucleotide. Choose one, option 4."
+              ],
+              "hi": [
+                "Substrate-level phosphorylation mein reaction se directly nucleotide phosphorylate hota hai.",
+                "Citric acid cycle ke ek turn mein yeh succinyl-CoA se succinate wali step par hota hai. Ek GTP ya ATP equivalent milta hai.",
+                "Baaki energy-conserving steps reduced cofactors deti hain. Seedha phosphorylation ek hi baar hota hai, option 4."
+              ]
+            }
+          }
         },
         {
           "id": "55",
@@ -3538,7 +3949,22 @@
             189.72,
             562.68,
             405.0
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Match malonate with inhibition of catalytic activity, and collagen with peptide bonds because it is a protein.",
+                "Chitin is a structural component of fungal cell walls. The remaining textbook pairing is ricin with the listed secondary metabolite category.",
+                "The resulting sequence is (ii), (iv), (iii), (i), option 3."
+              ],
+              "hi": [
+                "Malonate ka match catalytic activity ke inhibition se hai. Collagen protein hai, isliye uska match peptide bonds se hai.",
+                "Chitin fungal cell walls ka structural component hai. Textbook classification mein baaki match ricin ka listed secondary metabolite category se hai.",
+                "Sequence (ii), (iv), (iii), (i) hai, option 3."
+              ]
+            },
+            "expectedOptionId": "3"
+          }
         },
         {
           "id": "56",
@@ -3580,7 +4006,22 @@
             624.96,
             562.68,
             727.56
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "G₁ is the growth phase before DNA replication begins.",
+                "A cell that exits the cycle for quiescence branches from G₁ into G₀ instead of entering S phase.",
+                "The departure is therefore from the end of G₁, option 4."
+              ],
+              "hi": [
+                "G₁ DNA replication se pehle wala growth phase hai.",
+                "Quiescence mein jaane wala cell S phase ke bajay G₁ se G₀ mein chala jaata hai.",
+                "Isliye exit G₁ ke end se hota hai, option 4."
+              ]
+            }
+          }
         },
         {
           "id": "58",
@@ -3601,7 +4042,22 @@
             83.52,
             305.28,
             184.32
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "Nicotine, strychnine and caffeine are secondary metabolites rather than the main compounds required for growth.",
+                "These compounds can deter or harm herbivores and other organisms that attack the plant.",
+                "Their role among the choices is defence action, option 1."
+              ],
+              "hi": [
+                "Nicotine, strychnine aur caffeine secondary metabolites hain. Yeh basic growth ke main compounds nahi hain.",
+                "Yeh compounds plant ko khane ya attack karne wale organisms ko deter ya harm kar sakte hain.",
+                "Options mein inka role defence action hai, option 1."
+              ]
+            }
+          }
         },
         {
           "id": "59",
@@ -3615,7 +4071,22 @@
             "Before ovulation",
             "At the time of copulation"
           ],
-          "expectedOption": 2
+          "expectedOption": 2,
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "At ovulation, the secondary oocyte is arrested in metaphase II.",
+                "Sperm entry at fertilisation triggers completion of meiosis II, forming the ovum and a second polar body.",
+                "This occurs during fertilisation, before the male and female pronuclei unite, so choose the fertilisation option."
+              ],
+              "hi": [
+                "Ovulation ke waqt secondary oocyte metaphase II mein ruka hota hai.",
+                "Fertilisation mein sperm entry meiosis II complete karwati hai. Ovum aur second polar body bante hain.",
+                "Yeh male aur female pronuclei ke unite hone se pehle, fertilisation ke dauran hota hai. Fertilisation wala option choose karo."
+              ]
+            }
+          }
         },
         {
           "id": "60",
@@ -3671,7 +4142,22 @@
             "Salvinia",
             "Pteris"
           ],
-          "expectedOption": 2
+          "expectedOption": 2,
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "A strobilus is a compact cluster of spore-bearing structures.",
+                "Equisetum forms terminal strobili whose sporangiophores carry sporangia.",
+                "Among the options, the plant with these cones is Equisetum."
+              ],
+              "hi": [
+                "Strobilus spore-bearing structures ka compact cluster hota hai.",
+                "Equisetum mein tip par strobili bante hain, jinke sporangiophores par sporangia hote hain.",
+                "Options mein cones wala plant Equisetum hai."
+              ]
+            }
+          }
         },
         {
           "id": "63",
@@ -3706,7 +4192,22 @@
             "Gross primary productivity is always lower.",
             "Gross primary productivity is always higher."
           ],
-          "expectedOption": 4
+          "expectedOption": 4,
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "Gross primary productivity (GPP) counts all organic matter produced by photosynthesis per unit time.",
+                "Producers consume part of that production through respiration R. The remainder is NPP = GPP − R.",
+                "Since producer respiration uses some of the production, GPP is greater than NPP."
+              ],
+              "hi": [
+                "Gross primary productivity (GPP) ek time interval mein photosynthesis ki poori production hai.",
+                "Producers respiration R mein uska kuch hissa use karte hain. Baaki NPP = GPP − R hai.",
+                "Respiration mein kuch production kharch hoti hai, isliye GPP, NPP se zyada hai."
+              ]
+            }
+          }
         },
         {
           "id": "65",
@@ -3790,7 +4291,22 @@
             83.52,
             305.28,
             182.52
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "3",
+            "steps": {
+              "en": [
+                "A fibrous root system is made up of many similarly sized roots instead of one dominant primary root.",
+                "These roots arise from the base of the stem, as in many monocots.",
+                "Lateral roots branch off existing roots, while prop roots are a support modification. Choose fibrous roots, option 3."
+              ],
+              "hi": [
+                "Fibrous root system mein ek dominant primary root ke badle bahut saari similar-size roots hoti hain.",
+                "Yeh stem ke base se nikalti hain, jaise kai monocots mein.",
+                "Lateral roots existing roots ki branches hoti hain aur prop roots support deti hain. Fibrous roots, option 3, choose karo."
+              ]
+            }
+          }
         },
         {
           "id": "69",
@@ -3804,7 +4320,22 @@
             "Squamous epithelial cells",
             "Columnar epithelial cells"
           ],
-          "expectedOption": 4
+          "expectedOption": 4,
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "The lining of the intestine includes simple columnar epithelial cells.",
+                "Some of those cells specialise in secreting mucus and develop the shape of a goblet.",
+                "These goblet cells are therefore modified columnar epithelial cells."
+              ],
+              "hi": [
+                "Intestine ki lining mein simple columnar epithelial cells hote hain.",
+                "Kuch cells mucus secrete karne ke liye specialise hote hain aur goblet jaisi shape lete hain.",
+                "Isliye goblet cells modified columnar epithelial cells hain."
+              ]
+            }
+          }
         },
         {
           "id": "70",
@@ -3825,7 +4356,22 @@
             285.48,
             305.28,
             395.64
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "The Montreal Protocol was adopted in 1987 to protect stratospheric ozone.",
+                "It controls the production and consumption of ozone-depleting substances, including CFCs.",
+                "Of the choices, the release of ozone-depleting substances is the relevant issue, option 4."
+              ],
+              "hi": [
+                "Montreal Protocol 1987 mein stratospheric ozone ko protect karne ke liye adopt hua.",
+                "Yeh CFCs jaise ozone-depleting substances ki production aur consumption control karta hai.",
+                "Diye options mein ozone-depleting substances ki emission relevant hai, option 4."
+              ]
+            }
+          }
         },
         {
           "id": "71",
@@ -3860,7 +4406,22 @@
             "Chitin, cholesterol",
             "Glycerol, trypsin"
           ],
-          "expectedOption": 2
+          "expectedOption": 2,
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "A glycosidic bond links sugar residues. Inulin is a fructose polymer, so it contains glycosidic linkages.",
+                "A peptide bond links amino acids. Insulin consists of amino-acid chains, so it contains peptide bonds.",
+                "The order required is carbohydrate then protein: inulin, insulin."
+              ],
+              "hi": [
+                "Glycosidic bond sugar residues ko jodta hai. Inulin fructose polymer hai, isliye ismein glycosidic linkages hain.",
+                "Peptide bond amino acids ko jodta hai. Insulin amino-acid chains se bana hai, isliye ismein peptide bonds hain.",
+                "Required order carbohydrate phir protein hai: inulin, insulin."
+              ]
+            }
+          }
         },
         {
           "id": "73",
@@ -3902,7 +4463,22 @@
             321.12,
             562.68,
             445.32
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "Convert the spacing per base pair: 0.34 nm = 0.34 × 10⁻⁹ m.",
+                "Multiply by 6.6 × 10⁹ base pairs: length ≈ 0.34 × 6.6 m = 2.244 m.",
+                "The nearest listed length is 2.2 m, option 1."
+              ],
+              "hi": [
+                "Har base pair ka spacing convert karo: 0.34 nm = 0.34 × 10⁻⁹ m.",
+                "6.6 × 10⁹ base pairs se multiply karo: length ≈ 0.34 × 6.6 m = 2.244 m.",
+                "Closest listed length 2.2 m hai, option 1."
+              ]
+            }
+          }
         },
         {
           "id": "75",
@@ -3916,7 +4492,22 @@
             "Brinjal",
             "Mustard"
           ],
-          "expectedOption": 2
+          "expectedOption": 2,
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "In a perigynous flower, the other floral parts arise around the ovary from the rim of a cup-shaped receptacle.",
+                "In the textbook classification, this arrangement gives a half-inferior ovary.",
+                "Plum is the perigynous example here. Sunflower has an inferior ovary, while brinjal and mustard have superior ovaries."
+              ],
+              "hi": [
+                "Perigynous flower mein baaki floral parts cup-shaped receptacle ke rim se ovary ke aas-paas nikalte hain.",
+                "Textbook classification mein is arrangement ko half-inferior ovary kehte hain.",
+                "Yahan plum perigynous hai. Sunflower ki ovary inferior hai, aur brinjal aur mustard ki superior hai."
+              ]
+            }
+          }
         },
         {
           "id": "76",
@@ -3937,7 +4528,22 @@
             528.84,
             562.68,
             635.04
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "Interphase proceeds through G₁, S and G₂.",
+                "During G₁ the cell is metabolically active and grows. DNA replication starts later, in S phase.",
+                "Nuclear division is part of M phase, so the growth-without-replication statement is correct, option 1."
+              ],
+              "hi": [
+                "Interphase mein G₁, S aur G₂ hote hain.",
+                "G₁ mein cell metabolically active hota hai aur grow karta hai. DNA replication baad mein S phase mein start hota hai.",
+                "Nuclear division M phase mein hota hai. Growth-without-replication wala option 1 sahi hai."
+              ]
+            }
+          }
         },
         {
           "id": "77",
@@ -4294,7 +4900,22 @@
             424.44,
             562.68,
             538.2
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "A photon ejects an electron only when its frequency is at least the threshold frequency ν₀.",
+                "The new frequency is (1.5ν₀)/2 = 0.75ν₀, which is below threshold.",
+                "Doubling intensity supplies more sub-threshold photons. There is no photoelectric current, option 2."
+              ],
+              "hi": [
+                "Electron eject karne ke liye photon frequency kam se kam threshold ν₀ honi chahiye.",
+                "New frequency (1.5ν₀)/2 = 0.75ν₀ hai, jo threshold se kam hai.",
+                "Intensity double karne se sub-threshold photons badhte hain. Photoelectric current zero hai, option 2."
+              ]
+            }
+          }
         },
         {
           "id": "94",
@@ -4371,7 +4992,22 @@
             "Metals",
             "Insulators only"
           ],
-          "expectedOption": 2
+          "expectedOption": 2,
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "A negative temperature coefficient means resistance falls as temperature rises.",
+                "In semiconductors and insulators, heating can increase available charge carriers, so the resistance falls in this classification.",
+                "Ordinary metals instead show increasing resistance on heating. Select insulators and semiconductors."
+              ],
+              "hi": [
+                "Negative temperature coefficient ka matlab temperature badhne par resistance girta hai.",
+                "Semiconductors aur insulators mein heating se available charge carriers badh sakte hain, jisse is classification mein resistance girta hai.",
+                "Ordinary metals mein heating se resistance badhta hai. Insulators aur semiconductors choose karo."
+              ]
+            }
+          }
         },
         {
           "id": "98",
@@ -4385,7 +5021,22 @@
             "The base, emitter and collector have the same doping concentration.",
             "The base, emitter and collector have the same size."
           ],
-          "expectedOption": 2
+          "expectedOption": 2,
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "In active operation, the emitter injects carriers into the base through the forward-biased emitter junction.",
+                "A thin, lightly doped base minimises recombination before the carriers reach the reverse-biased collector junction.",
+                "Thus most injected carriers are collected, making a thin and lightly doped base the required statement."
+              ],
+              "hi": [
+                "Active operation mein forward-biased emitter junction carriers ko base mein inject karta hai.",
+                "Thin aur lightly doped base recombination kam karta hai, taaki carriers reverse-biased collector junction tak pahunch sakein.",
+                "Isliye zyada tar injected carriers collect hote hain. Thin aur lightly doped base wali statement sahi hai."
+              ]
+            }
+          }
         },
         {
           "id": "99",
@@ -4399,7 +5050,22 @@
             "0.01 mm",
             "0.25 mm"
           ],
-          "expectedOption": 1
+          "expectedOption": 1,
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "The screw pitch is the linear travel in one complete turn.",
+                "One turn covers all 50 circular divisions. So least count = pitch/50.",
+                "Pitch = 50 × 0.01 mm = 0.50 mm."
+              ],
+              "hi": [
+                "Screw ka pitch ek poore turn ka linear travel hai.",
+                "Ek turn mein circular scale ki 50 divisions cover hoti hain. Isliye least count = pitch/50.",
+                "Pitch = 50 × 0.01 mm = 0.50 mm."
+              ]
+            }
+          }
         },
         {
           "id": "100",
@@ -4413,7 +5079,22 @@
             "π rad",
             "3π/2 rad"
           ],
-          "expectedOption": 3
+          "expectedOption": 3,
+          "originalSolution": {
+            "expectedOptionId": "3",
+            "steps": {
+              "en": [
+                "In simple harmonic motion, the restoring acceleration is a = −ω²x.",
+                "The minus sign puts acceleration opposite displacement at every nonzero displacement.",
+                "They are half a cycle apart. The phase difference is π rad."
+              ],
+              "hi": [
+                "Simple harmonic motion mein restoring acceleration a = −ω²x hai.",
+                "Minus sign ka matlab nonzero displacement par acceleration opposite direction mein hai.",
+                "Dono half cycle apart hain. Phase difference π rad hai."
+              ]
+            }
+          }
         },
         {
           "id": "101",
@@ -4427,7 +5108,22 @@
             "6.28 × 10⁻⁴ T",
             "3.14 × 10⁻⁴ T"
           ],
-          "expectedOption": 3
+          "expectedOption": 3,
+          "originalSolution": {
+            "expectedOptionId": "3",
+            "steps": {
+              "en": [
+                "Find turns per metre: n = 100/0.50 m = 200 m⁻¹.",
+                "For a long solenoid the central field is B = μ₀nI.",
+                "Substitute B = (4π × 10⁻⁷)(200)(2.5) T = 6.28 × 10⁻⁴ T."
+              ],
+              "hi": [
+                "Turns per metre nikalo: n = 100/0.50 m = 200 m⁻¹.",
+                "Long solenoid ke centre par B = μ₀nI hota hai.",
+                "Values rakho: B = (4π × 10⁻⁷)(200)(2.5) T = 6.28 × 10⁻⁴ T."
+              ]
+            }
+          }
         },
         {
           "id": "102",
@@ -4441,7 +5137,22 @@
             "360 m",
             "340 m"
           ],
-          "expectedOption": 2
+          "expectedOption": 2,
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "Take downward as positive. The initial velocity is 20 m/s, the final velocity is 80 m/s, and a = 10 m/s².",
+                "Use v² = u² + 2ah and rearrange to h = (v² − u²)/(2a).",
+                "Substitute h = (80² − 20²)/(2 × 10) m = 300 m."
+              ],
+              "hi": [
+                "Downward direction positive lo. u = 20 m/s, v = 80 m/s aur a = 10 m/s² hai.",
+                "v² = u² + 2ah lagao aur h = (v² − u²)/(2a) nikalo.",
+                "h = (80² − 20²)/(2 × 10) m = 300 m."
+              ]
+            }
+          }
         },
         {
           "id": "103",
@@ -4455,7 +5166,22 @@
             "470 kΩ, 5%",
             "47 kΩ, 10%"
           ],
-          "expectedOption": 2
+          "expectedOption": 2,
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "The first two colour bands give the digits: yellow is 4, violet is 7.",
+                "Brown is the multiplier 10¹, so R = 47 × 10 Ω = 470 Ω.",
+                "Gold is the tolerance band and means ±5%."
+              ],
+              "hi": [
+                "Pehli do bands digits deti hain: yellow 4 hai, violet 7 hai.",
+                "Brown multiplier 10¹ hai, toh R = 47 × 10 Ω = 470 Ω.",
+                "Gold tolerance band hai, jiska matlab ±5% hai."
+              ]
+            }
+          }
         },
         {
           "id": "104",
@@ -4511,7 +5237,22 @@
             "Isothermal",
             "Adiabatic"
           ],
-          "expectedOption": 4
+          "expectedOption": 4,
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "The gas expands into the evacuated cylinder, so it does no work against an external pressure.",
+                "The enclosure is thermally insulated, so no heat crosses its boundary and Q = 0.",
+                "The zero heat transfer classifies the process as adiabatic free expansion. An ideal gas also ends at its original temperature, but insulation determines the process classification here."
+              ],
+              "hi": [
+                "Gas evacuated cylinder mein expand karti hai, isliye external pressure ke against work nahi hota.",
+                "System thermally insulated hai, toh boundary se heat transfer nahi hota aur Q = 0 hai.",
+                "Zero heat transfer ki wajah se yeh adiabatic free expansion hai. Ideal gas ka final temperature bhi shuru ke barabar hota hai, lekin yahan classification insulation se aati hai."
+              ]
+            }
+          }
         },
         {
           "id": "107",
@@ -4525,7 +5266,22 @@
             "Hydrogen atom",
             "Singly ionised helium (He⁺)"
           ],
-          "expectedOption": 2
+          "expectedOption": 2,
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "The basic Bohr model applies to a one-electron atom or ion.",
+                "Hydrogen, deuterium and He⁺ each have one electron.",
+                "Neon has ten electrons, and removing one leaves nine. The model is therefore invalid for Ne⁺."
+              ],
+              "hi": [
+                "Basic Bohr model one-electron atom ya ion par apply hota hai.",
+                "Hydrogen, deuterium aur He⁺ mein ek-ek electron hai.",
+                "Neon mein das electrons hote hain. Ek hatane par nau bachte hain, isliye Ne⁺ par basic model apply nahi hota."
+              ]
+            }
+          }
         },
         {
           "id": "108",
@@ -4544,8 +5300,19 @@
           "reviewedVector": "/diagrams/neet-2020-f1-108.svg",
           "promptAlt": "The 4 kg mass hangs on the left and the 6 kg mass hangs lower on the right, with a string passing over the pulley.",
           "originalSolution": {
-            "english": "The heavier mass descends and the lighter mass rises. The net force along the motion is (6 − 4)g. Both masses accelerate, so divide by 6 + 4 to get a = 2g/10 = g/5.",
-            "hinglish": "6 kg ka mass neeche aur 4 kg ka mass upar jaata hai. Motion ki direction mein net force (6 − 4)g hai. Dono masses accelerate karte hain, isliye 6 + 4 se divide karo: a = 2g/10 = g/5."
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "The heavier mass descends and the lighter mass rises.",
+                "The net force along the motion is (6 − 4)g.",
+                "Both masses accelerate, so divide by 6 + 4 to get a = 2g/10 = g/5."
+              ],
+              "hi": [
+                "6 kg ka mass neeche aur 4 kg ka mass upar jaata hai.",
+                "Motion ki direction mein net force (6 − 4)g hai.",
+                "Dono masses accelerate karte hain, isliye 6 + 4 se divide karo: a = 2g/10 = g/5."
+              ]
+            }
           }
         },
         {
@@ -4560,7 +5327,22 @@
             "Zero",
             "0.5 N/C"
           ],
-          "expectedOption": 3
+          "expectedOption": 3,
+          "originalSolution": {
+            "expectedOptionId": "3",
+            "steps": {
+              "en": [
+                "The electric field is the negative gradient of the potential, E = −∇V.",
+                "Every point has the same V = 5 V, so the potential gradient is zero.",
+                "The field magnitude is 0 N/C. The region's volume does not affect this result."
+              ],
+              "hi": [
+                "Electric field potential ka negative gradient hai, E = −∇V.",
+                "Har point par V = 5 V same hai, toh potential gradient zero hai.",
+                "Field magnitude 0 N/C hai. Region ka volume is calculation ko change nahi karta."
+              ]
+            }
+          }
         },
         {
           "id": "110",
@@ -4707,7 +5489,22 @@
             168.48,
             305.28,
             264.24
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "Gravity at distance r from Earth's centre follows the inverse-square law.",
+                "At height R/2 the distance from the centre is 3R/2. Relative to surface weight the factor is [R/(3R/2)]² = 4/9.",
+                "The new weight is 72 × 4/9 = 32 N, option 4."
+              ],
+              "hi": [
+                "Earth ke centre se distance r par gravity inverse-square law follow karti hai.",
+                "Height R/2 par centre se distance 3R/2 hai. Surface weight ke comparison mein factor [R/(3R/2)]² = 4/9 hai.",
+                "New weight 72 × 4/9 = 32 N hai, option 4."
+              ]
+            }
+          }
         },
         {
           "id": "117",
@@ -4749,7 +5546,22 @@
             623.52,
             305.28,
             726.84
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "The fringe spacing is β = λD/d.",
+                "In this arrangement λ is unchanged, D becomes 2D, and d becomes d/2.",
+                "The new spacing is λ(2D)/(d/2) = 4λD/d = 4β, option 1."
+              ],
+              "hi": [
+                "Fringe spacing β = λD/d hoti hai.",
+                "Yahan λ same hai, D se 2D aur d se d/2 ho raha hai.",
+                "New spacing λ(2D)/(d/2) = 4λD/d = 4β hai, option 1."
+              ]
+            }
+          }
         },
         {
           "id": "119",
@@ -4917,7 +5729,22 @@
             308.88,
             305.28,
             423.0
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "For a plane wave in vacuum, E = cB and c² = 1/(μ₀ε₀).",
+                "The electric energy density is ε₀E²/2. Substituting E = cB converts it to B²/(2μ₀), the magnetic energy density.",
+                "The contributions are equal, giving 1:1, option 4."
+              ],
+              "hi": [
+                "Vacuum ki plane wave mein E = cB aur c² = 1/(μ₀ε₀) hai.",
+                "Electric energy density ε₀E²/2 hai. E = cB rakhne par B²/(2μ₀) milta hai, jo magnetic energy density hai.",
+                "Dono contributions equal hain, ratio 1:1 hai, option 4."
+              ]
+            }
+          }
         },
         {
           "id": "127",
@@ -5001,7 +5828,22 @@
             413.64,
             562.68,
             519.12
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "Reverse bias pulls majority carriers away from the p–n junction.",
+                "This leaves a wider region of uncovered fixed ions, increasing the depletion width.",
+                "Forward bias reduces the width. Select reverse bias only, option 4."
+              ],
+              "hi": [
+                "Reverse bias majority carriers ko p–n junction se door kheenchta hai.",
+                "Isse uncovered fixed ions ka region aur wide ho jaata hai, toh depletion width badhti hai.",
+                "Forward bias width kam karta hai. Sirf reverse bias, option 4, choose karo."
+              ]
+            }
+          }
         },
         {
           "id": "131",
@@ -5274,7 +6116,22 @@
             83.52,
             305.28,
             214.92
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Compare the side chains, since all four amino acids have the same type of α-amino group.",
+                "Lysine has an additional basic amino group on its side chain that can accept a proton.",
+                "Tyrosine, serine and alanine lack that extra amino group. Choose lysine, option 2."
+              ],
+              "hi": [
+                "Side chains compare karo, kyunki chaaron amino acids mein same type ka α-amino group hai.",
+                "Lysine ki side chain mein extra basic amino group hai jo proton accept kar sakta hai.",
+                "Tyrosine, serine aur alanine mein yeh extra amino group nahi hai. Lysine, option 2, choose karo."
+              ]
+            },
+            "expectedOptionId": "2"
+          }
         },
         {
           "id": "144",
@@ -5358,7 +6215,22 @@
             376.56,
             562.68,
             507.24
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "For a fixed sample mass, moles of atoms equal mass divided by the atomic molar mass. For O₂, count both atoms in each molecule, giving 1/16 mol of atoms per gram.",
+                "For Li, Ag and Mg the amounts per gram are 1/7, 1/108 and 1/24 mol respectively.",
+                "The largest is 1/7 mol. Lithium has the most atoms in 1 g, option 2."
+              ],
+              "hi": [
+                "Fixed sample mass par atoms ke moles = mass/atomic molar mass. O₂ ke har molecule mein dono atoms count karo, toh ek gram mein 1/16 mol atoms hain.",
+                "Li, Ag aur Mg ke liye per gram amounts 1/7, 1/108 aur 1/24 mol hain.",
+                "1/7 mol sabse zyada hai. 1 g lithium mein sabse zyada atoms hain, option 2."
+              ]
+            }
+          }
         },
         {
           "id": "148",
@@ -5421,7 +6293,22 @@
             498.96,
             305.28,
             589.68
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "In paper chromatography, water retained by the cellulose fibres acts as an important stationary phase.",
+                "The solvent travels up the paper and solutes distribute between the travelling and stationary phases according to their affinities.",
+                "This mechanism is partition chromatography, option 4."
+              ],
+              "hi": [
+                "Paper chromatography mein cellulose fibres mein ruka water important stationary phase hai.",
+                "Solvent paper par move karta hai. Solutes apni affinities ke hisaab se moving aur stationary phases ke beech distribute hote hain.",
+                "Yeh mechanism partition chromatography hai, option 4."
+              ]
+            }
+          }
         },
         {
           "id": "151",
@@ -5442,7 +6329,22 @@
             591.84,
             305.28,
             727.2
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "Convert the masses to moles: n(N₂) = 7/28 = 0.25 mol and n(Ar) = 8/40 = 0.20 mol.",
+                "The nitrogen mole fraction is 0.25/(0.25 + 0.20) = 5/9.",
+                "By Dalton's law p(N₂) = (5/9) × 27 bar = 15 bar, option 1."
+              ],
+              "hi": [
+                "Mass ko moles mein convert karo: n(N₂) = 7/28 = 0.25 mol aur n(Ar) = 8/40 = 0.20 mol.",
+                "Nitrogen ka mole fraction 0.25/(0.25 + 0.20) = 5/9 hai.",
+                "Dalton's law se p(N₂) = (5/9) × 27 bar = 15 bar, option 1."
+              ]
+            }
+          }
         },
         {
           "id": "152",
@@ -5547,7 +6449,22 @@
             534.96,
             562.68,
             626.4
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "Combining two chlorine atoms forms a Cl–Cl bond and releases energy, so ΔH < 0.",
+                "Two moles of gas-phase atoms become one mole of gas-phase molecules, reducing the number of independent particles.",
+                "The entropy change is negative too. Choose ΔH < 0 and ΔS < 0, option 2."
+              ],
+              "hi": [
+                "Do chlorine atoms milkar Cl–Cl bond banate hain aur energy release hoti hai, toh ΔH < 0.",
+                "Do moles gas-phase atoms se ek mole gas-phase molecules bante hain. Independent particles kam hote hain.",
+                "Entropy change bhi negative hai. ΔH < 0 aur ΔS < 0 wala option 2 choose karo."
+              ]
+            }
+          }
         },
         {
           "id": "157",
@@ -5582,7 +6499,22 @@
             "Hydrogen gas",
             "Oxygen gas"
           ],
-          "expectedOption": 4
+          "expectedOption": 4,
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "The anode is where oxidation occurs. Platinum serves as an inert electrode.",
+                "In dilute sulfuric acid, water is oxidised at the anode: 2H₂O → O₂ + 4H⁺ + 4e⁻.",
+                "The anode product is oxygen gas. Hydrogen is produced at the cathode."
+              ],
+              "hi": [
+                "Anode par oxidation hota hai. Platinum inert electrode hai.",
+                "Dilute sulfuric acid mein anode par water oxidise hota hai: 2H₂O → O₂ + 4H⁺ + 4e⁻.",
+                "Anode product oxygen gas hai. Hydrogen cathode par banta hai."
+              ]
+            }
+          }
         },
         {
           "id": "159",
@@ -5596,7 +6528,22 @@
             "Carbon monoxide forms carboxyhaemoglobin.",
             "Carbon monoxide reduces the oxygen-carrying capacity of blood."
           ],
-          "expectedOption": 1
+          "expectedOption": 1,
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "Carbon monoxide forms during incomplete combustion and binds to haemoglobin, producing carboxyhaemoglobin.",
+                "Haemoglobin binds CO much more strongly than it binds oxygen, so this reduces the blood's oxygen-carrying capacity.",
+                "The statement claiming that carboxyhaemoglobin is less stable than oxyhaemoglobin is therefore incorrect."
+              ],
+              "hi": [
+                "Carbon monoxide incomplete combustion mein banta hai aur haemoglobin se bind hokar carboxyhaemoglobin banata hai.",
+                "Haemoglobin CO ko oxygen se kaafi strongly bind karta hai, isliye blood ki oxygen-carrying capacity girti hai.",
+                "Carboxyhaemoglobin ko oxyhaemoglobin se kam stable kehna galat hai."
+              ]
+            }
+          }
         },
         {
           "id": "160",
@@ -5610,7 +6557,22 @@
             "1",
             "2"
           ],
-          "expectedOption": 3
+          "expectedOption": 3,
+          "originalSolution": {
+            "expectedOptionId": "3",
+            "steps": {
+              "en": [
+                "At the cathode, Ca²⁺ + 2e⁻ → Ca. Each mole of calcium needs 2 mol of electrons.",
+                "The amount of calcium required is 20 g/(40 g mol⁻¹) = 0.50 mol.",
+                "Electrons required = 2 × 0.50 = 1 mol, so the charge is 1 faraday."
+              ],
+              "hi": [
+                "Cathode par Ca²⁺ + 2e⁻ → Ca hota hai. Ek mole calcium ke liye 2 mol electrons chahiye.",
+                "Calcium ki amount 20 g/(40 g mol⁻¹) = 0.50 mol hai.",
+                "Required electrons = 2 × 0.50 = 1 mol. Charge 1 faraday hai."
+              ]
+            }
+          }
         },
         {
           "id": "161",
@@ -5645,7 +6607,22 @@
             "+4 to +4",
             "0 to +4"
           ],
-          "expectedOption": 1
+          "expectedOption": 1,
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "In CH₄, each H has oxidation number +1. Charge balance gives x + 4 = 0, so carbon is −4.",
+                "In CCl₄, each Cl has oxidation number −1. Charge balance gives x − 4 = 0, so carbon is +4.",
+                "Carbon's oxidation number therefore changes from −4 to +4."
+              ],
+              "hi": [
+                "CH₄ mein har H ka oxidation number +1 hai. Charge balance se x + 4 = 0, toh carbon −4 hai.",
+                "CCl₄ mein har Cl ka oxidation number −1 hai. x − 4 = 0 se carbon +4 hai.",
+                "Toh carbon ka oxidation number −4 se +4 hota hai."
+              ]
+            }
+          }
         },
         {
           "id": "163",
@@ -5659,7 +6636,22 @@
             "n-Hexane",
             "2,3-Dimethylbutane"
           ],
-          "expectedOption": 1
+          "expectedOption": 1,
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "Wurtz coupling of two molecules of the same alkyl halide gives a symmetrical alkane with an even carbon count.",
+                "Making n-heptane requires coupling two different alkyl groups, such as propyl and butyl.",
+                "The two groups also undergo self-coupling, giving a mixture. That is why n-heptane is not obtained in good yield by this method."
+              ],
+              "hi": [
+                "Same alkyl halide ke do molecules ki Wurtz coupling se even carbon count wala symmetrical alkane milta hai.",
+                "n-Heptane ke liye propyl aur butyl jaise do alag alkyl groups jodne padte hain.",
+                "Dono groups khud se bhi couple karte hain, jisse mixture aata hai. Isliye n-heptane good yield mein nahi milta."
+              ]
+            }
+          }
         },
         {
           "id": "164",
@@ -5673,7 +6665,22 @@
             "β-D-glucose and α-D-fructose",
             "α-D-glucose and β-D-glucose"
           ],
-          "expectedOption": 1
+          "expectedOption": 1,
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "Sucrose has an α-D-glucose residue and a β-D-fructose residue joined through their anomeric carbons.",
+                "Hydrolysis cleaves that glycosidic linkage, releasing glucose and fructose in a 1:1 molar ratio.",
+                "Choose the glucose–fructose pair in option A. The free sugars can subsequently mutarotate in water."
+              ],
+              "hi": [
+                "Sucrose mein α-D-glucose aur β-D-fructose residues apne anomeric carbons se jude hain.",
+                "Hydrolysis glycosidic linkage todta hai, jisse glucose aur fructose 1:1 molar ratio mein milte hain.",
+                "Option A ka glucose–fructose pair choose karo. Free sugars baad mein paani mein mutarotate kar sakte hain."
+              ]
+            }
+          }
         },
         {
           "id": "165",
@@ -5708,7 +6715,22 @@
             "Both MgCl₂ and CaCl₂",
             "Only NaCl"
           ],
-          "expectedOption": 4
+          "expectedOption": 4,
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "Hydrogen chloride supplies additional Cl⁻ to the solution.",
+                "The added common ion reduces the solubility of sodium chloride in this mixture. Calcium and magnesium chlorides are more soluble under the stated separation conditions.",
+                "The crystallising compound is NaCl."
+              ],
+              "hi": [
+                "Hydrogen chloride solution mein extra Cl⁻ deta hai.",
+                "Added common ion se is mixture mein NaCl ki solubility kam hoti hai. Di gayi separation conditions mein calcium aur magnesium chlorides zyada soluble rehte hain.",
+                "Isliye NaCl crystallise hota hai."
+              ]
+            }
+          }
         },
         {
           "id": "167",
@@ -5897,7 +6919,22 @@
             83.52,
             305.28,
             214.2
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "An O–O linkage is a peroxide linkage.",
+                "Peroxodisulfuric acid, H₂S₂O₈, has two sulfur-containing groups connected through an –O–O– bridge.",
+                "Pyrosulfuric acid has a single oxygen bridge instead. Choose peroxodisulfuric acid, option 1."
+              ],
+              "hi": [
+                "O–O linkage peroxide linkage hai.",
+                "Peroxodisulfuric acid H₂S₂O₈ mein do sulfur-containing groups –O–O– bridge se jude hain.",
+                "Pyrosulfuric acid mein single oxygen bridge hota hai. Peroxodisulfuric acid, option 1, choose karo."
+              ]
+            }
+          }
         },
         {
           "id": "176",
@@ -5939,7 +6976,22 @@
             401.4,
             305.28,
             529.2
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "3",
+            "steps": {
+              "en": [
+                "Natural rubber is produced by plants and has the repeat structure cis-1,4-polyisoprene.",
+                "Polybutadiene and the listed copolymers are synthetic rubbers.",
+                "The natural polymer among the options is cis-1,4-polyisoprene, option 3."
+              ],
+              "hi": [
+                "Natural rubber plants banate hain aur iska repeat structure cis-1,4-polyisoprene hai.",
+                "Polybutadiene aur listed copolymers synthetic rubbers hain.",
+                "Options mein natural polymer cis-1,4-polyisoprene hai, option 3."
+              ]
+            }
+          }
         },
         {
           "id": "178",
@@ -5960,7 +7012,22 @@
             531.36,
             305.28,
             729.72
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "3",
+            "steps": {
+              "en": [
+                "In a BCC cell the atoms touch along the body diagonal through the centre.",
+                "The diagonal length is √3a and spans four atomic radii, so 4r = √3a.",
+                "With a = 288 pm, r = √3 × 288/4 pm = 72√3 pm ≈ 124.7 pm, option 3."
+              ],
+              "hi": [
+                "BCC cell mein atoms centre se jaane wali body diagonal par touch karte hain.",
+                "Diagonal ki length √3a hai aur ismein chaar atomic radii aate hain, toh 4r = √3a.",
+                "a = 288 pm rakhne par r = √3 × 288/4 pm = 72√3 pm ≈ 124.7 pm, option 3."
+              ]
+            }
+          }
         },
         {
           "id": "179",
@@ -6034,7 +7101,22 @@
             "176",
             "194",
             "187"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "6952781022",
+            "steps": {
+              "en": [
+                "Factor β² − α² = (β − α)(β + α). Dividing by √11 gives β + α = 3i.",
+                "Use 4αβ = (β + α)² − (β − α)² = −9 − 11 = −20, so αβ = −5.",
+                "Then β³ − α³ = (β − α)[(β + α)² − αβ] = √11(−9 + 5) = −4√11. Squaring gives 176."
+              ],
+              "hi": [
+                "β² − α² = (β − α)(β + α) factor karo. √11 se divide karne par β + α = 3i.",
+                "4αβ = (β + α)² − (β − α)² = −9 − 11 = −20, isliye αβ = −5.",
+                "Phir β³ − α³ = (β − α)[(β + α)² − αβ] = √11(−9 + 5) = −4√11. Square 176 hai."
+              ]
+            }
+          }
         },
         {
           "id": "695278302",
@@ -6047,7 +7129,22 @@
             "12860",
             "15220",
             "19780"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "6952781027",
+            "steps": {
+              "en": [
+                "Find the nth term from the sum: aₙ = Sₙ − Sₙ₋₁ = 3(2n − 1) + 5 = 6n + 2.",
+                "Square it: (6n + 2)² = 36n² + 24n + 4.",
+                "For n = 1 to 10, Σn = 55 and Σn² = 385. The sum is 36 × 385 + 24 × 55 + 4 × 10 = 15,220."
+              ],
+              "hi": [
+                "Sum se nth term nikalo: aₙ = Sₙ − Sₙ₋₁ = 3(2n − 1) + 5 = 6n + 2.",
+                "Square karo: (6n + 2)² = 36n² + 24n + 4.",
+                "n = 1 se 10 tak Σn = 55 aur Σn² = 385. Sum 36 × 385 + 24 × 55 + 4 × 10 = 15,220 hai."
+              ]
+            }
+          }
         },
         {
           "id": "695278303",
@@ -6221,7 +7318,22 @@
             "6952781038",
             "6952781039",
             "6952781040"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "6952781038",
+            "steps": {
+              "en": [
+                "Split each term using 1/[n(n+1)(n+2)] = ½[1/(n(n+1)) − 1/((n+1)(n+2))].",
+                "On summing from n = 1 to 10, the internal terms cancel. The remaining sum is ½[1/(1×2) − 1/(11×12)].",
+                "Multiply by 528: 264(1/2 − 1/132) = 130."
+              ],
+              "hi": [
+                "Har term split karo: 1/[n(n+1)(n+2)] = ½[1/(n(n+1)) − 1/((n+1)(n+2))].",
+                "n = 1 se 10 tak jodne par beech ke terms cancel. Baaki sum ½[1/(1×2) − 1/(11×12)] hai.",
+                "528 se multiply karo: 264(1/2 − 1/132) = 130."
+              ]
+            }
+          }
         },
         {
           "id": "695278306",
@@ -6466,7 +7578,22 @@
             "10",
             "12",
             "9"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "6952781059",
+            "steps": {
+              "en": [
+                "Complete the squares to write the circle as (x − 3)² + (y − 4)² = 4. Its centre is C = (3, 4) and its radius is 2.",
+                "The parabola becomes y = −(x + 3)² − 4. Its vertex is V = (−3, −4), so CV = √(6² + 8²) = 10.",
+                "The farthest point lies on the ray from V through C, beyond C by one radius. Its distance from V is 10 + 2 = 12."
+              ],
+              "hi": [
+                "Squares complete karo: circle (x − 3)² + (y − 4)² = 4 hai. Centre C = (3, 4) aur radius 2 hai.",
+                "Parabola y = −(x + 3)² − 4 hai. Vertex V = (−3, −4), isliye CV = √(6² + 8²) = 10.",
+                "Sabse door point V se C ki ray par C ke aage ek radius door hai. V se distance 10 + 2 = 12 hai."
+              ]
+            }
+          }
         },
         {
           "id": "695278311",
@@ -6479,7 +7606,22 @@
             "27",
             "36",
             "48"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "6952781064",
+            "steps": {
+              "en": [
+                "The perpendicular from P = (3, 5) to x + y = 4 goes in direction (1, 1). Subtracting (2, 2) gives its foot M = (1, 3).",
+                "In an equilateral triangle the orthocentre is also the centroid, so it lies two-thirds of the way from P to M.",
+                "Its coordinate sum is 8 + (2/3)(4 − 8) = 16/3. Multiplying by 9 gives 48."
+              ],
+              "hi": [
+                "P = (3, 5) se x + y = 4 par perpendicular direction (1, 1) hai. (2, 2) subtract karne par foot M = (1, 3).",
+                "Equilateral triangle ka orthocentre centroid bhi hai. Woh P se M ki taraf two-thirds distance par hai.",
+                "Coordinate sum 8 + (2/3)(4 − 8) = 16/3 hai. 9 se multiply karne par 48 milta hai."
+              ]
+            }
+          }
         },
         {
           "id": "695278312",
@@ -6492,7 +7634,22 @@
             "−60",
             "−75",
             "−84"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "6952781067",
+            "steps": {
+              "en": [
+                "Set t = cos x, so −1 ≤ t ≤ 1 and sin²x = 1 − t². The expression becomes p = −3t² + 12t.",
+                "Its derivative with respect to t is 12 − 6t, which is positive throughout [−1, 1]. Thus the range runs from p(−1) = −15 to p(1) = 9.",
+                "There are 25 integers in this interval. Their sum is 25(−15 + 9)/2 = −75."
+              ],
+              "hi": [
+                "t = cos x lo, toh −1 ≤ t ≤ 1 aur sin²x = 1 − t². Expression p = −3t² + 12t ban jaata hai.",
+                "t ke respect mein derivative 12 − 6t hai, jo [−1, 1] par positive hai. Range p(−1) = −15 se p(1) = 9 tak hai.",
+                "Interval mein 25 integers hain. Sum 25(−15 + 9)/2 = −75 hai."
+              ]
+            }
+          }
         },
         {
           "id": "695278313",
@@ -7014,7 +8171,22 @@
             "6952781107",
             "6952781108",
             "6952781109"
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "The Vernier zero lies to the right of the main-scale zero when the jaws close, so the zero error is positive.",
+                "For the given standard Vernier, the least count is one main-scale division divided by ten: 1 mm/10 = 0.1 mm.",
+                "The seventh Vernier mark coincides. The zero error is +7 × 0.1 mm = +0.7 mm = +0.07 cm."
+              ],
+              "hi": [
+                "Jaws close hone par Vernier zero main-scale zero ke right mein hai, isliye zero error positive hai.",
+                "Diye gaye standard Vernier ka least count ek main-scale division divided by ten hai: 1 mm/10 = 0.1 mm.",
+                "Seventh Vernier mark coincide karta hai. Zero error +7 × 0.1 mm = +0.7 mm = +0.07 cm hai."
+              ]
+            },
+            "expectedOptionId": "6952781108"
+          }
         },
         {
           "id": "695278327",
@@ -7072,7 +8244,22 @@
             "6952781111",
             "6952781112",
             "6952781113"
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Resistance is voltage divided by current. From voltage as energy per charge, [R] = ML²T⁻³A⁻².",
+                "For an ideal LC circuit, the angular frequency is 1/√(LC). Therefore [√(LC)] = T.",
+                "Dividing R by √(LC) gives ML²T⁻⁴A⁻², the required dimensions."
+              ],
+              "hi": [
+                "Resistance voltage divided by current hai. Voltage energy per charge se [R] = ML²T⁻³A⁻² milta hai.",
+                "Ideal LC circuit ki angular frequency 1/√(LC) hai. Isliye [√(LC)] = T.",
+                "R ko √(LC) se divide karne par ML²T⁻⁴A⁻² milta hai, jo required dimensions hain."
+              ]
+            },
+            "expectedOptionId": "6952781110"
+          }
         },
         {
           "id": "695278328",
@@ -7085,7 +8272,22 @@
             "0.25%",
             "0.50%",
             "0.75%"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "6952781115",
+            "steps": {
+              "en": [
+                "Let d = h = 16 km and R = 6400 km. Near the surface, g at depth d is approximately g₀(1 − d/R).",
+                "At height h, use g₀[R/(R + h)]² ≈ g₀(1 − 2h/R).",
+                "The decrease between the two points is approximately g₀(2h − d)/R. As a percentage of g₀ this is 16/6400 × 100 = 0.25%."
+              ],
+              "hi": [
+                "d = h = 16 km aur R = 6400 km lo. Surface ke paas depth d par g lagbhag g₀(1 − d/R) hai.",
+                "Height h par g₀[R/(R + h)]² ≈ g₀(1 − 2h/R) lagao.",
+                "Dono points ke beech g mein decrease lagbhag g₀(2h − d)/R hai. g₀ ke percentage mein 16/6400 × 100 = 0.25%."
+              ]
+            }
+          }
         },
         {
           "id": "695278331",
@@ -7388,7 +8590,22 @@
             "0.67",
             "0.82",
             "0.75"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "6952781151",
+            "steps": {
+              "en": [
+                "For a fixed capacitance, the plate charge is Q = CV.",
+                "The displacement current equals the charging current, so I = dQ/dt = C dV/dt.",
+                "Hence dV/dt = 4.0/(6 × 10⁻⁶) V/s ≈ 0.67 × 10⁶ V/s. Thus α ≈ 0.67."
+              ],
+              "hi": [
+                "Fixed capacitance ke liye plate charge Q = CV hai.",
+                "Displacement current charging current ke barabar hai, toh I = dQ/dt = C dV/dt.",
+                "dV/dt = 4.0/(6 × 10⁻⁶) V/s ≈ 0.67 × 10⁶ V/s. Isliye α ≈ 0.67."
+              ]
+            }
+          }
         },
         {
           "id": "695278339",
@@ -7401,7 +8618,22 @@
             "2 μm",
             "2.4 μm",
             "2.88 μm"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "6952781159",
+            "steps": {
+              "en": [
+                "Young's fringe width is β = λD/d, where D and d are the screen distance and slit separation.",
+                "The geometry is unchanged. In a medium of refractive index n, wavelength becomes λ/n because the frequency stays fixed.",
+                "Fringe width therefore becomes 2.4 μm/1.2 = 2.0 μm."
+              ],
+              "hi": [
+                "Young experiment mein fringe width β = λD/d hai, jahan D screen distance aur d slit separation hai.",
+                "Geometry same hai. Refractive index n wale medium mein frequency same rehti hai aur wavelength λ/n ho jaati hai.",
+                "New fringe width 2.4 μm/1.2 = 2.0 μm hai."
+              ]
+            }
+          }
         },
         {
           "id": "695278340",
@@ -7414,7 +8646,22 @@
             "30°",
             "28°",
             "58°"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "6952781163",
+            "steps": {
+              "en": [
+                "The prism refractive index is n = c/v = (3.00 × 10⁸)/(2.12 × 10⁸) ≈ √2.",
+                "For an equilateral prism A = 60°. At minimum deviation, r = A/2 = 30°, so sin i = n sin r ≈ √2/2 and i ≈ 45°.",
+                "The minimum deviation is δₘ = 2i − A = 90° − 60° = 30°."
+              ],
+              "hi": [
+                "Prism ka refractive index n = c/v = (3.00 × 10⁸)/(2.12 × 10⁸) ≈ √2.",
+                "Equilateral prism mein A = 60°. Minimum deviation par r = A/2 = 30°, isliye sin i = n sin r ≈ √2/2 aur i ≈ 45°.",
+                "Minimum deviation δₘ = 2i − A = 90° − 60° = 30°."
+              ]
+            }
+          }
         },
         {
           "id": "695278341",
@@ -7427,7 +8674,22 @@
             "4.68",
             "5.68",
             "2.68"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "6952781168",
+            "steps": {
+              "en": [
+                "The photon energy is E = hc/λ = (6.62 × 10⁻³⁴)(3 × 10⁸)/(331 × 10⁻⁹) J = 6.00 × 10⁻¹⁹ J.",
+                "The stopping potential gives Kₘₐₓ = eVₛ = (1.6 × 10⁻¹⁹)(0.2) J = 0.32 × 10⁻¹⁹ J.",
+                "Use φ = E − Kₘₐₓ to get 5.68 × 10⁻¹⁹ J, so α = 5.68."
+              ],
+              "hi": [
+                "Photon energy E = hc/λ = (6.62 × 10⁻³⁴)(3 × 10⁸)/(331 × 10⁻⁹) J = 6.00 × 10⁻¹⁹ J.",
+                "Stopping potential se Kₘₐₓ = eVₛ = (1.6 × 10⁻¹⁹)(0.2) J = 0.32 × 10⁻¹⁹ J.",
+                "φ = E − Kₘₐₓ lagao. 5.68 × 10⁻¹⁹ J milta hai, isliye α = 5.68."
+              ]
+            }
+          }
         },
         {
           "id": "695278342",
@@ -7614,7 +8876,22 @@
             "B < A < E < C < D",
             "E < C < D < B < A",
             "E < B < A < D < C"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "6952781198",
+            "steps": {
+              "en": [
+                "Use the (n + l) rule for the stated many-electron atom. Smaller n + l gives lower energy, with smaller n breaking ties.",
+                "Compute the sums: A = 5, B = 4, C = 7, D = 6 and E = 3. They are all different, so no tie-break is needed.",
+                "Sorting those values gives E < B < A < D < C."
+              ],
+              "hi": [
+                "Diye gaye many-electron atom ke liye (n + l) rule lagao. Chhota n + l lower energy deta hai, aur tie mein chhota n pehle aata hai.",
+                "Sums nikalo: A = 5, B = 4, C = 7, D = 6 aur E = 3. Sab alag hain, isliye tie-break nahi chahiye.",
+                "Values sort karne par E < B < A < D < C milta hai."
+              ]
+            }
+          }
         },
         {
           "id": "695278353",
@@ -7685,7 +8962,22 @@
             "0.032",
             "0.867",
             "0.967"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "6952781206",
+            "steps": {
+              "en": [
+                "Take 100 g of the solution. It contains 10 g of urea and 90 g of water.",
+                "Molar masses are 60 g/mol for urea, CO(NH₂)₂, and 18 g/mol for H₂O. Hence nᵤᵣₑₐ = 1/6 mol and nwater = 5 mol.",
+                "Water's mole fraction is 5/(5 + 1/6) = 30/31 ≈ 0.9677. The closest listed value is 0.967."
+              ],
+              "hi": [
+                "100 g solution lo. Usmein 10 g urea aur 90 g water hai.",
+                "CO(NH₂)₂ ka molar mass 60 g/mol aur H₂O ka 18 g/mol hai. Toh nᵤᵣₑₐ = 1/6 mol aur nwater = 5 mol.",
+                "Water ka mole fraction 5/(5 + 1/6) = 30/31 ≈ 0.9677 hai. Options mein closest 0.967 hai."
+              ]
+            }
+          }
         },
         {
           "id": "695278355",
@@ -8759,7 +10051,22 @@
             "69112118",
             "69112119",
             "69112120"
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "A contains numbers congruent to 1 modulo 5 up to 501, and B contains numbers congruent to 2 modulo 7 up to 499.",
+                "The common numbers satisfy x = 16 + 35k. Divisibility by 3 gives 1 + 2k ≡ 0 modulo 3, so k ≡ 1 modulo 3.",
+                "Within the shared bounds the numbers are 51, 156, 261, 366 and 471. There are five."
+              ],
+              "hi": [
+                "A mein numbers modulo 5 par 1 hain aur 501 tak jaate hain. B mein modulo 7 par 2 hain aur 499 tak jaate hain.",
+                "Common numbers x = 16 + 35k hain. 3 se divisibility ke liye 1 + 2k ≡ 0 modulo 3, toh k ≡ 1 modulo 3.",
+                "Dono sets ki range mein 51, 156, 261, 366 aur 471 aate hain. Total paanch hain."
+              ]
+            },
+            "expectedOptionId": "69112118"
+          }
         },
         {
           "id": "6911216",
@@ -8817,7 +10124,22 @@
             "69112122",
             "69112123",
             "69112124"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "69112123",
+            "steps": {
+              "en": [
+                "All five allowed digits must occur. The remaining two positions can repeat one digit twice or repeat two distinct digits once each.",
+                "For a triple occurrence, choose the repeated digit in 5 ways and arrange the multiset in 7!/3! ways. This gives 4,200 numbers.",
+                "For two double occurrences, choose the pair in 10 ways and arrange in 7!/(2!×2!) ways. This gives 12,600. The total is 16,800."
+              ],
+              "hi": [
+                "Paanch allowed digits sab use hone chahiye. Baaki do positions mein ek digit do baar extra aa sakta hai, ya do alag digits ek-ek baar extra.",
+                "Triple occurrence ke liye digit 5 ways mein choose karo aur 7!/3! arrangements lo. Total 4,200 hai.",
+                "Do double occurrences ke liye pair 10 ways mein aur arrangement 7!/(2!×2!) ways mein. Yeh 12,600 hai. Grand total 16,800 hai."
+              ]
+            }
+          }
         },
         {
           "id": "6911217",
@@ -9687,7 +11009,22 @@
             "69112187",
             "69112188",
             "69112189"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "69112187",
+            "steps": {
+              "en": [
+                "The expression ε₀E²/2 is the energy stored in an electric field per unit volume.",
+                "Energy has dimensions ML²T⁻². Divide by volume L³ to obtain ML⁻¹T⁻².",
+                "Thus a = 1, b = −1 and c = −2. The requested 2a − b + c equals 1."
+              ],
+              "hi": [
+                "Expression ε₀E²/2 electric field ki energy per unit volume hai.",
+                "Energy ke dimensions ML²T⁻² hain. Volume L³ se divide karo: ML⁻¹T⁻².",
+                "Toh a = 1, b = −1 aur c = −2. Required 2a − b + c = 1 hai."
+              ]
+            }
+          }
         },
         {
           "id": "69112127",
@@ -9745,7 +11082,22 @@
             "69112191",
             "69112192",
             "69112193"
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "The stress divided by strain gives Y = 4FL/(πd²ℓ), where ℓ is the extension. Using 100 N, 1.50 m, 0.0008 m and 0.005 m gives Y ≈ 5.97 × 10¹⁰ N/m².",
+                "Because L and ℓ enter linearly and d is squared, the maximum fractional error is 0.1/150 + 2(0.001/0.08) + 0.001/0.5 ≈ 0.02767. The load error is ignored.",
+                "Multiply by Y to get δY ≈ 1.65 × 10⁹ N/m², so α = 1.65."
+              ],
+              "hi": [
+                "Stress divided by strain se Y = 4FL/(πd²ℓ) hai, jahan ℓ extension hai. 100 N, 1.50 m, 0.0008 m aur 0.005 m rakhne par Y ≈ 5.97 × 10¹⁰ N/m².",
+                "L aur ℓ linearly aur d squared aata hai. Maximum fractional error 0.1/150 + 2(0.001/0.08) + 0.001/0.5 ≈ 0.02767 hai. Load error ignore karo.",
+                "Y se multiply karo: δY ≈ 1.65 × 10⁹ N/m², isliye α = 1.65."
+              ]
+            },
+            "expectedOptionId": "69112191"
+          }
         },
         {
           "id": "69112128",
@@ -9919,7 +11271,22 @@
             "691121103",
             "691121104",
             "691121105"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "691121103",
+            "steps": {
+              "en": [
+                "For circular motion around a star of mass Mₛ, equate gravity with centripetal acceleration to get T² = 4π²r³/(GMₛ).",
+                "The ratio asked for is T₂/T₁. Square it: [(2R)³/(4M)]/[R³/(2M)] = 4.",
+                "The positive square root gives T₂/T₁ = 2."
+              ],
+              "hi": [
+                "Star ke around circular orbit ke liye gravity aur centripetal acceleration equal karo: T² = 4π²r³/(GMₛ).",
+                "Required ratio T₂/T₁ hai. Square karo: [(2R)³/(4M)]/[R³/(2M)] = 4.",
+                "Positive square root lene par T₂/T₁ = 2 hai."
+              ]
+            }
+          }
         },
         {
           "id": "69112131",
@@ -10035,7 +11402,22 @@
             "691121115",
             "691121116",
             "691121117"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "691121117",
+            "steps": {
+              "en": [
+                "At constant pressure for an ideal gas, Q = nCₚΔT, ΔU = nCᵥΔT, and work done by the gas is W = nRΔT.",
+                "For a diatomic gas with vibrational modes neglected, Cᵥ = 5R/2 and Cₚ = 7R/2.",
+                "Therefore Q:ΔU:W = 7/2:5/2:1 = 7:5:2."
+              ],
+              "hi": [
+                "Constant pressure par ideal gas ke liye Q = nCₚΔT, ΔU = nCᵥΔT aur gas ka work W = nRΔT hai.",
+                "Diatomic gas mein vibrational modes neglect karo: Cᵥ = 5R/2 aur Cₚ = 7R/2.",
+                "Toh Q:ΔU:W = 7/2:5/2:1 = 7:5:2."
+              ]
+            }
+          }
         },
         {
           "id": "69112134",
@@ -10267,7 +11649,22 @@
             "691121143",
             "691121144",
             "691121145"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "691121143",
+            "steps": {
+              "en": [
+                "For a thin prism, the minimum deviation is δₘ ≈ (n − 1)A.",
+                "At minimum deviation the incidence and emergence angles are equal. From δₘ = 2i − A, obtain i = (A + δₘ)/2 = nA/2.",
+                "The ratio is i/δₘ = n/[2(n − 1)] = 1.5 = 3:2."
+              ],
+              "hi": [
+                "Thin prism ke liye minimum deviation δₘ ≈ (n − 1)A hai.",
+                "Minimum deviation par incidence aur emergence equal hain. δₘ = 2i − A se i = (A + δₘ)/2 = nA/2 milta hai.",
+                "Ratio i/δₘ = n/[2(n − 1)] = 1.5 = 3:2 hai."
+              ]
+            }
+          }
         },
         {
           "id": "69112142",
@@ -11977,7 +13374,22 @@
             "695278791",
             "695278792",
             "695278793"
-          ]
+          ],
+          "originalSolution": {
+            "steps": {
+              "en": [
+                "Let the last term be x. The AP sum is (30/2)(10/3 + x) = 50 + 15x.",
+                "Set it equal to x³. The equation x³ − 15x − 50 = 0 factors as (x − 5)(x² + 5x + 10) = 0. The quadratic has negative discriminant, so x = 5.",
+                "The first and last terms are 29 steps apart. Thus d = (5 − 10/3)/29 = 5/87."
+              ],
+              "hi": [
+                "Last term x lo. AP ka sum (30/2)(10/3 + x) = 50 + 15x hai.",
+                "Isko x³ ke equal rakho. x³ − 15x − 50 = 0 ka factor (x − 5)(x² + 5x + 10) = 0 hai. Quadratic ka discriminant negative hai, toh x = 5.",
+                "First aur last terms ke beech 29 steps hain. Toh d = (5 − 10/3)/29 = 5/87."
+              ]
+            },
+            "expectedOptionId": "695278790"
+          }
         },
         {
           "id": "695278233",
@@ -12789,7 +14201,22 @@
             "695278852",
             "695278853",
             "695278854"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "695278854",
+            "steps": {
+              "en": [
+                "The screw travels 2.5 mm in five rotations. Its pitch is therefore 2.5/5 = 0.50 mm per rotation.",
+                "One rotation covers 100 circular-scale divisions. Least count = pitch divided by 100.",
+                "Least count = 0.50/100 mm = 0.005 mm = 5 × 10⁻³ mm."
+              ],
+              "hi": [
+                "Screw five rotations mein 2.5 mm travel karta hai. Pitch 2.5/5 = 0.50 mm per rotation hai.",
+                "Ek rotation mein circular scale ki 100 divisions cover hoti hain. Least count = pitch/100.",
+                "Least count = 0.50/100 mm = 0.005 mm = 5 × 10⁻³ mm."
+              ]
+            }
+          }
         },
         {
           "id": "695278252",
@@ -12847,7 +14274,22 @@
             "695278856",
             "695278857",
             "695278858"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "695278856",
+            "steps": {
+              "en": [
+                "The bulk modulus equals pressure increase divided by the magnitude of fractional volume decrease: B = ΔP/(ΔV/V).",
+                "Rearrange to ΔV/V = ΔP/B = (6.3 × 10⁷)/(2.1 × 10⁹) = 0.03.",
+                "Multiply by 100 to obtain a 3% volume decrease."
+              ],
+              "hi": [
+                "Bulk modulus = pressure increase divided by fractional volume decrease ka magnitude: B = ΔP/(ΔV/V).",
+                "Rearrange karo: ΔV/V = ΔP/B = (6.3 × 10⁷)/(2.1 × 10⁹) = 0.03.",
+                "100 se multiply karo, volume decrease 3% hai."
+              ]
+            }
+          }
         },
         {
           "id": "695278253",
@@ -13079,7 +14521,22 @@
             "695278872",
             "695278873",
             "695278874"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "695278872",
+            "steps": {
+              "en": [
+                "For equal launch speeds and equal launch and landing heights, range R = u² sin(2θ)/g.",
+                "At the two angles the ranges are proportional to sin 30° = 1/2 and sin 60° = √3/2.",
+                "The ratio is 1:√3, so x = √3."
+              ],
+              "hi": [
+                "Same launch speed aur same starting–landing height ke liye range R = u² sin(2θ)/g hai.",
+                "Dono angles par ranges sin 30° = 1/2 aur sin 60° = √3/2 ke proportional hain.",
+                "Ratio 1:√3 hai, toh x = √3."
+              ]
+            }
+          }
         },
         {
           "id": "695278258",
@@ -13137,7 +14594,22 @@
             "695278880",
             "695278881",
             "695278882"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "695278881",
+            "steps": {
+              "en": [
+                "For single-slit diffraction the minima satisfy a sin θₘ = mλ.",
+                "At small angles on a distant screen, yₘ ≈ D sin θₘ = mDλ/a.",
+                "On the same side of the centre, the first and third minima are separated by (3 − 1)Dλ/a = 2Dλ/a."
+              ],
+              "hi": [
+                "Single-slit diffraction ke minima a sin θₘ = mλ satisfy karte hain.",
+                "Distant screen par small angles ke liye yₘ ≈ D sin θₘ = mDλ/a hai.",
+                "Centre ki same side par first aur third minima ka gap (3 − 1)Dλ/a = 2Dλ/a hai."
+              ]
+            }
+          }
         },
         {
           "id": "695278259",
@@ -13543,7 +15015,22 @@
             "695278937",
             "695278938",
             "695278939"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "695278937",
+            "steps": {
+              "en": [
+                "For the conventional STP used here, one mole of ideal gas occupies 22.4 L.",
+                "Moles of SO₂ ≈ 1.4187/22.4 ≈ 0.0633 mol.",
+                "Multiply by Nₐ ≈ 6.022 × 10²³ molecules/mol to get about 3.81 × 10²² molecules."
+              ],
+              "hi": [
+                "Yahan conventional STP par ek mole ideal gas 22.4 L leti hai.",
+                "SO₂ ke moles ≈ 1.4187/22.4 ≈ 0.0633 mol hain.",
+                "Nₐ ≈ 6.022 × 10²³ molecules/mol se multiply karo: lagbhag 3.81 × 10²² molecules."
+              ]
+            }
+          }
         },
         {
           "id": "695278277",

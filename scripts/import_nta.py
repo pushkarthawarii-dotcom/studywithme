@@ -200,7 +200,14 @@ def permission_for(paper, paper_bytes, keys_bytes):
 def read_solution(entry, question, paper, review, stats):
     original = entry.get('originalSolution') or {}
     if original:
-        if original.get('english') and original.get('hinglish'):
+        steps = original.get('steps') or {}
+        english, hinglish = steps.get('en'), steps.get('hi')
+        if (original.get('expectedOptionId') == question['officialAnswer']
+                and isinstance(english, list) and isinstance(hinglish, list)
+                and len(english) == len(hinglish) >= 2
+                and all(isinstance(step, str) and step.strip() for step in english + hinglish)):
+            question['steps'] = steps
+        elif original.get('english') and original.get('hinglish'):
             question.update(en=original['english'], hi=original['hinglish'])
         else:
             review.append({'paper':paper['id'], 'reason':'Original explanation requires review for '+question['officialId']})
@@ -208,7 +215,7 @@ def read_solution(entry, question, paper, review, stats):
     if (entry.get('questionCrop') or entry.get('sourcePrompt')) and not record:
         return
     if not record:
-        if question.get('en'):
+        if question.get('en') or question.get('steps'):
             return
         for url in search(entry['prompt'], paper, question['officialId']):
             review.append({'paper': paper['id'], 'reason': 'Unverified solution candidate for '+question['officialId'], 'url': url})
@@ -222,7 +229,7 @@ def read_solution(entry, question, paper, review, stats):
         review.append({'paper':paper['id'], 'reason':'Solution evidence requires review for '+question['officialId']})
         return
     stats['matched'] += 1
-    if question.get('en'):
+    if question.get('en') or question.get('steps'):
         return
     question.update(solutionUrl=record['url'], attribution=record.get('attribution'))
     if record.get('reuse') != 'allowed' or not record.get('permissionEvidence') or not record.get('english'):
