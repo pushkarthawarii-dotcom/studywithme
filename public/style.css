@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Patrick+Hand&display=swap');
 700&family=Caveat:wght@600;700&display=swap');
 700&family=Caveat:wght@600;700&display=swap');
@@ -100,3 +101,44 @@
 #flashcards .sticky-note ul{font-size:1.12rem;line-height:1.55}
 [data-theme=dark] #flashcards .sticky-note h3{background:#6c3e63;color:#ffe4f6}
 @media(max-width:540px){.revision-subjects{display:flex;gap:14px}.revision-subjects button{padding:10px 2px}.chapter-tile small{gap:5px;font-size:.7rem}#flashcards .chapter-tile{grid-template-columns:23px minmax(0,1fr) auto;gap:8px}}
+
+/* Watermelon-inspired revision theme */
+#flashcards{font-family:Manrope,system-ui,sans-serif;--accent:#16866a;--revision-surface:#fff;--revision-soft:#f4faf7;--revision-active:#e0f8ec;--revision-ink:#17684e;--melon:#f85e7e;--melon-soft:#fff0f3}
+[data-theme=dark] #flashcards{--accent:#75dfb5;--revision-surface:#202a28;--revision-soft:#192320;--revision-active:#25483a;--revision-ink:#b6f5d8;--melon:#ff91a8;--melon-soft:#432b35}
+#flashcards .revision-toolbar{background:var(--revision-surface);border:1px solid var(--border);border-radius:20px;padding:18px;gap:16px}
+#flashcards .revision-kicker{color:var(--accent);font-weight:800;letter-spacing:.1em}
+#flashcards .revision-language{border:0;background:var(--melon-soft);border-radius:24px;padding:4px}
+#flashcards .revision-language button{border:0;border-radius:20px;font-weight:800;padding:8px 14px}
+#flashcards .revision-language button[aria-pressed=true]{background:var(--melon);color:#32121c;box-shadow:none}
+#flashcards .revision-subjects{border:0;gap:8px;scrollbar-width:thin;padding-bottom:3px}
+#flashcards .revision-subjects button{border:0;border-radius:24px;padding:10px 15px;background:var(--revision-soft);font-weight:700}
+#flashcards .revision-subjects button[aria-pressed=true]{background:var(--revision-active);color:var(--revision-ink);box-shadow:none}
+#flashcards .revision-search{border-radius:14px;background:var(--revision-soft)}
+#flashcards .revision-sectionhead h2,#flashcards .notes-heading{font-family:Manrope,system-ui,sans-serif;font-weight:800}
+#flashcards .chapter-grid{gap:8px}
+#flashcards .chapter-tile{background:var(--revision-surface);border:1px solid var(--border);border-radius:13px;padding:12px;min-height:65px}
+#flashcards .chapter-index{display:grid;place-items:center;width:30px;height:30px;border-radius:10px;background:var(--revision-active);color:var(--revision-ink)}
+#flashcards .chapter-tile:nth-child(2n) .chapter-index{background:var(--melon-soft);color:var(--melon)}
+#flashcards .chapter-tile strong{font-weight:700}
+#flashcards .notes-heading{border:0;border-radius:16px;background:var(--revision-active);color:var(--revision-ink);padding:18px}
+#flashcards .sticky-grid .sticky-note{font-family:Nunito,system-ui,sans-serif;background:#fff4c2;color:#3d3322;border:1px solid #ebdba0;border-radius:12px;box-shadow:0 4px 10px #5a451010}
+#flashcards .sticky-grid .sticky-note:nth-child(3n+2){background:#e1f8e9;border-color:#c1e7cf;color:#203f30}
+#flashcards .sticky-grid .sticky-note:nth-child(3n){background:#ffe4eb;border-color:#f3c5d2;color:#4c2936}
+#flashcards .sticky-note h3{font-family:Nunito,system-ui,sans-serif;font-size:1.05rem;font-weight:800;background:#ffffff80;color:inherit;border-radius:6px;padding:5px 8px}
+#flashcards .sticky-note ul{font-size:.98rem;line-height:1.65;font-weight:600}
+#flashcards .sticky-note:before{background:#f68da7b0;border-radius:2px;transform:rotate(-4deg)}
+[data-theme=dark] #flashcards .sticky-grid .sticky-note{background:#403820;color:#fff0c5;border-color:#695a35}
+[data-theme=dark] #flashcards .sticky-grid .sticky-note:nth-child(3n+2){background:#234538;color:#d9f8e7;border-color:#3a6753}
+[data-theme=dark] #flashcards .sticky-grid .sticky-note:nth-child(3n){background:#482e39;color:#ffe2eb;border-color:#754859}
+[data-theme=dark] #flashcards .sticky-note h3{background:#ffffff14;color:inherit}
+@keyframes melon-enter{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:no-preference){
+#flashcards .chapter-tile,#flashcards .sticky-grid .sticky-note{animation:melon-enter .32s ease-out both;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+#flashcards .chapter-tile:nth-child(2),#flashcards .sticky-note:nth-child(2){animation-delay:35ms}
+#flashcards .chapter-tile:nth-child(3),#flashcards .sticky-note:nth-child(3){animation-delay:70ms}
+#flashcards .chapter-tile:nth-child(4),#flashcards .sticky-note:nth-child(4){animation-delay:105ms}
+#flashcards .revision-language button,#flashcards .revision-subjects button{transition:background .2s,color .2s,transform .15s}
+#flashcards button:active{transform:scale(.97)}
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){#flashcards .chapter-tile:hover,#flashcards .sticky-grid .sticky-note:hover{transform:translateY(-3px);box-shadow:0 8px 20px #00000012}}
+@media(max-width:540px){#flashcards .revision-toolbar{padding:13px;border-radius:16px}#flashcards .revision-subjects{gap:6px}#flashcards .revision-subjects button{padding:9px 12px}#flashcards .chapter-tile{grid-template-columns:30px minmax(0,1fr) auto;padding:10px}}
