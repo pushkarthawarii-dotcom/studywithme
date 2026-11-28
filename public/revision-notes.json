@@ -1,0 +1,355 @@
+{
+  "Physics": {
+    "Units and Measurements": [
+      "Dimensions: force [MLT⁻²]; energy [ML²T⁻²].",
+      "For products and powers, maximum fractional errors add with absolute exponents."
+    ],
+    "Kinematics": [
+      "Constant acceleration: v=u+at; s=ut+½at²; v²=u²+2as.",
+      "Projectile on level ground: R=u²sin(2θ)/g; H=u²sin²θ/(2g)."
+    ],
+    "Laws of Motion": [
+      "Fnet=ma; impulse=Δp.",
+      "Static friction ≤ μsN; kinetic friction=μkN."
+    ],
+    "Work, Energy and Power": [
+      "W=Fs cosθ; K=½mv²; Wnet=ΔK.",
+      "P=F·v; spring potential=½kx²."
+    ],
+    "Rotational Motion": [
+      "τ=Iα for fixed-axis rotation; L=Iω.",
+      "Krot=½Iω²; rolling without slipping: v=Rω."
+    ],
+    "Gravitation": [
+      "F=GMm/r²; U=−GMm/r.",
+      "Circular orbit speed=√(GM/r); escape speed=√(2GM/r)."
+    ],
+    "Properties of Solids and Liquids": [
+      "Stress=F/A; Young modulus=stress/strain.",
+      "Continuity: Av=constant; Bernoulli: P+½ρv²+ρgh=constant."
+    ],
+    "Thermodynamics": [
+      "ΔU=Q−W (W by gas); PV=nRT.",
+      "Carnot efficiency=1−Tc/Th (kelvin)."
+    ],
+    "Kinetic Theory": [
+      "P=⅓ρvrms²; vrms=√(3RT/M).",
+      "Mean translational kinetic energy=3kBT/2."
+    ],
+    "Oscillations and Waves": [
+      "SHM: a=−ω²x; spring T=2π√(m/k).",
+      "Small-angle pendulum T=2π√(l/g); wave speed=fλ."
+    ],
+    "Electrostatics": [
+      "F=kq₁q₂/r²; E=F/q; V=kq/r.",
+      "C=Q/V; capacitor energy=½CV²; parallel plate C=εA/d."
+    ],
+    "Current Electricity": [
+      "V=IR; R=ρl/A; P=VI=I²R.",
+      "Kirchhoff: charge conservation at junctions; voltage sum around loop=0."
+    ],
+    "Magnetic Effects of Current and Magnetism": [
+      "F=qvB sinθ; wire F=BIl sinθ.",
+      "Long straight wire B=μ₀I/(2πr); circular orbit r=mv/(|q|B)."
+    ],
+    "Electromagnetic Induction and AC": [
+      "ε=−N dΦ/dt; Lenz law opposes flux change.",
+      "XL=ωL; XC=1/(ωC); series resonance ω=1/√LC."
+    ],
+    "Electromagnetic Waves": [
+      "c=1/√(μ₀ε₀); c=fλ.",
+      "Increasing frequency: radio, microwave, IR, visible, UV, X-ray, gamma."
+    ],
+    "Optics": [
+      "Mirror: 1/f=1/v+1/u; thin lens: 1/f=1/v−1/u (Cartesian signs).",
+      "YDSE fringe width=λD/d; Snell: n₁sinθ₁=n₂sinθ₂."
+    ],
+    "Dual Nature": [
+      "E=hf; Kmax=hf−φ.",
+      "de Broglie wavelength=h/p."
+    ],
+    "Atoms and Nuclei": [
+      "Hydrogen En=−13.6/n² eV.",
+      "N=N₀e⁻λt; half-life=ln2/λ; binding energy=Δmc²."
+    ],
+    "Electronic Devices": [
+      "Forward bias reduces junction barrier; reverse bias increases it.",
+      "AND: both inputs high; OR: at least one high; NOT: inversion."
+    ],
+    "Experimental Skills": [
+      "Least count is smallest instrument increment; check zero error.",
+      "Graph slope carries units of vertical quantity divided by horizontal quantity."
+    ]
+  },
+  "Chemistry": {
+    "Some Basic Concepts": [
+      "n=m/M; N=nNA; molarity=n/V(L).",
+      "Limiting reagent gives smallest product amount by stoichiometry."
+    ],
+    "Atomic Structure": [
+      "λ=h/p; ΔxΔp≥ℏ/2.",
+      "Orbitals per shell=n²; maximum electrons=2n²."
+    ],
+    "Chemical Bonding": [
+      "Formal charge=valence−nonbonding−½bonding electrons.",
+      "Bond order=(bonding−antibonding electrons)/2."
+    ],
+    "Chemical Thermodynamics": [
+      "ΔU=q+w; expansion work w=−PextΔV.",
+      "ΔG=ΔH−TΔS; spontaneous at constant T,P if ΔG<0."
+    ],
+    "Solutions": [
+      "Raoult: pᵢ=xᵢpᵢ°; π=iCRT for dilute solutions.",
+      "ΔTb=iKb m; ΔTf=iKf m."
+    ],
+    "Equilibrium": [
+      "Kp=Kc(RT)^Δn for ideal gases.",
+      "pH=−log a(H⁺); at 25°C pH+pOH=14; buffer pH≈pKa+log(salt/acid)."
+    ],
+    "Redox and Electrochemistry": [
+      "Oxidation loses electrons; reduction gains electrons.",
+      "Ecell=Ecathode−Eanode; ΔG=−nFE; E=E°−RT lnQ/(nF)."
+    ],
+    "Chemical Kinetics": [
+      "First order: ln([A]₀/[A])=kt; t½=ln2/k.",
+      "Arrhenius: k=Ae⁻ᴱᵃ/ᴿᵀ."
+    ],
+    "Periodicity": [
+      "Across a period atomic radius generally decreases; ionization energy generally increases.",
+      "Down a group radius generally increases."
+    ],
+    "p-Block Elements": [
+      "Inert pair effect can stabilize lower oxidation states in heavier p-block elements.",
+      "First members often differ due to small size and high electronegativity."
+    ],
+    "d- and f-Block Elements": [
+      "Transition metals commonly show variable oxidation states.",
+      "Lanthanoid contraction follows poor shielding by 4f electrons."
+    ],
+    "Coordination Compounds": [
+      "Coordination number counts donor atoms; oxidation state follows ligand charges.",
+      "Strong-field ligands can favor low-spin configurations in suitable complexes."
+    ],
+    "Purification and Characterisation": [
+      "Distillation separates by volatility; chromatography by differential partition/adsorption.",
+      "Crystallization exploits solubility differences."
+    ],
+    "Organic Chemistry Basics": [
+      "Electrophiles accept electron pairs; nucleophiles donate them.",
+      "Resonance delocalizes electrons; inductive effects act through σ bonds."
+    ],
+    "Hydrocarbons": [
+      "Alkenes undergo electrophilic addition; benzene favors substitution.",
+      "Peroxide anti-Markovnikov addition applies to HBr, not generally HCl or HI."
+    ],
+    "Halogen Compounds": [
+      "SN2: one-step backside attack; SN1: carbocation intermediate.",
+      "SN2 favored by less hindered substrates and strong nucleophiles."
+    ],
+    "Oxygen Compounds": [
+      "Primary alcohol oxidation can yield aldehyde then acid; secondary yields ketone.",
+      "Aldol requires an enolizable carbonyl donor; Cannizzaro involves non-enolizable aldehydes."
+    ],
+    "Nitrogen Compounds": [
+      "Amines are bases; basicity depends on solvent and structure.",
+      "Primary aromatic amines form diazonium salts with nitrous acid at 0–5°C."
+    ],
+    "Biomolecules": [
+      "Peptide bonds join amino acids; glycosidic bonds join sugars.",
+      "DNA uses thymine; RNA uses uracil."
+    ],
+    "Practical Chemistry": [
+      "Acid–base indicators change color over a pH range.",
+      "Qualitative analysis uses characteristic precipitates, colors and gas tests."
+    ]
+  },
+  "Mathematics": {
+    "Sets, Relations and Functions": [
+      "n(A∪B)=n(A)+n(B)−n(A∩B).",
+      "Inverse exists for a bijection."
+    ],
+    "Complex Numbers and Quadratics": [
+      "i²=−1; |z|²=z z̄.",
+      "Roots: (−b±√(b²−4ac))/(2a); sum=−b/a; product=c/a."
+    ],
+    "Matrices and Determinants": [
+      "A⁻¹=adj(A)/det(A), if det(A)≠0.",
+      "det(AB)=det(A)det(B)."
+    ],
+    "Permutations and Combinations": [
+      "nPr=n!/(n−r)!; nCr=n!/[r!(n−r)!].",
+      "nCr=nC(n−r)."
+    ],
+    "Binomial Theorem": [
+      "General term T(r+1)=nCr aⁿ⁻ʳbʳ.",
+      "Sum of coefficients in (1+x)ⁿ=2ⁿ."
+    ],
+    "Sequences and Series": [
+      "AP: an=a+(n−1)d; Sn=n(a₁+an)/2.",
+      "GP: Sn=a(1−rⁿ)/(1−r); infinite sum=a/(1−r), |r|<1."
+    ],
+    "Limits, Continuity and Differentiability": [
+      "lim sin x/x=1 as x→0 (radians).",
+      "(uv)′=u′v+uv′; chain rule: (f∘g)′=f′(g)g′.",
+      "Stationary points satisfy f′=0 when differentiable; check sign changes."
+    ],
+    "Integral Calculus": [
+      "∫xⁿdx=xⁿ⁺¹/(n+1)+C, n≠−1; ∫dx/x=ln|x|+C.",
+      "Integration by parts: ∫u dv=uv−∫v du."
+    ],
+    "Differential Equations": [
+      "Linear y′+Py=Q; integrating factor=e^(∫Pdx).",
+      "Separable: dy/g(y)=f(x)dx where g(y)≠0; check equilibrium solutions."
+    ],
+    "Coordinate Geometry": [
+      "Line distance=|Ax+By+C|/√(A²+B²).",
+      "Circle: (x−h)²+(y−k)²=r²; parabola y²=4ax."
+    ],
+    "Three Dimensional Geometry": [
+      "Distance=√(Δx²+Δy²+Δz²).",
+      "Direction cosines satisfy l²+m²+n²=1."
+    ],
+    "Vector Algebra": [
+      "a·b=|a||b|cosθ; |a×b|=|a||b|sinθ.",
+      "Scalar triple product gives signed volume."
+    ],
+    "Statistics and Probability": [
+      "P(A|B)=P(A∩B)/P(B), P(B)>0.",
+      "Variance=E(X²)−[E(X)]²; independent events multiply probabilities."
+    ],
+    "Trigonometry": [
+      "sin²x+cos²x=1; sin2x=2sinxcosx.",
+      "cos2x=cos²x−sin²x; tan(A+B)=(tanA+tanB)/(1−tanA tanB)."
+    ]
+  },
+  "Biology": {
+    "The Living World": [
+      "Species is the basic taxonomic rank.",
+      "Binomial names use genus and specific epithet."
+    ],
+    "Biological Classification": [
+      "Five-kingdom classification: Monera, Protista, Fungi, Plantae, Animalia.",
+      "Viruses are acellular and replicate using host machinery."
+    ],
+    "Plant Kingdom": [
+      "Bryophytes have dominant gametophytes; vascular plants have dominant sporophytes.",
+      "Angiosperms exhibit double fertilization."
+    ],
+    "Animal Kingdom": [
+      "Chordates have a notochord at some developmental stage.",
+      "Arthropods possess jointed appendages and chitinous exoskeleton."
+    ],
+    "Morphology of Flowering Plants": [
+      "Roots absorb and anchor; stems support and transport.",
+      "Flower whorls: calyx, corolla, androecium, gynoecium."
+    ],
+    "Anatomy of Flowering Plants": [
+      "Xylem transports water/minerals; phloem transports assimilates.",
+      "Dicot stems typically have vascular bundles in a ring."
+    ],
+    "Structural Organisation in Animals": [
+      "Epithelial tissue covers surfaces; connective tissue supports.",
+      "Muscle contracts; nervous tissue transmits signals."
+    ],
+    "Cell: Unit of Life": [
+      "Prokaryotes lack a membrane-bound nucleus.",
+      "Ribosomes synthesize proteins; mitochondria produce ATP by oxidative phosphorylation."
+    ],
+    "Biomolecules": [
+      "Enzymes lower activation energy, not reaction equilibrium.",
+      "Proteins are amino acid polymers; nucleic acids are nucleotide polymers."
+    ],
+    "Cell Cycle and Division": [
+      "DNA replicates in S phase.",
+      "Meiosis I separates homologues; meiosis II separates sister chromatids."
+    ],
+    "Photosynthesis": [
+      "Light reactions occur in thylakoids; Calvin cycle in stroma.",
+      "C₄ initial fixation uses PEP carboxylase; reduces photorespiration."
+    ],
+    "Respiration in Plants": [
+      "Glycolysis occurs in cytosol; Krebs cycle in mitochondrial matrix.",
+      "Oxygen is terminal electron acceptor in aerobic respiration."
+    ],
+    "Plant Growth and Development": [
+      "Auxin promotes cell elongation; ABA promotes stomatal closure.",
+      "Gibberellins promote stem elongation; ethylene promotes fruit ripening."
+    ],
+    "Breathing and Exchange of Gases": [
+      "Gas exchange occurs by diffusion across alveolar surfaces.",
+      "Most oxygen is transported bound to haemoglobin."
+    ],
+    "Body Fluids and Circulation": [
+      "Human heart has four chambers; SA node initiates normal heartbeat.",
+      "Cardiac output=heart rate×stroke volume."
+    ],
+    "Excretory Products and Elimination": [
+      "Nephron is functional unit of kidney.",
+      "ADH increases water reabsorption in collecting ducts."
+    ],
+    "Locomotion and Movement": [
+      "Actin and myosin slide during muscle contraction.",
+      "Calcium binds troponin in skeletal muscle."
+    ],
+    "Neural Control and Coordination": [
+      "Action potentials involve voltage-gated ion channels.",
+      "Chemical synapses transmit signals using neurotransmitters."
+    ],
+    "Chemical Coordination and Integration": [
+      "Insulin lowers blood glucose; glucagon raises it.",
+      "Thyroid hormones regulate metabolism; ADH conserves water."
+    ],
+    "Sexual Reproduction in Flowering Plants": [
+      "Double fertilization forms diploid zygote and usually triploid endosperm.",
+      "Pollen tube delivers male gametes to embryo sac."
+    ],
+    "Human Reproduction": [
+      "Fertilization usually occurs in ampullary–isthmic junction.",
+      "LH surge triggers ovulation; corpus luteum secretes progesterone."
+    ],
+    "Reproductive Health": [
+      "Condoms reduce risk of many sexually transmitted infections.",
+      "Contraceptive methods act through different mechanisms."
+    ],
+    "Principles of Inheritance and Variation": [
+      "Mendelian monohybrid F₂ ratio: 3:1 with complete dominance.",
+      "Independent assortment applies to unlinked genes."
+    ],
+    "Molecular Basis of Inheritance": [
+      "DNA replication is semiconservative.",
+      "Transcription makes RNA; translation makes polypeptide."
+    ],
+    "Evolution": [
+      "Natural selection acts on heritable variation.",
+      "Hardy–Weinberg: p²+2pq+q²=1 under equilibrium assumptions."
+    ],
+    "Human Health and Disease": [
+      "Antibodies are produced by plasma cells.",
+      "Vaccination induces immune memory; antibiotics do not treat viruses."
+    ],
+    "Microbes in Human Welfare": [
+      "Lactobacillus helps form curd; yeast ferments sugars.",
+      "Methanogens contribute to biogas production."
+    ],
+    "Biotechnology: Principles and Processes": [
+      "Restriction enzymes cut specific DNA sequences; ligase joins DNA.",
+      "PCR amplifies target DNA using primers and thermostable polymerase."
+    ],
+    "Biotechnology and its Applications": [
+      "Bt crops express insecticidal proteins from Bacillus thuringiensis.",
+      "Recombinant DNA technology enables production of human insulin."
+    ],
+    "Organisms and Populations": [
+      "Exponential growth: dN/dt=rN; logistic: rN(1−N/K).",
+      "Mutualism benefits both partners; competition harms both."
+    ],
+    "Ecosystem": [
+      "NPP=GPP−respiration.",
+      "Energy flows through trophic levels; nutrients cycle."
+    ],
+    "Biodiversity and Conservation": [
+      "In situ conservation protects species in natural habitats.",
+      "Ex situ conservation includes seed banks and captive breeding."
+    ]
+  }
+}
