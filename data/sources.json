@@ -1,0 +1,18 @@
+{
+  "archives": [
+    {"exam":"JEE Main","url":"https://jeemain.nta.nic.in/question-papers-2025/"},
+    {"exam":"JEE Main","url":"https://jeemain.nta.nic.in/2026/"},
+    {"exam":"JEE Main","url":"https://jeemain.nta.nic.in/documents/"},
+    {"exam":"NEET","url":"https://neet.nta.nic.in/document-category/archive/"}
+  ],
+  "papers": [{
+    "id":"jee-2025-04-03-1-domestic",
+    "exam":"JEE Main","year":2025,"shift":"3 Apr · Shift 1 · Domestic",
+    "paperUrl":"https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+    "keyUrl":"https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+    "keySection":"Exam Date : 03.04.2025              Shift : First",
+    "keyRegion":"DOMESTIC",
+    "policyUrl":"https://jeemain.nta.nic.in/copyright-policy/",
+    "permission":null,"selection":[]
+  }]
+}

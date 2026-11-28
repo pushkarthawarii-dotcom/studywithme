@@ -1,0 +1,164 @@
+const $=(selector)=>document.querySelector(selector);
+const params=new URLSearchParams(location.search);
+const page=document.body.dataset.page;
+const escape=(value)=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const stored=(key,fallback)=>{
+  try{return JSON.parse(localStorage.getItem('swm:'+key))??fallback;}catch{return fallback;}
+};
+const save=(key,value)=>{try{localStorage.setItem('swm:'+key,JSON.stringify(value));}catch{}};
+const data={attempts:stored('attempts',[]),bookmarks:new Set(stored('bookmarks',[])),wrong:new Set(stored('wrong',[])),language:stored('language','en')};
+const label=index=>String.fromCharCode(65+index);
+const diagram=(src,alt)=>src?`<a href="${escape(src)}" target="_blank" rel="noopener"><img class="diagram" src="${escape(src)}" alt="${escape(alt)}"></a>`:'';
+const menu=$('.menu');
+menu.addEventListener('click',()=>{
+  const open=$('.sidebar').classList.toggle('open');
+  menu.setAttribute('aria-expanded',open);
+  menu.setAttribute('aria-label',open?'Close navigation':'Open navigation');
+});
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&$('.sidebar').classList.contains('open')){menu.click();menu.focus();}
+});
+if(page==='/'){
+  $('#attemptCount').textContent=data.attempts.length;
+  $('#accuracy').textContent=data.attempts.length?Math.round(100*data.attempts.filter(a=>a.correct).length/data.attempts.length)+'%':'—';
+  $('#revisionCount').textContent=data.wrong.size;
+}
+if($('#report')){
+  $('[name=question]').value=params.get('id')||'';
+  $('#report').addEventListener('submit',event=>{
+    event.preventDefault();
+    const values=new FormData(event.currentTarget);
+    const query=new URLSearchParams({title:'Question correction '+values.get('question'),body:values.get('details')});
+    location.assign('https://github.com/pushkarthawarii-dotcom/studywithme/issues/new?'+query);
+  });
+}
+function solution(q){
+  const translated=data.language==='hi';
+  const localized=q.hi||q.en;
+  const state=translated&&q.en&&!q.hi?'<p>Hinglish is pending review. The English explanation is shown below.</p>':'';
+  return `<section class="solution"><strong>${q.demo?'Demo answer':'Official answer'} · ${label(q.answer)}</strong>
+    <div class="tabs" aria-label="Solution language">${[['en','English'],['hi','Hinglish']].map(([key,value])=>`<button class="button light" data-lang="${key}" aria-pressed="${data.language===key}">${value}</button>`).join('')}</div>
+    ${state}${q.en?`<p lang="${translated&&q.hi?'hi-Latn':'en'}">${escape(translated?localized:q.en)}</p>${diagram(q.solutionDiagram,q.solutionAlt)}`:q.solutionUrl?'':'<p>An explanation is unavailable for this question.</p>'}
+    ${q.solutionUrl?`<p><a href="${escape(q.solutionUrl)}">${escape(q.attribution||'Matched solution source')} ↗</a></p>`:''}
+    ${q.sourceUrl?`<p><a href="${escape(q.sourceUrl)}">NTA paper</a> · <a href="${escape(q.keyUrl)}">Final key</a> · ID ${escape(q.officialId)}</p>`:''}
+    <a href="/report?id=${encodeURIComponent(q.id)}">Report an error</a></section>`;
+}
+function language(container,render){
+  container.querySelectorAll('[data-lang]').forEach(button=>button.onclick=()=>{
+    data.language=button.dataset.lang;save('language',data.language);render();
+    container.querySelector('[data-lang='+data.language+']')?.focus();
+  });
+}
+const target=$('#practice')||$('#publicSolution');
+if(target){
+  try{
+    const response=await fetch('/catalog.json');
+    if(!response.ok)throw Error('catalog');
+    const catalog=await response.json();
+    if(page.startsWith('/solutions/')){
+      const q=catalog.questions.find(item=>item.id===target.dataset.id);
+      if(q){
+        const render=()=>{target.innerHTML=solution(q);language(target,render);};
+        render();
+      }
+    }else practice(catalog,target);
+  }catch{target.textContent='Questions could not load. Refresh to try again.';}
+}
+function practice(catalog,root){
+  const timed=params.get('mode')==='timed'&&page==='/practice';
+  if(timed){$('h1').textContent='Timed tests';$('#practiceSubtitle').textContent='Build a timed set. Each correct answer earns 4 marks and each incorrect answer loses 1 mark.';}
+  if(page==='/bookmarks')$('#practiceSubtitle').textContent='Review questions saved on this device.';
+  if(page==='/revision')$('#practiceSubtitle').textContent='Retry questions you missed. A correct attempt clears the question from this set.';
+  const pool=catalog.questions.filter(q=>page==='/bookmarks'?data.bookmarks.has(q.id):page==='/revision'?data.wrong.has(q.id):true);
+  const fields=[['exam','Exam'],['subject','Subject'],['chapter','Chapter'],['year','Year'],['shift','Shift / booklet']];
+  const filters=Object.fromEntries(fields.map(([key])=>[key,params.get(key)||'']));
+  let set=[],current=0,selected={},checked=new Set(),deadline=0,clock,finished=false,revisit=false;
+  function values(q,key){return key==='exam'?q.exams:[String(q[key]??'')].filter(Boolean);}
+  function results(except){return pool.filter(q=>fields.every(([key])=>key===except||!filters[key]||values(q,key).includes(filters[key])));}
+  function catalogView(){
+    clearInterval(clock);
+    const matches=results();
+    root.innerHTML=`<section class="panel">
+      <div class="filters">${fields.map(([key,title])=>{
+        const options=[...new Set([...results(key).flatMap(q=>values(q,key)),...(filters[key]?[filters[key]]:[])])].sort();
+        return `<label>${title}<select data-filter="${key}"><option value="">All</option>${options.map(val=>`<option ${filters[key]===val?'selected':''}>${escape(val)}</option>`).join('')}</select></label>`;
+      }).join('')}</div>
+      <p>${matches.length} available · ${matches.filter(q=>q.demo).length} demo</p>
+      ${timed?'<label>Time limit<select id="duration"><option value="5">5 minutes</option><option value="10" selected>10 minutes</option><option value="20">20 minutes</option></select></label>':''}
+      <div class="actions"><button class="button primary" id="begin" ${matches.length?'':'disabled'}>${timed?'Start test':'Start practice'} →</button><button class="button light" id="reset">Reset filters</button></div>
+    </section>${matches.length&&!timed?`<section class="panel"><h2>Questions</h2><ul class="catalog-list">${matches.map((q,i)=>`<li><button class="button light" data-open="${i}">${escape(q.chapter)} · ${q.demo?'Demo':escape(q.officialId)}</button></li>`).join('')}</ul></section>`:!matches.length?'<p>No questions match this set.</p>':''}`;
+    root.querySelectorAll('[data-filter]').forEach(control=>control.onchange=()=>{
+      filters[control.dataset.filter]=control.value;
+      const key=control.dataset.filter;
+      fields.slice(fields.findIndex(([k])=>k===key)+1).forEach(([k])=>filters[k]='');
+      catalogView();
+      root.querySelector('[data-filter='+key+']')?.focus();
+    });
+    $('#reset').onclick=()=>{fields.forEach(([key])=>filters[key]='');catalogView();};
+    $('#begin').onclick=()=>start(matches,0,timed?Number($('#duration').value):0);
+    root.querySelectorAll('[data-open]').forEach(button=>button.onclick=()=>start(matches,Number(button.dataset.open),0));
+  }
+  function start(matches,index,minutes){
+    set=matches;current=index;finished=false;revisit=false;selected={};checked=new Set();
+    deadline=minutes?Date.now()+minutes*60000:0;
+    questionView(true);
+    if(minutes)clock=setInterval(tick,200);
+  }
+  function tick(){
+    const remaining=Math.max(0,Math.ceil((deadline-Date.now())/1000));
+    if($('#clock'))$('#clock').textContent=Math.floor(remaining/60)+':'+String(remaining%60).padStart(2,'0');
+    if(!remaining)finish();
+  }
+  function record(q){
+    if(selected[q.id]===undefined)return;
+    const correct=selected[q.id]===q.answer;
+    data.attempts.push({id:q.id,correct});
+    if(correct)data.wrong.delete(q.id);else data.wrong.add(q.id);
+    save('attempts',data.attempts);save('wrong',[...data.wrong]);
+  }
+  function finish(){
+    if(finished)return;
+    finished=true;clearInterval(clock);
+    if(timed)set.forEach(record);
+    const answered=set.filter(q=>selected[q.id]!==undefined&&(timed||checked.has(q.id)));
+    const correct=answered.filter(q=>selected[q.id]===q.answer).length;
+    const incorrect=answered.length-correct;
+    root.innerHTML=`<section class="panel"><h2 tabindex="-1">Set results</h2><p>${correct} correct · ${incorrect} incorrect · ${set.length-answered.length} skipped</p>${timed?`<p><strong>${4*correct-incorrect} / ${4*set.length} marks</strong></p>`:''}<div class="actions"><button class="button light" id="review">Review answers</button><a class="button primary" href="/revision">Open revision</a><button class="button light" id="back">Back to filters</button></div></section>`;
+    root.querySelector('h2').focus();
+    $('#review').onclick=()=>{revisit=true;current=0;questionView(true);};
+    $('#back').onclick=()=>location.reload();
+  }
+  function questionView(moveFocus=false){
+    const q=set[current],reveal=finished||checked.has(q.id);
+    const bookmark=data.bookmarks.has(q.id);
+    root.innerHTML=`<section class="panel"><div class="questionbar"><span>${current+1} / ${set.length} · ${escape(q.subject)} · ${escape(q.chapter)} · <strong>${q.demo?'DEMO':escape(q.year+' · '+q.shift)}</strong></span>${timed&&!finished?'<strong id="clock" role="timer"></strong>':''}<button class="button light" id="bookmark" aria-pressed="${bookmark}">${bookmark?'★ Saved':'☆ Bookmark'}</button></div>
+      <h2 class="question-title math" tabindex="-1">${escape(q.prompt||'Use the question image below.')}</h2>${diagram(q.diagram,q.alt)}
+      <div class="options" aria-label="Answer options">${q.options.map((option,i)=>`<button class="option ${reveal?(i===q.answer?'correct':i===selected[q.id]?'wrong':''):''}" data-option="${i}" aria-pressed="${selected[q.id]===i}" ${reveal?'disabled':''}><span>${label(i)}</span>${escape(option||'Option '+label(i))}${q.optionDiagrams?.[i]?`<img class="option-image" src="${escape(q.optionDiagrams[i])}" alt="${escape(q.optionAlts?.[i]||'Source image for option '+label(i))}">`:''}</button>`).join('')}</div>
+      ${reveal?solution(q):''}
+      <div class="actions"><button class="button light" id="previous" ${current===0?'disabled':''}>← Previous</button>${!timed&&!reveal?`<button class="button primary" id="check" ${selected[q.id]===undefined?'disabled':''}>Check answer</button>`:''}<button class="button light" id="next" ${current===set.length-1?'disabled':''}>Next →</button>${revisit?'<button class="button light" id="restart">Back to filters</button>':'<button class="button light" id="finish">'+(timed?'Submit test':'Finish set')+'</button>'}</div>
+      ${timed&&!finished?`<div class="testgrid" aria-label="Jump to question">${set.map((item,i)=>`<button class="button light ${selected[item.id]!==undefined?'answered':''}" data-jump="${i}" aria-label="Question ${i+1}${selected[item.id]!==undefined?', answered':''}" ${i===current?'aria-current="step"':''}>${i+1}</button>`).join('')}</div>`:''}
+    </section>`;
+    if(moveFocus)root.querySelector('h2').focus();
+    if(timed&&!finished){
+      tick();
+      if(finished)return;
+    }
+    $('#bookmark').onclick=()=>{
+      if(data.bookmarks.has(q.id))data.bookmarks.delete(q.id);else data.bookmarks.add(q.id);
+      save('bookmarks',[...data.bookmarks]);questionView();$('#bookmark').focus();
+    };
+    root.querySelectorAll('[data-option]').forEach(btn=>btn.onclick=()=>{
+      if(timed&&Date.now()>=deadline){finish();return;}
+      selected[q.id]=Number(btn.dataset.option);questionView();
+      root.querySelector('[data-option="'+btn.dataset.option+'"]')?.focus();
+    });
+    if($('#check'))$('#check').onclick=()=>{checked.add(q.id);record(q);questionView();root.querySelector('.solution button')?.focus();};
+    $('#previous').onclick=()=>{current--;questionView(true);};
+    $('#next').onclick=()=>{current++;questionView(true);};
+    if($('#finish'))$('#finish').onclick=finish;
+    if($('#restart'))$('#restart').onclick=()=>location.reload();
+    root.querySelectorAll('[data-jump]').forEach(btn=>btn.onclick=()=>{current=Number(btn.dataset.jump);questionView(true);});
+    language(root,questionView);
+  }
+  catalogView();
+}

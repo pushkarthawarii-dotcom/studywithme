@@ -1,0 +1,296 @@
+"""Discover official documents and publish only approved, verified selections."""
+import hashlib
+import json
+import os
+import re
+import sys
+import tempfile
+import time
+from pathlib import Path
+from urllib.error import HTTPError, URLError
+from urllib.parse import urlencode, urljoin, urlsplit
+from urllib.request import Request, urlopen
+from html.parser import HTMLParser
+
+import fitz
+
+ROOT = Path(__file__).resolve().parents[1]
+OFFICIAL = {'jeemain.nta.nic.in', 'neet.nta.nic.in', 'www.nta.ac.in', 'nta.ac.in', 'cdnbbsr.s3waas.gov.in'}
+HEADER = re.compile(r'Question Number\s*:\s*(\d+)\s+Question Id\s*:\s*(\d+)\s+Question Type\s*:\s*(\w+)', re.I)
+OPTION = re.compile(r'^\s*(\d{6,})\.(?:\s|$)', re.M)
+TEMPLATES = [
+    (r'Use (.+)\.', r'\1 use karo.'),
+    (r'Substitute (.+) to get (.+)\.', r'\1 rakho, to \2 milta hai.'),
+    (r'The answer is (.+)\.', r'Answer \1 hai.'),
+]
+GLOSSARY = {'Ohm’s law': 'Ohm ka law', 'the power rule': 'power rule', 'the quadratic formula': 'quadratic formula'}
+
+
+def https(url):
+    parsed = urlsplit(url or '')
+    return parsed.scheme == 'https' and bool(parsed.hostname) and not parsed.username and not parsed.password
+
+
+def fetch(url, official=False):
+    if not https(url) or (official and urlsplit(url).hostname not in OFFICIAL):
+        raise ValueError('Unapproved document URL')
+    for attempt in range(1, 4):
+        try:
+            with urlopen(Request(url, headers={'User-Agent': 'StudyWithMe paper indexer/1.0'}), timeout=25) as response:
+                resolved = response.geturl()
+                if not https(resolved) or (official and urlsplit(resolved).hostname not in OFFICIAL):
+                    raise ValueError('Document redirected outside the approved hosts')
+                content = response.read(32_000_001)
+                if len(content) > 32_000_000:
+                    raise ValueError('Document exceeds size limit')
+                return content
+        except (URLError, TimeoutError) as error:
+            print(f'Fetch attempt {attempt}/3 failed for {urlsplit(url).hostname}: {error}', file=sys.stderr)
+            if attempt == 3 or (isinstance(error, HTTPError) and error.code not in {408, 429, 500, 502, 503, 504}):
+                raise
+            time.sleep(2 ** attempt)
+
+
+class Links(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.links = []
+        self.active = None
+        self.row = None
+        self.row_links = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'tr':
+            self.row, self.row_links = [], []
+        if tag == 'a':
+            attributes = dict(attrs)
+            self.active = [attributes.get('href', ''), attributes.get('aria-label', '')]
+
+    def handle_data(self, data):
+        if self.row is not None:
+            self.row.append(data.strip())
+        if self.active:
+            self.active[1] += ' ' + data.strip()
+
+    def handle_endtag(self, tag):
+        if tag == 'a' and self.active:
+            self.links.append(self.active)
+            if self.row is not None:
+                self.row_links.append(self.active)
+            self.active = None
+        if tag == 'tr' and self.row is not None:
+            for link in self.row_links:
+                if link[1].strip().lower() == 'view':
+                    link[1] = ' '.join(self.row)
+            self.row = None
+
+
+def discover(archive):
+    parser = Links()
+    parser.feed(fetch(archive['url'], official=True).decode('utf-8', errors='replace'))
+    for href, title in parser.links:
+        url = urljoin(archive['url'], href)
+        if not https(url) or urlsplit(url).hostname not in OFFICIAL:
+            continue
+        title = ' '.join(title.split())
+        if re.search(r'final answer key', title, re.I) and not re.search(r'provisional|challenge', title, re.I):
+            yield {'exam': archive['exam'], 'url': url, 'title': title, 'kind': 'key'}
+        elif re.search(r'question papers?|b tech.*shift', title, re.I) and not re.search(r'challenge|provisional|recorded responses', title, re.I):
+            yield {'exam': archive['exam'], 'url': url, 'title': title, 'kind': 'paper'}
+
+
+def final_key(document, paper):
+    pages = [page.get_text(sort=True) for page in document]
+    sections = [page for page in pages if re.search(paper['keySection'], page)
+                and re.search(r'Place\s*:\s*'+re.escape(paper['keyRegion'])+r'\b', page, re.I)]
+    if len(sections) != 1:
+        raise ValueError('Final key section is missing or ambiguous')
+    result = {}
+    for line in sections[0].splitlines():
+        for question, option in re.findall(r'\b(\d{8,})\s+(\d{8,}|DROPPED)\b', line):
+            if question in result and result[question] != option:
+                raise ValueError('Conflicting official answers for '+question)
+            result[question] = option
+    if not result:
+        raise ValueError('Final key requires a format adapter')
+    return result
+
+
+def map_options(document):
+    contents = '\n'.join(page.get_text() for page in document)
+    headers = list(HEADER.finditer(contents))
+    candidates = {}
+    for index, header in enumerate(headers):
+        if header[3] != 'MCQ':
+            continue
+        next_offset = headers[index+1].start() if index+1 < len(headers) else len(contents)
+        section = contents[header.end():next_offset].partition('Options :')[2]
+        options = tuple(OPTION.findall(section))
+        if len(options) == 4 and len(set(options)) == 4:
+            candidates.setdefault(header[2], set()).add(options)
+    return candidates
+
+
+def translate(solution):
+    pieces = solution.splitlines()
+    translated = []
+    for piece in pieces:
+        for pattern, template in TEMPLATES:
+            if re.fullmatch(pattern, piece):
+                exact = piece
+                for term, replacement in GLOSSARY.items():
+                    exact = exact.replace(term, replacement)
+                translated.append(re.sub(pattern, template, exact))
+                break
+        else:
+            return None
+    return '\n'.join(translated) if translated else None
+
+
+def search(prompt, paper, question_id):
+    endpoint = os.getenv('SEARXNG_URL')
+    if not endpoint:
+        return []
+    query = f'"{prompt[:130]}" {paper["exam"]} {paper["year"]} {paper["shift"]} "{question_id}"'
+    url = endpoint.rstrip('/')+'/search?'+urlencode({'q': query, 'format': 'json'})
+    results = json.loads(fetch(url)).get('results', [])
+    return [item['url'] for item in results[:8] if https(item.get('url'))]
+
+
+def crop(document, spec, name, directory):
+    page_index, *coords = spec
+    if not 0 <= page_index < len(document) or len(coords) != 4:
+        raise ValueError('Invalid diagram page or crop coordinates')
+    page = document[page_index]
+    box = fitz.Rect(coords)
+    if not page.rect.contains(box) or box.is_empty:
+        raise ValueError('Diagram crop falls outside the page')
+    page.get_pixmap(matrix=fitz.Matrix(3, 3), clip=box, alpha=False).save(directory / (name+'.png'))
+    return '/paper-assets/'+name+'.png'
+
+
+def permission_for(paper, paper_bytes, keys_bytes):
+    permission = paper.get('permission') or {}
+    return (permission.get('republish') is True and permission.get('evidence')
+            and permission.get('paperSha256') == hashlib.sha256(paper_bytes).hexdigest()
+            and permission.get('keySha256') == hashlib.sha256(keys_bytes).hexdigest())
+
+
+def read_solution(entry, question, paper, review, stats):
+    record = entry.get('solution') or {}
+    if not record:
+        for url in search(entry['prompt'], paper, question['officialId']):
+            review.append({'paper': paper['id'], 'reason': 'Unverified solution candidate for '+question['officialId'], 'url': url})
+        return
+    question['solutionPermission'] = {'evidence':record.get('permissionEvidence'), 'reuse':record.get('reuse','unclear')}
+    matches = (https(record.get('url')) and record.get('questionVerified') is True
+               and record.get('optionsVerified') is True and record.get('reviewer')
+               and record.get('officialOptionId') == question['officialAnswer']
+               and (not entry.get('figureDependent') or record.get('figureVerified') is True))
+    if not matches:
+        review.append({'paper':paper['id'], 'reason':'Solution evidence requires review for '+question['officialId']})
+        return
+    stats['matched'] += 1
+    question.update(solutionUrl=record['url'], attribution=record.get('attribution'))
+    if record.get('reuse') != 'allowed' or not record.get('permissionEvidence') or not record.get('english'):
+        return
+    question['en'] = record['english']
+    stats['republishable'] += 1
+    if record.get('diagram') and https(record['diagram']) and record.get('diagramAlt') and record.get('diagramReuseAllowed') is True:
+        question.update(solutionDiagram=record['diagram'], solutionAlt=record['diagramAlt'])
+    if record.get('translationAllowed') is True:
+        question['hi'] = record.get('approvedHinglish') or translate(record['english'])
+        if not question['hi']:
+            stats['translationReview'] += 1
+            review.append({'paper':paper['id'], 'reason':'Hinglish needs linguistic review for '+question['officialId']})
+
+
+def import_paper(paper, catalog, assets, seen):
+    raw_paper = fetch(paper['paperUrl'], official=True)
+    raw_key = fetch(paper['keyUrl'], official=True)
+    review, stats = catalog['queue'], catalog['stats']
+    with fitz.open(stream=raw_paper, filetype='pdf') as doc, fitz.open(stream=raw_key, filetype='pdf') as key_doc:
+        key = final_key(key_doc, paper)
+        candidates = map_options(doc)
+        mapped = {qid: next(iter(options)) for qid, options in candidates.items()
+                  if len(options)==1 and key.get(qid) in next(iter(options))}
+        stats['mapped'] += len(mapped)
+        print(f'{paper["id"]}: {len(mapped)} unique MCQ IDs agree with final key')
+        for qid in sorted(candidates.keys()-mapped.keys()):
+            status = 'Official key marks question dropped' if key.get(qid) == 'DROPPED' else 'Ambiguous options or final-key mismatch'
+            review.append({'paper':paper['id'], 'reason':status+' for '+qid})
+        if not permission_for(paper, raw_paper, raw_key):
+            review.append({'paper':paper['id'], 'reason':'Paper and final-key permission pending or document changed'})
+            return
+        for entry in paper.get('selection', []):
+            qid = str(entry['id'])
+            question_id = paper['id']+'-'+qid
+            if question_id in seen:
+                continue
+            if qid not in mapped or entry.get('reviewed') is not True or len(entry.get('options', [])) != 4:
+                review.append({'paper':paper['id'], 'reason':'Extraction requires review for '+qid})
+                continue
+            options = mapped[qid]
+            question = dict(id=question_id, officialId=qid, officialAnswer=key[qid], answer=options.index(key[qid]),
+                            optionIds=options, exams=[paper['exam']], year=paper['year'], shift=paper['shift'],
+                            sourceUrl=paper['paperUrl'], keyUrl=paper['keyUrl'], permissionEvidence=paper['permission']['evidence'],
+                            subject=entry['subject'], chapter=entry['chapter'], prompt=entry['prompt'], options=entry['options'])
+            try:
+                if entry.get('figureDependent') and not (entry.get('promptCrop') or entry.get('optionCrops')):
+                    raise ValueError('Figure-dependent question is missing its source crop')
+                if entry.get('promptCrop'):
+                    question.update(diagram=crop(doc, entry['promptCrop'], question_id, assets), alt=entry['promptAlt'])
+                if entry.get('optionCrops'):
+                    if len(entry['optionCrops']) != 4:
+                        raise ValueError('Incomplete option crops')
+                    question['optionAlts'] = entry.get('optionAlts', [])
+                    question['optionDiagrams'] = [crop(doc, box, question_id+'-'+str(i), assets) if box else None
+                                                  for i, box in enumerate(entry['optionCrops'])]
+            except (KeyError, ValueError) as error:
+                review.append({'paper':paper['id'], 'reason':f'Figure review for {qid}: {error}'})
+                continue
+            try:
+                read_solution(entry, question, paper, review, stats)
+            except (URLError, ValueError, TimeoutError) as error:
+                review.append({'paper':paper['id'], 'reason':f'Solution provider retry needed for {qid}: {type(error).__name__}'})
+            seen.add(question_id)
+            catalog['questions'].append(question)
+
+
+def main():
+    config = json.loads((ROOT/'data/sources.json').read_text())
+    catalog = {'questions': [], 'queue': [], 'stats': dict(mapped=0, matched=0, republishable=0, translationReview=0), 'discovered': []}
+    discovered = {}
+    for archive in config['archives']:
+        try:
+            for result in discover(archive):
+                discovered.setdefault(result['url'], result)
+        except (URLError, TimeoutError, ValueError) as error:
+            print(f'Archive retry exhaustion: {error}', file=sys.stderr)
+            catalog['queue'].append({'paper':archive['exam'], 'reason':'Official archive fetch failed; retry scheduled'})
+    catalog['discovered'] = sorted(discovered.values(), key=lambda item:item['url'])
+    with tempfile.TemporaryDirectory(dir=ROOT) as staging:
+        assets = Path(staging)
+        seen = set()
+        for paper in config['papers']:
+            if not re.fullmatch(r'[a-z0-9-]+', paper['id']):
+                raise ValueError('Unsafe paper ID')
+            import_paper(paper, catalog, assets, seen)
+        destination = ROOT/'public/paper-assets'
+        destination.mkdir(exist_ok=True)
+        for image in assets.iterdir():
+            image.replace(destination/image.name)
+        output = ROOT/'data/catalog.json'
+        temporary = output.with_suffix('.tmp')
+        temporary.write_text(json.dumps(catalog, ensure_ascii=False, indent=2)+'\n')
+        temporary.replace(output)
+        referenced = {Path(q['diagram']).name for q in catalog['questions'] if q.get('diagram')}
+        referenced.update(Path(path).name for q in catalog['questions'] for path in q.get('optionDiagrams', []) if path)
+        for image in destination.glob('*.png'):
+            if image.name not in referenced:
+                image.unlink()
+    print(json.dumps({**catalog['stats'], 'published': len(catalog['questions']), 'discovered': len(discovered)}))
+
+
+if __name__ == '__main__':
+    main()

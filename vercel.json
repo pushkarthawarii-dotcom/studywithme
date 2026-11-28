@@ -1,0 +1,1 @@
+{"buildCommand":"npm run build","outputDirectory":"dist","cleanUrls":true,"headers":[{"source":"/(practice|bookmarks|revision|editor|report)(.*)","headers":[{"key":"X-Robots-Tag","value":"noindex, nofollow"}]},{"source":"/(.*)","headers":[{"key":"X-Content-Type-Options","value":"nosniff"},{"key":"Referrer-Policy","value":"strict-origin-when-cross-origin"}]}]}

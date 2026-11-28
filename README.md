@@ -1,0 +1,17 @@
+# StudyWithMe
+
+A mobile-first JEE Main and NEET practice workspace. Practice, timed tests, bookmarks and revision work without accounts, AI APIs or paid translation. Progress stays in the current browser. The included ten original demo questions are labeled in the student UI.
+
+## Run locally
+
+Use Node.js 22+ and run `npm run build`. Serve `dist/` with a static server that supports extensionless HTML URLs. Vercel uses the settings in `vercel.json`.
+
+## Source and editorial workflow
+
+- The [NTA paper archive](https://jeemain.nta.nic.in/question-papers-2025/) and its final key identify the 3 April 2025 Shift 1 domestic JEE Main paper. [NTA's policy](https://jeemain.nta.nic.in/copyright-policy/) requires proper permission before republication. Until permission is recorded, the public archive links to the documents, and the importer checks question and option IDs against the final key without publishing the question content.
+- The **Check NTA sources** GitHub Actions workflow runs daily and can also run manually. It scans configured archives, imports configured paper/key pairs, and preserves retry logs as workflow artifacts. A changed catalog is committed to the repository. The public editor page shows counts and exception reasons, and authorized repository editors can update the source manifest and rerun the workflow.
+- Install `PyMuPDF==1.26.6` and run `python scripts/import_nta.py` to reproduce the import. The current parser handles the selected JEE Main PDF and option-ID key layout. NEET archives are scanned for discovery. Additional paper and key layouts require adapters and reviewed fixtures.
+- For an approved release, add permission evidence and the SHA-256 of the exact approved paper and key to `permission` as `republish: true`, `evidence`, `paperSha256` and `keySha256`. Keep private correspondence outside the public repository and use a reference safe to publish.
+- Add a reviewed selection with `id`, `reviewed: true`, `subject`, `chapter`, `prompt` and four `options` in printed order. For visual material supply `promptCrop`, `promptAlt`, and/or `optionCrops` and `optionAlts`. Crop coordinates are `[pageIndex, x0, y0, x1, y1]` in PDF points with a zero-based page index. Set `figureDependent` if an option or prompt figure matters. Check the actual PDF crops before approving a selection. Unmapped, dropped and conflicting questions are queued.
+- Configure a self-hosted SearXNG JSON endpoint with the optional `SEARXNG_URL` Actions variable. The importer searches for the distinctive prompt, exam, year, shift and question ID. Candidates remain in the review queue. A reviewed `solution` record requires `url`, `reviewer`, `questionVerified`, `optionsVerified`, `officialOptionId` and, where needed, `figureVerified`. Link-only sources require no content copy. To reproduce a solution use `reuse: "allowed"`, `permissionEvidence`, `english` and `attribution`. A separate source diagram uses `diagram`, `diagramAlt` and `diagramReuseAllowed: true`. For approved translations set `translationAllowed: true` and optionally provide `approvedHinglish`. The template matcher queues unsupported sentences and keeps the English solution available.
+- Vercel can infer the canonical URL from the production project URL. Set `SITE_URL` to override it for a custom domain. Set `CONTACT_URL` for a dedicated contact channel, or use GitHub issues. Set both `AD_SPONSOR_LABEL` and an HTTPS `AD_SPONSOR_URL` to enable sponsor links on eligible public chapter and solution pages. Timed tests have no ad slots.

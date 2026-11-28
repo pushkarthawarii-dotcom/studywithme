@@ -1,0 +1,41 @@
+name: Check NTA sources
+on:
+  schedule:
+    - cron: '34 3 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: nta-import
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Install PDF parser
+        run: python -m pip install --disable-pip-version-check PyMuPDF==1.26.6
+      - name: Run importer
+        env:
+          SEARXNG_URL: ${{ vars.SEARXNG_URL }}
+        run: |
+          set -o pipefail
+          python scripts/import_nta.py 2>&1 | tee import.log
+      - name: Validate site build
+        run: npm run build
+      - name: Save reviewed catalog changes
+        run: |
+          git add data/catalog.json
+          if [ -d public/paper-assets ]; then git add -A public/paper-assets; fi
+          if ! git diff --cached --quiet; then
+            git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Refresh official paper catalog"
+            git push
+          fi
+      - name: Preserve import log
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: nta-import-log
+          path: import.log
+          retention-days: 14
