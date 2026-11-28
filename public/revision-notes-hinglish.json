@@ -389,5 +389,107 @@
       "Equations | sin x=sinα ⇒ x=nπ+(−1)ⁿα; cos x=cosα ⇒ x=2nπ±α.",
       "Inverse | Principal ranges: arcsin [−π/2,π/2]; arccos [0,π]; arctan (−π/2,π/2)."
     ]
+  },
+  "Biology": {
+    "The Living World": [
+      "Species basic taxonomic rank hai.",
+      "Binomial names mein genus aur specific epithet use hote hain.",
+      "Taxonomy | Hierarchy: species, genus, family, order, class, phylum/division, kingdom.",
+      "Nomenclature | Genus capital letter se; specific epithet lowercase mein; dono italicized.",
+      "Tools | Herbarium specimens preserve karta hai; botanical gardens living collections maintain karte hain.",
+      "Taxonomic ranks | Family related genera ka group hai; order related families ka group hai; higher ranks mein generally kam common characteristics hote hain.",
+      "Species concept | Biological species aisi populations hain jo interbreed kar sakti hain aur doosron se reproductively isolated hain; asexual organisms ke liye concept limited hai.",
+      "Examples | Homo sapiens Hominidae, Primates, Mammalia aur Chordata mein aata hai; Mangifera indica Anacardiaceae mein."
+    ],
+    "Biological Classification": [
+      "Five-kingdom classification: Monera, Protista, Fungi, Plantae, Animalia.",
+      "Viruses acellular hain aur host machinery se replicate karte hain.",
+      "Monera | Bacteria mein membrane-bound nucleus nahi hota; archaea ki membrane aur wall composition alag hai.",
+      "Protista | Unicellular eukaryotes mein diatoms, dinoflagellates aur protozoans aate hain.",
+      "Fungi | Chitin walls; absorptive nutrition; sexual reproduction mein plasmogamy, karyogamy aur meiosis ho sakte hain.",
+      "Bacterial shapes | Cocci spherical; bacilli rod-shaped; vibrios comma-shaped; spirilla spiral.",
+      "Protist examples | Euglena mein mixotrophic nutrition; diatoms mein silica walls; dinoflagellates red tides cause kar sakte hain.",
+      "Fungal groups | Phycomycetes mein Rhizopus; ascomycetes mein yeast; basidiomycetes mein mushrooms; lichens fungi aur photosynthetic partners ka association hain."
+    ],
+    "Plant Kingdom": [
+      "Bryophytes mein dominant gametophyte; vascular plants mein dominant sporophyte hota hai.",
+      "Angiosperms mein double fertilization hota hai.",
+      "Algae | Green algae chlorophyll a,b; brown algae fucoxanthin; red algae phycoerythrin.",
+      "Pteridophytes | Vascular cryptogams; spores se gametophytes bante hain.",
+      "Gymnosperms | Naked ovules aur seeds; pollen male gametes deliver karta hai.",
+      "Life cycles | Haplontic: dominant haploid phase; diplontic: dominant diploid phase; haplodiplontic: dono multicellular phases.",
+      "Bryophytes | Liverworts aur mosses ko fertilization ke liye water chahiye; sporophyte gametophyte par depend karta hai.",
+      "Heterospory | Selaginella aur Salvinia microspores aur megaspores banate hain; heterospory seed habit ke evolution se associated hai."
+    ],
+    "Animal Kingdom": [
+      "Chordates mein kisi developmental stage par notochord hota hai.",
+      "Arthropods mein jointed appendages aur chitinous exoskeleton hota hai.",
+      "Nonchordates | Porifera canal system; cnidarians cnidocytes; annelids segmented body; molluscs mantle.",
+      "Chordates | Kisi stage par dorsal hollow nerve cord, pharyngeal slits aur postanal tail hote hain.",
+      "Vertebrates | Fish gills; amphibians moist skin; reptiles scales; birds feathers; mammals mammary glands.",
+      "Body plans | Cnidarians mein radial symmetry; most higher animals mein bilateral symmetry; diploblastic vs triploblastic germ layers.",
+      "Coelom | Platyhelminthes acoelomate; aschelminthes pseudocoelomate; annelids true coelomate.",
+      "Examples | Echinoderms mein water vascular system; adults radial aur larvae bilateral symmetry; hemichordates mein stomochord."
+    ],
+    "Morphology of Flowering Plants": [
+      "Roots absorption aur anchorage karte hain; stems support aur transport karte hain.",
+      "Flower whorls: calyx, corolla, androecium, gynoecium.",
+      "Roots | Dicots mein tap root common; monocots mein fibrous root common.",
+      "Leaves | Dicots mein reticulate venation common; monocots mein parallel.",
+      "Flowers | Aestivation bud mein arrangement hai; placentation ovules ka arrangement hai; fruit ovary se develop hota hai.",
+      "Root modifications | Carrot food store karta hai; banyan prop roots branches ko support dete hain; Rhizophora pneumatophores gas exchange mein help karte hain.",
+      "Stem and leaf modifications | Potato stem tuber hai; ginger rhizome; pea leaf tendrils climbing mein help karte hain; cactus spines water loss kam karte hain.",
+      "Floral families | Fabaceae mein typically vexillary aestivation aur diadelphous stamens; Solanaceae mein five epipetalous stamens; Liliaceae mein trimerous flowers."
+    ],
+    "Anatomy of Flowering Plants": [
+      "Xylem water/minerals transport karta hai; phloem assimilates transport karta hai.",
+      "Dicot stems mein vascular bundles generally ring mein hote hain.",
+      "Tissues | Meristems divide karte hain; parenchyma storage; collenchyma flexible support; sclerenchyma rigid support.",
+      "Vascular tissue | Xylem vessels/tracheids water conduct karte hain; sieve tubes sugars conduct karte hain.",
+      "Secondary growth | Vascular cambium andar secondary xylem aur bahar phloem banata hai.",
+      "Root anatomy | Endodermis mein Casparian strips; pericycle se lateral roots bante hain; root xylem typically exarch.",
+      "Stem anatomy | Dicot bundles generally open; monocot bundles scattered aur closed; stem xylem typically endarch.",
+      "Leaf anatomy | Dorsiventral leaves mein commonly palisade aur spongy mesophyll; monocot leaves aksar isobilateral aur bulliform cells wale hote hain."
+    ],
+    "Structural Organisation in Animals": [
+      "Epithelial tissue surfaces cover karta hai; connective tissue support deta hai.",
+      "Muscle contract karta hai; nervous tissue signals transmit karta hai.",
+      "Epithelium | Squamous thin; cuboidal secretion; columnar absorption; ciliated material move karta hai.",
+      "Connective tissue | Bone, cartilage, blood aur adipose ki matrices alag hain.",
+      "Muscles | Skeletal striated voluntary; smooth nonstriated; cardiac striated involuntary.",
+      "Frog circulation | Three-chambered heart mein do atria aur ek ventricle; nucleated RBCs.",
+      "Frog respiration | Cutaneous, buccopharyngeal aur pulmonary respiration; water mein skin especially important hai.",
+      "Frog systems | Cloaca digestive, urinary aur reproductive products receive karta hai; kidneys nitrogenous wastes excrete karti hain; fertilization generally external."
+    ],
+    "Cell: Unit of Life": [
+      "Prokaryotes mein membrane-bound nucleus nahi hota.",
+      "Ribosomes proteins synthesize karte hain; mitochondria oxidative phosphorylation se ATP banate hain.",
+      "Organelles | Golgi modify aur sort karta hai; ER proteins/lipids synthesize karta hai; lysosomes digest karte hain.",
+      "Membrane | Fluid mosaic model; selective permeability; active transport ko energy chahiye.",
+      "Nucleus | Chromatin mein DNA aur proteins; nucleolus ribosomal subunits assemble karta hai.",
+      "Prokaryotic structures | Nucleoid, plasmids, 70S ribosomes; kai bacteria mein cell wall aur glycocalyx hote hain.",
+      "Organelle details | Mitochondria aur chloroplasts mein double membranes aur apna DNA hota hai; chloroplast grana mein stacked thylakoids.",
+      "Cytoskeleton | Microtubules, microfilaments aur intermediate filaments shape aur movement support karte hain; typical motile eukaryotic cilia mein 9+2 axoneme."
+    ],
+    "Biomolecules": [
+      "Enzymes activation energy kam karte hain, reaction equilibrium nahi badalte.",
+      "Proteins amino acid polymers hain; nucleic acids nucleotide polymers hain.",
+      "Carbohydrates | Monosaccharides glycosidic bonds se polysaccharides banate hain.",
+      "Lipids | Triglycerides mein glycerol aur fatty acids; phospholipids membranes banate hain.",
+      "Enzymes | Activity temperature, pH aur substrate concentration par depend karti hai; competitive inhibitors active site ke liye compete karte hain.",
+      "Nucleic acids | Nucleotide = base + pentose + phosphate; nucleoside mein phosphate nahi; phosphodiester bonds nucleotides jodte hain.",
+      "Protein structure | Primary amino acid sequence; secondary α-helix ya β-sheet; tertiary folding; quaternary subunit assembly.",
+      "Enzyme cofactors | Prosthetic groups tightly bound; coenzymes organic; metal ions catalysis mein help karte hain; apoenzyme aur cofactor milkar holoenzyme banate hain."
+    ],
+    "Cell Cycle and Division": [
+      "S phase mein DNA replicate hota hai.",
+      "Meiosis I mein homologues separate; meiosis II mein sister chromatids separate hote hain.",
+      "Mitosis | Prophase, metaphase, anaphase, telophase; chromosome number maintain hota hai.",
+      "Meiosis | Pachytene mein crossing over; anaphase I mein homologues separate.",
+      "Cell cycle | G₁ growth; S replication; G₂ preparation; M division.",
+      "Prophase I | Leptotene condensation; zygotene synapsis; pachytene crossing over; diplotene chiasmata; diakinesis terminalization.",
+      "Chromosome counts | S phase mein DNA amount double hota hai, chromosome number nahi badalta; mitotic anaphase mein sister chromatids separate.",
+      "Significance | Mitosis growth aur repair mein help karta hai; meiosis chromosome number kam karta hai aur variation banata hai."
+    ]
   }
 }
