@@ -20,7 +20,7 @@ if($('#flashcards')){
  function render(){
  const entries=Object.entries(notes[subject]).filter(([name,items])=>(name+' '+items.join(' ')).toLowerCase().includes(query.toLowerCase()));
  if(chapter&&notes[subject][chapter]){
- target.innerHTML='<button class="button light" id="backNotes">← All chapters</button><h2 class="notes-heading">'+esc(chapter)+'</h2><div class="sticky-grid">'+notes[subject][chapter].map((item,i)=>'<article class="sticky-note"><small>KEY POINT '+(i+1)+'</small><p>'+esc(item)+'</p></article>').join('')+'</div>';
+ target.innerHTML='<button class="button light" id="backNotes">← All chapters</button><h2 class="notes-heading">'+esc(chapter)+'</h2><div class="sticky-grid">'+notes[subject][chapter].map((item,i)=>{const parts=item.split(' | ');const title=parts.length>1?parts.shift():('Revision point '+(i+1));const body=parts.length?parts.join(' | '):item;return '<article class="sticky-note"><h3>'+esc(title)+'</h3><ul>'+body.split('; ').map(line=>'<li>'+esc(line)+'</li>').join('')+'</ul></article>'}).join('')+'</div>';
  $('#backNotes').onclick=()=>{chapter='';render()};return;
  }
  target.innerHTML='<p>'+entries.length+' chapters · Quick revision essentials</p><div class="chapter-grid">'+entries.map(([name,items],i)=>'<button class="chapter-tile" data-note="'+i+'"><strong>'+esc(name)+'</strong><small>'+items.length+' key points · Open notes →</small></button>').join('')+'</div>';
