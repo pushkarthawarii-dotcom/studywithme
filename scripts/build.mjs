@@ -1,5 +1,5 @@
 import { originalLessons } from '../data/original.mjs';
-import { hasExplanation, renderExplanation } from '../public/solution.js';
+import { answerLabel, hasExplanation, renderExplanation } from '../public/solution.js';
 import { diagram } from '../public/diagram.js';
 import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import demo from '../data/demo.mjs';
@@ -55,7 +55,7 @@ for(const q of questions.filter(q=>!q.demo)){
   if(!chapters.has(path)) chapters.set(path,[]);
   chapters.get(path).push(q);
   if(!hasExplanation(q)&&!q.solutionUrl)continue;
-  page('/solutions/'+q.id,q.chapter+' · '+q.exams[0],`<section class="panel"><h1>${esc(q.chapter)}</h1><p>${esc(q.prompt)}</p>${diagram(q.diagram,q.alt,q.sourcePrompt?'Enlarge question':'Enlarge diagram')}${diagram(q.questionImage,'Original question '+q.officialId,'Enlarge question')}<div id="publicSolution" data-id="${esc(q.id)}"><section class="solution"><h2>Worked solution</h2>${renderExplanation(q)}<p class="solution-answer">Official answer · ${esc(q.questionImage?String(q.answer+1):String.fromCharCode(65+q.answer))}${q.options[q.answer]?" · "+esc(q.options[q.answer]):""}</p>${q.solutionDiagram?`<img class="diagram" src="${esc(q.solutionDiagram)}" alt="${esc(q.solutionAlt)}">`:''}${q.solutionUrl&&!hasExplanation(q)?`<a href="${esc(q.solutionUrl)}">${esc(q.attribution||'Matched solution source')} ↗</a>`:''}</section></div>${ad?`<aside class="notice">Sponsored · <a href="${esc(ad.url)}" rel="sponsored">${esc(ad.label)}</a></aside>`:''}</section>`);
+  page('/solutions/'+q.id,q.chapter+' · '+q.exams[0],`<section class="panel"><h1>${esc(q.chapter)}</h1><p>${esc(q.prompt)}</p>${diagram(q.diagram,q.alt,q.sourcePrompt?'Enlarge question':'Enlarge diagram')}${diagram(q.questionImage,'Original question '+q.officialId,'Enlarge question')}<div id="publicSolution" data-id="${esc(q.id)}"><section class="solution"><h2>Worked solution</h2>${renderExplanation(q)}<p class="solution-answer">Official answer · ${esc(answerLabel(q.answer,q))}${q.options[q.answer]?" · "+esc(q.options[q.answer]):""}</p>${q.solutionDiagram?`<img class="diagram" src="${esc(q.solutionDiagram)}" alt="${esc(q.solutionAlt)}">`:''}${q.solutionUrl&&!hasExplanation(q)?`<a href="${esc(q.solutionUrl)}">${esc(q.attribution||'Matched solution source')} ↗</a>`:''}</section></div>${ad?`<aside class="notice">Sponsored · <a href="${esc(ad.url)}" rel="sponsored">${esc(ad.label)}</a></aside>`:''}</section>`);
 }
 for(const path of new Set([...chapters.keys(),...originalByPath.keys()])){
   const qs=chapters.get(path)||[];

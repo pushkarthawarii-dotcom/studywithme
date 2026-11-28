@@ -2,6 +2,10 @@ export function hasExplanation(question) {
   return Boolean(question.steps?.en?.length || question.en);
 }
 
+export function answerLabel(index, question) {
+  return question.questionImage || question.numberedOptions ? String(index + 1) : String.fromCharCode(65 + index);
+}
+
 export function renderExplanation(question, language = 'en') {
   const escape = (value) => value.replace(/[&<>"']/g, (char) =>
     ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));

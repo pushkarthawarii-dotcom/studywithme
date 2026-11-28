@@ -1232,7 +1232,19 @@
         "/paper-assets/jee-2025-04-03-1-domestic-347577566-1.png",
         "/paper-assets/jee-2025-04-03-1-domestic-347577566-2.png",
         "/paper-assets/jee-2025-04-03-1-domestic-347577566-3.png"
-      ]
+      ],
+      "steps": {
+        "en": [
+          "At minimum deviation the path is symmetric, so i = e and the internal refraction angles are r₁ = r₂ = A/2. In the symmetric prism assumed by the question, the internal ray is parallel to the base. A and C are true, and E is false.",
+          "For a fixed refractive index μ > 1 the minimum deviation is 2 sin⁻¹(μ sin(A/2)) − A, which increases with A over the transmission range. B is false.",
+          "Reversing a ray swaps i and e while leaving its deviation unchanged. Away from the minimum, i and e differ, giving the two incidence angles in D. Choose A, C and D."
+        ],
+        "hi": [
+          "Minimum deviation par path symmetric hai, isliye i = e aur andar r₁ = r₂ = A/2. Question ke symmetric prism mein internal ray base ke parallel hoti hai. A aur C sahi hain, E galat hai.",
+          "Fixed refractive index μ > 1 ke liye minimum deviation 2 sin⁻¹(μ sin(A/2)) − A hai. Transmission range mein A badhne par ye badhta hai, isliye B galat hai.",
+          "Ray reverse karo to i aur e swap hote hain aur deviation same rehta hai. Minimum ke alawa i aur e alag hain, isliye D wale do incidence angles milte hain. A, C aur D chuno."
+        ]
+      }
     },
     {
       "id": "jee-2025-04-03-1-domestic-347577567",
@@ -5543,7 +5555,17 @@
         "",
         ""
       ],
-      "questionImage": "/paper-assets/neet-2020-09-13-f1-105-question.png"
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-105-question.png",
+      "steps": {
+        "en": [
+          "Normal emergence means that the internal ray strikes the second face at r₂ = 0. Since r₁ + r₂ = A, the first internal refraction angle is r₁ = A.",
+          "Snell’s law at the first face gives sin i = μ sin A. With small angles in radians, sin i ≈ i and sin A ≈ A, so i ≈ μA."
+        ],
+        "hi": [
+          "Normal emergence mein ray second face par r₂ = 0 angle se pahunchti hai. r₁ + r₂ = A se first internal angle r₁ = A milta hai.",
+          "First face par Snell law se sin i = μ sin A. Chhote angles radians mein ho to sin i ≈ i aur sin A ≈ A, isliye i ≈ μA."
+        ]
+      }
     },
     {
       "id": "neet-2020-09-13-f1-106",
@@ -5658,6 +5680,7 @@
       "diagram": "/diagrams/neet-2020-f1-108.svg",
       "alt": "The 4 kg mass hangs on the left and the 6 kg mass hangs lower on the right, with a string passing over the pulley.",
       "diagramOrigin": "Vector redrawn from the official PDF",
+      "numberedOptions": true,
       "steps": {
         "en": [
           "The heavier mass descends and the lighter mass rises.",
@@ -6299,14 +6322,29 @@
       "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
       "subject": "Physics",
       "chapter": "Current Electricity",
-      "prompt": "Booklet F1 · Question 127",
+      "prompt": "Which graph represents the variation of resistivity (ρ) with temperature (T) for copper?",
       "options": [
         "",
         "",
         "",
         ""
       ],
-      "questionImage": "/paper-assets/neet-2020-09-13-f1-127-question.png"
+      "diagram": "/diagrams/neet-2020-f1-127.svg",
+      "alt": "Options 1–4 plot resistivity against temperature. Graph 1 curves upwards as it rises. Graph 2 curves downwards as it falls. Graph 3 is a rising straight line. Graph 4 curves upwards as it falls.",
+      "diagramOrigin": "Vector redrawn from the official PDF",
+      "numberedOptions": true,
+      "steps": {
+        "en": [
+          "Copper’s resistivity increases with temperature as stronger lattice vibrations scatter conduction electrons more frequently.",
+          "A straight line approximates this relationship only near a reference temperature. Over a wider range, the slope changes with temperature.",
+          "Option 1 shows the rising, upward-curving trend used in this question. Option 3 represents a linear approximation across the entire graph."
+        ],
+        "hi": [
+          "Temperature badhne par copper ke lattice vibrations badhte hain aur conduction electrons zyada scatter hote hain. Isliye resistivity badhti hai.",
+          "Reference temperature ke paas straight line se relation approximate kar sakte hain. Badi temperature range mein slope change hota hai.",
+          "Question mein option 1 badhti hui, upar mudti curve dikhata hai. Option 3 poore graph par linear approximation dikhata hai."
+        ]
+      }
     },
     {
       "id": "neet-2020-09-13-f1-128",
@@ -6366,7 +6404,17 @@
         "",
         ""
       ],
-      "questionImage": "/paper-assets/neet-2020-09-13-f1-129-question.png"
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-129-question.png",
+      "steps": {
+        "en": [
+          "At the bridge balance, X/10 Ω = 3/2, so the resistance of the 1.5 m wire is X = 15 Ω.",
+          "For the same uniform wire, resistance is proportional to length. The length giving 1 Ω is 1.5 m × (1 Ω/15 Ω) = 0.10 m."
+        ],
+        "hi": [
+          "Bridge balance par X/10 Ω = 3/2 hai, isliye 1.5 m wire ka resistance X = 15 Ω hai.",
+          "Ek hi uniform wire ke liye resistance length ke proportional hai. 1 Ω ke liye length 1.5 m × (1 Ω/15 Ω) = 0.10 m hai."
+        ]
+      }
     },
     {
       "id": "neet-2020-09-13-f1-130",
@@ -6508,7 +6556,17 @@
         "",
         ""
       ],
-      "questionImage": "/paper-assets/neet-2020-09-13-f1-133-question.png"
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-133-question.png",
+      "steps": {
+        "en": [
+          "Mobility is drift speed per unit electric field magnitude, so μ = v_d/E.",
+          "Divide the given values to get (7.5 × 10⁻⁴)/(3 × 10⁻¹⁰) = 2.5 × 10⁶ m² V⁻¹ s⁻¹."
+        ],
+        "hi": [
+          "Mobility drift speed per unit electric field magnitude hai, isliye μ = v_d/E.",
+          "Di hui values divide karo: (7.5 × 10⁻⁴)/(3 × 10⁻¹⁰) = 2.5 × 10⁶ m² V⁻¹ s⁻¹."
+        ]
+      }
     },
     {
       "id": "neet-2020-09-13-f1-134",
@@ -9154,7 +9212,19 @@
         "/paper-assets/jee-2026-04-05-1-domestic-695278332-1.png",
         "/paper-assets/jee-2026-04-05-1-domestic-695278332-2.png",
         "/paper-assets/jee-2026-04-05-1-domestic-695278332-3.png"
-      ]
+      ],
+      "steps": {
+        "en": [
+          "For an ideal gas with constant molar heat capacity, ΔU = nCᵥ(Tf − Ti).",
+          "Mayer’s relation gives Cₚ − Cᵥ = R. Substituting Cₚ = γCᵥ gives Cᵥ = R/(γ − 1), which yields the expression in A.",
+          "The equipartition result Cᵥ = fR/2 gives γ = 1 + 2/f. R is also true. The direct explanation for the expression in A comes from Mayer’s relation and the definition of γ."
+        ],
+        "hi": [
+          "Constant molar heat capacity wale ideal gas ke liye ΔU = nCᵥ(Tf − Ti) hai.",
+          "Mayer relation Cₚ − Cᵥ = R mein Cₚ = γCᵥ rakho. Cᵥ = R/(γ − 1) milta hai, jo A ka expression deta hai.",
+          "Equipartition se Cᵥ = fR/2 aur γ = 1 + 2/f milta hai, isliye R bhi sahi hai. A ka seedha explanation Mayer relation aur γ ki definition se milta hai."
+        ]
+      }
     },
     {
       "id": "jee-2026-04-05-1-domestic-695278333",
@@ -9193,7 +9263,19 @@
         "/paper-assets/jee-2026-04-05-1-domestic-695278333-1.png",
         "/paper-assets/jee-2026-04-05-1-domestic-695278333-2.png",
         "/paper-assets/jee-2026-04-05-1-domestic-695278333-3.png"
-      ]
+      ],
+      "steps": {
+        "en": [
+          "Thermal equilibrium under the zeroth law gives temperature its operational meaning. The first law introduces internal energy U through ΔU = Q − W, where W is work done by the gas. A and B are true.",
+          "In an isothermal ideal-gas process, ΔU = 0, so Q = W. C is false.",
+          "On scaling the system, an intensive quantity stays fixed and an extensive one scales with the system size. Their product scales, so D is true. Dividing an extensive quantity by mass cancels the scaling, so E is false. Choose A, B and D."
+        ],
+        "hi": [
+          "Zeroth law mein thermal equilibrium se temperature ka concept milta hai. First law ΔU = Q − W se internal energy U ka concept deta hai, jahan W gas ka kiya hua work hai. A aur B sahi hain.",
+          "Isothermal ideal-gas process mein ΔU = 0 hai, isliye Q = W aur C galat hai.",
+          "System ka size badhao to intensive quantity same rehti hai aur extensive quantity usi ratio mein badhti hai. Product extensive hai, isliye D sahi hai. Mass se divide karne par size ka factor cancel hota hai, isliye E galat hai. A, B aur D chuno."
+        ]
+      }
     },
     {
       "id": "jee-2026-04-05-1-domestic-695278335",
@@ -9474,7 +9556,19 @@
         "/paper-assets/jee-2026-04-05-1-domestic-695278342-1.png",
         "/paper-assets/jee-2026-04-05-1-domestic-695278342-2.png",
         "/paper-assets/jee-2026-04-05-1-domestic-695278342-3.png"
-      ]
+      ],
+      "steps": {
+        "en": [
+          "For the original symmetric thin lens in air, the lensmaker equation gives 1/fₒ = 2(μ − 1)/R. The plane face of each cut lens has zero curvature, so 1/f′ₒ = (μ − 1)/R and f′ₒ = 2fₒ.",
+          "The standard microscope approximation for an object close to the objective focus gives objective magnification proportional to L/fₒ. In that formula, keeping the eyepiece fixed requires L′ = 2L, the official option.",
+          "The doubling is the result of the textbook approximation. With the object distance literally fixed, the exact thin-lens equation fixes a different objective image distance and does not in general give this doubling."
+        ],
+        "hi": [
+          "Original symmetric thin lens ka lensmaker result 1/fₒ = 2(μ − 1)/R hai. Cut lens ka plane face zero curvature deta hai, isliye 1/f′ₒ = (μ − 1)/R aur f′ₒ = 2fₒ.",
+          "Standard microscope approximation mein object objective focus ke paas hota hai aur objective magnification L/fₒ ke proportional hota hai. Eyepiece same rakho to formula L′ = 2L deta hai, jo official option hai.",
+          "Ye doubling textbook approximation ka result hai. Agar object distance sach mein fixed rakha jaye, to exact thin-lens equation ek alag objective image distance fix karti hai aur generally doubling nahi milti."
+        ]
+      }
     },
     {
       "id": "jee-2026-04-05-1-domestic-695278344",
@@ -11149,7 +11243,17 @@
         "/paper-assets/jee-2026-04-02-1-domestic-69112128-1.png",
         "/paper-assets/jee-2026-04-02-1-domestic-69112128-2.png",
         "/paper-assets/jee-2026-04-02-1-domestic-69112128-3.png"
-      ]
+      ],
+      "steps": {
+        "en": [
+          "Use dx/dt = −x, dy/dt = 2y, and dz/dt = −z. Differentiating the three components of velocity gives acceleration (x, 4y, z).",
+          "At (1, 2, 4), the components are (1, 8, 4) m/s², so the magnitude is √(1² + 8² + 4²) = 9 m/s²."
+        ],
+        "hi": [
+          "dx/dt = −x, dy/dt = 2y aur dz/dt = −z lo. Velocity ke teen components ko differentiate karo to acceleration (x, 4y, z) milta hai.",
+          "Point (1, 2, 4) par components (1, 8, 4) m/s² hain. Magnitude √(1² + 8² + 4²) = 9 m/s² hai."
+        ]
+      }
     },
     {
       "id": "jee-2026-04-02-1-domestic-69112129",
@@ -13621,7 +13725,17 @@
         "/paper-assets/jee-2026-04-04-1-domestic-695278262-1.png",
         "/paper-assets/jee-2026-04-04-1-domestic-695278262-2.png",
         "/paper-assets/jee-2026-04-04-1-domestic-695278262-3.png"
-      ]
+      ],
+      "steps": {
+        "en": [
+          "The voltmeter reaches full scale at a current of 20/x A. Its new range must reach full scale at the same current when the applied voltage is 30 V.",
+          "Add a series resistance so the total becomes 30/(20/x) = 3x/2 Ω. The added resistance is 3x/2 − x = x/2 Ω."
+        ],
+        "hi": [
+          "Voltmeter ka full-scale current 20/x A hai. Nayi range mein 30 V lagane par bhi wahi current chahiye.",
+          "Series resistor se total resistance 30/(20/x) = 3x/2 Ω karo. Isliye add karne wala resistor 3x/2 − x = x/2 Ω hai."
+        ]
+      }
     },
     {
       "id": "jee-2026-04-04-1-domestic-695278265",

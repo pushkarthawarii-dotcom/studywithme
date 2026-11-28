@@ -1,4 +1,4 @@
-import { hasExplanation, renderExplanation } from './solution.js';
+import { answerLabel as label, hasExplanation, renderExplanation } from './solution.js';
 import { diagram } from './diagram.js';
 const $=(selector)=>document.querySelector(selector);
 const params=new URLSearchParams(location.search);
@@ -9,7 +9,6 @@ const stored=(key,fallback)=>{
 };
 const save=(key,value)=>{try{localStorage.setItem('swm:'+key,JSON.stringify(value));}catch{}};
 const data={attempts:stored('attempts',[]),bookmarks:new Set(stored('bookmarks',[])),wrong:new Set(stored('wrong',[])),language:stored('language','en')};
-const label=(index, question)=>question.questionImage?String(index+1):String.fromCharCode(65+index);
 const viewer=$('.diagram-viewer');
 const stage=viewer.querySelector('.diagram-stage');
 const largeImage=stage.querySelector('img');

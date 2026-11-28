@@ -1,3 +1,4 @@
+import { physicsDefinitions } from './original-physics.mjs';
 const bankSize = 500;
 const round = (value) => Number(value.toFixed(6));
 function item(prompt, result, alternatives, unit, en, hi) {
@@ -204,6 +205,7 @@ const kinetics = [
 ];
 
 const definitions = [
+  ...physicsDefinitions(item, round),
   { subject:'Mathematics', chapter:'Sequences and Series', exams:['JEE Main'], templates:sequences },
   { subject:'Mathematics', chapter:'Quadratic Equations', exams:['JEE Main'], templates:quadratics },
   { subject:'Physics', chapter:'Units and Measurements', exams:['JEE Main','NEET'], templates:measurements },

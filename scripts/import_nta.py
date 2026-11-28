@@ -299,6 +299,8 @@ def import_paper(paper, catalog, assets, seen):
                     if not re.fullmatch(r'/diagrams/[a-z0-9-]+\.svg', vector) or not (ROOT/'public'/vector.lstrip('/')).is_file():
                         raise ValueError('Reviewed diagram asset is unavailable')
                     question.update(diagram=vector, alt=entry['promptAlt'], diagramOrigin='Vector redrawn from the official PDF')
+                    if numbered:
+                        question['numberedOptions'] = True
                 elif entry.get('promptCrop'):
                     question.update(diagram=crop(doc, entry['promptCrop'], question_id, assets), alt=entry['promptAlt'])
                     if entry.get('sourcePrompt'):
