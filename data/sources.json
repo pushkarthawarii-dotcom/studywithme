@@ -1333,7 +1333,22 @@
             "3475771880",
             "3475771881",
             "3475771882"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "3475771880",
+            "steps": {
+              "en": [
+                "Take zero potential energy at the ground and use constant g. At release the total mechanical energy is mgS.",
+                "At height h, K = 3U = 3mgh. Thus mgS = K + U = 4mgh, giving h = S/4.",
+                "Use ½mv² = 3mgS/4. This gives v = √(3gS/2). The pair is S/4 and √(3gS/2)."
+              ],
+              "hi": [
+                "Ground par potential energy zero lo aur g constant maano. Release par total mechanical energy mgS hai.",
+                "Height h par K = 3U = 3mgh hai. To mgS = K + U = 4mgh se h = S/4 milta hai.",
+                "½mv² = 3mgS/4 use karo. Isse v = √(3gS/2) milta hai. Sahi pair S/4 aur √(3gS/2) hai."
+              ]
+            }
+          }
         },
         {
           "id": "347577557",
@@ -1421,7 +1436,22 @@
             "3475771900",
             "3475771901",
             "3475771902"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "3475771899",
+            "steps": {
+              "en": [
+                "At 273 K, liquid water is denser than ice. Melting at fixed mass therefore decreases the volume of the ice–water system.",
+                "With atmospheric pressure P, the work done by the system is PΔV, which is negative for ΔV < 0.",
+                "The work done on the system by the atmosphere is −PΔV and is positive."
+              ],
+              "hi": [
+                "273 K par liquid water ice se zyada dense hai. Fixed mass par melt hone se ice–water system ka volume kam hota hai.",
+                "Atmospheric pressure P par system ka work PΔV hai. ΔV < 0 hone se yeh negative hai.",
+                "Atmosphere ka system par work −PΔV hai, jo positive hai."
+              ]
+            }
+          }
         },
         {
           "id": "347577559",
@@ -1948,7 +1978,22 @@
             "3475771961",
             "3475771962",
             "3475771963"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "3475771963",
+            "steps": {
+              "en": [
+                "Bohr’s model places the electron in a definite circular orbit in each stationary state.",
+                "The quantum model describes a stationary state by a wavefunction. Its squared magnitude gives a probability density for finding the electron.",
+                "The definite circular trajectory around the nucleus is the Bohr postulate that conflicts with that quantum description."
+              ],
+              "hi": [
+                "Bohr model ki har stationary state mein electron ek fixed circular orbit mein hota hai.",
+                "Quantum model stationary state ko wavefunction se describe karta hai. Wavefunction ka squared magnitude electron milne ki probability density deta hai.",
+                "Nucleus ke around fixed circular trajectory wala Bohr postulate quantum description se match nahi karta."
+              ]
+            }
+          }
         },
         {
           "id": "347577578",
@@ -2629,7 +2674,12 @@
           "originalSolution": {
             "expectedOptionId": "14",
             "steps": {
-              "en": ["Choose the first six digits. The first digit has 9 choices, and the next five each have 10 choices.", "For each prefix, the last digit must have the same parity as the prefix's digit sum. Exactly 5 digits have the required parity.", "The count is 9 × 10⁵ × 5 = 4,500,000. In m·n·10ⁿ, choosing n = 5 gives m = 9. A smaller n would require m > 9, and n ≥ 6 gives too large a count.", "Therefore m + n = 14."],
+              "en": [
+                "Choose the first six digits. The first digit has 9 choices, and the next five each have 10 choices.",
+                "For each prefix, the last digit must have the same parity as the prefix's digit sum. Exactly 5 digits have the required parity.",
+                "The count is 9 × 10⁵ × 5 = 4,500,000. In m·n·10ⁿ, choosing n = 5 gives m = 9. A smaller n would require m > 9, and n ≥ 6 gives too large a count.",
+                "Therefore m + n = 14."
+              ],
               "hi": ["Pehle chhe digits select karo. Pehle digit ke 9 choices hain aur agle paanch digits ke 10 choices each hain.", "Har prefix ke liye last digit ki parity prefix ke digit sum jaisi honi chahiye. Us parity ke 5 digits milte hain.", "Count 9 × 10⁵ × 5 = 4,500,000 hai. m·n·10ⁿ mein n = 5 se m = 9 milta hai. Chhote n ke liye m > 9 chahiye aur n ≥ 6 par count zyada ho jata hai.", "Isliye m + n = 14."]
             }
           }
@@ -2655,7 +2705,11 @@
           "originalSolution": {
             "expectedOptionId": "183",
             "steps": {
-              "en": ["Count arrangements before CDBEA in dictionary order: 2·4! + 2·3! + 1·2! + 1·1! = 63. Hence its rank is 64.", "The probability of rank n is 2ⁿ⁻¹ P(W₁). The sum across 5! = 120 words is P(W₁)(2¹²⁰ − 1) = 1.", "P(CDBEA) = 2⁶³/(2¹²⁰ − 1), so α + β = 63 + 120 = 183."],
+              "en": [
+                "Count arrangements before CDBEA in dictionary order: 2·4! + 2·3! + 1·2! + 1·1! = 63. Hence its rank is 64.",
+                "The probability of rank n is 2ⁿ⁻¹ P(W₁). The sum across 5! = 120 words is P(W₁)(2¹²⁰ − 1) = 1.",
+                "P(CDBEA) = 2⁶³/(2¹²⁰ − 1), so α + β = 63 + 120 = 183."
+              ],
               "hi": ["Dictionary order mein CDBEA se pehle 2·4! + 2·3! + 1·2! + 1·1! = 63 words hain. Iska rank 64 hai.", "Rank n ki probability 2ⁿ⁻¹ P(W₁) hai. Total 5! = 120 words ki probabilities jodne par P(W₁)(2¹²⁰ − 1) = 1 milta hai.", "P(CDBEA) = 2⁶³/(2¹²⁰ − 1). Isliye α + β = 63 + 120 = 183."]
             }
           }
@@ -2681,7 +2735,12 @@
           "originalSolution": {
             "expectedOptionId": "120",
             "steps": {
-              "en": ["At P(4, 2√3), the hyperbola gives 16/a² − 12/b² = 1. Write t = 16 − a² > 0. Then b²/a² = 12/t.", "On the right branch, the focal distances are 4e − a and 4e + a. Their product is 16e² − a² = t + 192/t because e² = 1 + b²/a².", "Solve t + 192/t = 32. The roots are 8 and 24, and t = 24 is impossible because 0 < t < 16. Thus a² = 8 and b² = 12.", "The conjugate axis has length p = 2b and the latus rectum has length q = 2b²/a. Hence p² + q² = 48 + 72 = 120."],
+              "en": [
+                "At P(4, 2√3), the hyperbola gives 16/a² − 12/b² = 1. Write t = 16 − a² > 0. Then b²/a² = 12/t.",
+                "On the right branch, the focal distances are 4e − a and 4e + a. Their product is 16e² − a² = t + 192/t because e² = 1 + b²/a².",
+                "Solve t + 192/t = 32. The roots are 8 and 24, and t = 24 is impossible because 0 < t < 16. Thus a² = 8 and b² = 12.",
+                "The conjugate axis has length p = 2b and the latus rectum has length q = 2b²/a. Hence p² + q² = 48 + 72 = 120."
+              ],
               "hi": ["P(4, 2√3) ko hyperbola mein rakho: 16/a² − 12/b² = 1. t = 16 − a² > 0 lene par b²/a² = 12/t.", "Right branch par focal distances 4e − a aur 4e + a hain. e² = 1 + b²/a² use karne par product 16e² − a² = t + 192/t milta hai.", "t + 192/t = 32 se t = 8 ya 24 milta hai. 0 < t < 16 hai, isliye t = 8. Tab a² = 8 aur b² = 12.", "p = 2b aur q = 2b²/a. Isliye p² + q² = 48 + 72 = 120."]
             }
           }
@@ -2707,7 +2766,11 @@
           "originalSolution": {
             "expectedOptionId": "5",
             "steps": {
-              "en": ["Since (b − a) × d = 0, the unit vector d is ±(2, 1, −2)/3.", "Perpendicularity gives λ + μ = 0. With μ = −λ, c·d = ±λ = 1, so λ² = μ² = 1 and λμ = −1.", "Expand the squared norm: |3λd + μc|² = 9λ²|d|² + μ²|c|² + 6λμ(d·c) = 9 + 2 − 6 = 5."],
+              "en": [
+                "Since (b − a) × d = 0, the unit vector d is ±(2, 1, −2)/3.",
+                "Perpendicularity gives λ + μ = 0. With μ = −λ, c·d = ±λ = 1, so λ² = μ² = 1 and λμ = −1.",
+                "Expand the squared norm: |3λd + μc|² = 9λ²|d|² + μ²|c|² + 6λμ(d·c) = 9 + 2 − 6 = 5."
+              ],
               "hi": ["(b − a) × d = 0 hai, isliye unit vector d = ±(2, 1, −2)/3.", "Perpendicularity se λ + μ = 0. μ = −λ rakhne par c·d = ±λ = 1, toh λ² = μ² = 1 aur λμ = −1.", "Squared norm expand karo: |3λd + μc|² = 9λ²|d|² + μ²|c|² + 6λμ(d·c) = 9 + 2 − 6 = 5."]
             }
           }
@@ -2733,7 +2796,11 @@
           "originalSolution": {
             "expectedOptionId": "12",
             "steps": {
-              "en": ["For x < 0, the maximum is −x because x|x − 2| ≤ 0. For x > 0, compare |x − 2| with 1. The two functions switch at x = 1 and x = 3.", "On [−2,0], [0,1], [1,3] and [3,4], respectively, integrate −x, 2x − x², x and x² − 2x.", "The four areas are 2, 2/3, 4 and 16/3. Their sum is 12 square units."],
+              "en": [
+                "For x < 0, the maximum is −x because x|x − 2| ≤ 0. For x > 0, compare |x − 2| with 1. The two functions switch at x = 1 and x = 3.",
+                "On [−2,0], [0,1], [1,3] and [3,4], respectively, integrate −x, 2x − x², x and x² − 2x.",
+                "The four areas are 2, 2/3, 4 and 16/3. Their sum is 12 square units."
+              ],
               "hi": ["x < 0 par maximum −x hai kyunki x|x − 2| ≤ 0. x > 0 par |x − 2| aur 1 compare karo. Function x = 1 aur x = 3 par switch hota hai.", "[−2,0], [0,1], [1,3] aur [3,4] par respectively −x, 2x − x², x aur x² − 2x integrate karo.", "Areas 2, 2/3, 4 aur 16/3 hain. Total 12 square units hai."]
             }
           }
@@ -3113,7 +3180,21 @@
             "3475771893",
             "3475771894"
           ],
-          "answerOnly": true
+          "originalSolution": {
+            "expectedOptionId": "3475771894",
+            "steps": {
+              "en": [
+                "Take the upper tangential force F = 49 N to the right. Let f be the signed friction force to the right. Translation gives F + f = ma.",
+                "Taking clockwise torque about the centre, (F − f)R = Iα. Rolling gives α = a/R and for a solid sphere I = 2mR²/5.",
+                "Adding F + f = ma and F − f = 2ma/5 gives a = 10F/(7m) = 3.5 m/s²."
+              ],
+              "hi": [
+                "Upar ka tangential force F = 49 N right ki taraf lo. Right ko positive maankar friction f lo. Translation se F + f = ma hai.",
+                "Centre ke about clockwise torque (F − f)R = Iα hai. Rolling se α = a/R aur solid sphere ke liye I = 2mR²/5 hai.",
+                "F + f = ma aur F − f = 2ma/5 jodo. a = 10F/(7m) = 3.5 m/s² milta hai."
+              ]
+            }
+          }
         },
         {
           "id": "347577560",
@@ -11248,7 +11329,22 @@
             "6952781228",
             "6952781229",
             "6952781230"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "6952781228",
+            "steps": {
+              "en": [
+                "Interstitial compounds form when small atoms occupy gaps in a metal lattice. The lattice still exhibits metallic properties such as electrical conductivity.",
+                "These compounds tend to be hard and have high melting points because the incorporated atoms hinder deformation of the lattice.",
+                "The statement describing them as very soft and ionic is the incorrect characteristic."
+              ],
+              "hi": [
+                "Interstitial compounds mein chhote atoms metal lattice ke gaps mein fit hote hain. Lattice ki electrical conductivity jaisi metallic properties bani rehti hain.",
+                "Andar ke atoms lattice ka deformation mushkil banaate hain. Isliye ye compounds aam taur par hard hote hain aur unke melting points high hote hain.",
+                "Unhe very soft aur ionic batane wala statement incorrect characteristic hai."
+              ]
+            }
+          }
         },
         {
           "id": "695278361",
@@ -12385,7 +12481,21 @@
           "promptAlt": "Original JEE Main Mathematics question 22",
           "responseType": "integer",
           "expectedNumericAnswer": 126,
-          "answerOnly": true
+          "originalSolution": {
+            "expectedOptionId": "126",
+            "steps": {
+              "en": [
+                "Player A must win the last game. Before it, A has four wins and B has k wins, with k ranging from 0 to 4.",
+                "For each k, choose the four positions of A’s earlier wins in 4 + k games. There are C(4 + k, 4) ways.",
+                "Add C(4,4) + C(5,4) + C(6,4) + C(7,4) + C(8,4) = 1 + 5 + 15 + 35 + 70 = 126."
+              ],
+              "hi": [
+                "A ko aakhri game jeetna hai. Usse pehle A ki chaar wins aur B ki k wins hain, jahaan k = 0 se 4 tak hai.",
+                "Har k ke liye 4 + k games mein A ki pehli chaar wins ki positions choose karo. C(4 + k, 4) tareeqe milte hain.",
+                "Sab cases jodo. C(4,4) + C(5,4) + C(6,4) + C(7,4) + C(8,4) = 1 + 5 + 15 + 35 + 70 = 126."
+              ]
+            }
+          }
         },
         {
           "id": "695278347",
@@ -14608,7 +14718,22 @@
             "691121163",
             "691121164",
             "691121165"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "691121163",
+            "steps": {
+              "en": [
+                "The initial drop radius is R = 1 mm = 10⁻³ m. Volume conservation gives 512r³ = R³, so each droplet radius is R/8.",
+                "The final surface area is 512 × 4π(R/8)² = 8 × 4πR². The increase is 7 × 4πR².",
+                "Multiply by the surface tension. ΔE = 0.08 × 7 × 4π × 10⁻⁶ J ≈ 7.04 × 10⁻⁶ J, so α ≈ 7."
+              ],
+              "hi": [
+                "Pehli drop ka radius R = 1 mm = 10⁻³ m hai. Volume conservation se 512r³ = R³, isliye har droplet ka radius R/8 hai.",
+                "Final surface area 512 × 4π(R/8)² = 8 × 4πR² hai. Increase 7 × 4πR² hai.",
+                "Surface tension se multiply karo. ΔE = 0.08 × 7 × 4π × 10⁻⁶ J ≈ 7.04 × 10⁻⁶ J hai, toh α ≈ 7."
+              ]
+            }
+          }
         },
         {
           "id": "69112151",
@@ -15942,7 +16067,21 @@
           "promptAlt": "Original JEE Main Chemistry question 73",
           "responseType": "integer",
           "expectedNumericAnswer": 17,
-          "answerOnly": true
+          "originalSolution": {
+            "expectedOptionId": "17",
+            "steps": {
+              "en": [
+                "An acyclic alkane has the formula CₙH₂ₙ₊₂. Complete combustion of one mole gives n moles of CO₂ and n + 1 moles of H₂O.",
+                "Those products contain 2n + (n + 1) = 3n + 1 moles of oxygen atoms. The oxygen requirement is (3n + 1)/2 moles of O₂.",
+                "Set (3n + 1)/2 = 8 to get n = 5. C₅H₁₂ has 5 + 12 = 17 atoms of carbon and hydrogen in total."
+              ],
+              "hi": [
+                "Acyclic alkane ka formula CₙH₂ₙ₊₂ hai. Ek mole ke complete combustion se n moles CO₂ aur n + 1 moles H₂O banti hai.",
+                "Products mein 2n + (n + 1) = 3n + 1 moles oxygen atoms hain. O₂ ki zaroorat (3n + 1)/2 moles hai.",
+                "(3n + 1)/2 = 8 rakhne se n = 5 milta hai. C₅H₁₂ mein carbon aur hydrogen ke total 5 + 12 = 17 atoms hain."
+              ]
+            }
+          }
         },
         {
           "id": "69112174",
@@ -16909,7 +17048,22 @@
             "695278795",
             "695278796",
             "695278797"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "695278797",
+            "steps": {
+              "en": [
+                "For seven distinct people the total number of queues is 7! = 5040.",
+                "For the excluded case, group the three girls into one block. Arrange that block and the four boys in 5! ways, and order the girls within the block in 3! ways.",
+                "Subtract the queues with all girls together. 7! − 5! × 3! = 5040 − 720 = 4320."
+              ],
+              "hi": [
+                "Saat alag logon ko queue mein lagane ke 7! = 5040 tareeqe hain.",
+                "Excluded case mein teen ladkiyon ko ek block lo. Block aur chaar ladkon ko 5! tareeqon se arrange karo. Block ke andar ladkiyon ke 3! orders hain.",
+                "Jin queues mein teeno ladkiyan saath hain unhe subtract karo. 7! − 5! × 3! = 5040 − 720 = 4320."
+              ]
+            }
+          }
         },
         {
           "id": "695278234",
@@ -18576,7 +18730,22 @@
             "695278941",
             "695278942",
             "695278943"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "695278941",
+            "steps": {
+              "en": [
+                "The first Balmer line is 3 → 2 and the first Brackett line is 5 → 4. Each is the smallest drop in its series.",
+                "Use the Rydberg wavenumber formula. Balmer gives R(1/2² − 1/3²) = 5R/36 and Brackett gives R(1/4² − 1/5²) = 9R/400.",
+                "The ratio is (5/36) : (9/400) = 500 : 81 = 5 : 0.81."
+              ],
+              "hi": [
+                "First Balmer line 3 → 2 aur first Brackett line 5 → 4 hai. Har series mein yahi smallest energy drop hai.",
+                "Rydberg wavenumber formula use karo. Balmer ke liye R(1/2² − 1/3²) = 5R/36 aur Brackett ke liye R(1/4² − 1/5²) = 9R/400 hai.",
+                "Ratio (5/36) : (9/400) = 500 : 81 = 5 : 0.81 hai."
+              ]
+            }
+          }
         },
         {
           "id": "695278278",
@@ -20746,7 +20915,22 @@
             "6952787521",
             "6952787522",
             "6952787523"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "6952787523",
+            "steps": {
+              "en": [
+                "INCONSEQUENTIAL supplies five distinct vowels A, E, I, O, U and six distinct consonants C, L, N, Q, S, T.",
+                "Choose two vowels in C(5,2) = 10 ways and two consonants in C(6,2) = 15 ways.",
+                "Arrange the four distinct letters in 4! = 24 ways. The total is 10 × 15 × 24 = 3600."
+              ],
+              "hi": [
+                "INCONSEQUENTIAL mein paanch distinct vowels A, E, I, O, U aur chhah distinct consonants C, L, N, Q, S, T milte hain.",
+                "Do vowels C(5,2) = 10 tareeqon se aur do consonants C(6,2) = 15 tareeqon se select karo.",
+                "Chaar distinct letters ko 4! = 24 tareeqon se arrange karo. Total 10 × 15 × 24 = 3600 hai."
+              ]
+            }
+          }
         },
         {
           "id": "6952782143",
@@ -22279,7 +22463,22 @@
             "6952787618",
             "6952787619",
             "6952787620"
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "6952787617",
+            "steps": {
+              "en": [
+                "Each vessel has volume V. Initially the total amount of gas is 2(90 kPa)V/(R × 400 K).",
+                "After heating, the common pressure is P. The total amount of gas is (PV/R)(1/400 + 1/500) in consistent units.",
+                "Equate the two amounts and cancel V/R. P = (2 × 90/400)/(1/400 + 1/500) = 100 kPa."
+              ],
+              "hi": [
+                "Har vessel ka volume V hai. Shuru mein total gas amount 2(90 kPa)V/(R × 400 K) hai.",
+                "Heat karne ke baad common pressure P hai. Consistent units mein total gas amount (PV/R)(1/400 + 1/500) hai.",
+                "Dono amounts equal rakhkar V/R cancel karo. P = (2 × 90/400)/(1/400 + 1/500) = 100 kPa milta hai."
+              ]
+            }
+          }
         },
         {
           "id": "6952782171",
