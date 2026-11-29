@@ -121,7 +121,11 @@ def rich_text(node, glyphs):
         if tag == 'img':
             url = element.get('src', '')
             parsed = urlsplit(url)
-            image_hosts = {'app-content.cdn.examgoal.net','neetcare-image.cdn.examgoal.net','imagex.cdn.examgoal.net'}
+            image_hosts = {
+                'app-content.cdn.examgoal.net', 'neetcare-image.cdn.examgoal.net',
+                'imagex.cdn.examgoal.net', 'gateclass.cdn.examgoal.net',
+                'gateclass.static.cdn.examgoal.net',
+            }
             if parsed.scheme != 'https' or parsed.netloc not in image_hosts or not parsed.path:
                 raise ValueError('Unapproved image source')
             return f'<img loading="lazy" src="{escape(url)}" alt="{escape(element.get("alt", "Question diagram"))}">'
@@ -245,6 +249,7 @@ def main():
     parser.add_argument('--through', type=int)
     parser.add_argument('--year', type=int)
     parser.add_argument('--output-dir', type=Path)
+    parser.add_argument('--retry-reason', help='Retry only prior exceptions with this exact reason')
     args = parser.parse_args()
     permission = json.loads((ROOT/'data/reuse-permissions.json').read_text())['questions.examgoal.com']
     CACHE.mkdir(exist_ok=True)
@@ -258,6 +263,14 @@ def main():
     prior_by_paper = {}
     for question in prior.get('questions',[]):
         prior_by_paper.setdefault(question['sourceUrl'],[]).append(question)
+    retry_targets = {}
+    if args.retry_reason:
+        for issue in prior.get('deferred',[]):
+            if issue.get('reason') == args.retry_reason:
+                retry_targets.setdefault(issue['paper'],set()).add(issue['number'])
+            else:
+                deferred.append(issue)
+        coverage.extend(paper for paper in prior.get('coverage',[]) if paper['shift'] not in retry_targets)
 
     def checkpoint():
         generated = {q['id'] for q in output}
@@ -307,6 +320,8 @@ def main():
         return {},0,{},str(error)
 
     all_papers = inventory()
+    if args.retry_reason:
+        all_papers = [paper for paper in all_papers if paper[2] in retry_targets]
     if args.year:
         all_papers = [paper for paper in all_papers if paper[1] == args.year]
     if args.through:
@@ -334,6 +349,8 @@ def main():
             if q.get('contentFingerprint'):
                 prompt_hashes.add(q['contentFingerprint'])
         numbers = sorted((links.keys() & answers.keys()) - existing.keys())
+        if args.retry_reason:
+            numbers = [number for number in numbers if number in retry_targets[shift]]
         accepted = len(existing)
         for number, record in zip(numbers,page_pool.map(parse_link,(links[n] for n in numbers))):
             if record.get('deferred'):
