@@ -20,11 +20,23 @@ const previousMirror=load('mirror-pyqs',{questions:[],deferred:[],coverage:[]});
 const mirror={questions:[],deferred:[],coverage:[]};
 const seenMirrorIds=new Set();
 const seenFingerprints=new Set();
+const seenPlainQuestions=new Set();
+function plainQuestionKey(question){
+  if(question.responseType==='integer'||question.options.length!==4||question.options.some(option=>!option.trim()))return null;
+  if(question.diagram||question.questionImage||question.optionDiagrams?.some(Boolean))return null;
+  const markup=(question.promptMarkup||'')+(question.optionMarkup||[]).join('');
+  if(/<(?:svg|img|table)\b/i.test(markup))return null;
+  const normalize=value=>value.normalize('NFC').toLowerCase().replace(/\s+/g,' ').trim();
+  return JSON.stringify([normalize(question.prompt),question.options.map(normalize).sort()]);
+}
 for(const part of [...archive,previousMirror]){
   for(const q of part.questions){
     if(seenMirrorIds.has(q.id)||q.contentFingerprint&&seenFingerprints.has(q.contentFingerprint))continue;
+    const plainKey=plainQuestionKey(q);
+    if(plainKey&&seenPlainQuestions.has(plainKey))continue;
     seenMirrorIds.add(q.id);
     if(q.contentFingerprint)seenFingerprints.add(q.contentFingerprint);
+    if(plainKey)seenPlainQuestions.add(plainKey);
     mirror.questions.push({...q,chapter:canonicalPyqChapter(q.exams[0],q.chapter)});
   }
   mirror.deferred.push(...part.deferred);
