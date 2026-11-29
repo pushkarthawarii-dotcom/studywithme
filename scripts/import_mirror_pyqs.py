@@ -112,7 +112,7 @@ def clean_text(node):
     return ' '.join(node.text_content().split())
 
 
-def rich_text(node, glyphs):
+def rich_text(node, glyphs, prose=lambda value: value):
     """Rebuild source prose with safe formatting, diagrams and MathJax geometry."""
     def render(element, in_svg=False):
         tag = element.tag
@@ -128,7 +128,7 @@ def rich_text(node, glyphs):
             }
             if parsed.scheme != 'https' or parsed.netloc not in image_hosts or not parsed.path:
                 raise ValueError('Unapproved image source')
-            return f'<img loading="lazy" src="{escape(url)}" alt="{escape(element.get("alt", "Question diagram"))}">'
+            return f'<img loading="lazy" src="{escape(url)}" alt="{escape(prose(element.get("alt", "Question diagram")))}">'
         if tag == 'mjx-container':
             return ''.join(render(child, True) for child in element)
         if in_svg:
@@ -153,8 +153,8 @@ def rich_text(node, glyphs):
             if tag == 'svg':
                 attributes['class'] = 'pyq-equation'
             rendered = ''.join(f' {"viewBox" if name=="viewbox" else name}="{escape(value)}"' for name,value in attributes.items())
-            return f'<{tag}{rendered}>'+escape(element.text or '')+''.join(render(child,True) for child in element)+f'</{tag}>'
-        content = escape(element.text or '') + ''.join(render(child)+escape(child.tail or '') for child in element)
+            return f'<{tag}{rendered}>'+escape(prose(element.text or ''))+''.join(render(child,True) for child in element)+f'</{tag}>'
+        content = escape(prose(element.text or '')) + ''.join(render(child)+escape(prose(child.tail or '')) for child in element)
         if tag == 'br':
             return '<br>'
         if tag in {'p','div','strong','em','b','i','u','sub','sup','table','thead','tbody','tr','td','th','ul','ol','li','blockquote'}:
