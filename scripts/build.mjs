@@ -67,13 +67,14 @@ for(const part of [...archive,previousMirror,...pdfArchive]){
     const edition=hinglishEditions.get(q.id);
     const matchedEdition=edition&&edition.answer===q.answer
       &&edition.fingerprint===(q.contentFingerprint??null)&&edition.source===q.solutionSourceUrl;
-    const validEdition=matchedEdition&&preservesNumericOptions(q,edition);
+    const usePaperOptions=reviewedHinglish&&translation.usePaperOptions===true;
+    const validEdition=matchedEdition&&(usePaperOptions||preservesNumericOptions(q,edition));
     if(matchedEdition&&!validEdition)localizedOptionConflicts.push(q);
     const chapter=q.chapter==='Chapter pending'&&validEdition&&edition.chapter?edition.chapter:q.chapter;
     mirror.questions.push({
       ...q,
       chapter:canonicalPyqChapter(q.exams[0],chapter),
-      ...(validEdition?{promptMarkupHi:edition.prompt,optionMarkupHi:edition.options,solutionMarkupHi:edition.solution}:{}),
+      ...(validEdition?{promptMarkupHi:edition.prompt,optionMarkupHi:usePaperOptions?q.optionMarkup:edition.options,solutionMarkupHi:edition.solution}:{}),
       ...(reviewedHinglish?{steps:{...q.steps,hi:translation.steps}}:{})
     });
   }
