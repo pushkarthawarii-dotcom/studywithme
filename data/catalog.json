@@ -21343,6 +21343,96 @@
   ],
   "queue": [
     {
+      "paper": "Question Papers",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://jeemain.nta.nic.in/question-papers-2025/"
+    },
+    {
+      "paper": "B Tech 2nd Apr 2026 Shift 2",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409481957146.pdf"
+    },
+    {
+      "paper": "B Tech 4th Apr 2026 Shift 2",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409432593766.pdf"
+    },
+    {
+      "paper": "B Tech 5th Apr 2026 Shift 2",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409829414602.pdf"
+    },
+    {
+      "paper": "B Tech 6th Apr 2026 Shift 2",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409725707538.pdf"
+    },
+    {
+      "paper": "B Tech 8th Apr 2026 Shift 2",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409932754345.pdf"
+    },
+    {
+      "paper": "2 B Tech 28th Jan 2025 Shift 1 View",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201173848642.pdf"
+    },
+    {
+      "paper": "3 B Tech 23rd Jan 2025 Shift 2 View",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/20261120569639672.pdf"
+    },
+    {
+      "paper": "4 B Tech 2nd Apr 2025 Shift 2 Domestic View",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201861541815.pdf"
+    },
+    {
+      "paper": "7 B Tech 8th Apr 2025 Shift 2 Domestic View",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/20261120756935664.pdf"
+    },
+    {
+      "paper": "8 B Tech 7th Apr 2025 Shift 2 Domestic View",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/20261120998443382.pdf"
+    },
+    {
+      "paper": "9 B Tech 7th Apr 2025 Shift 1 Domestic View",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201193130010.pdf"
+    },
+    {
+      "paper": "10 B Tech 4th Apr 2025 Shift 2 Domestic View",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201015393057.pdf"
+    },
+    {
+      "paper": "11 B Tech 4th Apr 2025 Shift 1 Domestic View",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/2026112022376238.pdf"
+    },
+    {
+      "paper": "12 B Tech 3rd Apr 2025 Shift 2 Domestic View",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/2026112014447862.pdf"
+    },
+    {
+      "paper": "14 B Tech 2nd Apr 2025 Shift 1 Domestic View",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/2026112046597796.pdf"
+    },
+    {
+      "paper": "Question Papers",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://jeemain.nta.nic.in/2026/"
+    },
+    {
+      "paper": "Question Papers",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://jeemain.nta.nic.in/documents/"
+    },
+    {
       "paper": "jee-2025-04-03-1-domestic",
       "reason": "Official key marks question dropped for 347577562"
     },
@@ -21512,7 +21602,10 @@
     "matched": 5,
     "republishable": 0,
     "translationReview": 0,
-    "guided": 302
+    "guided": 302,
+    "officialPaperInventory": 23,
+    "configuredPapers": 6,
+    "pendingOfficialPapers": 18
   },
   "discovered": [
     {

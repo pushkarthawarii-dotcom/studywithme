@@ -442,6 +442,29 @@ def main():
         except (URLError, TimeoutError, ValueError) as error:
             print(f'Archive retry exhaustion: {error}', file=sys.stderr)
             catalog['queue'].append({'paper':archive['exam'], 'reason':'Official archive fetch failed; retry scheduled'})
+    # Merge the checked direct-PDF inventory. Third-party mirrors remain excluded:
+    # a public copy is not evidence that it is an official or reusable source.
+    inventory_path = ROOT/'data/papers.json'
+    inventory = json.loads(inventory_path.read_text()) if inventory_path.exists() else []
+    for item in inventory:
+        url = item.get('url')
+        if item.get('official') is True and https(url) and urlsplit(url).hostname in OFFICIAL:
+            discovered.setdefault(url, {
+                'exam':'JEE Main', 'url':url, 'title':item.get('title','Official question paper'),
+                'year':item.get('year'), 'kind':'paper'
+            })
+    configured_urls = {paper['paperUrl'] for paper in config['papers']}
+    pending_official = [item for item in discovered.values()
+                        if item.get('kind') == 'paper' and item['url'] not in configured_urls]
+    catalog['stats']['officialPaperInventory'] = sum(item.get('kind') == 'paper' for item in discovered.values())
+    catalog['stats']['configuredPapers'] = len(config['papers'])
+    catalog['stats']['pendingOfficialPapers'] = len(pending_official)
+    for item in pending_official:
+        catalog['queue'].append({
+            'paper':item.get('title', item['exam']),
+            'reason':'Official paper found; final-key mapping and chapter review required before publication',
+            'url':item['url']
+        })
     catalog['discovered'] = sorted(discovered.values(), key=lambda item:item['url'])
     with tempfile.TemporaryDirectory(dir=ROOT) as staging:
         assets = Path(staging)
