@@ -1,15 +1,13 @@
 """Import permission-confirmed PYQs from structured paper PDFs and question pages.
 
-Only records whose paper answer, chapter metadata, four choices (or numeric answer),
-and reusable explanation all agree are published. MathJax-only records are deferred
-until their notation can be preserved losslessly.
+Match each question's PDF number, key and linked chapter. Preserve supported
+equations as SVG geometry and put extraction failures in the review output.
 """
 import concurrent.futures
 import argparse
 import gzip
 import hashlib
 from html import escape
-import io
 import json
 import re
 import threading
@@ -21,11 +19,9 @@ from urllib.error import HTTPError
 
 import fitz
 from lxml import html
-from PIL import Image
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT/'data/mirror-pyqs.json'
-ASSETS = ROOT/'public/mirror-assets'
 CACHE = Path('/tmp/studywithme-pyq-cache')
 GLYPHS = {}
 PDF_LOCK = threading.Lock()
@@ -175,16 +171,6 @@ def metadata(tree):
     return None, None
 
 
-def image_url(node):
-    images = node.xpath('.//img')
-    if len(images) > 1:
-        return None, 'multiple images'
-    if not images:
-        return None, None
-    value = images[0].get('data-orsrc') or images[0].get('src')
-    return value, None
-
-
 def parse_page(qid, url):
     try:
         raw = fetch(url, tries=1)
@@ -218,55 +204,7 @@ def parse_page(qid, url):
             pass
     return dict(qid=qid,url=url,subject=subject,chapter=chapter,prompt=clean_text(body[0]),kind=card.get('data-type'),
                 options=[clean_text(node) for node in options],promptMarkup=prompt_markup,
-                optionMarkup=option_markup,solutionMarkup=solution_markup,
-                paperTitle=' '.join(card.xpath('.//*[contains(@class,"q-paper")]/text()')))
-
-
-def legacy_content(body, options, result):
-    prompt_image, image_error = image_url(body[0])
-    option_images = []
-    for node in options:
-        value, error = image_url(node)
-        if error:
-            return {'deferred':'option has '+error,'qid':qid,'url':url}
-        option_images.append(value)
-    solution_image, solution_error = image_url(result[0])
-    if image_error or solution_error:
-        return {'deferred':'prompt or solution has multiple images','qid':qid,'url':url}
-    solution_math = bool(result[0].xpath('.//mjx-container'))
-    paragraphs = [] if solution_math else [clean_text(node) for node in result[0].xpath('.//p') if clean_text(node)]
-    if not paragraphs and not solution_math:
-        explanation = clean_text(result[0])
-        paragraphs = [explanation] if explanation else []
-    if not paragraphs and not solution_math:
-        return {'deferred':'empty explanation','qid':qid,'url':url}
-    prompt = clean_text(body[0])
-    choices = [clean_text(node) for node in options]
-    return dict(prompt=prompt,
-                options=choices,promptImage=prompt_image,optionImages=option_images,
-                solutionImage=solution_image,steps=paragraphs,solutionPending=solution_math)
-
-
-def store_image(url, name):
-    if not url:
-        return None
-    content = fetch(url)
-    digest = hashlib.sha256(content).hexdigest()[:16]
-    suffix = Path(urlsplit(url).path).suffix.lower()
-    if suffix == '.svg':
-        target = ASSETS/f'{name}-{digest}.svg'
-        if not target.exists(): target.write_bytes(content)
-        return '/mirror-assets/'+target.name
-    target = ASSETS/f'{name}-{digest}.webp'
-    if not target.exists():
-        with Image.open(io.BytesIO(content)) as source:
-            source.thumbnail((1400,1400), Image.Resampling.LANCZOS)
-            if source.mode not in ('RGB','RGBA'):
-                source=source.convert('RGBA')
-            if source.mode == 'RGBA':
-                canvas=Image.new('RGB',source.size,'white'); canvas.paste(source,mask=source.getchannel('A')); source=canvas
-            source.save(target,'WEBP',quality=90,method=6)
-    return '/mirror-assets/'+target.name
+                optionMarkup=option_markup,solutionMarkup=solution_markup)
 
 
 def inventory():
