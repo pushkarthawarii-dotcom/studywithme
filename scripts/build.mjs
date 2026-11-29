@@ -30,6 +30,7 @@ for(const file of hinglishFiles){
   for(const [id,edition] of Object.entries(entries))hinglishEditions.set(id,edition);
 }
 const mirror={questions:[],deferred:[],coverage:[]};
+const localizedOptionConflicts=[];
 const seenMirrorIds=new Set();
 const seenFingerprints=new Set();
 const seenPlainQuestions=new Set();
@@ -40,6 +41,18 @@ function plainQuestionKey(question){
   if(/<(?:svg|img|table)\b/i.test(markup))return null;
   const normalize=value=>value.normalize('NFC').toLowerCase().replace(/\s+/g,' ').trim();
   return JSON.stringify([normalize(question.prompt),question.options.map(normalize).sort()]);
+}
+function isolatedNumber(value){
+  const text=(value||'').trim().replace(/^−/,'-');
+  return /^[+-]?(?:\d+(?:\.\d+)?|\.\d+)$/.test(text)?Number(text):null;
+}
+function preservesNumericOptions(question,edition){
+  return !edition.options||edition.options.every((markup,index)=>{
+    if (/<(?:img|svg)\b/i.test(markup)) return true;
+    const hindi=isolatedNumber(markup.replace(/<[^>]*>/g,''));
+    const english=isolatedNumber(question.options[index]);
+    return hindi===null||english===null||hindi===english;
+  });
 }
 for(const part of [...archive,previousMirror,...pdfArchive]){
   for(const q of part.questions){
@@ -52,8 +65,10 @@ for(const part of [...archive,previousMirror,...pdfArchive]){
     const translation=hinglishSolutions[q.id];
     const reviewedHinglish=translation&&q.options[q.answer]===translation.expectedAnswer;
     const edition=hinglishEditions.get(q.id);
-    const validEdition=edition&&edition.answer===q.answer
+    const matchedEdition=edition&&edition.answer===q.answer
       &&edition.fingerprint===(q.contentFingerprint??null)&&edition.source===q.solutionSourceUrl;
+    const validEdition=matchedEdition&&preservesNumericOptions(q,edition);
+    if(matchedEdition&&!validEdition)localizedOptionConflicts.push(q);
     const chapter=q.chapter==='Chapter pending'&&validEdition&&edition.chapter?edition.chapter:q.chapter;
     mirror.questions.push({
       ...q,
@@ -136,11 +151,18 @@ const officialCoverage=sources.papers.map(paper=>({
   expected:paper.format==='neet-booklet-2020'?180:75,
   ...(mirrorCounts.get(paper.paperUrl)||{published:0,worked:0,bilingual:0})
 }));
+const publishedPyqs=[...catalog.questions,...mirror.questions];
+const pyqTotals={
+  workedSolutions: publishedPyqs.filter(hasWorkedSolution).length,
+  bilingualSolutions: publishedPyqs.filter(hasBilingualWorkedSolution).length,
+  bilingualQuestions: publishedPyqs.filter(q=>q.promptHi||q.promptMarkupHi).length,
+};
 writeFileSync('dist/pyq-coverage.json',JSON.stringify({
   papers:coveragePapers,
   officialPapers:officialCoverage,
   published:mirror.questions.length,
   totalPublished:mirror.questions.length+catalog.questions.length,
+  ...pyqTotals,
 }));
 mkdirSync('dist/question-details',{recursive:true});
 for(const [name,details] of paperDetails){
@@ -165,11 +187,11 @@ for(const [path,title] of [['/practice','Question bank'],['/bookmarks','Bookmark
 page('/privacy','Privacy',`<h1>Privacy</h1><p>Bookmarks, attempts and revision history are stored in this browser. Clear the site’s browser storage to remove them.</p><p>External sources and reports open on other websites and follow their own privacy policies. The site does not require an account.</p>${ad?'<p>Eligible content pages include a configurable sponsor link.</p>':''}`);
 page('/contact','Contact',`<h1>Contact</h1><p>For project questions or feedback, use the project contact channel.</p><a class="button primary" href="${esc(contact)}">Open contact channel ↗</a>`);
 page('/report','Report an error',`<h1>Report an error</h1><p>Include the question ID, source when available, and what should be corrected. GitHub issues are public.</p><form id="report" class="panel"><label>Question ID<input name="question" maxlength="150"></label><label>What needs correcting?<textarea name="details" required maxlength="1500" rows="5"></textarea></label><button class="button primary">Continue to GitHub ↗</button></form>`,{index:false});
-page('/editor','Editor queue',`<h1>Editor queue</h1><p>Public summary of the import. Editors with repository access can review workflow artifacts and update the source configuration.</p><div class="metricrow">${[['Official papers found',catalog.stats.officialPaperInventory],['Papers configured',catalog.stats.configuredPapers],['Official papers pending',catalog.stats.pendingOfficialPapers],['Permission-confirmed PYQs',mirror.questions.length],['Mirror questions deferred',mirror.deferred.length],['Mirror worked solutions',mirror.questions.filter(q=>hasEnglishSolution(q)&&q.solutionKind!=='guided').length],['Mirror Hinglish solutions pending',mirror.questions.filter(q=>!hasHinglishSolution(q)||q.solutionKind==='guided').length]].map(([label,value])=>`<article><div><strong>${Number(value||0)}</strong><span>${label}</span></div></article>`).join('')}</div><div class="panel"><h2>Import status</h2><p>${catalog.stats.mapped||0} IDs mapped to the NTA final key · ${catalog.questions.length} NTA-hosted questions · ${mirror.questions.length} permission-confirmed mirror questions published</p>${catalog.queue.map(item=>`<p>${esc(item.paper)} · ${esc(item.reason)}</p>`).join('')}<p><a href="https://github.com/pushkarthawarii-dotcom/studywithme/actions">Workflow runs ↗</a> · <a href="https://github.com/pushkarthawarii-dotcom/studywithme/edit/main/data/sources.json">Review source configuration ↗</a></p></div>`,{index:false});
+page('/editor','Editor queue',`<h1>Editor queue</h1><p>Public summary of the import. Editors with repository access can review workflow artifacts and update the source configuration.</p><div class="metricrow">${[['Official papers found',catalog.stats.officialPaperInventory],['Papers configured',catalog.stats.configuredPapers],['Official papers pending',catalog.stats.pendingOfficialPapers],['Permission-confirmed PYQs',mirror.questions.length],['Mirror questions deferred',mirror.deferred.length],['Hinglish option conflicts',localizedOptionConflicts.length],['Mirror worked solutions',mirror.questions.filter(q=>hasEnglishSolution(q)&&q.solutionKind!=='guided').length],['Mirror Hinglish solutions pending',mirror.questions.filter(q=>!hasHinglishSolution(q)||q.solutionKind==='guided').length]].map(([label,value])=>`<article><div><strong>${Number(value||0)}</strong><span>${label}</span></div></article>`).join('')}</div><div class="panel"><h2>Import status</h2><p>${catalog.stats.mapped||0} IDs mapped to the NTA final key · ${catalog.questions.length} NTA-hosted questions · ${mirror.questions.length} permission-confirmed mirror questions published</p>${localizedOptionConflicts.map(q=>`<p>${esc(q.shift)} · Question ${q.paperNumber} · Hinglish numeric options need review</p>`).join('')}${catalog.queue.map(item=>`<p>${esc(item.paper)} · ${esc(item.reason)}</p>`).join('')}<p><a href="https://github.com/pushkarthawarii-dotcom/studywithme/actions">Workflow runs ↗</a> · <a href="https://github.com/pushkarthawarii-dotcom/studywithme/edit/main/data/sources.json">Review source configuration ↗</a></p></div>`,{index:false});
 page('/performance','Performance', '<h1>Performance</h1><div id="performance"></div>',{index:false});
 page('/flashcards','Quick revision notes','<h1>Quick revision notes</h1><p>Chapter-wise formulas and essential concepts for JEE and NEET.</p><div id="flashcards"></div>');
 page('/planner','Study planner','<h1>Study planner</h1><div id="planner"></div>',{index:false});
-page('/coverage','PYQ coverage',`<h1>PYQ coverage</h1><p>${catalog.questions.length+mirror.questions.length} previous-year questions available in practice.</p><div class="table-scroll"><table><thead><tr><th>Exam</th><th>Year</th><th>Sitting</th><th>Questions</th><th>Worked solutions</th><th>English + Hinglish solutions</th></tr></thead><tbody>${[
+page('/coverage','PYQ coverage',`<h1>PYQ coverage</h1><p>${publishedPyqs.length} previous-year questions in practice. ${pyqTotals.bilingualQuestions} have questions and options in English and Hinglish.</p><p>${pyqTotals.workedSolutions} have worked solutions, including ${pyqTotals.bilingualSolutions} with both languages available.</p><div class="table-scroll"><table><thead><tr><th>Exam</th><th>Year</th><th>Sitting</th><th>Questions</th><th>Worked solutions</th><th>English + Hinglish solutions</th></tr></thead><tbody>${[
   ...officialCoverage,
   ...coveragePapers,
 ].map(paper=>`<tr><td>${esc(paper.exam)}</td><td>${paper.year}</td><td>${esc(paper.shift)}</td><td>${paper.published?`<a href="/practice?${esc(new URLSearchParams({exam:paper.exam,year:paper.year,shift:paper.shift}))}">${paper.published} questions</a>`:'Pending'}${paper.expected?' / '+paper.expected:''}</td><td>${paper.worked}</td><td>${paper.bilingual}</td></tr>`).join('')}</tbody></table></div>`);

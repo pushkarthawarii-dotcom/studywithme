@@ -79,6 +79,11 @@ def field(node,name):
     return node.xpath('.//*[contains(concat(" ",normalize-space(@class)," ")," '+name+' ")]')
 
 
+def isolated_number(text):
+    value=text.strip().replace('−','-')
+    return float(value) if re.fullmatch(r'[+-]?(?:\d+(?:\.\d+)?|\.\d+)',value) else None
+
+
 def parse_translation(card, q, glyphs):
     integer=q.get('responseType')=='integer'
     if card.get('data-type')!=('integer' if integer else 'mcq'):
@@ -90,6 +95,13 @@ def parse_translation(card, q, glyphs):
     option_ids=[option.xpath('ancestor::*[@data-option][1]/@data-option') for option in options]
     if option_ids!=([] if integer else [[str(index)] for index in range(4)]):
         return None,'option labels missing or out of order'
+    for english,option in zip(q['options'],options):
+        if option.xpath('.//img|.//svg'):
+            continue
+        english_value=isolated_number(english)
+        hindi_value=isolated_number(option.text_content())
+        if english_value is not None and hindi_value is not None and english_value!=hindi_value:
+            return None,'localized numeric option mismatch'
     data={'fingerprint':q.get('contentFingerprint'),'answer':q['answer'],'source':q['solutionSourceUrl']}
     if len(body)==1 and len(options)==(0 if integer else 4) and re.search(r'[\u0900-\u097f]',body[0].text_content()):
         try:
