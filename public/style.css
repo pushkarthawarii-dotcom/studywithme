@@ -180,3 +180,4 @@ main{width:min(1440px,100%);padding:30px clamp(16px,3.6vw,56px) 44px}h1{font-siz
 .pyq-rich :is(td,th){padding:.3rem .5rem;border:1px solid var(--border)}
 .option[aria-disabled="false"]{cursor:pointer}
 .option[aria-disabled="true"]{cursor:default}
+.pyq-rich img.paper-question{width:100%;height:auto}

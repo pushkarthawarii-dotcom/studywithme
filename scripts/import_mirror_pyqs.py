@@ -176,12 +176,16 @@ def metadata(tree):
 
 
 def parse_page(qid, url):
-    try:
-        raw = fetch(url, tries=1)
-    except HTTPError as error:
-        if error.code not in {500, 502, 503, 504}:
-            raise
-        raw = fetch(url+'?utm_source=pdf&utm_medium=link', tries=2)
+    for suffix in ('', '?utm_source=pdf&utm_medium=link', '?utm_source=pdf', '?lang=en'):
+        try:
+            raw = fetch(url+suffix, tries=1)
+            break
+        except (HTTPError, TimeoutError) as error:
+            if isinstance(error, HTTPError) and error.code not in {500, 502, 503, 504}:
+                raise
+            last_error = error
+    else:
+        raise last_error
     tree = html.fromstring(raw)
     cards = tree.xpath(f'//*[@data-question and @data-qid="{qid}"]')
     if len(cards) != 1:
@@ -335,6 +339,8 @@ def main():
         existing = {}
         if args.output_dir:
             for q in prior_by_paper.get(paper_url,[]):
+                if not args.retry_reason and not (q.get('solutionMarkup') or q.get('steps') or q.get('en')):
+                    continue
                 number = q.get('paperNumber')
                 if number not in links or q['officialId'] != links[number][0]:
                     continue

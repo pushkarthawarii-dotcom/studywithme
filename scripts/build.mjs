@@ -16,6 +16,10 @@ const catalog=load('catalog',{questions:[],queue:[],stats:{},discovered:[]});
 const archiveDir='data/mirror-years';
 const yearFiles=existsSync(archiveDir)?readdirSync(archiveDir).filter(file=>/^20\d\d(?:-extra)?\.json\.gz$/.test(file)).sort():[];
 const archive=yearFiles.map(file=>JSON.parse(gunzipSync(readFileSync(archiveDir+'/'+file)).toString()));
+const pdfArchiveDir='data/mirror-pdf';
+const pdfArchive=existsSync(pdfArchiveDir)?readdirSync(pdfArchiveDir)
+  .filter(file=>/^20\d\d\.json\.gz$/.test(file)).sort()
+  .map(file=>JSON.parse(gunzipSync(readFileSync(pdfArchiveDir+'/'+file)).toString())):[];
 const previousMirror=load('mirror-pyqs',{questions:[],deferred:[],coverage:[]});
 const mirror={questions:[],deferred:[],coverage:[]};
 const seenMirrorIds=new Set();
@@ -29,7 +33,7 @@ function plainQuestionKey(question){
   const normalize=value=>value.normalize('NFC').toLowerCase().replace(/\s+/g,' ').trim();
   return JSON.stringify([normalize(question.prompt),question.options.map(normalize).sort()]);
 }
-for(const part of [...archive,previousMirror]){
+for(const part of [...archive,previousMirror,...pdfArchive]){
   for(const q of part.questions){
     if(seenMirrorIds.has(q.id)||q.contentFingerprint&&seenFingerprints.has(q.contentFingerprint))continue;
     const plainKey=plainQuestionKey(q);
@@ -88,9 +92,18 @@ const practiceCatalog = questions.map(q=>{
   return {...summary,detailGroup,richSolution:Boolean(solutionMarkup)};
 });
 const mirrorCounts=new Map();
-for(const q of mirror.questions)mirrorCounts.set(q.sourceUrl,(mirrorCounts.get(q.sourceUrl)||0)+1);
+function countPaperQuestions(items){
+  for(const q of items){
+    const counts=mirrorCounts.get(q.sourceUrl)||{published:0,worked:0};
+    counts.published++;
+    if(hasExplanation(q)&&q.solutionKind!=='guided')counts.worked++;
+    mirrorCounts.set(q.sourceUrl,counts);
+  }
+}
+countPaperQuestions(mirror.questions);
+countPaperQuestions(catalog.questions);
 const coveragePapers=[...new Map(mirror.coverage.map(paper=>[paper.url,paper])).values()].map(paper=>({
-  ...paper,published:mirrorCounts.get(paper.url)||0
+  ...paper,...(mirrorCounts.get(paper.url)||{published:0,worked:0})
 })).sort((a,b)=>a.year-b.year||a.exam.localeCompare(b.exam)||a.shift.localeCompare(b.shift));
 writeFileSync('dist/pyq-coverage.json',JSON.stringify({
   papers:coveragePapers,
@@ -123,10 +136,10 @@ page('/editor','Editor queue',`<h1>Editor queue</h1><p>Public summary of the imp
 page('/performance','Performance', '<h1>Performance</h1><div id="performance"></div>',{index:false});
 page('/flashcards','Quick revision notes','<h1>Quick revision notes</h1><p>Chapter-wise formulas and essential concepts for JEE and NEET.</p><div id="flashcards"></div>');
 page('/planner','Study planner','<h1>Study planner</h1><div id="planner"></div>',{index:false});
-page('/coverage','PYQ coverage',`<h1>PYQ coverage</h1><p>${catalog.questions.length+mirror.questions.length} previous-year questions available in practice. Counts are based on questions published for each sitting.</p><div class="table-scroll"><table><thead><tr><th>Exam</th><th>Year</th><th>Sitting</th><th>Available</th></tr></thead><tbody>${[
-  ...sources.papers.map(paper=>({exam:paper.exam,year:paper.year,shift:paper.shift,published:catalog.questions.filter(q=>q.sourceUrl===paper.paperUrl).length})),
+page('/coverage','PYQ coverage',`<h1>PYQ coverage</h1><p>${catalog.questions.length+mirror.questions.length} previous-year questions available in practice.</p><div class="table-scroll"><table><thead><tr><th>Exam</th><th>Year</th><th>Sitting</th><th>Questions</th><th>Worked solutions</th></tr></thead><tbody>${[
+  ...sources.papers.map(paper=>({...paper,...(mirrorCounts.get(paper.paperUrl)||{published:0,worked:0})})),
   ...coveragePapers,
-].map(paper=>`<tr><td>${esc(paper.exam)}</td><td>${paper.year}</td><td>${esc(paper.shift)}</td><td>${paper.published?`<a href="/practice?${esc(new URLSearchParams({exam:paper.exam,year:paper.year,shift:paper.shift}))}">${paper.published} questions</a>`:'Pending'}${paper.expected?' / '+paper.expected:''}</td></tr>`).join('')}</tbody></table></div>`);
+].map(paper=>`<tr><td>${esc(paper.exam)}</td><td>${paper.year}</td><td>${esc(paper.shift)}</td><td>${paper.published?`<a href="/practice?${esc(new URLSearchParams({exam:paper.exam,year:paper.year,shift:paper.shift}))}">${paper.published} questions</a>`:'Pending'}${paper.expected?' / '+paper.expected:''}</td><td>${paper.worked}</td></tr>`).join('')}</tbody></table></div>`);
 const chapters=new Map();
 for(const q of questions.filter(q=>!q.demo)){
   const path='/chapters/'+slug(q.exams[0])+'/'+slug(q.subject)+'/'+slug(q.chapter);
