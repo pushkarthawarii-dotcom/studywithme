@@ -1,4 +1,5 @@
 import { originalLessons } from '../data/original.mjs';
+import { canonicalPyqChapter } from '../data/pyq-chapters.mjs';
 import { answerLabel, hasExplanation, renderExplanation } from '../public/solution.js';
 import { diagram } from '../public/diagram.js';
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -24,7 +25,7 @@ for(const part of [...archive,previousMirror]){
     if(seenMirrorIds.has(q.id)||q.contentFingerprint&&seenFingerprints.has(q.contentFingerprint))continue;
     seenMirrorIds.add(q.id);
     if(q.contentFingerprint)seenFingerprints.add(q.contentFingerprint);
-    mirror.questions.push(q);
+    mirror.questions.push({...q,chapter:canonicalPyqChapter(q.exams[0],q.chapter)});
   }
   mirror.deferred.push(...part.deferred);
   mirror.coverage.push(...(part.coverage||[]));
@@ -74,8 +75,13 @@ const practiceCatalog = questions.map(q=>{
   paperDetails.get(detailGroup)[q.id] = {promptMarkup,optionMarkup,solutionMarkup};
   return {...summary,detailGroup,richSolution:Boolean(solutionMarkup)};
 });
+const mirrorCounts=new Map();
+for(const q of mirror.questions)mirrorCounts.set(q.sourceUrl,(mirrorCounts.get(q.sourceUrl)||0)+1);
+const coveragePapers=[...new Map(mirror.coverage.map(paper=>[paper.url,paper])).values()].map(paper=>({
+  ...paper,published:mirrorCounts.get(paper.url)||0
+})).sort((a,b)=>a.year-b.year||a.exam.localeCompare(b.exam)||a.shift.localeCompare(b.shift));
 writeFileSync('dist/pyq-coverage.json',JSON.stringify({
-  papers:[...new Map(mirror.coverage.map(paper=>[paper.url,paper])).values()],
+  papers:coveragePapers,
   published:mirror.questions.length,
 }));
 mkdirSync('dist/question-details',{recursive:true});
@@ -96,7 +102,7 @@ page('/','Overview',`
 <section class="metricrow" aria-label="Your practice activity"><article><span class="stat-icon lilac">▤</span><div><strong id="attemptCount">0</strong><span>Questions attempted</span></div></article><article><span class="stat-icon mintbg">◎</span><div><strong id="accuracy">—</strong><span>Practice accuracy</span></div></article><article><span class="stat-icon orange">↻</span><div><strong id="revisionCount">0</strong><span>Ready for revision</span></div></article></section>
 <div class="sectionhead"><div><h2>Choose your exam</h2><p>Find practice organized by subject and chapter.</p></div><a href="/chapters">Browse chapters →</a></div>
 <section class="examgrid"><a class="examcard" href="/practice?exam=JEE+Main"><span class="examicon lilac">∫</span><span class="pill lilac">ENGINEERING</span><h3>JEE Main</h3><p>Physics, Chemistry and Mathematics</p><span class="examfoot">Browse JEE Main <b>↗</b></span></a><a class="examcard" href="/practice?exam=NEET"><span class="examicon mintbg">✚</span><span class="pill mintbg">MEDICAL</span><h3>NEET UG</h3><p>Physics, Chemistry and Biology</p><span class="examfoot">Browse NEET questions <b>↗</b></span></a></section>
-<div class="notice"><span>ⓘ</span><div><strong>${catalog.questions.length?'Interactive previous-year questions':'Demo question bank'}</strong><p>${catalog.questions.length?`${catalog.questions.length} questions checked against NTA’s final answer key. Original demo questions are labeled separately.`:'Original demo questions are labeled in practice. Official papers and answer keys are available from the source archive.'}</p></div><a href="/practice">Open question bank →</a></div>`);
+<div class="notice"><span>ⓘ</span><div><strong>Previous-year questions</strong><p>${catalog.questions.length+mirror.questions.length} questions available across JEE Main, NEET UG, AIEEE and AIPMT.</p></div><a href="/coverage">See year and shift coverage →</a></div>`);
 for(const [path,title] of [['/practice','Question bank'],['/bookmarks','Bookmarks'],['/revision','Revision']]) page(path,title,`<div class="sectionhead"><div><h1>${title}</h1><p id="practiceSubtitle">Choose a set and answer at your own pace.</p></div></div><div id="practice" aria-live="polite"><p>Loading questions…</p></div>`,{index:false});
 page('/privacy','Privacy',`<h1>Privacy</h1><p>Bookmarks, attempts and revision history are stored in this browser. Clear the site’s browser storage to remove them.</p><p>External sources and reports open on other websites and follow their own privacy policies. The site does not require an account.</p>${ad?'<p>Eligible content pages include a configurable sponsor link.</p>':''}`);
 page('/contact','Contact',`<h1>Contact</h1><p>For project questions or feedback, use the project contact channel.</p><a class="button primary" href="${esc(contact)}">Open contact channel ↗</a>`);
@@ -105,6 +111,10 @@ page('/editor','Editor queue',`<h1>Editor queue</h1><p>Public summary of the imp
 page('/performance','Performance', '<h1>Performance</h1><div id="performance"></div>',{index:false});
 page('/flashcards','Quick revision notes','<h1>Quick revision notes</h1><p>Chapter-wise formulas and essential concepts for JEE and NEET.</p><div id="flashcards"></div>');
 page('/planner','Study planner','<h1>Study planner</h1><div id="planner"></div>',{index:false});
+page('/coverage','PYQ coverage',`<h1>PYQ coverage</h1><p>${catalog.questions.length+mirror.questions.length} previous-year questions available in practice. Counts are based on questions published for each sitting.</p><div class="table-scroll"><table><thead><tr><th>Exam</th><th>Year</th><th>Sitting</th><th>Available</th></tr></thead><tbody>${[
+  ...sources.papers.map(paper=>({exam:paper.exam,year:paper.year,shift:paper.shift,published:catalog.questions.filter(q=>q.sourceUrl===paper.paperUrl).length})),
+  ...coveragePapers,
+].map(paper=>`<tr><td>${esc(paper.exam)}</td><td>${paper.year}</td><td>${esc(paper.shift)}</td><td>${paper.published?`<a href="/practice?${esc(new URLSearchParams({exam:paper.exam,year:paper.year,shift:paper.shift}))}">${paper.published} questions</a>`:'Pending'}${paper.expected?' / '+paper.expected:''}</td></tr>`).join('')}</tbody></table></div>`);
 const chapters=new Map();
 for(const q of questions.filter(q=>!q.demo)){
   const path='/chapters/'+slug(q.exams[0])+'/'+slug(q.subject)+'/'+slug(q.chapter);

@@ -88,6 +88,15 @@ function solution(q){
     <a href="/report?id=${encodeURIComponent(q.id)}">Report an error</a></section>`;
 }
 function language(container,render){
+  for(const img of container.querySelectorAll('.pyq-rich img')){
+    if(img.closest('[data-option], [data-diagram]'))continue;
+    const link=document.createElement('a');
+    link.dataset.diagram='';
+    link.href=img.currentSrc||img.src;
+    link.setAttribute('aria-label','Enlarge diagram');
+    img.replaceWith(link);
+    link.append(img);
+  }
   container.querySelectorAll('[data-lang]').forEach(button=>button.onclick=()=>{
     data.language=button.dataset.lang;save('language',data.language);render();
     container.querySelector('[data-lang='+data.language+']')?.focus();

@@ -1,0 +1,40 @@
+const equivalents = {
+  '3D Geometry': 'Three-Dimensional Geometry',
+  'Application of Derivatives': 'Applications of Derivatives',
+  'Area Under The Curves': 'Applications of Integrals',
+  'Circle': 'Circles',
+  'Ellipse': 'Conic Sections',
+  'Hyperbola': 'Conic Sections',
+  'Parabola': 'Conic Sections',
+  'Definite Integration': 'Integral Calculus',
+  'Indefinite Integrals': 'Integral Calculus',
+  'Functions': 'Relations and Functions',
+  'Sets and Relations': 'Relations and Functions',
+  'Quadratic Equation and Inequalities': 'Quadratic Equations',
+  'Straight Lines and Pair of Straight Lines': 'Straight Lines',
+  'Center of Mass and Collision': 'System of Particles and Rotational Motion',
+  'Rotational Motion': 'System of Particles and Rotational Motion',
+  'Dual Nature of Radiation': 'Dual Nature of Radiation and Matter',
+  'Geometrical Optics': 'Ray Optics',
+  'Kinetic Theory of Gases': 'Kinetic Theory',
+  'Magnetic Effect of Current': 'Moving Charges and Magnetism',
+  'Simple Harmonic Motion': 'Oscillations',
+  'Units & Measurements': 'Units and Measurements',
+  'Work Power & Energy': 'Work, Energy and Power',
+  'Chemical Bonding & Molecular Structure': 'Chemical Bonding and Molecular Structure',
+  'Chemical Equilibrium': 'Equilibrium',
+  'Ionic Equilibrium': 'Equilibrium',
+  'Gaseous State': 'States of Matter',
+  'Isolation of Elements': 'General Principles and Processes of Isolation of Elements',
+  'Processes of Isolation of Elements': 'General Principles and Processes of Isolation of Elements',
+  'Periodic Table & Periodicity': 'Classification of Elements and Periodicity',
+  'Solid State': 'The Solid State',
+  's-Block Elements': 'The s-Block Elements',
+  'Alcohol, Phenols and Ethers': 'Alcohols, Phenols and Ethers',
+  'Cell - The Unit of Life': 'Cell: The Unit of Life',
+};
+
+export function canonicalPyqChapter(exam, chapter) {
+  if (exam === 'NEET' && chapter === 'Mole Concept') return 'Some Basic Concepts of Chemistry';
+  return equivalents[chapter] ?? chapter;
+}
