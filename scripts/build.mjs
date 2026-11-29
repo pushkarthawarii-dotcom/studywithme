@@ -9,16 +9,17 @@ const load = (file, fallback) => {
 };
 const sources=load('sources',{});
 const catalog=load('catalog',{questions:[],queue:[],stats:{},discovered:[]});
+const mirror=load('mirror-pyqs',{questions:[],deferred:[]});
 const officialIds=new Set();
 const officialSources=new Set();
-for(const question of catalog.questions){
+for(const question of [...catalog.questions,...mirror.questions]){
   if(officialIds.has(question.id)) throw new Error('Duplicate published question ID: '+question.id);
   officialIds.add(question.id);
   const source=[question.sourceUrl,question.officialId].join('|');
   if(officialSources.has(source)) throw new Error('Duplicate official source question: '+source);
   officialSources.add(source);
 }
-const questions=[...catalog.questions,...demo];
+const questions=[...catalog.questions,...mirror.questions,...demo];
 const site=new URL(process.env.SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL?'https://'+process.env.VERCEL_PROJECT_PRODUCTION_URL:'https://studywithme.vercel.app')).origin;
 const contact=/^https:\/\//.test(process.env.CONTACT_URL || '') ? process.env.CONTACT_URL : 'https://github.com/pushkarthawarii-dotcom/studywithme/issues';
 const ad=process.env.AD_SPONSOR_LABEL && /^https:\/\//.test(process.env.AD_SPONSOR_URL || '') ? {label:process.env.AD_SPONSOR_LABEL,url:process.env.AD_SPONSOR_URL} : null;
@@ -28,7 +29,7 @@ const nav=[['/','⌂','Overview'],['/practice','▤','Question bank'],['/chapter
 rmSync('dist',{recursive:true,force:true});
 mkdirSync('dist',{recursive:true});
 cpSync('public','dist',{recursive:true});
-const original = originalLessons(slug,catalog.questions);
+const original = originalLessons(slug,[...catalog.questions,...mirror.questions]);
 const originalByPath = new Map();
 mkdirSync('dist/original',{recursive:true});
 for(const {id,exam,subject,chapter,questions:items} of original){
@@ -54,7 +55,7 @@ for(const [path,title] of [['/practice','Question bank'],['/bookmarks','Bookmark
 page('/privacy','Privacy',`<h1>Privacy</h1><p>Bookmarks, attempts and revision history are stored in this browser. Clear the site’s browser storage to remove them.</p><p>External sources and reports open on other websites and follow their own privacy policies. The site does not require an account.</p>${ad?'<p>Eligible content pages include a configurable sponsor link.</p>':''}`);
 page('/contact','Contact',`<h1>Contact</h1><p>For project questions or feedback, use the project contact channel.</p><a class="button primary" href="${esc(contact)}">Open contact channel ↗</a>`);
 page('/report','Report an error',`<h1>Report an error</h1><p>Include the question ID, source when available, and what should be corrected. GitHub issues are public.</p><form id="report" class="panel"><label>Question ID<input name="question" maxlength="150"></label><label>What needs correcting?<textarea name="details" required maxlength="1500" rows="5"></textarea></label><button class="button primary">Continue to GitHub ↗</button></form>`,{index:false});
-page('/editor','Editor queue',`<h1>Editor queue</h1><p>Public summary of the import. Editors with repository access can review workflow artifacts and update the source configuration.</p><div class="metricrow">${[['Official papers found','officialPaperInventory'],['Papers configured','configuredPapers'],['Official papers pending','pendingOfficialPapers'],['Matched solutions','matched'],['Republishable solutions','republishable'],['Translations needing review','translationReview']].map(([label,key])=>`<article><div><strong>${Number(catalog.stats[key]||0)}</strong><span>${label}</span></div></article>`).join('')}</div><div class="panel"><h2>Import status</h2><p>${catalog.stats.mapped||0} IDs mapped to the final key · ${catalog.questions.length} official questions published</p>${catalog.queue.map(item=>`<p>${esc(item.paper)} · ${esc(item.reason)}</p>`).join('')}<p><a href="https://github.com/pushkarthawarii-dotcom/studywithme/actions">Workflow runs ↗</a> · <a href="https://github.com/pushkarthawarii-dotcom/studywithme/edit/main/data/sources.json">Review source configuration ↗</a></p></div>`,{index:false});
+page('/editor','Editor queue',`<h1>Editor queue</h1><p>Public summary of the import. Editors with repository access can review workflow artifacts and update the source configuration.</p><div class="metricrow">${[['Official papers found',catalog.stats.officialPaperInventory],['Papers configured',catalog.stats.configuredPapers],['Official papers pending',catalog.stats.pendingOfficialPapers],['Permission-confirmed PYQs',mirror.questions.length],['Mirror questions deferred',mirror.deferred.length],['Mirror detailed solutions',mirror.questions.filter(q=>hasExplanation(q)).length],['Mirror Hinglish pending',mirror.questions.filter(q=>!q.steps?.hi?.length).length]].map(([label,value])=>`<article><div><strong>${Number(value||0)}</strong><span>${label}</span></div></article>`).join('')}</div><div class="panel"><h2>Import status</h2><p>${catalog.stats.mapped||0} IDs mapped to the NTA final key · ${catalog.questions.length} NTA-hosted questions · ${mirror.questions.length} permission-confirmed mirror questions published</p>${catalog.queue.map(item=>`<p>${esc(item.paper)} · ${esc(item.reason)}</p>`).join('')}<p><a href="https://github.com/pushkarthawarii-dotcom/studywithme/actions">Workflow runs ↗</a> · <a href="https://github.com/pushkarthawarii-dotcom/studywithme/edit/main/data/sources.json">Review source configuration ↗</a></p></div>`,{index:false});
 page('/performance','Performance', '<h1>Performance</h1><div id="performance"></div>',{index:false});
 page('/flashcards','Quick revision notes','<h1>Quick revision notes</h1><p>Chapter-wise formulas and essential concepts for JEE and NEET.</p><div id="flashcards"></div>');
 page('/planner','Study planner','<h1>Study planner</h1><div id="planner"></div>',{index:false});
@@ -64,7 +65,7 @@ for(const q of questions.filter(q=>!q.demo)){
   if(!chapters.has(path)) chapters.set(path,[]);
   chapters.get(path).push(q);
   if(!hasExplanation(q)&&!q.solutionUrl)continue;
-  page('/solutions/'+q.id,q.chapter+' · '+q.exams[0],`<section class="panel"><h1>${esc(q.chapter)}</h1><p>${esc(q.prompt)}</p>${diagram(q.diagram,q.alt,q.sourcePrompt?'Enlarge question':'Enlarge diagram')}${diagram(q.questionImage,'Original question '+q.officialId,'Enlarge question')}<div id="publicSolution" data-id="${esc(q.id)}"><section class="solution"><h2>Worked solution</h2><p class="solution-answer">Official answer · ${esc(answerLabel(q.answer,q))}${q.options[q.answer]?" · "+esc(q.options[q.answer]):""}</p>${renderExplanation(q)}${q.solutionDiagram?`<img class="diagram" src="${esc(q.solutionDiagram)}" alt="${esc(q.solutionAlt)}">`:''}${q.solutionUrl&&!hasExplanation(q)?`<a href="${esc(q.solutionUrl)}">${esc(q.attribution||'Matched solution source')} ↗</a>`:''}</section></div>${ad?`<aside class="notice">Sponsored · <a href="${esc(ad.url)}" rel="sponsored">${esc(ad.label)}</a></aside>`:''}</section>`);
+  page('/solutions/'+q.id,q.chapter+' · '+q.exams[0],`<section class="panel"><h1>${esc(q.chapter)}</h1><p>${esc(q.prompt)}</p>${diagram(q.diagram,q.alt,q.sourcePrompt?'Enlarge question':'Enlarge diagram')}${diagram(q.questionImage,'Original question '+q.officialId,'Enlarge question')}<div id="publicSolution" data-id="${esc(q.id)}"><section class="solution"><h2>Worked solution</h2><p class="solution-answer">${esc(q.answerAuthority||'Official answer')} · ${esc(answerLabel(q.answer,q))}${q.options[q.answer]?" · "+esc(q.options[q.answer]):""}</p>${renderExplanation(q)}${q.solutionDiagram?`<img class="diagram" src="${esc(q.solutionDiagram)}" alt="${esc(q.solutionAlt)}">`:''}${q.solutionUrl&&!hasExplanation(q)?`<a href="${esc(q.solutionUrl)}">${esc(q.attribution||'Matched solution source')} ↗</a>`:''}</section></div>${ad?`<aside class="notice">Sponsored · <a href="${esc(ad.url)}" rel="sponsored">${esc(ad.label)}</a></aside>`:''}</section>`);
 }
 for(const path of new Set([...chapters.keys(),...originalByPath.keys()])){
   const qs=chapters.get(path)||[];

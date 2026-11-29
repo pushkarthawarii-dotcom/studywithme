@@ -68,7 +68,7 @@ function solution(q){
   const state=data.language==='hi'&&available&&!q.hi&&!q.steps?.hi?'<p>Hinglish is pending review. The English explanation is shown below.</p>':'';
   return `<section class="solution"><h3>${available?solutionTitle:'Answer review'}</h3>
     ${available?`<div class="tabs" aria-label="Solution language">${[['en','English'],['hi','Hinglish']].map(([key,value])=>`<button class="button light" data-lang="${key}" aria-pressed="${data.language===key}">${value}</button>`).join('')}</div>`:''}
-    <p class="solution-answer"><strong>${q.original?'Answer':q.demo?'Demo answer':'Official answer'} · ${label(q.answer,q)}${q.options[q.answer]?' · '+escape(q.options[q.answer]):''}</strong>${q.optionDiagrams?.[q.answer]?`<img class="answer-image" src="${escape(q.optionDiagrams[q.answer])}" alt="${escape('Correct option '+label(q.answer,q))}">`:''}</p>
+    <p class="solution-answer"><strong>${q.original?'Answer':q.demo?'Demo answer':q.answerAuthority||'Official answer'} · ${label(q.answer,q)}${q.options[q.answer]?' · '+escape(q.options[q.answer]):''}</strong>${q.optionDiagrams?.[q.answer]?`<img class="answer-image" src="${escape(q.optionDiagrams[q.answer])}" alt="${escape('Correct option '+label(q.answer,q))}">`:''}</p>
     ${state}${available?renderExplanation(q,data.language)+diagram(q.solutionDiagram,q.solutionAlt):q.solutionUrl?'':'<p>Worked solution pending.</p>'}
     ${q.solutionUrl&&!available?`<p><a href="${escape(q.solutionUrl)}">${escape(q.attribution?'View solution on '+q.attribution:'View matched solution')} ↗</a></p>`:''}
     <a href="/report?id=${encodeURIComponent(q.id)}">Report an error</a></section>`;
