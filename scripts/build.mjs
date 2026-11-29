@@ -20,6 +20,7 @@ const pdfArchiveDir='data/mirror-pdf';
 const pdfArchive=existsSync(pdfArchiveDir)?readdirSync(pdfArchiveDir)
   .filter(file=>/^20\d\d\.json\.gz$/.test(file)).sort()
   .map(file=>JSON.parse(gunzipSync(readFileSync(pdfArchiveDir+'/'+file)).toString())):[];
+const paperCrops=new Map(pdfArchive.flatMap(part=>part.questions.map(question=>[question.id,question])));
 const previousMirror=load('mirror-pyqs',{questions:[],deferred:[],coverage:[]});
 const hinglishSolutions=load('hinglish-solutions',{});
 const hinglishDir='data/mirror-hinglish';
@@ -68,6 +69,15 @@ function preservesOptionOrder(question,edition){
   if(positions.size!==original.length||new Set(localized).size!==original.length)return true;
   return !localized.every(signature=>positions.has(signature))||localized.every((signature,index)=>positions.get(signature)===index);
 }
+function matchesEdition(question,edition){
+  if(!edition||edition.answer!==question.answer||edition.source!==question.solutionSourceUrl)return false;
+  if(edition.fingerprint===(question.contentFingerprint??null))return true;
+  const crop=paperCrops.get(question.id);
+  return Boolean(crop&&crop.contentFingerprint&&edition.fingerprint===crop.contentFingerprint
+    &&crop.sourceUrl===question.sourceUrl&&crop.paperNumber===question.paperNumber
+    &&crop.solutionSourceUrl===question.solutionSourceUrl&&crop.officialId===question.officialId
+    &&crop.answer===question.answer&&crop.responseType===question.responseType);
+}
 for(const part of [...archive,previousMirror,...pdfArchive]){
   for(const q of part.questions){
     if(seenMirrorIds.has(q.id)||q.contentFingerprint&&seenFingerprints.has(q.contentFingerprint))continue;
@@ -81,8 +91,7 @@ for(const part of [...archive,previousMirror,...pdfArchive]){
       ?q.options[q.answer]===translation.expectedAnswer
       :translation.expectedFingerprint===q.contentFingerprint&&translation.expectedOptionIndex===q.answer);
     const edition=hinglishEditions.get(q.id);
-    const matchedEdition=edition&&edition.answer===q.answer
-      &&edition.fingerprint===(q.contentFingerprint??null)&&edition.source===q.solutionSourceUrl;
+    const matchedEdition=matchesEdition(q,edition);
     const usePaperOptions=reviewedHinglish&&translation.usePaperOptions===true;
     const validEdition=matchedEdition&&(usePaperOptions||preservesNumericOptions(q,edition)&&preservesOptionOrder(q,edition));
     if(matchedEdition&&!validEdition)localizedOptionConflicts.push(q);
