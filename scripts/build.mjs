@@ -14,7 +14,7 @@ const load = (file, fallback) => {
 const sources=load('sources',{});
 const catalog=load('catalog',{questions:[],queue:[],stats:{},discovered:[]});
 const archiveDir='data/mirror-years';
-const yearFiles=existsSync(archiveDir)?readdirSync(archiveDir).filter(file=>/^20\d\d\.json\.gz$/.test(file)).sort():[];
+const yearFiles=existsSync(archiveDir)?readdirSync(archiveDir).filter(file=>/^20\d\d(?:-extra)?\.json\.gz$/.test(file)).sort():[];
 const archive=yearFiles.map(file=>JSON.parse(gunzipSync(readFileSync(archiveDir+'/'+file)).toString()));
 const previousMirror=load('mirror-pyqs',{questions:[],deferred:[],coverage:[]});
 const mirror={questions:[],deferred:[],coverage:[]};
@@ -50,7 +50,7 @@ rmSync('dist',{recursive:true,force:true});
 mkdirSync('dist',{recursive:true});
 cpSync('public','dist',{recursive:true});
 const glyphSources=[...(existsSync('public/mirror-math.svg')?['public/mirror-math.svg']:[]),
-  ...yearFiles.map(file=>archiveDir+'/'+file.slice(0,4)+'.svg')];
+  ...yearFiles.map(file=>archiveDir+'/'+file.replace(/\.json\.gz$/,'.svg'))];
 const glyphPaths=new Map();
 for(const file of glyphSources){
   for(const match of readFileSync(file,'utf8').matchAll(/<path id="(g[a-f0-9]+)" d="([A-Za-z0-9. ,+-]+)"\/>/g)){
