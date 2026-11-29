@@ -216,7 +216,7 @@ def parse_page(qid, url):
             solution_markup = rich_text(result[0], glyphs)
         except ValueError:
             pass
-    return dict(qid=qid,url=url,subject=subject,chapter=chapter,prompt=clean_text(body[0]),
+    return dict(qid=qid,url=url,subject=subject,chapter=chapter,prompt=clean_text(body[0]),kind=card.get('data-type'),
                 options=[clean_text(node) for node in options],promptMarkup=prompt_markup,
                 optionMarkup=option_markup,solutionMarkup=solution_markup,
                 paperTitle=' '.join(card.xpath('.//*[contains(@class,"q-paper")]/text()')))
@@ -397,6 +397,9 @@ def main():
                 deferred.append({'paper':shift,'number':number,'reason':record['deferred']})
                 continue
             numeric = not re.fullmatch(r'[A-D]', answers[number])
+            if record['kind'] != ('integer' if numeric else 'mcq'):
+                deferred.append({'paper':shift,'number':number,'reason':'Question type and answer key disagree'})
+                continue
             if numeric:
                 if record['options'] or not re.fullmatch(r'-?\d+(?:\.0+)?',answers[number]):
                     deferred.append({'paper':shift,'number':number,'reason':'Unsupported numeric answer'})
