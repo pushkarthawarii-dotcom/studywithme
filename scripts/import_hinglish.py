@@ -9,9 +9,9 @@ import re
 from urllib.error import HTTPError, URLError
 import unicodedata
 
-from lxml import html
+from lxml import etree, html
 
-from import_mirror_pyqs import CACHE, GLYPHS, ROOT, fetch, rich_text
+from import_mirror_pyqs import CACHE, GLYPHS, ROOT, fetch, metadata, rich_text
 
 
 VOWELS = dict(zip('अआइईउऊऋऌऍऎएऐऑऒओऔ',('a','aa','i','ee','u','oo','ri','li','e','e','e','ai','o','o','o','au')))
@@ -114,13 +114,13 @@ def load_translations(q, questions_by_id):
         return {},'no linked Hindi edition'
     for suffix in ('?utm_source=pdf&utm_medium=link&lang=hi','?lang=hi','?lang=hi&utm_source=pdf'):
         try:
-            tree=html.fromstring(fetch(url+suffix,tries=1))
+            tree=html.fromstring(fetch(url+suffix,tries=1,timeout=15))
             cards=tree.xpath('//*[@data-question and @data-qid]')
             card_counts=Counter(card.get('data-qid') for card in cards)
             if card_counts[qid]==1:
                 break
             failure='question card missing or ambiguous'
-        except (HTTPError, URLError, TimeoutError, ValueError) as error:
+        except (HTTPError, URLError, TimeoutError, ValueError, etree.ParserError) as error:
             failure=f'HTTP {error.code}' if isinstance(error,HTTPError) else type(error).__name__
             if isinstance(error,HTTPError) and error.code not in {500,502,503,504}:
                 return {},failure
@@ -137,6 +137,12 @@ def load_translations(q, questions_by_id):
         if question is None or card_counts[card_id]!=1:
             continue
         data,error=parse_translation(card,question,glyphs)
+        if card_id==qid and question['chapter']=='Chapter pending':
+            subject,chapter=metadata(tree)
+            if subject==question['subject'] and chapter:
+                if data is None:
+                    data={'fingerprint':question.get('contentFingerprint'),'answer':question['answer'],'source':card_url}
+                data['chapter']=chapter
         if data:
             translations[question['id']]=data
         elif card_id==qid:

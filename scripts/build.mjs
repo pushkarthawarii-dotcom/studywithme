@@ -54,9 +54,10 @@ for(const part of [...archive,previousMirror,...pdfArchive]){
     const edition=hinglishEditions.get(q.id);
     const validEdition=edition&&edition.answer===q.answer
       &&edition.fingerprint===(q.contentFingerprint??null)&&edition.source===q.solutionSourceUrl;
+    const chapter=q.chapter==='Chapter pending'&&validEdition&&edition.chapter?edition.chapter:q.chapter;
     mirror.questions.push({
       ...q,
-      chapter:canonicalPyqChapter(q.exams[0],q.chapter),
+      chapter:canonicalPyqChapter(q.exams[0],chapter),
       ...(validEdition?{promptMarkupHi:edition.prompt,optionMarkupHi:edition.options,solutionMarkupHi:edition.solution}:{}),
       ...(reviewedHinglish?{steps:{...q.steps,hi:translation.steps}}:{})
     });

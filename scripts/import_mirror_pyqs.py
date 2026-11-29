@@ -54,7 +54,7 @@ ALIASES = {
 }
 
 
-def fetch(url, tries=3):
+def fetch(url, tries=3, timeout=35):
     def allowed(value):
         parsed = urlsplit(value)
         return parsed.scheme == 'https' and parsed.netloc in HOSTS
@@ -65,7 +65,7 @@ def fetch(url, tries=3):
         return gzip.decompress(cached.read_bytes())
     for attempt in range(tries):
         try:
-            with urlopen(Request(url, headers={'User-Agent':'StudyWithMe permission-confirmed PYQ importer/1.0'}), timeout=35) as response:
+            with urlopen(Request(url, headers={'User-Agent':'StudyWithMe permission-confirmed PYQ importer/1.0'}), timeout=timeout) as response:
                 if not allowed(response.geturl()):
                     raise ValueError('Unapproved archive redirect')
                 data = response.read(32_000_001)
