@@ -54,6 +54,20 @@ function preservesNumericOptions(question,edition){
     return hindi===null||english===null||hindi===english;
   });
 }
+function optionSignature(markup){
+  const text=markup.replace(/<[^>]*>/g,'').replace(/\s+/g,' ').trim();
+  const figures=[...markup.matchAll(/<(img|use|path)\b[^>]*?\s(?:src|href|d)="([^"]+)"/g)]
+    .map(([,element,asset])=>[element,asset]);
+  return JSON.stringify([text,figures]);
+}
+function preservesOptionOrder(question,edition){
+  if(!question.optionMarkup?.length||!edition.options?.length)return true;
+  const original=question.optionMarkup.map(optionSignature);
+  const localized=edition.options.map(optionSignature);
+  const positions=new Map(original.map((signature,index)=>[signature,index]));
+  if(positions.size!==original.length||new Set(localized).size!==original.length)return true;
+  return !localized.every(signature=>positions.has(signature))||localized.every((signature,index)=>positions.get(signature)===index);
+}
 for(const part of [...archive,previousMirror,...pdfArchive]){
   for(const q of part.questions){
     if(seenMirrorIds.has(q.id)||q.contentFingerprint&&seenFingerprints.has(q.contentFingerprint))continue;
@@ -63,12 +77,14 @@ for(const part of [...archive,previousMirror,...pdfArchive]){
     if(q.contentFingerprint)seenFingerprints.add(q.contentFingerprint);
     if(plainKey)seenPlainQuestions.add(plainKey);
     const translation=hinglishSolutions[q.id];
-    const reviewedHinglish=translation&&q.options[q.answer]===translation.expectedAnswer;
+    const reviewedHinglish=translation&&(typeof translation.expectedAnswer==='string'
+      ?q.options[q.answer]===translation.expectedAnswer
+      :translation.expectedFingerprint===q.contentFingerprint&&translation.expectedOptionIndex===q.answer);
     const edition=hinglishEditions.get(q.id);
     const matchedEdition=edition&&edition.answer===q.answer
       &&edition.fingerprint===(q.contentFingerprint??null)&&edition.source===q.solutionSourceUrl;
     const usePaperOptions=reviewedHinglish&&translation.usePaperOptions===true;
-    const validEdition=matchedEdition&&(usePaperOptions||preservesNumericOptions(q,edition));
+    const validEdition=matchedEdition&&(usePaperOptions||preservesNumericOptions(q,edition)&&preservesOptionOrder(q,edition));
     if(matchedEdition&&!validEdition)localizedOptionConflicts.push(q);
     const chapter=q.chapter==='Chapter pending'&&validEdition&&edition.chapter?edition.chapter:q.chapter;
     mirror.questions.push({
@@ -188,7 +204,7 @@ for(const [path,title] of [['/practice','Question bank'],['/bookmarks','Bookmark
 page('/privacy','Privacy',`<h1>Privacy</h1><p>Bookmarks, attempts and revision history are stored in this browser. Clear the site’s browser storage to remove them.</p><p>External sources and reports open on other websites and follow their own privacy policies. The site does not require an account.</p>${ad?'<p>Eligible content pages include a configurable sponsor link.</p>':''}`);
 page('/contact','Contact',`<h1>Contact</h1><p>For project questions or feedback, use the project contact channel.</p><a class="button primary" href="${esc(contact)}">Open contact channel ↗</a>`);
 page('/report','Report an error',`<h1>Report an error</h1><p>Include the question ID, source when available, and what should be corrected. GitHub issues are public.</p><form id="report" class="panel"><label>Question ID<input name="question" maxlength="150"></label><label>What needs correcting?<textarea name="details" required maxlength="1500" rows="5"></textarea></label><button class="button primary">Continue to GitHub ↗</button></form>`,{index:false});
-page('/editor','Editor queue',`<h1>Editor queue</h1><p>Public summary of the import. Editors with repository access can review workflow artifacts and update the source configuration.</p><div class="metricrow">${[['Official papers found',catalog.stats.officialPaperInventory],['Papers configured',catalog.stats.configuredPapers],['Official papers pending',catalog.stats.pendingOfficialPapers],['Permission-confirmed PYQs',mirror.questions.length],['Mirror questions deferred',mirror.deferred.length],['Hinglish option conflicts',localizedOptionConflicts.length],['Mirror worked solutions',mirror.questions.filter(q=>hasEnglishSolution(q)&&q.solutionKind!=='guided').length],['Mirror Hinglish solutions pending',mirror.questions.filter(q=>!hasHinglishSolution(q)||q.solutionKind==='guided').length]].map(([label,value])=>`<article><div><strong>${Number(value||0)}</strong><span>${label}</span></div></article>`).join('')}</div><div class="panel"><h2>Import status</h2><p>${catalog.stats.mapped||0} IDs mapped to the NTA final key · ${catalog.questions.length} NTA-hosted questions · ${mirror.questions.length} permission-confirmed mirror questions published</p>${localizedOptionConflicts.map(q=>`<p>${esc(q.shift)} · Question ${q.paperNumber} · Hinglish numeric options need review</p>`).join('')}${catalog.queue.map(item=>`<p>${esc(item.paper)} · ${esc(item.reason)}</p>`).join('')}<p><a href="https://github.com/pushkarthawarii-dotcom/studywithme/actions">Workflow runs ↗</a> · <a href="https://github.com/pushkarthawarii-dotcom/studywithme/edit/main/data/sources.json">Review source configuration ↗</a></p></div>`,{index:false});
+page('/editor','Editor queue',`<h1>Editor queue</h1><p>Public summary of the import. Editors with repository access can review workflow artifacts and update the source configuration.</p><div class="metricrow">${[['Official papers found',catalog.stats.officialPaperInventory],['Papers configured',catalog.stats.configuredPapers],['Official papers pending',catalog.stats.pendingOfficialPapers],['Permission-confirmed PYQs',mirror.questions.length],['Mirror questions deferred',mirror.deferred.length],['Hinglish option conflicts',localizedOptionConflicts.length],['Mirror worked solutions',mirror.questions.filter(q=>hasEnglishSolution(q)&&q.solutionKind!=='guided').length],['Mirror Hinglish solutions pending',mirror.questions.filter(q=>!hasHinglishSolution(q)||q.solutionKind==='guided').length]].map(([label,value])=>`<article><div><strong>${Number(value||0)}</strong><span>${label}</span></div></article>`).join('')}</div><div class="panel"><h2>Import status</h2><p>${catalog.stats.mapped||0} IDs mapped to the NTA final key · ${catalog.questions.length} NTA-hosted questions · ${mirror.questions.length} permission-confirmed mirror questions published</p>${localizedOptionConflicts.map(q=>`<p>${esc(q.shift)} · Question ${q.paperNumber} · Hinglish option text or order needs review</p>`).join('')}${catalog.queue.map(item=>`<p>${esc(item.paper)} · ${esc(item.reason)}</p>`).join('')}<p><a href="https://github.com/pushkarthawarii-dotcom/studywithme/actions">Workflow runs ↗</a> · <a href="https://github.com/pushkarthawarii-dotcom/studywithme/edit/main/data/sources.json">Review source configuration ↗</a></p></div>`,{index:false});
 page('/performance','Performance', '<h1>Performance</h1><div id="performance"></div>',{index:false});
 page('/flashcards','Quick revision notes','<h1>Quick revision notes</h1><p>Chapter-wise formulas and essential concepts for JEE and NEET.</p><div id="flashcards"></div>');
 page('/planner','Study planner','<h1>Study planner</h1><div id="planner"></div>',{index:false});

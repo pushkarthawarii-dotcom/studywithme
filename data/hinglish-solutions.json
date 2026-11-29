@@ -1,4 +1,57 @@
 {
+  "mirror-jee-main-2019-4oqPlOolimDvLDBtcZSne": {
+    "expectedFingerprint": "63e1766d624bf1c76f1633c51e0b6ff2a55bfed3fd5d601807a516419b295a64",
+    "expectedOptionIndex": 1,
+    "usePaperOptions": true,
+    "steps": [
+      "x > 0 wale interval mein equation ko x se divide karo. dy/dx + (2/x)y = x milta hai.",
+      "Integrating factor exp(∫2 dx/x) = x² hai. Multiply karne par d(x²y)/dx = x³ ban jaata hai.",
+      "Integrate karo. x²y = x⁴/4 + C. y(1) = 1 se C = 3/4 hai, isliye y = x²/4 + 3/(4x²).",
+      "x = 1/2 par y = 1/16 + 3 = 49/16, option B."
+    ]
+  },
+  "mirror-jee-main-2019-F5sELRdLShJaMlbMoRhND": {
+    "expectedFingerprint": "a613181e556fb830a667ebad4412ee3b5ac6f01aeda20a304c4119f46f213b1d",
+    "expectedOptionIndex": 0,
+    "usePaperOptions": true,
+    "steps": [
+      "Curves intersect karte hain jab 10 − x² = 2 + x². Isse x² = 4 aur points (2, 6) aur (−2, 6) milte hain.",
+      "x = 2 par tangent slopes m₁ = −2x = −4 aur m₂ = 2x = 4 hain. Doosre point par signs reverse hote hain.",
+      "Tangent angle ka formula |tan θ| = |(m₂ − m₁)/(1 + m₁m₂)| hai. Values substitute karne par |8/(−15)| = 8/15, option A."
+    ]
+  },
+  "mirror-jee-main-2019-KhXrS1fo8yYoLcyUzbXUs": {
+    "expectedFingerprint": "6e512f5395ae591dffc79aa25877f60256fa795be9981b559bf646b94b1da4c4",
+    "expectedOptionIndex": 0,
+    "usePaperOptions": true,
+    "steps": [
+      "Intersection point R ko given line par parameter t se likho. R = (−1 − 3t, 3 + 2t, 2 − t). A = (−4, 3, 1) se direction R − A = (3 − 3t, 2t, 1 − t) hai.",
+      "Plane ka normal (1, 2, −1) hai. Required line plane ke parallel hai, toh direction ka normal se dot product zero hai. 3 − 3t + 4t − 1 + t = 0, isliye t = −1.",
+      "R = (2, 1, 3) milta hai. Direction (6, −2, 2) ko simplify karke (3, −1, 1) lo.",
+      "Line (x + 4)/3 = (y − 3)/(−1) = (z − 1)/1 hai, option A."
+    ]
+  },
+  "mirror-jee-main-2019-zmr9GaOF2EgS90jIGdF4s": {
+    "expectedFingerprint": "afa522d5dd8b535f3ca952085b8b0aaf3b3b86ee4c795112f87732519f431c02",
+    "expectedOptionIndex": 2,
+    "usePaperOptions": true,
+    "steps": [
+      "A = cos⁻¹(2/(3x)) aur B = cos⁻¹(3/(4x)) lo. x > 3/4 par dono angles acute hain.",
+      "A + B = π/2 hai, isliye cos B = sin A. cos²A + cos²B = 1 milta hai.",
+      "Values rakhne par 4/(9x²) + 9/(16x²) = 1, yaani x² = (64 + 81)/144 = 145/144.",
+      "x positive hai, isliye x = √145/12, option C."
+    ]
+  },
+  "mirror-jee-main-2021-8mMYaSEC4GjYUZ5vUt1klt27t1f": {
+    "expectedFingerprint": "655fe9fe9064cbd295e370adbfc9be07564f711ef72f596e8af0ac77ddb677a0",
+    "expectedOptionIndex": 0,
+    "usePaperOptions": true,
+    "steps": [
+      "Capacitor ke electric field ki direction plates ke perpendicular hai. Plates ke parallel electron par force zero hai, toh velocity ka parallel component constant rehta hai.",
+      "Entry aur exit speeds v₁ aur v₂ lo. Parallel component v₁ cos α = v₂ cos β hai.",
+      "Same mass ke liye K₁/K₂ = (v₁/v₂)² = cos²β/cos²α, option A."
+    ]
+  },
   "mirror-jee-main-2021-JomtsgL1OYNuA3CLyC1klt2e3kk": {
     "expectedAnswer": "1836",
     "usePaperOptions": true,
@@ -28,6 +81,17 @@
       "Pair expand karo: (4k + 1)² + (4k + 3) = 16k² + 12k + 4.",
       "k = 0 se 19 tak Σk = 19 × 20/2 = 190 aur Σk² = 19 × 20 × 39/6 = 2470.",
       "Total = 16 × 2470 + 12 × 190 + 4 × 20 = 39,520 + 2,280 + 80 = 41,880. Option B."
+    ]
+  },
+  "mirror-jee-main-2026-mnrpty8n": {
+    "expectedFingerprint": "61ac125e3977503767e714d05982d0c0d930abd9aef0c2ebc3cacbdd5b6bf607",
+    "expectedOptionIndex": 2,
+    "usePaperOptions": true,
+    "steps": [
+      "Hyperbola par y₁ = 12/x₁ aur y₂ = 12/x₂. Midpoint (1/2, −1/2) se x₁ + x₂ = 1 aur y₁ + y₂ = −1 milta hai.",
+      "y₁ + y₂ = 12(x₁ + x₂)/(x₁x₂) = 12/(x₁x₂) hai. Isliye x₁x₂ = −12.",
+      "x-coordinates t² − t − 12 = 0 ke roots 4 aur −3 hain. Points (4, 3) aur (−3, −4) milte hain.",
+      "Origin ke saath triangle ka area |4 × (−4) − 3 × (−3)|/2 = 7/2 hai, option C."
     ]
   },
   "mirror-jee-main-2026-mnrroayj": {
