@@ -203,3 +203,15 @@ main{width:min(1440px,100%);padding:30px clamp(16px,3.6vw,56px) 44px}h1{font-siz
 
 .mock-question-history{margin-top:18px}
 .mock-question-history summary{cursor:pointer;font-weight:700;padding:8px 0}
+
+.mock-group-label{margin:12px 0;max-width:360px}
+.mock-score-trend{list-style:none;padding:0;display:grid;gap:10px}
+.mock-score-trend li{display:grid;grid-template-columns:minmax(85px,auto) minmax(28px,1fr) auto;gap:10px;align-items:center;font-size:.85rem}
+.mock-score-trend strong{white-space:nowrap;font-variant-numeric:tabular-nums}
+.mock-score-track{height:12px;position:relative;border-radius:5px;background:var(--border)}
+.mock-score-track::after{content:'';position:absolute;left:var(--zero);top:-2px;bottom:-2px;width:1px;background:var(--muted)}
+.mock-score-bar{position:absolute;top:0;bottom:0;left:var(--start);width:var(--length);border-radius:3px;background:#5059bd}
+.mock-score-bar.negative{background:#b94e53}
+.mock-compare-controls{margin-top:10px}
+.mock-compare-controls select{min-width:0;text-overflow:ellipsis}
+.mock-comparison-note{font-size:.85rem}

@@ -1,3 +1,4 @@
+import { renderMockComparison } from './mock-comparison.js';
 import { mockRetryQuestions, mockSubjectResults, scoredMockAttempts } from './mock-review.js';
 const $=s=>document.querySelector(s);
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem('swm:'+k))??d}catch{return d}};
@@ -22,10 +23,12 @@ if($('#performance')){const root=$('#performance');const {attempts,xp,level,rank
     <td>${esc(result.correct)}</td><td>${esc(result.incorrect)}</td><td>${esc(result.skipped)}</td>
   </tr>`).join('');
   root.insertAdjacentHTML('afterbegin',`<section class="panel" id="mock-history"><h2>Mock history</h2>
+    ${results.length?'<p><a href="#mock-progress">Compare mock scores</a></p>':''}
     ${mockRows?`<div class="table-scroll"><table><thead><tr>
       <th>Date</th><th>Mock</th><th>Marks</th><th>Correct</th><th>Incorrect</th><th>Skipped</th>
     </tr></thead><tbody>${mockRows}</tbody></table></div>`:'<p>Scores from completed full mocks appear here.</p><a href="/practice?mode=exam">Take a full mock</a>'}
-  </section>`);
+  </section>${results.length?'<section class="panel" id="mock-progress"></section>':''}`);
+  if(results.length)renderMockComparison($('#mock-progress'),results,detailUrl,esc);
   if(selectedId){
     const attempts=active?scoredMockAttempts(selectedId,get('attempts',[])):[];
     const retry=mockRetryQuestions(attempts,catalog);
@@ -51,6 +54,7 @@ if($('#performance')){const root=$('#performance');const {attempts,xp,level,rank
     const result=$('#mock-result');
     result.focus();
   }else if(location.hash==='#mock-history')$('#mock-history').scrollIntoView();
+  else if(location.hash==='#mock-progress')$('#mock-progress')?.scrollIntoView();
 }
 if($('#flashcards')){
  const root=$('#flashcards');
