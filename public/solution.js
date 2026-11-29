@@ -2,6 +2,10 @@ export function hasExplanation(question) {
   return Boolean(question.steps?.en?.length || question.en || question.solutionMarkup || question.richSolution);
 }
 
+export function hasHinglishSolution(question) {
+  return Boolean(question.steps?.hi?.length || question.hi);
+}
+
 export function answerLabel(index, question) {
   if (question.responseType === 'integer') return String(index);
   return question.questionImage || question.numberedOptions ? String(index + 1) : String.fromCharCode(65 + index);
@@ -10,7 +14,7 @@ export function answerLabel(index, question) {
 export function renderExplanation(question, language = 'en') {
   const escape = (value) => value.replace(/[&<>"']/g, (char) =>
     ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
-  const translated = language === 'hi' && Boolean(question.steps?.hi?.length || question.hi);
+  const translated = language === 'hi' && hasHinglishSolution(question);
   const key = translated ? 'hi' : 'en';
   const lang = translated ? 'hi-Latn' : 'en';
   const steps = question.steps?.[key];

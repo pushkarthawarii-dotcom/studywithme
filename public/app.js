@@ -1,4 +1,4 @@
-import { answerLabel as label, hasExplanation, renderExplanation } from './solution.js';
+import { answerLabel as label, hasExplanation, hasHinglishSolution, renderExplanation } from './solution.js';
 import { diagram } from './diagram.js';
 const $=(selector)=>document.querySelector(selector);
 const params=new URLSearchParams(location.search);
@@ -79,14 +79,16 @@ if($('#report')){
 function solution(q){
   const available=hasExplanation(q);
   const solutionTitle=q.solutionKind==='guided'?'Verified answer path':'Worked solution';
-  const state=data.language==='hi'&&available&&!q.hi&&!q.steps?.hi?'<p>Hinglish is pending review. The English explanation is shown below.</p>':'';
+  const showingHinglish=data.language==='hi'&&hasHinglishSolution(q);
+  const solutionLanguage=showingHinglish?'hi':'en';
+  const state=data.language==='hi'&&available&&!showingHinglish?'<p role="status">Hinglish is pending review. Showing the English solution.</p>':'';
   const richAnswer=q.responseType==='integer'?'':q.optionMarkup?.[q.answer];
   const answerText=!richAnswer&&q.options[q.answer]?' · '+escape(q.options[q.answer]):'';
   const answerImage=q.optionDiagrams?.[q.answer];
   return `<section class="solution"><h3>${available?solutionTitle:'Answer review'}</h3>
-    ${available?`<div class="tabs" aria-label="Solution language">${[['en','English'],['hi','Hinglish']].map(([key,value])=>`<button class="button light" data-lang="${key}" aria-pressed="${data.language===key}">${value}</button>`).join('')}</div>`:''}
+    ${available?`<div class="tabs" aria-label="Solution language">${[['en','English'],['hi','Hinglish']].map(([key,value])=>`<button class="button light" data-lang="${key}" aria-pressed="${solutionLanguage===key}">${value}</button>`).join('')}</div>`:''}
     <div class="solution-answer"><strong>${q.original?'Answer':q.demo?'Demo answer':q.answerAuthority||'Official answer'} · ${label(q.answer,q)}${answerText}</strong>${richAnswer?`<div class="pyq-rich">${richAnswer}</div>`:''}${answerImage?`<img class="answer-image" src="${escape(answerImage)}" alt="${escape('Correct option '+label(q.answer,q))}">`:''}</div>
-    ${state}${available?renderExplanation(q,data.language)+diagram(q.solutionDiagram,q.solutionAlt):q.solutionUrl?'':q.pdfFallback?'<p>The paper key gives the answer. The worked solution and chapter are pending review.</p>':'<p>Worked solution pending.</p>'}
+    ${state}${available?renderExplanation(q,solutionLanguage)+diagram(q.solutionDiagram,q.solutionAlt):q.solutionUrl?'':q.pdfFallback?'<p>The paper key gives the answer. The worked solution and chapter are pending review.</p>':'<p>Worked solution pending.</p>'}
     ${q.solutionUrl&&!available?`<p><a href="${escape(q.solutionUrl)}">${escape(q.attribution?'View solution on '+q.attribution:'View matched solution')} ↗</a></p>`:''}
     <a href="/report?id=${encodeURIComponent(q.id)}">Report an error</a></section>`;
 }

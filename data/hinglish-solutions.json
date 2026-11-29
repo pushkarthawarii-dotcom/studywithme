@@ -1,0 +1,12 @@
+{
+  "mirror-jee-main-2026-mnrroayj": {
+    "expectedAnswer": "11.44",
+    "steps": [
+      "Hydrocarbon mein 2 carbon atoms hain, isliye formula C₂Hₓ maan lo. Carbon ka mass 2 × 12 = 24 aur hydrogen ka mass x × 1 = x hai.",
+      "Given C : H mass ratio 12 : 1 hai. Isliye 24/x = 12/1, jisse x = 2 milta hai. Hydrocarbon C₂H₂ hai aur iska molar mass 26 g/mol hai.",
+      "Balanced combustion equation likho: 2 C₂H₂ + 5 O₂ → 4 CO₂ + 2 H₂O. Equation se 1 mol C₂H₂ par 2 mol CO₂ banti hai.",
+      "3.38 g C₂H₂ mein 3.38 ÷ 26 = 0.13 mol hain. Isse 0.13 × 2 = 0.26 mol CO₂ banti hai.",
+      "CO₂ ka molar mass 12 + 2 × 16 = 44 g/mol hai. Isliye CO₂ ka mass 0.26 × 44 = 11.44 g hai. Option B."
+    ]
+  }
+}

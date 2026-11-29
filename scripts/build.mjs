@@ -21,6 +21,7 @@ const pdfArchive=existsSync(pdfArchiveDir)?readdirSync(pdfArchiveDir)
   .filter(file=>/^20\d\d\.json\.gz$/.test(file)).sort()
   .map(file=>JSON.parse(gunzipSync(readFileSync(pdfArchiveDir+'/'+file)).toString())):[];
 const previousMirror=load('mirror-pyqs',{questions:[],deferred:[],coverage:[]});
+const hinglishSolutions=load('hinglish-solutions',{});
 const mirror={questions:[],deferred:[],coverage:[]};
 const seenMirrorIds=new Set();
 const seenFingerprints=new Set();
@@ -41,7 +42,13 @@ for(const part of [...archive,previousMirror,...pdfArchive]){
     seenMirrorIds.add(q.id);
     if(q.contentFingerprint)seenFingerprints.add(q.contentFingerprint);
     if(plainKey)seenPlainQuestions.add(plainKey);
-    mirror.questions.push({...q,chapter:canonicalPyqChapter(q.exams[0],q.chapter)});
+    const translation=hinglishSolutions[q.id];
+    const reviewedHinglish=translation&&q.options[q.answer]===translation.expectedAnswer;
+    mirror.questions.push({
+      ...q,
+      chapter:canonicalPyqChapter(q.exams[0],q.chapter),
+      ...(reviewedHinglish?{steps:{...q.steps,hi:translation.steps}}:{})
+    });
   }
   mirror.deferred.push(...part.deferred);
   mirror.coverage.push(...(part.coverage||[]));
