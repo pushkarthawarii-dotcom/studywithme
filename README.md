@@ -29,3 +29,5 @@ Worked solutions can declare `originalSolution.expectedOptionId` and parallel or
 ## Original Practice
 
 Chapter banks in `data/original.mjs` and `data/original-complete.mjs` use deterministic, checked problem templates. A bank generates 500 questions with bilingual worked steps, per exam/subject/chapter, at build time. Original questions have stable IDs and a separate practice and test entry point. They carry no exam year or official-key label. The build rejects duplicate prompts, ambiguous choices and incomplete language pairs.
+
+Historical PCMB lesson coverage is declared in `data/syllabus.mjs`, so chapters tested during the 2010–2026 window remain browsable even when a later syllabus removes them. Timed sets prioritize unseen questions until the selected pool is exhausted; the smart mixed test interleaves subjects and chapters. Wrong answers are ordered oldest-first in the local revision set.

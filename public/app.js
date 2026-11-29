@@ -8,7 +8,7 @@ const stored=(key,fallback)=>{
   try{return JSON.parse(localStorage.getItem('swm:'+key))??fallback;}catch{return fallback;}
 };
 const save=(key,value)=>{try{localStorage.setItem('swm:'+key,JSON.stringify(value));}catch{}};
-const data={attempts:stored('attempts',[]),bookmarks:new Set(stored('bookmarks',[])),wrong:new Set(stored('wrong',[])),language:stored('language','en')};
+const data={attempts:stored('attempts',[]),bookmarks:new Set(stored('bookmarks',[])),wrong:new Set(stored('wrong',[])),seen:new Set(stored('seen',[])),language:stored('language','en')};
 const viewer=$('.diagram-viewer');
 const stage=viewer.querySelector('.diagram-stage');
 const largeImage=stage.querySelector('img');
@@ -39,7 +39,7 @@ viewer.querySelectorAll('[data-zoom]').forEach(button=>button.addEventListener('
 viewer.addEventListener('close',()=>trigger?.focus());
 window.addEventListener('resize',()=>{if(viewer.open)updateZoom();});
 const menu=$('.menu');
-if(params.get('mode')==='timed'&&page==='/practice'){document.querySelectorAll('nav a[aria-current="page"]').forEach(a=>a.removeAttribute('aria-current'));document.querySelectorAll('nav a[href="/practice?mode=timed"]').forEach(a=>a.setAttribute('aria-current','page'));}
+if(params.get('mode')==='timed'&&page==='/practice'){document.querySelectorAll('nav a[aria-current="page"]').forEach(a=>a.removeAttribute('aria-current'));document.querySelectorAll('nav a[href^="/practice?mode=timed"]').forEach(a=>a.setAttribute('aria-current','page'));}
 menu.addEventListener('click',()=>{
   const open=$('.sidebar').classList.toggle('open');
   menu.setAttribute('aria-expanded',open);
@@ -68,8 +68,8 @@ function solution(q){
   const state=data.language==='hi'&&available&&!q.hi&&!q.steps?.hi?'<p>Hinglish is pending review. The English explanation is shown below.</p>':'';
   return `<section class="solution"><h3>${available?solutionTitle:'Answer review'}</h3>
     ${available?`<div class="tabs" aria-label="Solution language">${[['en','English'],['hi','Hinglish']].map(([key,value])=>`<button class="button light" data-lang="${key}" aria-pressed="${data.language===key}">${value}</button>`).join('')}</div>`:''}
-    ${state}${available?renderExplanation(q,data.language)+diagram(q.solutionDiagram,q.solutionAlt):q.solutionUrl?'':'<p>Worked solution pending.</p>'}
     <p class="solution-answer"><strong>${q.original?'Answer':q.demo?'Demo answer':'Official answer'} · ${label(q.answer,q)}${q.options[q.answer]?' · '+escape(q.options[q.answer]):''}</strong>${q.optionDiagrams?.[q.answer]?`<img class="answer-image" src="${escape(q.optionDiagrams[q.answer])}" alt="${escape('Correct option '+label(q.answer,q))}">`:''}</p>
+    ${state}${available?renderExplanation(q,data.language)+diagram(q.solutionDiagram,q.solutionAlt):q.solutionUrl?'':'<p>Worked solution pending.</p>'}
     ${q.solutionUrl&&!available?`<p><a href="${escape(q.solutionUrl)}">${escape(q.attribution?'View solution on '+q.attribution:'View matched solution')} ↗</a></p>`:''}
     <a href="/report?id=${encodeURIComponent(q.id)}">Report an error</a></section>`;
 }
@@ -115,14 +115,18 @@ if(target){
 }
 function practice(catalog,root,original,partial){
   const timed=params.get('mode')==='timed'&&page==='/practice';
+  const smartMix=timed&&params.get('mix')==='1';
   if(timed){$('h1').textContent='Timed tests';$('#practiceSubtitle').textContent='Build a timed set. Each correct answer earns 4 marks and each incorrect answer loses 1 mark.';}
+  if(smartMix)$('#practiceSubtitle').textContent='Mixed retrieval practice across subjects and chapters. Choose a test length and time limit.';
   if(original){
     $('h1').textContent=timed?'Timed Original Practice':'Original Practice';
     $('#practiceSubtitle').textContent=original.exam+' · '+original.subject+' · '+original.chapter;
   }
   if(page==='/bookmarks')$('#practiceSubtitle').textContent='Review questions saved on this device.';
-  if(page==='/revision')$('#practiceSubtitle').textContent='Retry questions you missed. A correct attempt clears the question from this set.';
+  if(page==='/revision')$('#practiceSubtitle').textContent='Oldest missed questions appear first. A correct attempt clears the question from this spaced revision set.';
+  const lastAttempt=new Map(data.attempts.map(attempt=>[attempt.id,attempt.at]));
   const pool=catalog.questions.filter(q=>page==='/bookmarks'?data.bookmarks.has(q.id):page==='/revision'?data.wrong.has(q.id):true);
+  if(page==='/revision')pool.sort((a,b)=>(lastAttempt.get(a.id)||0)-(lastAttempt.get(b.id)||0));
   const fields=original?[]:[['exam','Exam'],['year','Year'],['shift','Shift / booklet'],['subject','Subject'],['chapter','Chapter']];
   const filters=Object.fromEntries(fields.map(([key])=>[key,params.get(key)||'']));
   let listingPage=0;
@@ -153,7 +157,7 @@ function practice(catalog,root,original,partial){
       }).join('')}</div>
       ${page==='/practice'&&!original?`<label class="demo-toggle"><input id="show-demo" type="checkbox" ${includeDemo?'checked':''}> Include demo questions</label><label class="demo-toggle"><input id="solved-only" type="checkbox" ${solvedOnly?'checked':''}> Only questions with worked solutions</label>`:''}
       <p>${matches.length} ${original?'original questions':'available'} · ${matches.filter(hasExplanation).length} with worked solutions${matches.some(q=>q.demo)?' · '+matches.filter(q=>q.demo).length+' demo':''}</p>
-      ${timed&&original?'<label>Questions in this test<select id="test-length"><option value="10">10 questions</option><option value="20" selected>20 questions</option><option value="45">45 questions</option><option value="75">75 questions</option></select></label>':''}
+      ${timed?'<label>Questions in this test<select id="test-length"><option value="10">10 questions</option><option value="20" selected>20 questions</option><option value="45">45 questions</option><option value="75">75 questions</option></select></label>':''}
       ${timed?'<label>Time limit<select id="duration"><option value="5">5 minutes</option><option value="10" selected>10 minutes</option><option value="20">20 minutes</option><option value="60">60 minutes</option><option value="180">180 minutes</option></select></label>':''}
       <div class="actions"><button class="button primary" id="begin" ${matches.length?'':'disabled'}>${timed?'Start test':'Start practice'} →</button>${original?'<a href="/chapters" class="button light">Browse chapters</a>':'<button class="button light" id="reset">Reset filters</button>'}${page==='/practice'?`<a class="button light" href="/practice?${new URLSearchParams({...Object.fromEntries(Object.entries(filters).filter(([,value])=>value)),...(timed?{}:{mode:'timed'}),...(original?{original:original.id}:{}),...(includeDemo?{demo:'1'}:{}),...(solvedOnly?{solved:'1'}:{})})}">${timed?'Switch to practice':'Use these filters for a timed test'}</a>`:''}</div>
     </section>${matches.length&&!timed?`<section class="panel question-catalog"><h2>Questions</h2><ul class="catalog-list">${displayed.map((q,i)=>`<li><button class="button light" data-open="${pageStart+i}"><small class="catalog-meta">${escape(q.exams?.[0]||'')} · ${escape(q.subject)} · ${escape(q.original?'Original':q.demo?'Demo':q.year+' · '+q.shift)}</small><strong>${escape(q.chapter)}</strong><span class="catalog-prompt">${escape(q.prompt||'Open question to view the original image.')}</span></button>${hasExplanation(q)?'<span class="question-worked">Worked solution</span>':''}</li>`).join('')}</ul>${lastPage?`<nav class="actions" aria-label="Question pages"><button class="button light" data-list-page="-1" ${listingPage===0?'disabled':''}>Previous page</button><span>Page ${listingPage+1} of ${lastPage+1}</span><button class="button light" data-list-page="1" ${listingPage===lastPage?'disabled':''}>Next page</button></nav>`:''}</section>`:!matches.length?'<p>No questions match this set.</p>':''}`;
@@ -179,18 +183,37 @@ function practice(catalog,root,original,partial){
     });
     $('#begin').onclick=()=>{
       const length=$('#test-length');
-      const picked=length?sample(matches,Number(length.value)):matches;
+      const picked=length?(smartMix?interleave(matches,Number(length.value)):sample(matches,Number(length.value))):matches;
+      if(length){picked.forEach(q=>data.seen.add(q.id));save('seen',[...data.seen]);}
       start(picked,0,timed?Number($('#duration').value):0);
     };
     root.querySelectorAll('[data-open]').forEach(button=>button.onclick=()=>start(matches,Number(button.dataset.open),0));
   }
   function sample(matches,count){
-    const items=[...matches];
-    for(let i=0;i<Math.min(count,items.length);i++){
-      const j=i+Math.floor(Math.random()*(items.length-i));
+    let items=[...matches.filter(q=>!data.seen.has(q.id)),...matches.filter(q=>data.seen.has(q.id))];
+    const fresh=items.findIndex(q=>data.seen.has(q.id));
+    const boundary=fresh<0?items.length:fresh;
+    for(let i=0;i<boundary;i++){
+      const j=i+Math.floor(Math.random()*(boundary-i));
       [items[i],items[j]]=[items[j],items[i]];
     }
+    if(boundary<count){
+      for(let i=boundary;i<items.length;i++){
+        const j=i+Math.floor(Math.random()*(items.length-i));
+        [items[i],items[j]]=[items[j],items[i]];
+      }
+    }
     return items.slice(0,count);
+  }
+  function interleave(matches,count){
+    const groups=new Map();
+    for(const q of matches){const key=q.subject+'|'+q.chapter;(groups.get(key)||groups.set(key,[]).get(key)).push(q);}
+    const queues=[...groups.values()].map(group=>sample(group,group.length));
+    const picked=[];
+    while(picked.length<count&&queues.some(group=>group.length)){
+      for(const group of queues.sort(()=>Math.random()-.5))if(group.length&&picked.length<count)picked.push(group.shift());
+    }
+    return picked;
   }
   function start(matches,index,minutes){
     set=matches;current=index;finished=false;revisit=false;selected={};checked=new Set();

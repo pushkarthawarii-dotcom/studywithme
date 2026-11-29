@@ -1,5 +1,6 @@
 import { physicsDefinitions } from './original-physics.mjs';
 import { completeDefinitions } from './original-complete.mjs';
+import { syllabusLessons } from './syllabus.mjs';
 const bankSize = 500;
 const round = (value) => Number(value.toFixed(6));
 function item(prompt, result, alternatives, unit, en, hi) {
@@ -218,20 +219,23 @@ const definitions = [
 
 export function originalLessons(slug, officialQuestions=[]) {
   const explicit=definitions.flatMap(({subject,chapter,exams})=>exams.map(exam=>({exam,subject,chapter})));
-  const allDefinitions=[...definitions,...completeDefinitions(officialQuestions,explicit,item)];
-  return allDefinitions.flatMap(({subject,chapter,exams,templates}) => exams.map((exam, examIndex) => {
+  const allDefinitions=[...definitions,...completeDefinitions(officialQuestions,explicit,item,syllabusLessons)];
+  const globalPrompts=new Set();
+  return allDefinitions.flatMap(({subject,chapter,exams,templates,universal}) => exams.map((exam, examIndex) => {
     const id=[exam,subject,chapter].map(slug).join('--');
     const seen=new Set();
     const questions=Array.from({length:bankSize}, (_,index)=>{
-      const problem=templates[index%templates.length](Math.floor(index/templates.length)+examIndex*137);
+      const examPhase=universal&&exam==='NEET'?10000:0;
+      const problem=templates[index%templates.length](Math.floor(index/templates.length)+examIndex*137+examPhase);
       const answer=(index*7+Math.floor(index/4))%4;
       const options=[...problem.distractors];
       options.splice(answer,0,problem.result);
-      if(seen.has(problem.prompt)||new Set(options).size!==4||
+      if(seen.has(problem.prompt)||globalPrompts.has(problem.prompt)||new Set(options).size!==4||
          problem.steps.en.length!==problem.steps.hi.length||problem.steps.en.length<2){
         throw new Error(`Invalid original question ${id} #${index+1}`);
       }
       seen.add(problem.prompt);
+      globalPrompts.add(problem.prompt);
       return {id:`original:${id}:${index+1}`,number:index+1,original:true,exams:[exam],subject,chapter,
               prompt:problem.prompt,options,answer,steps:problem.steps};
     });

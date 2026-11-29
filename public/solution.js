@@ -15,7 +15,7 @@ export function renderExplanation(question, language = 'en') {
   const lang = translated ? 'hi-Latn' : 'en';
   const steps = question.steps?.[key];
   if (steps?.length) {
-    return `<ol class="worked-steps" lang="${lang}">${steps.map(step => `<li>${escape(step)}</li>`).join('')}</ol>`;
+    return `<div class="solution-heading"><strong>Solution</strong><span>Step-by-step</span></div><ol class="worked-steps" lang="${lang}">${steps.map((step,index) => `<li><span class="step-label">Step ${index+1}</span><div class="step-body">${escape(step)}</div></li>`).join('')}</ol>`;
   }
   return question[key] ? `<p class="solution-text" lang="${lang}">${escape(question[key])}</p>` : '';
 }

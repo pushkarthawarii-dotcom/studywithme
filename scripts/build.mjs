@@ -9,13 +9,22 @@ const load = (file, fallback) => {
 };
 const sources=load('sources',{});
 const catalog=load('catalog',{questions:[],queue:[],stats:{},discovered:[]});
+const officialIds=new Set();
+const officialSources=new Set();
+for(const question of catalog.questions){
+  if(officialIds.has(question.id)) throw new Error('Duplicate published question ID: '+question.id);
+  officialIds.add(question.id);
+  const source=[question.sourceUrl,question.officialId].join('|');
+  if(officialSources.has(source)) throw new Error('Duplicate official source question: '+source);
+  officialSources.add(source);
+}
 const questions=[...catalog.questions,...demo];
 const site=new URL(process.env.SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL?'https://'+process.env.VERCEL_PROJECT_PRODUCTION_URL:'https://studywithme.vercel.app')).origin;
 const contact=/^https:\/\//.test(process.env.CONTACT_URL || '') ? process.env.CONTACT_URL : 'https://github.com/pushkarthawarii-dotcom/studywithme/issues';
 const ad=process.env.AD_SPONSOR_LABEL && /^https:\/\//.test(process.env.AD_SPONSOR_URL || '') ? {label:process.env.AD_SPONSOR_LABEL,url:process.env.AD_SPONSOR_URL} : null;
 const esc=(text)=>String(text??'').replace(/[&<>"']/g,char=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 const slug=text=>text.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-const nav=[['/','⌂','Overview'],['/practice','▤','Question bank'],['/chapters','▧','Chapters'],['/practice?mode=timed','◷','Timed tests'],['/bookmarks','♧','Bookmarks'],['/revision','↻','Revision'],['/performance','▥','Performance'],['/flashcards','▤','Quick notes'],['/planner','✓','Study planner']];
+const nav=[['/','⌂','Overview'],['/practice','▤','Question bank'],['/chapters','▧','Chapters'],['/practice?mode=timed&mix=1','◷','Smart mixed test'],['/bookmarks','♧','Bookmarks'],['/revision','↻','Revision'],['/performance','▥','Performance'],['/flashcards','▤','Quick notes'],['/planner','✓','Study planner']];
 rmSync('dist',{recursive:true,force:true});
 mkdirSync('dist',{recursive:true});
 cpSync('public','dist',{recursive:true});
@@ -55,7 +64,7 @@ for(const q of questions.filter(q=>!q.demo)){
   if(!chapters.has(path)) chapters.set(path,[]);
   chapters.get(path).push(q);
   if(!hasExplanation(q)&&!q.solutionUrl)continue;
-  page('/solutions/'+q.id,q.chapter+' · '+q.exams[0],`<section class="panel"><h1>${esc(q.chapter)}</h1><p>${esc(q.prompt)}</p>${diagram(q.diagram,q.alt,q.sourcePrompt?'Enlarge question':'Enlarge diagram')}${diagram(q.questionImage,'Original question '+q.officialId,'Enlarge question')}<div id="publicSolution" data-id="${esc(q.id)}"><section class="solution"><h2>Worked solution</h2>${renderExplanation(q)}<p class="solution-answer">Official answer · ${esc(answerLabel(q.answer,q))}${q.options[q.answer]?" · "+esc(q.options[q.answer]):""}</p>${q.solutionDiagram?`<img class="diagram" src="${esc(q.solutionDiagram)}" alt="${esc(q.solutionAlt)}">`:''}${q.solutionUrl&&!hasExplanation(q)?`<a href="${esc(q.solutionUrl)}">${esc(q.attribution||'Matched solution source')} ↗</a>`:''}</section></div>${ad?`<aside class="notice">Sponsored · <a href="${esc(ad.url)}" rel="sponsored">${esc(ad.label)}</a></aside>`:''}</section>`);
+  page('/solutions/'+q.id,q.chapter+' · '+q.exams[0],`<section class="panel"><h1>${esc(q.chapter)}</h1><p>${esc(q.prompt)}</p>${diagram(q.diagram,q.alt,q.sourcePrompt?'Enlarge question':'Enlarge diagram')}${diagram(q.questionImage,'Original question '+q.officialId,'Enlarge question')}<div id="publicSolution" data-id="${esc(q.id)}"><section class="solution"><h2>Worked solution</h2><p class="solution-answer">Official answer · ${esc(answerLabel(q.answer,q))}${q.options[q.answer]?" · "+esc(q.options[q.answer]):""}</p>${renderExplanation(q)}${q.solutionDiagram?`<img class="diagram" src="${esc(q.solutionDiagram)}" alt="${esc(q.solutionAlt)}">`:''}${q.solutionUrl&&!hasExplanation(q)?`<a href="${esc(q.solutionUrl)}">${esc(q.attribution||'Matched solution source')} ↗</a>`:''}</section></div>${ad?`<aside class="notice">Sponsored · <a href="${esc(ad.url)}" rel="sponsored">${esc(ad.label)}</a></aside>`:''}</section>`);
 }
 for(const path of new Set([...chapters.keys(),...originalByPath.keys()])){
   const qs=chapters.get(path)||[];

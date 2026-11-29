@@ -141,9 +141,11 @@ function biology(chapter,item) {
   ];
 }
 
-export function completeDefinitions(questions,existing,item) {
+export function completeDefinitions(questions,existing,item,syllabus=[]) {
   const present=new Set(existing.map((value)=>[value.exam,value.subject,value.chapter].join('|')));
-  return keys(questions).filter((value)=>!present.has([value.exam,value.subject,value.chapter].join('|'))).map((value)=>({
+  const lessons=new Map([...syllabus,...keys(questions)].map(value=>[[value.exam,value.subject,value.chapter].join('|'),value]));
+  return [...lessons.values()].filter((value)=>!present.has([value.exam,value.subject,value.chapter].join('|'))).map((value)=>({
+    universal:true,
     subject:value.subject,
     chapter:value.chapter,
     exams:[value.exam],

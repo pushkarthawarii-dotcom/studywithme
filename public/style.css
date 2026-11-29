@@ -163,3 +163,12 @@ main{width:min(1440px,100%);padding:30px clamp(16px,3.6vw,56px) 44px}h1{font-siz
 [data-theme=dark]{background:#141720;--navy:#ecedf6;--muted:#b1b5c5;--border:#343747;--green:#b9bfff;--accent:#b9bfff}[data-theme=dark] .hero{background:#252a45;border-color:#393e60}[data-theme=dark] .sidebar nav a[aria-current],[data-theme=dark] .header-nav a[aria-current]{background:#303655;color:#d8dcff}[data-theme=dark] #flashcards{--accent:#b9bfff;--revision-active:#303655;--revision-ink:#d8dcff;--melon:#5059bd;--melon-soft:#303655;--revision-soft:#222633}
 @keyframes dashboard-in{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:no-preference){.hero,.metricrow,.examgrid,.chapter-catalog,.question-workspace{animation:dashboard-in .28s ease-out}.examcard,.chapter-catalog a,.sidebar nav a{transition:background .18s,border-color .18s,box-shadow .18s}.examcard:hover,.chapter-catalog a:hover{border-color:var(--accent);box-shadow:0 5px 18px #20263a0d}}
+
+/* Equation-first worked solution layout */
+.solution-answer{order:1;border:1px solid #cfd4fb;border-left:5px solid var(--accent);border-radius:12px;background:#f3f4ff;padding:14px 16px;margin:14px 0;color:var(--navy)}
+.solution-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 0 10px;padding-bottom:8px;border-bottom:1px solid var(--border)}
+.solution-heading strong{font-size:1.05rem}.solution-heading span{font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
+.worked-steps{list-style:none;padding:0;margin:0;display:grid;gap:10px;counter-reset:solution-step}.worked-steps li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px;padding:12px;border:1px solid var(--border);border-radius:12px;background:#fafbfc;white-space:normal}
+.step-label{align-self:start;background:#e9ebff;color:#3f47a0;border-radius:20px;padding:5px 8px;font-size:.7rem;font-weight:800;white-space:nowrap}.step-body{font-family:"STIX Two Text",Nunito,system-ui,sans-serif;line-height:1.65;white-space:pre-line;overflow-wrap:anywhere}
+[data-theme=dark] :is(.solution-answer,.worked-steps li){background:#222633}.answer-image{background:#fff;border-radius:8px;padding:6px}
+@media(max-width:600px){.worked-steps li{grid-template-columns:1fr}.step-label{justify-self:start}.solution-answer{font-size:.9rem}}
