@@ -1,6 +1,8 @@
 import { answerLabel as label, explanationLanguage, hasBilingualWorkedSolution, hasExplanation, hasWorkedSolution, renderExplanation } from './solution.js';
 import { diagram } from './diagram.js';
 import { examMarks, examPapers, examPattern, examYears, mixedExam } from './exam.js';
+import { draftQuestions, mockDraft, restoreMock, saveMockDraft } from './mock-session.js';
+import { reviewMock } from './mock-review.js';
 import { dailyRevision, localDay, revisionHistory, revisionLabels, revisionReason, slowAttempt } from './revision.js';
 const $=(selector)=>document.querySelector(selector);
 const params=new URLSearchParams(location.search);
@@ -182,7 +184,7 @@ function practice(catalog,root,original,partial){
   let realExamName=params.get('exam')==='NEET'?'NEET':'JEE Main';
   let realYear=examYears.includes(Number(params.get('year')))?Number(params.get('year')):examYears[0];
   let realPaperIndex=0;
-  let activeExam=null, examSections=[], marked=new Set(), visited=new Set(), onlyMarked=false;
+  let activeExam=null, examSections=[], mockQuestionKeys=[], reviewIndexes=null, marked=new Set(), visited=new Set(), onlyMarked=false;
   let activeDaily=null, secondsById={}, timing=null;
   const fields=original?[]:[['exam','Exam'],['year','Year'],['shift','Shift / booklet'],['subject','Subject'],['chapter','Chapter']];
   const filters=Object.fromEntries(fields.map(([key])=>[key,params.get(key)||'']));
@@ -247,6 +249,11 @@ function practice(catalog,root,original,partial){
   }
 
   function examSetup(){
+    let saved=mockDraft();
+    if(saved&&stored('attempts',[]).some(attempt=>attempt.mockId===saved.runId)){
+      saveMockDraft(null);
+      saved=null;
+    }
     const pattern=examPattern(realExamName,realYear);
     const papers=examPapers(pool,realExamName,realYear);
     // Preserve the selected sitting while changing unrelated controls.
@@ -256,7 +263,13 @@ function practice(catalog,root,original,partial){
     const test=realPaperIndex<0?mixed:papers[realPaperIndex];
     const total=pattern.sections.reduce((sum,section)=>sum+section.count,0);
     const optional=pattern.sections.filter(section=>section.limit<section.count);
-    root.innerHTML=`<section class="panel"><div class="filters">
+    root.innerHTML=`${saved?`<section class="panel saved-mock"><h2>Saved mock</h2>
+      <p>${escape(saved.exam)} ${escape(saved.year)} · ${escape(saved.title)} · ${Date.now()>=saved.deadline?'Time expired':Object.keys(saved.selected||{}).length+' answers saved'}</p>
+      <p>The timer keeps running while you are away. Use this tab to resume.</p>
+      <div class="actions"><button class="button primary" id="mock-resume">${Date.now()>=saved.deadline?'Open expired mock':'Resume mock'}</button><button class="button light" id="mock-discard">Discard saved mock</button></div>
+      </section><dialog id="discard-mock-dialog" aria-labelledby="discard-heading"><h2 id="discard-heading">Discard this saved mock?</h2>
+      <p>Your saved answers for this mock will be removed.</p><form method="dialog" class="actions"><button class="button light">Keep mock</button><button type="button" id="discard-confirm" class="button primary">Discard mock</button></form></dialog>`:''}
+      <section class="panel"><div class="filters">
       <label>Exam<select id="mock-exam"><option value="JEE Main" ${realExamName==='JEE Main'?'selected':''}>JEE Main · Paper 1</option><option value="NEET" ${realExamName==='NEET'?'selected':''}>NEET UG</option></select></label>
       <label>Year<select id="mock-year">${examYears.map(year=>`<option ${year===realYear?'selected':''}>${year}</option>`).join('')}</select></label>
       </div><label>Paper<select id="mock-paper" ${papers.length||mixed?'':'disabled'}>
@@ -268,8 +281,8 @@ function practice(catalog,root,original,partial){
       ${optional.length?`<p>Answer up to ${optional[0].limit} of ${optional[0].count} questions in each Section B. Maximum ${pattern.attempts} answers overall.</p>`:''}
       ${realPaperIndex<0&&mixed?`<p>Assembled from available PYQs from ${[...new Set(mixed.sections.flatMap(section=>section.questions.map(q=>q.year)))].sort().join(' and ')} using the ${realYear} exam pattern.</p>`:''}
       ${!test?'<p>A complete test for this pattern is currently unavailable.</p>':''}
-      <p id="mock-status" role="status"></p>
-      <button class="button primary" id="mock-start" ${test?'':'disabled'}>Start full mock</button>
+      <p id="mock-status" role="status">${saved?'Resume or discard your saved mock to start another.':''}</p>
+      <button class="button primary" id="mock-start" ${test&&!saved?'':'disabled'}>Start full mock</button>
       <a class="button light" href="/practice?mode=timed&amp;mix=1">Custom timed test</a></section>`;
     for(const [id,update] of [
       ['mock-exam',value=>{realExamName=value;realPaperIndex=0;}],
@@ -282,24 +295,47 @@ function practice(catalog,root,original,partial){
         document.getElementById(id).focus();
       };
     }
-    $('#mock-start').onclick=async()=>{
-      const button=$('#mock-start');
-      const status=$('#mock-status');
-      const questions=test.sections.flatMap(section=>section.questions);
-      root.querySelectorAll('select, #mock-start').forEach(control=>control.disabled=true);
-      status.textContent='Loading the full paper…';
-      try{
-        await Promise.all(questions.map(loadQuestionDetails));
-      }catch{
-        status.textContent='Some questions could not load. Try starting the mock again.';
-        root.querySelectorAll('select, #mock-start').forEach(control=>control.disabled=false);
-        button.focus();
-        return;
-      }
-      activeExam={...pattern,title:test.title};
-      examSections=test.sections.flatMap(section=>section.questions.map(()=>section));
-      start(questions,0,pattern.minutes);
-    };
+    $('#mock-start').onclick=()=>openMock(test,pattern);
+    if(saved){
+      $('#mock-resume').onclick=()=>{
+        const restored=restoreMock(saved,pool);
+        if(!restored){
+          $('#mock-status').textContent='This saved paper changed in the question bank. Discard the saved mock to start a fresh paper.';
+          return;
+        }
+        realExamName=saved.exam;realYear=saved.year;
+        openMock(restored.test,restored.pattern,restored,saved.runId);
+      };
+      $('#mock-discard').onclick=()=>$('#discard-mock-dialog').showModal();
+      $('#discard-confirm').onclick=()=>{
+        if(!saveMockDraft(null)){
+          $('#discard-mock-dialog').close();
+          $('#mock-status').textContent='This browser could not remove the saved mock.';
+          return;
+        }
+        examSetup();
+        $('#mock-start').focus();
+      };
+    }
+  }
+
+  async function openMock(test,pattern,restored=null,runId=crypto.randomUUID()){
+    const status=$('#mock-status');
+    const controls=[...root.querySelectorAll('select,button')].filter(control=>!control.disabled);
+    const questions=test.sections.flatMap(section=>section.questions);
+    controls.forEach(control=>control.disabled=true);
+    status.textContent='Loading the full paper…';
+    try{
+      await Promise.all(questions.map(loadQuestionDetails));
+    }catch{
+      status.textContent='Some questions could not load. Try opening the mock again.';
+      controls.forEach(control=>control.disabled=false);
+      return;
+    }
+    activeExam={...pattern,title:test.title,runId};
+    examSections=test.sections.flatMap(section=>section.questions.map(()=>section));
+    mockQuestionKeys=draftQuestions(questions);
+    start(questions,restored?.current||0,pattern.minutes,restored);
   }
 
   function catalogView(){
@@ -382,11 +418,15 @@ function practice(catalog,root,original,partial){
     }
     return picked;
   }
-  function start(matches,index,minutes){
+  function start(matches,index,minutes,restored=null){
     clearInterval(clock);
     set=matches;current=index;finished=false;revisit=false;selected={};checked=new Set();
     secondsById={};marked=new Set();visited=new Set();onlyMarked=false;timing=null;
-    deadline=minutes?Date.now()+minutes*60000:0;
+    deadline=restored?.deadline??(minutes?Date.now()+minutes*60000:0);
+    reviewIndexes=null;
+    if(restored){
+      ({selected,marked,visited,secondsById}=restored);
+    }
     questionView(true);
     if(minutes&&!finished)clock=setInterval(tick,200);
   }
@@ -398,8 +438,25 @@ function practice(catalog,root,original,partial){
   function beginTiming(q){
     if(!finished&&!checked.has(q.id)&&!document.hidden)timing={id:q.id,since:performance.now()};
   }
+  function storeMock(){
+    if(!activeExam||finished)return;
+    return saveMockDraft({
+      exam:realExamName,year:realYear,title:activeExam.title,runId:activeExam.runId,deadline,current,
+      questions:mockQuestionKeys,selected,secondsById,marked:[...marked],visited:[...visited],
+    });
+  }
+  if(realExam){
+    window.addEventListener('pagehide',()=>{stopTiming();storeMock();});
+    window.addEventListener('pageshow',event=>{
+      if(event.persisted&&activeExam&&!finished){
+        if(mockDraft()?.runId!==activeExam.runId)location.reload();
+        else questionView();
+      }
+    });
+  }
   document.addEventListener('visibilitychange',()=>{
     stopTiming();
+    storeMock();
     if(set.length&&root.querySelector('.question-workspace'))beginTiming(set[current]);
   });
   function tick(){
@@ -418,6 +475,7 @@ function practice(catalog,root,original,partial){
     data.attempts.push({
       id:q.id,correct,skipped,seconds:Math.round(secondsById[q.id]||0),at:Date.now(),
       exam:q.exams[0],subject:q.subject,chapter:q.chapter,demo:!!q.demo,
+      ...(activeExam?{mockId:activeExam.runId}:{}),
     });
     if(correct)data.wrong.delete(q.id);
     else if(!skipped)data.wrong.add(q.id);
@@ -446,28 +504,74 @@ function practice(catalog,root,original,partial){
     if(finished)return;
     stopTiming();
     finished=true;clearInterval(clock);
-    const rows=sectionResults();
-    const correct=rows.reduce((sum,row)=>sum+row.correct,0);
-    const incorrect=rows.reduce((sum,row)=>sum+row.incorrect,0);
-    const skipped=rows.flatMap(row=>row.unanswered.slice(0,row.limit-row.correct-row.incorrect));
     if(timed){
-      set.filter(q=>selected[q.id]!==undefined).forEach(record);
-      skipped.forEach(record);
-      saveProgress();
+      if(activeExam){
+        data.attempts=stored('attempts',data.attempts);
+        data.wrong=new Set(stored('wrong',[...data.wrong]));
+      }
+      if(!activeExam||!data.attempts.some(attempt=>attempt.mockId===activeExam.runId)){
+        set.filter(q=>selected[q.id]!==undefined).forEach(record);
+        const totals=resultTotals(sectionResults());
+        totals.skipped.forEach(record);
+        saveProgress();
+        if(activeExam)saveMockResult(totals);
+      }
+      if(activeExam&&mockDraft()?.runId===activeExam.runId)saveMockDraft(null);
     }
+    showResults();
+  }
+  function unansweredForScore(rows){
+    return rows.flatMap(row=>{
+      const missing=row.limit-row.correct-row.incorrect;
+      if(!activeExam||missing===row.unanswered.length)return row.unanswered;
+      const seen=row.unanswered.filter(q=>visited.has(q.id));
+      const unseen=row.unanswered.filter(q=>!visited.has(q.id));
+      return [...seen,...unseen].slice(0,missing);
+    });
+  }
+  function resultTotals(rows){
+    return {
+      correct:rows.reduce((sum,row)=>sum+row.correct,0),
+      incorrect:rows.reduce((sum,row)=>sum+row.incorrect,0),
+      skipped:unansweredForScore(rows),
+    };
+  }
+  function saveMockResult({correct,incorrect,skipped}){
+    const previous=stored('mock-results',[]).filter(result=>result.id!==activeExam.runId);
+    save('mock-results',[{
+      id:activeExam.runId,at:Date.now(),exam:realExamName,year:realYear,title:activeExam.title,
+      marks:examMarks(correct,incorrect),maxMarks:activeExam.maxMarks,correct,incorrect,skipped:skipped.length,
+    },...previous].slice(0,30));
+  }
+  function showResults(){
+    revisit=false;
+    reviewIndexes=null;
+    const rows=sectionResults();
+    const {correct,incorrect,skipped}=resultTotals(rows);
     const slow=set.filter(q=>selected[q.id]===q.answer&&(timed||checked.has(q.id))&&slowAttempt(q,Math.round(secondsById[q.id]||0))).length;
     const sectionTable=activeExam?`<div class="table-scroll"><table>
       <thead><tr><th>Section</th><th>Correct</th><th>Incorrect</th><th>Unfilled</th><th>Marks</th></tr></thead>
       <tbody>${rows.map(row=>`<tr><th scope="row">${escape(row.name)}</th><td>${row.correct}</td><td>${row.incorrect}</td><td>${row.limit-row.correct-row.incorrect}</td><td>${examMarks(row.correct,row.incorrect)} / ${4*row.limit}</td></tr>`).join('')}</tbody>
       </table></div>`:'';
+    const diagnostics=activeExam?reviewMock(set,selected,skipped,secondsById):null;
+    const chapterReview=diagnostics?.chapters.length?`<section class="panel"><h2>Chapters to practice next</h2>
+      <p>Based on mistakes, skips and slow correct answers in this mock.</p>
+      <div class="table-scroll"><table><thead><tr><th>Chapter</th><th>Wrong</th><th>Skipped</th><th>Slow</th></tr></thead>
+      <tbody>${diagnostics.chapters.slice(0,5).map(row=>`<tr><th scope="row">
+        <a href="/practice?${escape(new URLSearchParams({exam:realExamName,subject:row.subject,chapter:row.chapter}))}">${escape(row.chapter)}</a><small class="review-subject">${escape(row.subject)}</small>
+      </th><td>${row.wrong}</td><td>${row.skipped}</td><td>${row.slow}</td></tr>`).join('')}</tbody></table></div>
+      </section>`:'';
     root.innerHTML=`<section class="panel"><h2 tabindex="-1">${activeExam?'Mock results':'Set results'}</h2>
       ${activeExam?`<p>${escape(activeExam.title)}</p>`:''}
       <p>${correct} correct · ${incorrect} incorrect · ${skipped.length} skipped${slow?' · '+slow+' correct but slow':''}</p>
       ${timed?`<p><strong>${examMarks(correct,incorrect)} / ${activeExam?.maxMarks||4*set.length} marks</strong></p>`:''}
       ${sectionTable}
-      <div class="actions"><button class="button light" id="review">Review answers</button><a class="button primary" href="/revision">Open Smart Revision</a><button class="button light" id="back">${realExam?'Choose another mock':'Back to filters'}</button></div></section>`;
+      <div class="actions"><button class="button light" id="review">Review answers</button>${diagnostics?.priority.length?'<button class="button light" id="review-priority">Review priority questions</button>':''}<a class="button primary" href="/revision">Open Smart Revision</a>${activeExam?'<a class="button light" href="/performance#mock-history">View mock history</a>':''}<button class="button light" id="back">${realExam?'Choose another mock':'Back to filters'}</button></div></section>${chapterReview}`;
     root.querySelector('h2').focus();
     $('#review').onclick=()=>{revisit=true;current=0;questionView(true);};
+    if($('#review-priority'))$('#review-priority').onclick=()=>{
+      revisit=true;reviewIndexes=diagnostics.priority;current=reviewIndexes[0];questionView(true);
+    };
     $('#back').onclick=()=>{activeDaily=null;activeExam=null;if(realExam)examSetup();else catalogView();};
   }
 
@@ -508,6 +612,8 @@ function practice(catalog,root,original,partial){
     }
     visited.add(q.id);
     const examSection=activeExam?examSections[current]:null;
+    const position=reviewIndexes?reviewIndexes.indexOf(current):current;
+    const total=reviewIndexes?.length||set.length;
     const bookmark=data.bookmarks.has(q.id);
     const integer=q.responseType==='integer';
     const bilingualQuestion=Boolean(q.promptMarkupHi||q.promptHi);
@@ -516,24 +622,25 @@ function practice(catalog,root,original,partial){
     const options=(questionLanguage==='hi'?q.optionsHi:null)||q.options;
     const promptMarkup=questionLanguage==='hi'?q.promptMarkupHi:q.promptMarkup;
     const optionMarkup=questionLanguage==='hi'?q.optionMarkupHi:q.optionMarkup;
-    root.innerHTML=`<section class="panel question-workspace ${realExam&&!finished?'real-exam-workspace':''}"><div class="questionbar"><span>${current+1} / ${set.length} · ${escape(examSection?.name||q.subject)} · ${escape(q.chapter)} · <strong>${q.original?'Original Practice':q.demo?'DEMO':escape(q.year+' · '+q.shift)}</strong></span>${timed&&!finished?'<strong id="clock" role="timer"></strong>':''}</div><div class="question-main">
+    root.innerHTML=`<section class="panel question-workspace ${realExam&&!finished?'real-exam-workspace':''}"><div class="questionbar"><span>${position+1} / ${total} · ${escape(examSection?.name||q.subject)} · ${escape(q.chapter)} · <strong>${q.original?'Original Practice':q.demo?'DEMO':escape(q.year+' · '+q.shift)}</strong></span>${timed&&!finished?'<strong id="clock" role="timer"></strong>':''}</div><div class="question-main">
       ${bilingualQuestion?`<div class="tabs" aria-label="Question language">${[['en','English'],['hi','Hinglish']].map(([key,value])=>`<button type="button" class="button light" data-lang="${key}" data-language-area="question" aria-pressed="${questionLanguage===key}">${value}</button>`).join('')}</div>`:''}
       ${promptMarkup?`<h2 class="visually-hidden" tabindex="-1">Question ${current+1}</h2><div class="question-title pyq-rich" lang="${questionLanguage==='hi'?'hi-Latn':'en'}">${promptMarkup}</div>`:`<h2 class="question-title math" lang="${questionLanguage==='hi'?'hi-Latn':'en'}" tabindex="-1">${escape(questionText||'Use the question image below.')}</h2>`}${diagram(q.diagram,q.alt,q.sourcePrompt?'Enlarge question':'Enlarge diagram')}${q.questionImage?diagram(q.questionImage,'Original question '+q.officialId+' and numbered options from the booklet','Enlarge question'):''}
       ${integer?`<div class="form"><label>Integer answer<input id="integer-answer" inputmode="numeric" maxlength="7" aria-describedby="integer-hint" value="${escape(selected[q.id])}" ${reveal?'readonly':''}></label>${!reveal?`<button type="button" class="button light" id="toggle-sign" aria-label="Toggle negative sign">±</button>`:''}<p id="integer-hint">${reveal?(selected[q.id]===undefined?'Skipped':selected[q.id]===q.answer?'Correct':'Incorrect'):'Enter a whole number.'}</p></div>`:
       `<div class="options" aria-label="Answer options" lang="${questionLanguage==='hi'?'hi-Latn':'en'}">${options.map((option,i)=>`<div class="option ${reveal?(i===q.answer?'correct':i===selected[q.id]?'wrong':''):''}" data-option="${i}" role="button" tabindex="${reveal?-1:0}" aria-pressed="${selected[q.id]===i}" aria-disabled="${reveal}"><span>${label(i,q)}</span>${optionMarkup?.[i]?`<div class="pyq-rich">${optionMarkup[i]}</div>`:escape(option||(!q.optionDiagrams?.[i]?'Option '+label(i,q):''))}${q.optionDiagrams?.[i]?`<img class="option-image" src="${escape(q.optionDiagrams[i])}" alt="${escape(q.optionAlts?.[i]||'Source image for option '+label(i,q))}">`:''}</div>`).join('')}</div>`}
       ${timed&&!reveal?`<p id="response-status" role="status"></p><div class="actions"><button class="button light" id="clear-response" ${selected[q.id]===undefined?'disabled':''}>Clear response</button>${realExam?`<button class="button light" id="mark-review" aria-pressed="${marked.has(q.id)}">${marked.has(q.id)?'Remove review mark':'Mark for review'}</button>`:''}</div>`:''}
       </div><aside class="question-side"><button class="button light" id="bookmark" aria-pressed="${bookmark}">${bookmark?'★ Saved':'☆ Add to revision deck'}</button>${reveal?solution(q):'<section class="solution solution-locked"><h3>Worked solution</h3><p>'+ (timed?'Solutions unlock after you submit the test.':'Answer the question to unlock the walkthrough.')+'</p></section>'}
-      <div class="actions"><button class="button light" id="previous" ${current===0?'disabled':''}>← Previous</button>${!timed&&!reveal?`<button class="button primary" id="check" ${selected[q.id]===undefined?'disabled':''}>Check answer</button>`:''}<button class="button light" id="next" ${current===set.length-1?'disabled':''}>Next →</button>${revisit?'<button class="button light" id="restart">Back to filters</button>':'<button class="button light" id="finish">'+(timed?'Submit test':'Finish set')+'</button>'}</div>
+      <div class="actions"><button class="button light" id="previous" ${position===0?'disabled':''}>← Previous</button>${!timed&&!reveal?`<button class="button primary" id="check" ${selected[q.id]===undefined?'disabled':''}>Check answer</button>`:''}<button class="button light" id="next" ${position===total-1?'disabled':''}>Next →</button>${revisit?'<button class="button light" id="restart">Back to results</button>':'<button class="button light" id="finish">'+(timed?'Submit test':'Finish set')+'</button>'}</div>
       ${realExam&&!finished?`<div class="palette-toolbar"><label>Question palette<select id="palette-filter"><option value="all">All questions</option><option value="marked" ${onlyMarked?'selected':''}>Marked for review</option></select></label><label>Jump to section<select id="section-jump"><option value="">Select section</option>${activeExam.sections.map(section=>`<option value="${examSections.findIndex(item=>item.name===section.name)}">${escape(section.name)}</option>`).join('')}</select></label></div>`:''}
       ${timed&&!finished?`<div class="testgrid" aria-label="Jump to question">${set.map((item,i)=>onlyMarked&&!marked.has(item.id)?'':`<button class="button light ${selected[item.id]!==undefined?'answered':''} ${marked.has(item.id)?'marked':''}" data-jump="${i}" aria-label="${paletteLabel(i)}" ${i===current?'aria-current="step"':''}>${i+1}</button>`).join('')}</div>`:''}
       ${realExam&&!finished&&onlyMarked&&!marked.size?'<p>No questions marked for review.</p>':''}
-      ${realExam&&!finished?'<p class="palette-legend">Green means answered. An outline marks a question for review.</p>':''}
+      ${realExam&&!finished?'<p class="palette-legend">Green means answered. An outline marks a question for review.</p><button type="button" class="button light" id="save-exit">Save and exit mock</button>':''}
     </aside></section>${realExam&&!finished?`<dialog id="confirm-submit" aria-labelledby="submit-heading"><h2 id="submit-heading">Submit this mock?</h2><p>${Object.keys(selected).length} of ${activeExam.attempts} answer slots filled · ${marked.size} marked for review</p><form method="dialog" class="actions"><button class="button light">Keep working</button><button type="button" class="button primary" id="submit-mock">Submit and view score</button></form></dialog>`:''}`;
     if(moveFocus)root.querySelector('h2').focus();
     if(timed&&!finished){
       tick();
       if(finished)return;
     }
+    storeMock();
     beginTiming(q);
     $('#bookmark').onclick=()=>{
       if(data.bookmarks.has(q.id))data.bookmarks.delete(q.id);else data.bookmarks.add(q.id);
@@ -561,6 +668,7 @@ function practice(catalog,root,original,partial){
         input.setAttribute('aria-invalid',String(Boolean(value&&!valid)));
         if(check)check.disabled=!valid;
         updatePalette(current);
+        storeMock();
       };
       $('#toggle-sign').onclick=()=>{
         input.value=input.value.startsWith('-')?input.value.slice(1):'-'+input.value;
@@ -570,8 +678,8 @@ function practice(catalog,root,original,partial){
       input.onkeydown=(event)=>{if(event.key==='Enter'&&check&&!check.disabled)check.click();};
     }
     if($('#check'))$('#check').onclick=()=>{stopTiming();checked.add(q.id);record(q);saveProgress();questionView();root.querySelector('.solution button')?.focus();};
-    $('#previous').onclick=()=>{current--;questionView(true);};
-    $('#next').onclick=()=>{current++;questionView(true);};
+    $('#previous').onclick=()=>{current=reviewIndexes?reviewIndexes[position-1]:current-1;questionView(true);};
+    $('#next').onclick=()=>{current=reviewIndexes?reviewIndexes[position+1]:current+1;questionView(true);};
     if($('#clear-response'))$('#clear-response').onclick=()=>{
       delete selected[q.id];questionView();
       (root.querySelector('#integer-answer')||root.querySelector('[data-option]'))?.focus();
@@ -582,7 +690,18 @@ function practice(catalog,root,original,partial){
     };
     if($('#finish'))$('#finish').onclick=()=>{if(realExam)$('#confirm-submit').showModal();else finish();};
     if($('#submit-mock'))$('#submit-mock').onclick=finish;
-    if($('#restart'))$('#restart').onclick=()=>{activeDaily=null;activeExam=null;if(realExam)examSetup();else catalogView();};
+    if($('#restart'))$('#restart').onclick=showResults;
+    if($('#save-exit'))$('#save-exit').onclick=()=>{
+      stopTiming();
+      if(!storeMock()){
+        $('#response-status').textContent='This browser could not save your mock. Keep this page open to continue.';
+        $('#response-status').scrollIntoView({block:'nearest'});
+        beginTiming(q);
+        return;
+      }
+      clearInterval(clock);activeExam=null;
+      examSetup();$('#mock-resume')?.focus();
+    };
     if($('#palette-filter'))$('#palette-filter').onchange=event=>{
       onlyMarked=event.target.value==='marked';
       questionView();
