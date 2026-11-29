@@ -79,29 +79,18 @@ def field(node,name):
     return node.xpath('.//*[contains(concat(" ",normalize-space(@class)," ")," '+name+' ")]')
 
 
-def load_translation(q):
-    url=q.get('solutionSourceUrl','')
-    qid=q['officialId']
-    if not re.fullmatch(r'https://questions\.examside\.com/past-years/(?:jee|medical)/question/'+re.escape(qid),url):
-        return None,'no linked Hindi edition'
-    try:
-        tree=html.fromstring(fetch(url+'?lang=hi',tries=2))
-    except (HTTPError, URLError, TimeoutError, ValueError) as error:
-        return None, f'HTTP {error.code}' if isinstance(error,HTTPError) else type(error).__name__
-    cards=tree.xpath('//*[@data-question and @data-qid=$qid]',qid=qid)
-    if len(cards)!=1:
-        return None,'question card missing or ambiguous'
-    card=cards[0]
+def parse_translation(card, q, glyphs):
     integer=q.get('responseType')=='integer'
     if card.get('data-type')!=('integer' if integer else 'mcq'):
         return None,'question type mismatch'
-    glyphs={'#'+path.get('id'):path.get('d') for path in tree.xpath('//path[@id and @d]')
-            if re.fullmatch(r'MJX-[A-Za-z0-9-]+',path.get('id')) and re.fullmatch(r'[A-Za-z0-9. ,+-]*',path.get('d'))}
     body=field(card,'q-body')
     options=field(card,'option-content')
     results=field(card,'q-result')
     result=field(results[0],'q-prose') if len(results)==1 else []
-    data={'fingerprint':q.get('contentFingerprint'),'answer':q['answer'],'source':url}
+    option_ids=[option.xpath('ancestor::*[@data-option][1]/@data-option') for option in options]
+    if option_ids!=([] if integer else [[str(index)] for index in range(4)]):
+        return None,'option labels missing or out of order'
+    data={'fingerprint':q.get('contentFingerprint'),'answer':q['answer'],'source':q['solutionSourceUrl']}
     if len(body)==1 and len(options)==(0 if integer else 4) and re.search(r'[\u0900-\u097f]',body[0].text_content()):
         try:
             data['prompt']=rich_text(body[0],glyphs,roman_prose)
@@ -116,6 +105,43 @@ def load_translation(q):
         except ValueError:
             pass
     return (data,None) if data.get('prompt') or data.get('solution') else (None,'No usable Hindi text')
+
+
+def load_translations(q, questions_by_id):
+    url=q['solutionSourceUrl']
+    qid=q['officialId']
+    if url not in questions_by_id:
+        return {},'no linked Hindi edition'
+    for suffix in ('?utm_source=pdf&utm_medium=link&lang=hi','?lang=hi','?lang=hi&utm_source=pdf'):
+        try:
+            tree=html.fromstring(fetch(url+suffix,tries=1))
+            cards=tree.xpath('//*[@data-question and @data-qid]')
+            card_counts=Counter(card.get('data-qid') for card in cards)
+            if card_counts[qid]==1:
+                break
+            failure='question card missing or ambiguous'
+        except (HTTPError, URLError, TimeoutError, ValueError) as error:
+            failure=f'HTTP {error.code}' if isinstance(error,HTTPError) else type(error).__name__
+            if isinstance(error,HTTPError) and error.code not in {500,502,503,504}:
+                return {},failure
+    else:
+        return {},failure
+    glyphs={'#'+path.get('id'):path.get('d') for path in tree.xpath('//path[@id and @d]')
+            if re.fullmatch(r'MJX-[A-Za-z0-9-]+',path.get('id')) and re.fullmatch(r'[A-Za-z0-9. ,+-]*',path.get('d'))}
+    translations={}
+    failure=None
+    for card in cards:
+        card_id=card.get('data-qid')
+        card_url=url.rsplit('/',1)[0]+'/'+card_id
+        question=questions_by_id.get(card_url)
+        if question is None or card_counts[card_id]!=1:
+            continue
+        data,error=parse_translation(card,question,glyphs)
+        if data:
+            translations[question['id']]=data
+        elif card_id==qid:
+            failure=error
+    return translations,failure
 
 
 def main():
@@ -151,17 +177,28 @@ def main():
         previous=translations.get(q['id'],{})
         return not (previous.get('prompt') and previous.get('solution')
                     and previous['fingerprint']==q.get('contentFingerprint') and previous['answer']==q['answer'])
-    pending=[q for q in questions.values() if needs_import(q)]
+    questions_by_id={
+        q['solutionSourceUrl']:q for q in questions.values()
+        if re.fullmatch(r'https://questions\.examside\.com/past-years/(?:jee|medical)/question/'+
+                        re.escape(q['officialId']),q['solutionSourceUrl'])
+    }
     failures=Counter()
-    with ThreadPoolExecutor(max_workers=18) as pool:
-        for q,(data,error) in zip(pending,pool.map(load_translation,pending)):
+    def fetch_batch(pool, batch):
+        for data_by_id,error in pool.map(lambda q:load_translations(q,questions_by_id),batch):
             if error:
                 failures[error]+=1
-            if data:
-                old=translations.get(q['id'],{})
+            for question_id,data in data_by_id.items():
+                old=translations.get(question_id,{})
                 if old.get('fingerprint')!=data['fingerprint'] or old.get('answer')!=data['answer']:
                     old={}
-                translations[q['id']]={**old,**data}
+                translations[question_id]={**old,**data}
+
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        # Published editions can lead to neighbouring cards without fetching each separately.
+        fetch_batch(pool,[q for q in questions.values() if not needs_import(q)])
+        pending=[q for q in questions.values() if needs_import(q)]
+        for start in range(0,len(pending),96):
+            fetch_batch(pool,[q for q in pending[start:start+96] if needs_import(q)])
     file.write_bytes(gzip.compress(json.dumps(translations,ensure_ascii=False,separators=(',',':')).encode(),mtime=0))
     glyph_file.write_text('<svg xmlns="http://www.w3.org/2000/svg"><defs>'+
         ''.join(f'<path id="{key}" d="{path}"/>' for key,path in sorted(GLYPHS.items()))+'</defs></svg>')
