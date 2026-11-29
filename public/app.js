@@ -9,6 +9,20 @@ const stored=(key,fallback)=>{
 };
 const save=(key,value)=>{try{localStorage.setItem('swm:'+key,JSON.stringify(value));}catch{}};
 const data={attempts:stored('attempts',[]),bookmarks:new Set(stored('bookmarks',[])),wrong:new Set(stored('wrong',[])),seen:new Set(stored('seen',[])),language:stored('language','en')};
+const questionDetails=new Map();
+async function loadQuestionDetails(question){
+  if(!question.detailGroup || question.promptMarkup)return;
+  const group=question.detailGroup;
+  if(!questionDetails.has(group)){
+    questionDetails.set(group,fetch('/question-details/'+encodeURIComponent(group)+'.json').then(response=>{
+      if(!response.ok)throw Error('question details');
+      return response.json();
+    }).catch(error=>{questionDetails.delete(group);throw error;}));
+  }
+  const details=(await questionDetails.get(group))[question.id];
+  if(!details?.promptMarkup)throw Error('missing question details');
+  Object.assign(question,details);
+}
 const viewer=$('.diagram-viewer');
 const stage=viewer.querySelector('.diagram-stage');
 const largeImage=stage.querySelector('img');
@@ -88,6 +102,7 @@ if(target){
     if(page.startsWith('/solutions/')){
       const q=catalog.questions.find(item=>item.id===target.dataset.id);
       if(q){
+        await loadQuestionDetails(q);
         const render=()=>{target.innerHTML=solution(q);language(target,render);};
         render();
       }
@@ -247,12 +262,24 @@ function practice(catalog,root,original,partial){
   }
   function questionView(moveFocus=false){
     const q=set[current],reveal=finished||checked.has(q.id);
+    if(q.detailGroup&&!q.promptMarkup){
+      const activeSet=set;
+      root.innerHTML='<p>Loading question…</p>';
+      loadQuestionDetails(q).then(()=>{
+        if(set===activeSet&&set[current]===q&&(!finished||revisit))questionView(moveFocus);
+      }).catch(()=>{
+        if(set!==activeSet||set[current]!==q||(finished&&!revisit))return;
+        root.innerHTML='<p>Question could not load.</p><button class="button light" id="retry-question">Retry</button> <a href="/practice">Back to practice</a>';
+        $('#retry-question').onclick=()=>questionView(true);
+      });
+      return;
+    }
     const bookmark=data.bookmarks.has(q.id);
     const integer=q.responseType==='integer';
     root.innerHTML=`<section class="panel question-workspace"><div class="questionbar"><span>${current+1} / ${set.length} · ${escape(q.subject)} · ${escape(q.chapter)} · <strong>${q.original?'Original Practice':q.demo?'DEMO':escape(q.year+' · '+q.shift)}</strong></span>${timed&&!finished?'<strong id="clock" role="timer"></strong>':''}</div><div class="question-main">
-      <h2 class="question-title math" tabindex="-1">${escape(q.prompt||'Use the question image below.')}</h2>${diagram(q.diagram,q.alt,q.sourcePrompt?'Enlarge question':'Enlarge diagram')}${q.questionImage?diagram(q.questionImage,'Original question '+q.officialId+' and numbered options from the booklet','Enlarge question'):''}
+      ${q.promptMarkup?`<h2 class="visually-hidden" tabindex="-1">Question ${current+1}</h2><div class="question-title pyq-rich">${q.promptMarkup}</div>`:`<h2 class="question-title math" tabindex="-1">${escape(q.prompt||'Use the question image below.')}</h2>`}${diagram(q.diagram,q.alt,q.sourcePrompt?'Enlarge question':'Enlarge diagram')}${q.questionImage?diagram(q.questionImage,'Original question '+q.officialId+' and numbered options from the booklet','Enlarge question'):''}
       ${integer?`<div class="form"><label>Integer answer<input id="integer-answer" inputmode="numeric" maxlength="7" aria-describedby="integer-hint" value="${escape(selected[q.id])}" ${reveal?'readonly':''}></label><p id="integer-hint">${reveal?(selected[q.id]===undefined?'Skipped':selected[q.id]===q.answer?'Correct':'Incorrect'):'Enter a whole number.'}</p></div>`:
-      `<div class="options" aria-label="Answer options">${q.options.map((option,i)=>`<button class="option ${reveal?(i===q.answer?'correct':i===selected[q.id]?'wrong':''):''}" data-option="${i}" aria-pressed="${selected[q.id]===i}" ${reveal?'disabled':''}><span>${label(i,q)}</span>${escape(option||(!q.optionDiagrams?.[i]?'Option '+label(i,q):''))}${q.optionDiagrams?.[i]?`<img class="option-image" src="${escape(q.optionDiagrams[i])}" alt="${escape(q.optionAlts?.[i]||'Source image for option '+label(i,q))}">`:''}</button>`).join('')}</div>`}
+      `<div class="options" aria-label="Answer options">${q.options.map((option,i)=>`<div class="option ${reveal?(i===q.answer?'correct':i===selected[q.id]?'wrong':''):''}" data-option="${i}" role="button" tabindex="${reveal?-1:0}" aria-pressed="${selected[q.id]===i}" aria-disabled="${reveal}"><span>${label(i,q)}</span>${q.optionMarkup?.[i]?`<div class="pyq-rich">${q.optionMarkup[i]}</div>`:escape(option||(!q.optionDiagrams?.[i]?'Option '+label(i,q):''))}${q.optionDiagrams?.[i]?`<img class="option-image" src="${escape(q.optionDiagrams[i])}" alt="${escape(q.optionAlts?.[i]||'Source image for option '+label(i,q))}">`:''}</div>`).join('')}</div>`}
       </div><aside class="question-side"><button class="button light" id="bookmark" aria-pressed="${bookmark}">${bookmark?'★ Saved':'☆ Add to revision deck'}</button>${reveal?solution(q):'<section class="solution solution-locked"><h3>Worked solution</h3><p>'+ (timed?'Solutions unlock after you submit the test.':'Answer the question to unlock the walkthrough.')+'</p></section>'}
       <div class="actions"><button class="button light" id="previous" ${current===0?'disabled':''}>← Previous</button>${!timed&&!reveal?`<button class="button primary" id="check" ${selected[q.id]===undefined?'disabled':''}>Check answer</button>`:''}<button class="button light" id="next" ${current===set.length-1?'disabled':''}>Next →</button>${revisit?'<button class="button light" id="restart">Back to filters</button>':'<button class="button light" id="finish">'+(timed?'Submit test':'Finish set')+'</button>'}</div>
       ${timed&&!finished?`<div class="testgrid" aria-label="Jump to question">${set.map((item,i)=>`<button class="button light ${selected[item.id]!==undefined?'answered':''}" data-jump="${i}" aria-label="Question ${i+1}${selected[item.id]!==undefined?', answered':''}" ${i===current?'aria-current="step"':''}>${i+1}</button>`).join('')}</div>`:''}
@@ -266,10 +293,15 @@ function practice(catalog,root,original,partial){
       if(data.bookmarks.has(q.id))data.bookmarks.delete(q.id);else data.bookmarks.add(q.id);
       save('bookmarks',[...data.bookmarks]);questionView();$('#bookmark').focus();
     };
-    root.querySelectorAll('[data-option]').forEach(btn=>btn.onclick=()=>{
-      if(timed&&Date.now()>=deadline){finish();return;}
-      selected[q.id]=Number(btn.dataset.option);questionView();
-      root.querySelector('[data-option="'+btn.dataset.option+'"]')?.focus();
+    if(!reveal)root.querySelectorAll('[data-option]').forEach(btn=>{
+      btn.onclick=()=>{
+        if(timed&&Date.now()>=deadline){finish();return;}
+        selected[q.id]=Number(btn.dataset.option);questionView();
+        root.querySelector('[data-option="'+btn.dataset.option+'"]')?.focus();
+      };
+      btn.onkeydown=event=>{
+        if(event.key==='Enter'||event.key===' '){event.preventDefault();btn.click();}
+      };
     });
     if(integer&&!reveal){
       const input=$('#integer-answer'), check=$('#check');
@@ -296,5 +328,8 @@ function practice(catalog,root,original,partial){
     root.querySelectorAll('[data-jump]').forEach(btn=>btn.onclick=()=>{current=Number(btn.dataset.jump);questionView(true);});
     language(root,questionView);
   }
-  catalogView();
+  const direct=page==='/practice'&&!timed&&params.get('question');
+  const directQuestion=direct&&pool.find(question=>question.id===direct);
+  if(directQuestion)start([directQuestion],0);
+  else catalogView();
 }

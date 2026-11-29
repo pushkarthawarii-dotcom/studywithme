@@ -22,12 +22,11 @@ jobs:
         run: |
           set -o pipefail
           python scripts/import_nta.py 2>&1 | tee import.log
-          python scripts/import_mirror_pyqs.py 2>&1 | tee -a import.log
       - name: Validate site build
         run: npm run build
       - name: Save reviewed catalog changes
         run: |
-          git add data/catalog.json data/mirror-pyqs.json
+          git add data/catalog.json
           if [ -d public/paper-assets ]; then git add -A public/paper-assets; fi
           if [ -d public/mirror-assets ]; then git add -A public/mirror-assets; fi
           if ! git diff --cached --quiet; then

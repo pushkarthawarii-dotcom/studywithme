@@ -1,15 +1,34 @@
 import { originalLessons } from '../data/original.mjs';
 import { answerLabel, hasExplanation, renderExplanation } from '../public/solution.js';
 import { diagram } from '../public/diagram.js';
-import { cpSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { gunzipSync } from 'node:zlib';
 import demo from '../data/demo.mjs';
 const load = (file, fallback) => {
+  try { return JSON.parse(gunzipSync(readFileSync('data/'+file+'.json.gz')).toString()); }
+  catch(error) { if(error.code!=='ENOENT') throw error; }
   try { return JSON.parse(readFileSync('data/'+file+'.json','utf8')); }
   catch(error) { if(error.code==='ENOENT') return fallback; throw error; }
 };
 const sources=load('sources',{});
 const catalog=load('catalog',{questions:[],queue:[],stats:{},discovered:[]});
-const mirror=load('mirror-pyqs',{questions:[],deferred:[]});
+const archiveDir='data/mirror-years';
+const yearFiles=existsSync(archiveDir)?readdirSync(archiveDir).filter(file=>/^20\d\d\.json\.gz$/.test(file)).sort():[];
+const archive=yearFiles.map(file=>JSON.parse(gunzipSync(readFileSync(archiveDir+'/'+file)).toString()));
+const previousMirror=load('mirror-pyqs',{questions:[],deferred:[],coverage:[]});
+const mirror={questions:[],deferred:[],coverage:[]};
+const seenMirrorIds=new Set();
+const seenFingerprints=new Set();
+for(const part of [...archive,previousMirror]){
+  for(const q of part.questions){
+    if(seenMirrorIds.has(q.id)||q.contentFingerprint&&seenFingerprints.has(q.contentFingerprint))continue;
+    seenMirrorIds.add(q.id);
+    if(q.contentFingerprint)seenFingerprints.add(q.contentFingerprint);
+    mirror.questions.push(q);
+  }
+  mirror.deferred.push(...part.deferred);
+  mirror.coverage.push(...(part.coverage||[]));
+}
 const officialIds=new Set();
 const officialSources=new Set();
 for(const question of [...catalog.questions,...mirror.questions]){
@@ -29,14 +48,41 @@ const nav=[['/','⌂','Overview'],['/practice','▤','Question bank'],['/chapter
 rmSync('dist',{recursive:true,force:true});
 mkdirSync('dist',{recursive:true});
 cpSync('public','dist',{recursive:true});
-const original = originalLessons(slug,[...catalog.questions,...mirror.questions]);
+const glyphSources=[...(existsSync('public/mirror-math.svg')?['public/mirror-math.svg']:[]),
+  ...yearFiles.map(file=>archiveDir+'/'+file.slice(0,4)+'.svg')];
+const glyphPaths=new Map();
+for(const file of glyphSources){
+  for(const match of readFileSync(file,'utf8').matchAll(/<path id="(g[a-f0-9]+)" d="([A-Za-z0-9. ,+-]+)"\/>/g)){
+    glyphPaths.set(match[1],match[2]);
+  }
+}
+if(glyphPaths.size)writeFileSync('dist/mirror-math.svg','<svg xmlns="http://www.w3.org/2000/svg"><defs>'+
+  [...glyphPaths].map(([id,path])=>`<path id="${id}" d="${path}"/>`).join('')+'</defs></svg>');
+const original = originalLessons(slug,catalog.questions);
 const originalByPath = new Map();
 mkdirSync('dist/original',{recursive:true});
 for(const {id,exam,subject,chapter,questions:items} of original){
   originalByPath.set('/chapters/'+[exam,subject,chapter].map(slug).join('/'), {id,exam,subject,chapter,count:items.length});
   writeFileSync('dist/original/'+id+'.json',JSON.stringify(items));
 }
-writeFileSync('dist/catalog.json',JSON.stringify({questions,originalLessons:[...originalByPath.values()],sources:sources.papers,ad,contact}));
+const paperDetails = new Map();
+const practiceCatalog = questions.map(q=>{
+  if(!q.promptMarkup) return q;
+  const {promptMarkup,optionMarkup,solutionMarkup,permissionEvidence,...summary} = q;
+  const detailGroup = slug(q.sourceUrl.split('/').at(-2));
+  if(!paperDetails.has(detailGroup)) paperDetails.set(detailGroup,{});
+  paperDetails.get(detailGroup)[q.id] = {promptMarkup,optionMarkup,solutionMarkup};
+  return {...summary,detailGroup,richSolution:Boolean(solutionMarkup)};
+});
+writeFileSync('dist/pyq-coverage.json',JSON.stringify({
+  papers:[...new Map(mirror.coverage.map(paper=>[paper.url,paper])).values()],
+  published:mirror.questions.length,
+}));
+mkdirSync('dist/question-details',{recursive:true});
+for(const [name,details] of paperDetails){
+  writeFileSync('dist/question-details/'+name+'.json',JSON.stringify(details));
+}
+writeFileSync('dist/catalog.json',JSON.stringify({questions:practiceCatalog,originalLessons:[...originalByPath.values()],sources:sources.papers,ad,contact}));
 const indexed=[];
 const verifiedChapterPaths=[];
 function page(path,title,body,{index=true,description='Practice JEE Main and NEET questions by chapter with explained answers in English and Roman Hinglish.'}={}){
@@ -64,7 +110,7 @@ for(const q of questions.filter(q=>!q.demo)){
   const path='/chapters/'+slug(q.exams[0])+'/'+slug(q.subject)+'/'+slug(q.chapter);
   if(!chapters.has(path)) chapters.set(path,[]);
   chapters.get(path).push(q);
-  if(!hasExplanation(q)&&!q.solutionUrl)continue;
+  if(q.promptMarkup||(!hasExplanation(q)&&!q.solutionUrl))continue;
   page('/solutions/'+q.id,q.chapter+' · '+q.exams[0],`<section class="panel"><h1>${esc(q.chapter)}</h1><p>${esc(q.prompt)}</p>${diagram(q.diagram,q.alt,q.sourcePrompt?'Enlarge question':'Enlarge diagram')}${diagram(q.questionImage,'Original question '+q.officialId,'Enlarge question')}<div id="publicSolution" data-id="${esc(q.id)}"><section class="solution"><h2>Worked solution</h2><p class="solution-answer">${esc(q.answerAuthority||'Official answer')} · ${esc(answerLabel(q.answer,q))}${q.options[q.answer]?" · "+esc(q.options[q.answer]):""}</p>${renderExplanation(q)}${q.solutionDiagram?`<img class="diagram" src="${esc(q.solutionDiagram)}" alt="${esc(q.solutionAlt)}">`:''}${q.solutionUrl&&!hasExplanation(q)?`<a href="${esc(q.solutionUrl)}">${esc(q.attribution||'Matched solution source')} ↗</a>`:''}</section></div>${ad?`<aside class="notice">Sponsored · <a href="${esc(ad.url)}" rel="sponsored">${esc(ad.label)}</a></aside>`:''}</section>`);
 }
 for(const path of new Set([...chapters.keys(),...originalByPath.keys()])){
@@ -78,7 +124,7 @@ for(const path of new Set([...chapters.keys(),...originalByPath.keys()])){
   verifiedChapterPaths.push({path,chapter,exam,subject,count:qs.length,solved,original:bank?.count||0});
   page(path,chapter+' · '+exam,`<h1>${esc(chapter)}</h1><p>${esc(exam)} · ${esc(subject)}</p>
     ${qs.length?`<section class="panel lesson-section"><h2>Previous-year questions</h2><p>${qs.length} PYQs · ${solved} with worked solutions</p>${officialLinks}
-    ${solved?`<ul class="catalog-list">${qs.filter(hasExplanation).map(q=>`<li><a href="/solutions/${esc(q.id)}">Solution for question ${esc(q.officialId)}</a></li>`).join('')}</ul>`:''}</section>`:''}
+    ${solved?`<ul class="catalog-list">${qs.filter(hasExplanation).map(q=>`<li><a href="${q.promptMarkup?'/practice?question='+encodeURIComponent(q.id):'/solutions/'+esc(q.id)}">${q.paperNumber?esc(q.year+' · '+q.shift+' · Question '+q.paperNumber):'Solution for question '+esc(q.officialId)}</a></li>`).join('')}</ul>`:''}</section>`:''}
     ${originalLinks}
     ${ad?`<aside class="notice">Sponsored · <a href="${esc(ad.url)}" rel="sponsored">${esc(ad.label)}</a></aside>`:''}`);
 }

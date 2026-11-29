@@ -172,3 +172,11 @@ main{width:min(1440px,100%);padding:30px clamp(16px,3.6vw,56px) 44px}h1{font-siz
 .step-label{align-self:start;background:#e9ebff;color:#3f47a0;border-radius:20px;padding:5px 8px;font-size:.7rem;font-weight:800;white-space:nowrap}.step-body{font-family:"STIX Two Text",Nunito,system-ui,sans-serif;line-height:1.65;white-space:pre-line;overflow-wrap:anywhere}
 [data-theme=dark] :is(.solution-answer,.worked-steps li){background:#222633}.answer-image{background:#fff;border-radius:8px;padding:6px}
 @media(max-width:600px){.worked-steps li{grid-template-columns:1fr}.step-label{justify-self:start}.solution-answer{font-size:.9rem}}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.pyq-rich{max-width:100%;min-width:0;overflow-x:auto;overflow-wrap:normal}
+.pyq-rich img{display:block;width:auto;max-width:100%;height:auto;margin:.5rem 0}
+.pyq-rich svg.pyq-equation{max-width:none;vertical-align:middle;overflow:visible}
+.pyq-rich table{border-collapse:collapse}
+.pyq-rich :is(td,th){padding:.3rem .5rem;border:1px solid var(--border)}
+.option[aria-disabled="false"]{cursor:pointer}
+.option[aria-disabled="true"]{cursor:default}
