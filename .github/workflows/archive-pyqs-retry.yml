@@ -1,0 +1,12 @@
+name: Retry historical PYQ gaps
+on:
+  workflow_run:
+    workflows: [Import historical PYQs]
+    branches: [main]
+    types: [completed]
+permissions:
+  contents: write
+jobs:
+  retry:
+    if: ${{ github.event.workflow_run.event == 'workflow_dispatch' && github.event.workflow_run.conclusion == 'success' }}
+    uses: ./.github/workflows/archive-pyqs.yml
