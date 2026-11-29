@@ -59,7 +59,7 @@ def roman_word(value):
             result.append((VOWELS|MARKS)[char])
         elif char in 'ंँ':
             consonant = word[index:index+1]
-            result.append('m' if consonant in 'पफबभम' else 'n')
+            result.append('m' if consonant and consonant in 'पफबभम' else 'n')
         elif char == 'ः':
             result.append('h')
         elif '०' <= char <= '९':
@@ -124,6 +124,9 @@ def main():
     parser.add_argument('--output-dir',type=Path,default=ROOT/'data/mirror-hinglish')
     parser.add_argument('--id',action='append')
     args=parser.parse_args()
+    permission=json.loads((ROOT/'data/reuse-permissions.json').read_text())['questions.examgoal.com']
+    if permission.get('reuse')!='allowed':
+        raise ValueError('Source reuse permission is required')
     CACHE.mkdir(exist_ok=True)
     args.output_dir.mkdir(parents=True,exist_ok=True)
     file=args.output_dir/f'{args.year}.json.gz'
@@ -139,6 +142,11 @@ def main():
             for q in json.loads(gzip.decompress(path.read_bytes()))['questions']:
                 if q.get('solutionSourceUrl') and (not args.id or q['id'] in args.id):
                     questions.setdefault(q['id'],q)
+    pdf_file=ROOT/'data/mirror-pdf'/f'{args.year}.json.gz'
+    if pdf_file.exists():
+        for q in json.loads(gzip.decompress(pdf_file.read_bytes()))['questions']:
+            if q.get('solutionSourceUrl') and (not args.id or q['id'] in args.id):
+                questions.setdefault(q['id'],q)
     def needs_import(q):
         previous=translations.get(q['id'],{})
         return not (previous.get('prompt') and previous.get('solution')

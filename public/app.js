@@ -1,4 +1,4 @@
-import { answerLabel as label, hasExplanation, hasHinglishSolution, renderExplanation } from './solution.js';
+import { answerLabel as label, explanationLanguage, hasExplanation, renderExplanation } from './solution.js';
 import { diagram } from './diagram.js';
 const $=(selector)=>document.querySelector(selector);
 const params=new URLSearchParams(location.search);
@@ -79,14 +79,15 @@ if($('#report')){
 function solution(q){
   const available=hasExplanation(q);
   const solutionTitle=q.solutionKind==='guided'?'Verified answer path':'Worked solution';
-  const showingHinglish=data.language==='hi'&&hasHinglishSolution(q);
-  const solutionLanguage=showingHinglish?'hi':'en';
-  const state=data.language==='hi'&&available&&!showingHinglish?'<p role="status">Hinglish is pending review. Showing the English solution.</p>':'';
-  const richAnswer=q.responseType==='integer'?'':q.optionMarkup?.[q.answer];
+  const solutionLanguage=explanationLanguage(q,data.language);
+  const state=available&&data.language!==solutionLanguage
+    ?(solutionLanguage==='en'?'<p role="status">Hinglish is pending review. Showing the English solution.</p>'
+      :'<p role="status">The English solution is pending review. Showing Hinglish.</p>'):'';
+  const richAnswer=q.responseType==='integer'?'':(solutionLanguage==='hi'?q.optionMarkupHi?.[q.answer]:null)||q.optionMarkup?.[q.answer];
   const answerText=!richAnswer&&q.options[q.answer]?' · '+escape(q.options[q.answer]):'';
   const answerImage=q.optionDiagrams?.[q.answer];
   return `<section class="solution"><h3>${available?solutionTitle:'Answer review'}</h3>
-    ${available?`<div class="tabs" aria-label="Solution language">${[['en','English'],['hi','Hinglish']].map(([key,value])=>`<button class="button light" data-lang="${key}" aria-pressed="${solutionLanguage===key}">${value}</button>`).join('')}</div>`:''}
+    ${available?`<div class="tabs" aria-label="Solution language">${[['en','English'],['hi','Hinglish']].map(([key,value])=>`<button class="button light" data-lang="${key}" data-language-area="solution" aria-pressed="${solutionLanguage===key}">${value}</button>`).join('')}</div>`:''}
     <div class="solution-answer"><strong>${q.original?'Answer':q.demo?'Demo answer':q.answerAuthority||'Official answer'} · ${label(q.answer,q)}${answerText}</strong>${richAnswer?`<div class="pyq-rich">${richAnswer}</div>`:''}${answerImage?`<img class="answer-image" src="${escape(answerImage)}" alt="${escape('Correct option '+label(q.answer,q))}">`:''}</div>
     ${state}${available?renderExplanation(q,solutionLanguage)+diagram(q.solutionDiagram,q.solutionAlt):q.solutionUrl?'':q.pdfFallback?'<p>The paper key gives the answer. The worked solution and chapter are pending review.</p>':'<p>Worked solution pending.</p>'}
     ${q.solutionUrl&&!available?`<p><a href="${escape(q.solutionUrl)}">${escape(q.attribution?'View solution on '+q.attribution:'View matched solution')} ↗</a></p>`:''}
@@ -104,7 +105,7 @@ function language(container,render){
   }
   container.querySelectorAll('[data-lang]').forEach(button=>button.onclick=()=>{
     data.language=button.dataset.lang;save('language',data.language);render();
-    container.querySelector('[data-lang='+data.language+']')?.focus();
+    container.querySelector('[data-lang='+data.language+'][data-language-area="'+button.dataset.languageArea+'"]')?.focus();
   });
 }
 const target=$('#practice')||$('#publicSolution');
@@ -290,10 +291,14 @@ function practice(catalog,root,original,partial){
     }
     const bookmark=data.bookmarks.has(q.id);
     const integer=q.responseType==='integer';
+    const questionLanguage=data.language==='hi'&&q.promptMarkupHi?'hi':'en';
+    const promptMarkup=questionLanguage==='hi'?q.promptMarkupHi:q.promptMarkup;
+    const optionMarkup=questionLanguage==='hi'?q.optionMarkupHi:q.optionMarkup;
     root.innerHTML=`<section class="panel question-workspace"><div class="questionbar"><span>${current+1} / ${set.length} · ${escape(q.subject)} · ${escape(q.chapter)} · <strong>${q.original?'Original Practice':q.demo?'DEMO':escape(q.year+' · '+q.shift)}</strong></span>${timed&&!finished?'<strong id="clock" role="timer"></strong>':''}</div><div class="question-main">
-      ${q.promptMarkup?`<h2 class="visually-hidden" tabindex="-1">Question ${current+1}</h2><div class="question-title pyq-rich">${q.promptMarkup}</div>`:`<h2 class="question-title math" tabindex="-1">${escape(q.prompt||'Use the question image below.')}</h2>`}${diagram(q.diagram,q.alt,q.sourcePrompt?'Enlarge question':'Enlarge diagram')}${q.questionImage?diagram(q.questionImage,'Original question '+q.officialId+' and numbered options from the booklet','Enlarge question'):''}
+      ${q.promptMarkupHi?`<div class="tabs" aria-label="Question language">${[['en','English'],['hi','Hinglish']].map(([key,value])=>`<button type="button" class="button light" data-lang="${key}" data-language-area="question" aria-pressed="${questionLanguage===key}">${value}</button>`).join('')}</div>`:''}
+      ${promptMarkup?`<h2 class="visually-hidden" tabindex="-1">Question ${current+1}</h2><div class="question-title pyq-rich" lang="${questionLanguage==='hi'?'hi-Latn':'en'}">${promptMarkup}</div>`:`<h2 class="question-title math" tabindex="-1">${escape(q.prompt||'Use the question image below.')}</h2>`}${diagram(q.diagram,q.alt,q.sourcePrompt?'Enlarge question':'Enlarge diagram')}${q.questionImage?diagram(q.questionImage,'Original question '+q.officialId+' and numbered options from the booklet','Enlarge question'):''}
       ${integer?`<div class="form"><label>Integer answer<input id="integer-answer" inputmode="numeric" maxlength="7" aria-describedby="integer-hint" value="${escape(selected[q.id])}" ${reveal?'readonly':''}></label><p id="integer-hint">${reveal?(selected[q.id]===undefined?'Skipped':selected[q.id]===q.answer?'Correct':'Incorrect'):'Enter a whole number.'}</p></div>`:
-      `<div class="options" aria-label="Answer options">${q.options.map((option,i)=>`<div class="option ${reveal?(i===q.answer?'correct':i===selected[q.id]?'wrong':''):''}" data-option="${i}" role="button" tabindex="${reveal?-1:0}" aria-pressed="${selected[q.id]===i}" aria-disabled="${reveal}"><span>${label(i,q)}</span>${q.optionMarkup?.[i]?`<div class="pyq-rich">${q.optionMarkup[i]}</div>`:escape(option||(!q.optionDiagrams?.[i]?'Option '+label(i,q):''))}${q.optionDiagrams?.[i]?`<img class="option-image" src="${escape(q.optionDiagrams[i])}" alt="${escape(q.optionAlts?.[i]||'Source image for option '+label(i,q))}">`:''}</div>`).join('')}</div>`}
+      `<div class="options" aria-label="Answer options" lang="${questionLanguage==='hi'?'hi-Latn':'en'}">${q.options.map((option,i)=>`<div class="option ${reveal?(i===q.answer?'correct':i===selected[q.id]?'wrong':''):''}" data-option="${i}" role="button" tabindex="${reveal?-1:0}" aria-pressed="${selected[q.id]===i}" aria-disabled="${reveal}"><span>${label(i,q)}</span>${optionMarkup?.[i]?`<div class="pyq-rich">${optionMarkup[i]}</div>`:escape(option||(!q.optionDiagrams?.[i]?'Option '+label(i,q):''))}${q.optionDiagrams?.[i]?`<img class="option-image" src="${escape(q.optionDiagrams[i])}" alt="${escape(q.optionAlts?.[i]||'Source image for option '+label(i,q))}">`:''}</div>`).join('')}</div>`}
       </div><aside class="question-side"><button class="button light" id="bookmark" aria-pressed="${bookmark}">${bookmark?'★ Saved':'☆ Add to revision deck'}</button>${reveal?solution(q):'<section class="solution solution-locked"><h3>Worked solution</h3><p>'+ (timed?'Solutions unlock after you submit the test.':'Answer the question to unlock the walkthrough.')+'</p></section>'}
       <div class="actions"><button class="button light" id="previous" ${current===0?'disabled':''}>← Previous</button>${!timed&&!reveal?`<button class="button primary" id="check" ${selected[q.id]===undefined?'disabled':''}>Check answer</button>`:''}<button class="button light" id="next" ${current===set.length-1?'disabled':''}>Next →</button>${revisit?'<button class="button light" id="restart">Back to filters</button>':'<button class="button light" id="finish">'+(timed?'Submit test':'Finish set')+'</button>'}</div>
       ${timed&&!finished?`<div class="testgrid" aria-label="Jump to question">${set.map((item,i)=>`<button class="button light ${selected[item.id]!==undefined?'answered':''}" data-jump="${i}" aria-label="Question ${i+1}${selected[item.id]!==undefined?', answered':''}" ${i===current?'aria-current="step"':''}>${i+1}</button>`).join('')}</div>`:''}

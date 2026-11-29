@@ -1,6 +1,6 @@
 import { originalLessons } from '../data/original.mjs';
 import { canonicalPyqChapter } from '../data/pyq-chapters.mjs';
-import { answerLabel, hasExplanation, renderExplanation } from '../public/solution.js';
+import { answerLabel, hasEnglishSolution, hasExplanation, hasHinglishSolution, renderExplanation } from '../public/solution.js';
 import { diagram } from '../public/diagram.js';
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
@@ -22,6 +22,13 @@ const pdfArchive=existsSync(pdfArchiveDir)?readdirSync(pdfArchiveDir)
   .map(file=>JSON.parse(gunzipSync(readFileSync(pdfArchiveDir+'/'+file)).toString())):[];
 const previousMirror=load('mirror-pyqs',{questions:[],deferred:[],coverage:[]});
 const hinglishSolutions=load('hinglish-solutions',{});
+const hinglishDir='data/mirror-hinglish';
+const hinglishFiles=existsSync(hinglishDir)?readdirSync(hinglishDir).filter(file=>/^20\d\d\.json\.gz$/.test(file)).sort():[];
+const hinglishEditions=new Map();
+for(const file of hinglishFiles){
+  const entries=JSON.parse(gunzipSync(readFileSync(hinglishDir+'/'+file)).toString());
+  for(const [id,edition] of Object.entries(entries))hinglishEditions.set(id,edition);
+}
 const mirror={questions:[],deferred:[],coverage:[]};
 const seenMirrorIds=new Set();
 const seenFingerprints=new Set();
@@ -44,9 +51,13 @@ for(const part of [...archive,previousMirror,...pdfArchive]){
     if(plainKey)seenPlainQuestions.add(plainKey);
     const translation=hinglishSolutions[q.id];
     const reviewedHinglish=translation&&q.options[q.answer]===translation.expectedAnswer;
+    const edition=hinglishEditions.get(q.id);
+    const validEdition=edition&&edition.answer===q.answer
+      &&edition.fingerprint===(q.contentFingerprint??null)&&edition.source===q.solutionSourceUrl;
     mirror.questions.push({
       ...q,
       chapter:canonicalPyqChapter(q.exams[0],q.chapter),
+      ...(validEdition?{promptMarkupHi:edition.prompt,optionMarkupHi:edition.options,solutionMarkupHi:edition.solution}:{}),
       ...(reviewedHinglish?{steps:{...q.steps,hi:translation.steps}}:{})
     });
   }
@@ -73,7 +84,8 @@ rmSync('dist',{recursive:true,force:true});
 mkdirSync('dist',{recursive:true});
 cpSync('public','dist',{recursive:true});
 const glyphSources=[...(existsSync('public/mirror-math.svg')?['public/mirror-math.svg']:[]),
-  ...yearFiles.map(file=>archiveDir+'/'+file.replace(/\.json\.gz$/,'.svg'))];
+  ...yearFiles.map(file=>archiveDir+'/'+file.replace(/\.json\.gz$/,'.svg')),
+  ...hinglishFiles.map(file=>hinglishDir+'/'+file.replace(/\.json\.gz$/,'.svg'))];
 const glyphPaths=new Map();
 for(const file of glyphSources){
   for(const match of readFileSync(file,'utf8').matchAll(/<path id="(g[a-f0-9]+)" d="([A-Za-z0-9. ,+-]+)"\/>/g)){
@@ -92,18 +104,19 @@ for(const {id,exam,subject,chapter,questions:items} of original){
 const paperDetails = new Map();
 const practiceCatalog = questions.map(q=>{
   if(!q.promptMarkup) return q;
-  const {promptMarkup,optionMarkup,solutionMarkup,permissionEvidence,...summary} = q;
+  const {promptMarkup,optionMarkup,solutionMarkup,promptMarkupHi,optionMarkupHi,solutionMarkupHi,permissionEvidence,...summary} = q;
   const detailGroup = slug(q.sourceUrl.split('/').at(-2));
   if(!paperDetails.has(detailGroup)) paperDetails.set(detailGroup,{});
-  paperDetails.get(detailGroup)[q.id] = {promptMarkup,optionMarkup,solutionMarkup};
-  return {...summary,detailGroup,richSolution:Boolean(solutionMarkup)};
+  paperDetails.get(detailGroup)[q.id] = {promptMarkup,optionMarkup,solutionMarkup,promptMarkupHi,optionMarkupHi,solutionMarkupHi};
+  return {...summary,detailGroup,richSolution:Boolean(solutionMarkup),richSolutionHi:Boolean(solutionMarkupHi),richQuestionHi:Boolean(promptMarkupHi)};
 });
 const mirrorCounts=new Map();
 function countPaperQuestions(items){
   for(const q of items){
-    const counts=mirrorCounts.get(q.sourceUrl)||{published:0,worked:0};
+    const counts=mirrorCounts.get(q.sourceUrl)||{published:0,worked:0,bilingual:0};
     counts.published++;
     if(hasExplanation(q)&&q.solutionKind!=='guided')counts.worked++;
+    if(hasEnglishSolution(q)&&hasHinglishSolution(q)&&q.solutionKind!=='guided')counts.bilingual++;
     mirrorCounts.set(q.sourceUrl,counts);
   }
 }
@@ -115,12 +128,12 @@ for(const paper of mirror.coverage){
   coverageByUrl.set(paper.url,paper);
 }
 const coveragePapers=[...coverageByUrl.values()].map(paper=>({
-  ...paper,...(mirrorCounts.get(paper.url)||{published:0,worked:0})
+  ...paper,...(mirrorCounts.get(paper.url)||{published:0,worked:0,bilingual:0})
 })).sort((a,b)=>a.year-b.year||a.exam.localeCompare(b.exam)||a.shift.localeCompare(b.shift));
 const officialCoverage=sources.papers.map(paper=>({
   exam:paper.exam,year:paper.year,shift:paper.shift,url:paper.paperUrl,
   expected:paper.format==='neet-booklet-2020'?180:75,
-  ...(mirrorCounts.get(paper.paperUrl)||{published:0,worked:0})
+  ...(mirrorCounts.get(paper.paperUrl)||{published:0,worked:0,bilingual:0})
 }));
 writeFileSync('dist/pyq-coverage.json',JSON.stringify({
   papers:coveragePapers,
@@ -155,10 +168,10 @@ page('/editor','Editor queue',`<h1>Editor queue</h1><p>Public summary of the imp
 page('/performance','Performance', '<h1>Performance</h1><div id="performance"></div>',{index:false});
 page('/flashcards','Quick revision notes','<h1>Quick revision notes</h1><p>Chapter-wise formulas and essential concepts for JEE and NEET.</p><div id="flashcards"></div>');
 page('/planner','Study planner','<h1>Study planner</h1><div id="planner"></div>',{index:false});
-page('/coverage','PYQ coverage',`<h1>PYQ coverage</h1><p>${catalog.questions.length+mirror.questions.length} previous-year questions available in practice.</p><div class="table-scroll"><table><thead><tr><th>Exam</th><th>Year</th><th>Sitting</th><th>Questions</th><th>Worked solutions</th></tr></thead><tbody>${[
+page('/coverage','PYQ coverage',`<h1>PYQ coverage</h1><p>${catalog.questions.length+mirror.questions.length} previous-year questions available in practice.</p><div class="table-scroll"><table><thead><tr><th>Exam</th><th>Year</th><th>Sitting</th><th>Questions</th><th>Worked solutions</th><th>English + Hinglish solutions</th></tr></thead><tbody>${[
   ...officialCoverage,
   ...coveragePapers,
-].map(paper=>`<tr><td>${esc(paper.exam)}</td><td>${paper.year}</td><td>${esc(paper.shift)}</td><td>${paper.published?`<a href="/practice?${esc(new URLSearchParams({exam:paper.exam,year:paper.year,shift:paper.shift}))}">${paper.published} questions</a>`:'Pending'}${paper.expected?' / '+paper.expected:''}</td><td>${paper.worked}</td></tr>`).join('')}</tbody></table></div>`);
+].map(paper=>`<tr><td>${esc(paper.exam)}</td><td>${paper.year}</td><td>${esc(paper.shift)}</td><td>${paper.published?`<a href="/practice?${esc(new URLSearchParams({exam:paper.exam,year:paper.year,shift:paper.shift}))}">${paper.published} questions</a>`:'Pending'}${paper.expected?' / '+paper.expected:''}</td><td>${paper.worked}</td><td>${paper.bilingual}</td></tr>`).join('')}</tbody></table></div>`);
 const chapters=new Map();
 for(const q of questions.filter(q=>!q.demo)){
   const path='/chapters/'+slug(q.exams[0])+'/'+slug(q.subject)+'/'+slug(q.chapter);
