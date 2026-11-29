@@ -292,14 +292,19 @@ def main():
 
     def read_paper(paper):
         exam,year,shift,url = paper
-        try:
-            raw = fetch(url)
-            with PDF_LOCK, fitz.open(stream=raw,filetype='pdf') as document:
-                links, total = paper_links(document)
-                answers = answer_key(document)
-            return links,total,answers,None
-        except (OSError, ValueError, RuntimeError) as error:
-            return {},0,{},str(error)
+        error = None
+        for version in (url, url.removesuffix('/en.pdf')+'/en-dark.pdf'):
+            try:
+                raw = fetch(version)
+                if not raw.startswith(b'%PDF-') or b'%%EOF' not in raw[-1024:]:
+                    raise ValueError('Incomplete PDF response')
+                with PDF_LOCK, fitz.open(stream=raw,filetype='pdf') as document:
+                    links, total = paper_links(document)
+                    answers = answer_key(document)
+                return links,total,answers,None
+            except (OSError, ValueError, RuntimeError) as failure:
+                error = failure
+        return {},0,{},str(error)
 
     all_papers = inventory()
     if args.year:
