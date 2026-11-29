@@ -1,5 +1,7 @@
 import { answerLabel as label, explanationLanguage, hasBilingualWorkedSolution, hasExplanation, hasWorkedSolution, renderExplanation } from './solution.js';
 import { diagram } from './diagram.js';
+import { examMarks, examPapers, examPattern, examYears, mixedExam } from './exam.js';
+import { dailyRevision, localDay, revisionHistory, revisionLabels, revisionReason, slowAttempt } from './revision.js';
 const $=(selector)=>document.querySelector(selector);
 const params=new URLSearchParams(location.search);
 const page=document.body.dataset.page;
@@ -53,7 +55,10 @@ viewer.querySelectorAll('[data-zoom]').forEach(button=>button.addEventListener('
 viewer.addEventListener('close',()=>trigger?.focus());
 window.addEventListener('resize',()=>{if(viewer.open)updateZoom();});
 const menu=$('.menu');
-if(params.get('mode')==='timed'&&page==='/practice'){document.querySelectorAll('nav a[aria-current="page"]').forEach(a=>a.removeAttribute('aria-current'));document.querySelectorAll('nav a[href^="/practice?mode=timed"]').forEach(a=>a.setAttribute('aria-current','page'));}
+if(page==='/practice'&&['timed','exam'].includes(params.get('mode'))){
+  document.querySelectorAll('nav a[aria-current="page"]').forEach(a=>a.removeAttribute('aria-current'));
+  if(params.get('mode')==='exam')document.querySelectorAll('nav a[href="/practice?mode=exam"]').forEach(a=>a.setAttribute('aria-current','page'));
+}
 menu.addEventListener('click',()=>{
   const open=$('.sidebar').classList.toggle('open');
   menu.setAttribute('aria-expanded',open);
@@ -63,9 +68,13 @@ document.addEventListener('keydown',event=>{
   if(event.key==='Escape'&&$('.sidebar').classList.contains('open')){menu.click();menu.focus();}
 });
 if(page==='/'){
-  $('#attemptCount').textContent=data.attempts.length;
-  $('#accuracy').textContent=data.attempts.length?Math.round(100*data.attempts.filter(a=>a.correct).length/data.attempts.length)+'%':'—';
-  $('#revisionCount').textContent=data.wrong.size;
+  const answered=data.attempts.filter(a=>!a.skipped);
+  $('#attemptCount').textContent=answered.length;
+  $('#accuracy').textContent=answered.length?Math.round(100*answered.filter(a=>a.correct).length/answered.length)+'%':'—';
+  const history=revisionHistory(data.attempts,data.wrong);
+  $('#revisionCount').textContent=[...history.byId.values()].filter(attempt=>
+    revisionReason({exams:[attempt.exam]},attempt)
+  ).length;
 }
 if($('#report')){
   $('[name=question]').value=params.get('id')||'';
@@ -128,7 +137,7 @@ if(target){
       if(params.has('original')&&!original&&page==='/practice'){
         target.innerHTML='<p>This Original Practice lesson is unavailable. <a href="/chapters">Browse chapters</a>.</p>';
       }else{
-        const saved=page==='/bookmarks'?data.bookmarks:page==='/revision'?data.wrong:null;
+        const saved=page==='/bookmarks'?data.bookmarks:page==='/revision'?new Set([...data.wrong,...data.attempts.map(attempt=>attempt.id)]):null;
         const savedLessons=saved?new Set([...saved].filter(id=>id.startsWith('original:')).map(id=>id.split(':')[1])):new Set();
         const toLoad=original?[original]:banks.filter(bank=>savedLessons.has(bank.id));
         const results=await Promise.allSettled(toLoad.map(async bank=>{
@@ -145,19 +154,36 @@ if(target){
   }catch{target.textContent='Questions could not load. Refresh to try again.';}
 }
 function practice(catalog,root,original,partial){
-  const timed=params.get('mode')==='timed'&&page==='/practice';
+  const realExam=params.get('mode')==='exam'&&page==='/practice'&&!original;
+  const timed=realExam||params.get('mode')==='timed'&&page==='/practice';
   const smartMix=timed&&params.get('mix')==='1';
-  if(timed){$('h1').textContent='Timed tests';$('#practiceSubtitle').textContent='Build a timed set. Each correct answer earns 4 marks and each incorrect answer loses 1 mark.';}
+  if(timed&&!realExam){$('h1').textContent='Timed tests';$('#practiceSubtitle').textContent='Build a timed set. Each correct answer earns 4 marks and each incorrect answer loses 1 mark.';}
   if(smartMix)$('#practiceSubtitle').textContent='Mixed retrieval practice across subjects and chapters. Choose a test length and time limit.';
   if(original){
     $('h1').textContent=timed?'Timed Original Practice':'Original Practice';
     $('#practiceSubtitle').textContent=original.exam+' · '+original.subject+' · '+original.chapter;
   }
   if(page==='/bookmarks')$('#practiceSubtitle').textContent='Review questions saved on this device.';
-  if(page==='/revision')$('#practiceSubtitle').textContent='Oldest missed questions appear first. A correct attempt clears the question from this spaced revision set.';
-  const lastAttempt=new Map(data.attempts.map(attempt=>[attempt.id,attempt.at]));
-  const pool=catalog.questions.filter(q=>page==='/bookmarks'?data.bookmarks.has(q.id):page==='/revision'?data.wrong.has(q.id):true);
-  if(page==='/revision')pool.sort((a,b)=>(lastAttempt.get(a.id)||0)-(lastAttempt.get(b.id)||0));
+  const isRevision=page==='/revision';
+  if(isRevision){
+    $('h1').textContent='Smart Revision';
+    $('#practiceSubtitle').textContent='Review incorrect, skipped and slow questions from your practice and tests.';
+  }
+  if(realExam){
+    $('h1').textContent='Real Exam Mode';
+    $('#practiceSubtitle').textContent='Take a full-length JEE Main Paper 1 or NEET UG mock.';
+  }
+  const pool=catalog.questions.filter(q=>page==='/bookmarks'?data.bookmarks.has(q.id):true);
+  let history=isRevision?revisionHistory(data.attempts,data.wrong):null;
+  let revisionFilter='all';
+  const latestExam=data.attempts.slice().reverse().find(a=>!a.demo&&a.exam)?.exam||'';
+  let revisionExam=params.get('exam')??stored('revision-exam',latestExam);
+  if(!['','JEE Main','NEET'].includes(revisionExam))revisionExam='';
+  let realExamName=params.get('exam')==='NEET'?'NEET':'JEE Main';
+  let realYear=examYears.includes(Number(params.get('year')))?Number(params.get('year')):examYears[0];
+  let realPaperIndex=0;
+  let activeExam=null, examSections=[], marked=new Set(), visited=new Set(), onlyMarked=false;
+  let activeDaily=null, secondsById={}, timing=null;
   const fields=original?[]:[['exam','Exam'],['year','Year'],['shift','Shift / booklet'],['subject','Subject'],['chapter','Chapter']];
   const filters=Object.fromEntries(fields.map(([key])=>[key,params.get(key)||'']));
   let listingPage=0;
@@ -166,15 +192,121 @@ function practice(catalog,root,original,partial){
   let bilingualOnly=params.get('bilingual')==='1';
   let set=[],current=0,selected={},checked=new Set(),deadline=0,clock,finished=false,revisit=false;
   function values(q,key){return key==='exam'?q.exams:[String(q[key]??'')].filter(Boolean);}
-  function eligible(){return pool.filter(q=>(includeDemo||!q.demo||page!=='/practice')&&(!solvedOnly||hasWorkedSolution(q))&&(!bilingualOnly||hasBilingualWorkedSolution(q)));}
+  function revisionCategory(q){
+    return revisionReason(q,history?.byId.get(q.id));
+  }
+  function eligible(){return pool.filter(q=>(!isRevision||revisionCategory(q)&&(revisionFilter==='all'||revisionCategory(q)===revisionFilter))&&(includeDemo||!q.demo||page!=='/practice')&&(!isRevision||!q.demo&&(!revisionExam||q.exams.includes(revisionExam)))&&(!solvedOnly||hasWorkedSolution(q))&&(!bilingualOnly||hasBilingualWorkedSolution(q)));}
   function results(){return eligible().filter(q=>fields.every(([key])=>!filters[key]||values(q,key).includes(filters[key])));}
   function choices(index){
     const [key]=fields[index];
     return [...new Set(eligible().filter(q=>fields.slice(0,index).every(([parent])=>!filters[parent]||values(q,parent).includes(filters[parent]))).flatMap(q=>values(q,key)))];
   }
+  function revisionPanel(){
+    const today=localDay();
+    const key=revisionExam||'all';
+    const revisions=stored('daily-revision',{});
+    const existing=revisions[key];
+    const lookup=new Map(pool.filter(q=>!q.demo&&(!revisionExam||q.exams.includes(revisionExam))).map(q=>[q.id,q]));
+    const daily=existing?.day===today?existing:{
+      day:today, completed:[], items:dailyRevision([...lookup.values()],history),
+    };
+    const pending=daily.items.filter(item=>lookup.has(item.id)&&!daily.completed.includes(item.id));
+    const complete=daily.items.filter(item=>daily.completed.includes(item.id)).length;
+    const counts={wrong:0,skipped:0,slow:0};
+    for(const q of lookup.values()){
+      const reason=revisionCategory(q);
+      if(reason)counts[reason]++;
+    }
+    root.insertAdjacentHTML('afterbegin',`<section class="panel revision-today">
+      <h2>Today's revision</h2><div class="revision-controls"><label>Exam<select id="revision-exam">
+        ${[['','All exams'],['JEE Main','JEE Main'],['NEET','NEET UG']].map(([value,title])=>`<option value="${value}" ${revisionExam===value?'selected':''}>${title}</option>`).join('')}
+      </select></label><button class="button primary" id="daily-start" ${pending.length?'':'disabled'}>${complete?'Continue revision':'Start revision'}${pending.length?' · '+pending.length+' questions':''}</button></div>
+      <p>${complete} / ${daily.items.length} completed today. Repeated mistakes and weak chapters come first.</p>
+      <div class="actions" aria-label="Revision categories">${[['all','All'],...Object.entries(revisionLabels).filter(([id])=>id!=='new')].map(([id,title])=>`<button class="button light" data-revision="${id}" aria-pressed="${revisionFilter===id}">${title} · ${id==='all'?Object.values(counts).reduce((a,b)=>a+b,0):counts[id]}</button>`).join('')}</div>
+      </section>`);
+    $('#revision-exam').onchange=event=>{
+      revisionExam=event.target.value;
+      save('revision-exam',revisionExam);
+      listingPage=0;
+      catalogView();
+      $('#revision-exam').focus();
+    };
+    root.querySelectorAll('[data-revision]').forEach(button=>button.onclick=()=>{
+      revisionFilter=button.dataset.revision;
+      listingPage=0;
+      catalogView();
+      root.querySelector('[data-revision="'+revisionFilter+'"]').focus();
+    });
+    $('#daily-start').onclick=()=>{
+      save('revision-exam',revisionExam);
+      revisions[key]=daily;
+      save('daily-revision',revisions);
+      activeDaily={key,daily};
+      start(pending.map(item=>lookup.get(item.id)),0,0);
+    };
+  }
+
+  function examSetup(){
+    const pattern=examPattern(realExamName,realYear);
+    const papers=examPapers(pool,realExamName,realYear);
+    // Preserve the selected sitting while changing unrelated controls.
+    if(realPaperIndex>=papers.length)realPaperIndex=-1;
+    const mixed=mixedExam(pool,realExamName,realYear);
+    if(realPaperIndex<0&&!mixed&&papers.length)realPaperIndex=0;
+    const test=realPaperIndex<0?mixed:papers[realPaperIndex];
+    const total=pattern.sections.reduce((sum,section)=>sum+section.count,0);
+    const optional=pattern.sections.filter(section=>section.limit<section.count);
+    root.innerHTML=`<section class="panel"><div class="filters">
+      <label>Exam<select id="mock-exam"><option value="JEE Main" ${realExamName==='JEE Main'?'selected':''}>JEE Main · Paper 1</option><option value="NEET" ${realExamName==='NEET'?'selected':''}>NEET UG</option></select></label>
+      <label>Year<select id="mock-year">${examYears.map(year=>`<option ${year===realYear?'selected':''}>${year}</option>`).join('')}</select></label>
+      </div><label>Paper<select id="mock-paper" ${papers.length||mixed?'':'disabled'}>
+      ${papers.map((paper,index)=>`<option value="${index}" ${index===realPaperIndex?'selected':''}>${escape(paper.title)}</option>`).join('')}
+      ${mixed?`<option value="-1" ${realPaperIndex<0?'selected':''}>Mixed PYQ mock</option>`:''}
+      </select></label>
+      <p><strong>${total} questions · ${pattern.minutes} minutes · ${pattern.maxMarks} marks</strong></p>
+      <p>Correct +4 · Incorrect −1 · Skipped 0</p>
+      ${optional.length?`<p>Answer up to ${optional[0].limit} of ${optional[0].count} questions in each Section B. Maximum ${pattern.attempts} answers overall.</p>`:''}
+      ${realPaperIndex<0&&mixed?`<p>Assembled from available PYQs from ${[...new Set(mixed.sections.flatMap(section=>section.questions.map(q=>q.year)))].sort().join(' and ')} using the ${realYear} exam pattern.</p>`:''}
+      ${!test?'<p>A complete test for this pattern is currently unavailable.</p>':''}
+      <p id="mock-status" role="status"></p>
+      <button class="button primary" id="mock-start" ${test?'':'disabled'}>Start full mock</button>
+      <a class="button light" href="/practice?mode=timed&amp;mix=1">Custom timed test</a></section>`;
+    for(const [id,update] of [
+      ['mock-exam',value=>{realExamName=value;realPaperIndex=0;}],
+      ['mock-year',value=>{realYear=Number(value);realPaperIndex=0;}],
+      ['mock-paper',value=>{realPaperIndex=Number(value);}],
+    ]){
+      document.getElementById(id).onchange=event=>{
+        update(event.target.value);
+        examSetup();
+        document.getElementById(id).focus();
+      };
+    }
+    $('#mock-start').onclick=async()=>{
+      const button=$('#mock-start');
+      const status=$('#mock-status');
+      const questions=test.sections.flatMap(section=>section.questions);
+      root.querySelectorAll('select, #mock-start').forEach(control=>control.disabled=true);
+      status.textContent='Loading the full paper…';
+      try{
+        await Promise.all(questions.map(loadQuestionDetails));
+      }catch{
+        status.textContent='Some questions could not load. Try starting the mock again.';
+        root.querySelectorAll('select, #mock-start').forEach(control=>control.disabled=false);
+        button.focus();
+        return;
+      }
+      activeExam={...pattern,title:test.title};
+      examSections=test.sections.flatMap(section=>section.questions.map(()=>section));
+      start(questions,0,pattern.minutes);
+    };
+  }
+
   function catalogView(){
     clearInterval(clock);
+    if(isRevision)history=revisionHistory(data.attempts,data.wrong);
     const matches=results();
+    if(isRevision)matches.sort((a,b)=>(history.byId.get(a.id)?.at||0)-(history.byId.get(b.id)?.at||0));
     const perPage=25;
     const lastPage=Math.max(0,Math.ceil(matches.length/perPage)-1);
     listingPage=Math.min(listingPage,lastPage);
@@ -214,13 +346,15 @@ function practice(catalog,root,original,partial){
       const next=root.querySelector('[data-list-page="'+button.dataset.listPage+'"]');
       (next.disabled?root.querySelector('[data-open]'):next)?.focus();
     });
+    if(isRevision)revisionPanel();
     $('#begin').onclick=()=>{
+      activeDaily=null;
       const length=$('#test-length');
       const picked=length?(smartMix?interleave(matches,Number(length.value)):sample(matches,Number(length.value))):matches;
       if(length){picked.forEach(q=>data.seen.add(q.id));save('seen',[...data.seen]);}
       start(picked,0,timed?Number($('#duration').value):0);
     };
-    root.querySelectorAll('[data-open]').forEach(button=>button.onclick=()=>start(matches,Number(button.dataset.open),0));
+    root.querySelectorAll('[data-open]').forEach(button=>button.onclick=()=>{activeDaily=null;start(matches,Number(button.dataset.open),0);});
   }
   function sample(matches,count){
     let items=[...matches.filter(q=>!data.seen.has(q.id)),...matches.filter(q=>data.seen.has(q.id))];
@@ -249,36 +383,116 @@ function practice(catalog,root,original,partial){
     return picked;
   }
   function start(matches,index,minutes){
+    clearInterval(clock);
     set=matches;current=index;finished=false;revisit=false;selected={};checked=new Set();
+    secondsById={};marked=new Set();visited=new Set();onlyMarked=false;timing=null;
     deadline=minutes?Date.now()+minutes*60000:0;
     questionView(true);
-    if(minutes)clock=setInterval(tick,200);
+    if(minutes&&!finished)clock=setInterval(tick,200);
   }
+  function stopTiming(){
+    if(!timing)return;
+    secondsById[timing.id]=(secondsById[timing.id]||0)+(performance.now()-timing.since)/1000;
+    timing=null;
+  }
+  function beginTiming(q){
+    if(!finished&&!checked.has(q.id)&&!document.hidden)timing={id:q.id,since:performance.now()};
+  }
+  document.addEventListener('visibilitychange',()=>{
+    stopTiming();
+    if(set.length&&root.querySelector('.question-workspace'))beginTiming(set[current]);
+  });
   function tick(){
     const remaining=Math.max(0,Math.ceil((deadline-Date.now())/1000));
     if($('#clock'))$('#clock').textContent=Math.floor(remaining/60)+':'+String(remaining%60).padStart(2,'0');
     if(!remaining)finish();
   }
+  function saveProgress(){
+    save('attempts',data.attempts);
+    save('wrong',[...data.wrong]);
+    window.dispatchEvent(new Event('swm-progress'));
+  }
   function record(q){
-    if(selected[q.id]===undefined)return;
-    const correct=selected[q.id]===q.answer;
-    data.attempts.push({id:q.id,correct,at:Date.now(),subject:q.subject,chapter:q.chapter,demo:!!q.demo});
-    if(correct)data.wrong.delete(q.id);else data.wrong.add(q.id);
-    save('attempts',data.attempts);save('wrong',[...data.wrong]);window.dispatchEvent(new Event('swm-progress'));
+    const skipped=selected[q.id]===undefined;
+    const correct=!skipped&&selected[q.id]===q.answer;
+    data.attempts.push({
+      id:q.id,correct,skipped,seconds:Math.round(secondsById[q.id]||0),at:Date.now(),
+      exam:q.exams[0],subject:q.subject,chapter:q.chapter,demo:!!q.demo,
+    });
+    if(correct)data.wrong.delete(q.id);
+    else if(!skipped)data.wrong.add(q.id);
+    if(activeDaily&&!skipped&&!activeDaily.daily.completed.includes(q.id)){
+      activeDaily.daily.completed.push(q.id);
+      const revisions=stored('daily-revision',{});
+      revisions[activeDaily.key]=activeDaily.daily;
+      save('daily-revision',revisions);
+    }
+  }
+  function sectionResults(){
+    const summaries=new Map();
+    if(activeExam)activeExam.sections.forEach(section=>summaries.set(section.name,{
+      name:section.name,limit:section.limit,correct:0,incorrect:0,unanswered:[],
+    }));
+    const general={limit:set.length,correct:0,incorrect:0,unanswered:[]};
+    set.forEach((q,i)=>{
+      const row=activeExam?summaries.get(examSections[i].name):general;
+      if(selected[q.id]===undefined||!timed&&!checked.has(q.id))row.unanswered.push(q);
+      else if(selected[q.id]===q.answer)row.correct++;
+      else row.incorrect++;
+    });
+    return activeExam?[...summaries.values()]:[general];
   }
   function finish(){
     if(finished)return;
+    stopTiming();
     finished=true;clearInterval(clock);
-    if(timed)set.forEach(record);
-    const answered=set.filter(q=>selected[q.id]!==undefined&&(timed||checked.has(q.id)));
-    const correct=answered.filter(q=>selected[q.id]===q.answer).length;
-    const incorrect=answered.length-correct;
-    root.innerHTML=`<section class="panel"><h2 tabindex="-1">Set results</h2><p>${correct} correct · ${incorrect} incorrect · ${set.length-answered.length} skipped</p>${timed?`<p><strong>${4*correct-incorrect} / ${4*set.length} marks</strong></p>`:''}<div class="actions"><button class="button light" id="review">Review answers</button><a class="button primary" href="/revision">Open revision</a><button class="button light" id="back">Back to filters</button></div></section>`;
+    const rows=sectionResults();
+    const correct=rows.reduce((sum,row)=>sum+row.correct,0);
+    const incorrect=rows.reduce((sum,row)=>sum+row.incorrect,0);
+    const skipped=rows.flatMap(row=>row.unanswered.slice(0,row.limit-row.correct-row.incorrect));
+    if(timed){
+      set.filter(q=>selected[q.id]!==undefined).forEach(record);
+      skipped.forEach(record);
+      saveProgress();
+    }
+    const slow=set.filter(q=>selected[q.id]===q.answer&&(timed||checked.has(q.id))&&slowAttempt(q,Math.round(secondsById[q.id]||0))).length;
+    const sectionTable=activeExam?`<div class="table-scroll"><table>
+      <thead><tr><th>Section</th><th>Correct</th><th>Incorrect</th><th>Unfilled</th><th>Marks</th></tr></thead>
+      <tbody>${rows.map(row=>`<tr><th scope="row">${escape(row.name)}</th><td>${row.correct}</td><td>${row.incorrect}</td><td>${row.limit-row.correct-row.incorrect}</td><td>${examMarks(row.correct,row.incorrect)} / ${4*row.limit}</td></tr>`).join('')}</tbody>
+      </table></div>`:'';
+    root.innerHTML=`<section class="panel"><h2 tabindex="-1">${activeExam?'Mock results':'Set results'}</h2>
+      ${activeExam?`<p>${escape(activeExam.title)}</p>`:''}
+      <p>${correct} correct · ${incorrect} incorrect · ${skipped.length} skipped${slow?' · '+slow+' correct but slow':''}</p>
+      ${timed?`<p><strong>${examMarks(correct,incorrect)} / ${activeExam?.maxMarks||4*set.length} marks</strong></p>`:''}
+      ${sectionTable}
+      <div class="actions"><button class="button light" id="review">Review answers</button><a class="button primary" href="/revision">Open Smart Revision</a><button class="button light" id="back">${realExam?'Choose another mock':'Back to filters'}</button></div></section>`;
     root.querySelector('h2').focus();
     $('#review').onclick=()=>{revisit=true;current=0;questionView(true);};
-    $('#back').onclick=()=>location.reload();
+    $('#back').onclick=()=>{activeDaily=null;activeExam=null;if(realExam)examSetup();else catalogView();};
+  }
+
+  function paletteLabel(index){
+    const q=set[index];
+    const state=selected[q.id]!==undefined?'answered':visited.has(q.id)?'unanswered':'unseen';
+    return 'Question '+(index+1)+', '+state+(marked.has(q.id)?', marked for review':'');
+  }
+  function updatePalette(index){
+    const button=root.querySelector('[data-jump="'+index+'"]');
+    if(!button)return;
+    button.classList.toggle('answered',selected[set[index].id]!==undefined);
+    button.setAttribute('aria-label',paletteLabel(index));
+  }
+  function selectionAllowed(q){
+    if(timed&&Date.now()>=deadline){finish();return false;}
+    const section=examSections[current];
+    if(!activeExam||!section||section.count===section.limit||selected[q.id]!==undefined)return true;
+    const answered=set.filter((item,index)=>examSections[index]===section&&selected[item.id]!==undefined).length;
+    if(answered<section.limit)return true;
+    $('#response-status').textContent='This section allows '+section.limit+' answers. Clear another response in this section to select this one.';
+    return false;
   }
   function questionView(moveFocus=false){
+    stopTiming();
     const q=set[current],reveal=finished||checked.has(q.id);
     if(q.detailGroup&&!q.promptMarkup){
       const activeSet=set;
@@ -292,6 +506,8 @@ function practice(catalog,root,original,partial){
       });
       return;
     }
+    visited.add(q.id);
+    const examSection=activeExam?examSections[current]:null;
     const bookmark=data.bookmarks.has(q.id);
     const integer=q.responseType==='integer';
     const bilingualQuestion=Boolean(q.promptMarkupHi||q.promptHi);
@@ -300,27 +516,32 @@ function practice(catalog,root,original,partial){
     const options=(questionLanguage==='hi'?q.optionsHi:null)||q.options;
     const promptMarkup=questionLanguage==='hi'?q.promptMarkupHi:q.promptMarkup;
     const optionMarkup=questionLanguage==='hi'?q.optionMarkupHi:q.optionMarkup;
-    root.innerHTML=`<section class="panel question-workspace"><div class="questionbar"><span>${current+1} / ${set.length} · ${escape(q.subject)} · ${escape(q.chapter)} · <strong>${q.original?'Original Practice':q.demo?'DEMO':escape(q.year+' · '+q.shift)}</strong></span>${timed&&!finished?'<strong id="clock" role="timer"></strong>':''}</div><div class="question-main">
+    root.innerHTML=`<section class="panel question-workspace ${realExam&&!finished?'real-exam-workspace':''}"><div class="questionbar"><span>${current+1} / ${set.length} · ${escape(examSection?.name||q.subject)} · ${escape(q.chapter)} · <strong>${q.original?'Original Practice':q.demo?'DEMO':escape(q.year+' · '+q.shift)}</strong></span>${timed&&!finished?'<strong id="clock" role="timer"></strong>':''}</div><div class="question-main">
       ${bilingualQuestion?`<div class="tabs" aria-label="Question language">${[['en','English'],['hi','Hinglish']].map(([key,value])=>`<button type="button" class="button light" data-lang="${key}" data-language-area="question" aria-pressed="${questionLanguage===key}">${value}</button>`).join('')}</div>`:''}
       ${promptMarkup?`<h2 class="visually-hidden" tabindex="-1">Question ${current+1}</h2><div class="question-title pyq-rich" lang="${questionLanguage==='hi'?'hi-Latn':'en'}">${promptMarkup}</div>`:`<h2 class="question-title math" lang="${questionLanguage==='hi'?'hi-Latn':'en'}" tabindex="-1">${escape(questionText||'Use the question image below.')}</h2>`}${diagram(q.diagram,q.alt,q.sourcePrompt?'Enlarge question':'Enlarge diagram')}${q.questionImage?diagram(q.questionImage,'Original question '+q.officialId+' and numbered options from the booklet','Enlarge question'):''}
-      ${integer?`<div class="form"><label>Integer answer<input id="integer-answer" inputmode="numeric" maxlength="7" aria-describedby="integer-hint" value="${escape(selected[q.id])}" ${reveal?'readonly':''}></label><p id="integer-hint">${reveal?(selected[q.id]===undefined?'Skipped':selected[q.id]===q.answer?'Correct':'Incorrect'):'Enter a whole number.'}</p></div>`:
+      ${integer?`<div class="form"><label>Integer answer<input id="integer-answer" inputmode="numeric" maxlength="7" aria-describedby="integer-hint" value="${escape(selected[q.id])}" ${reveal?'readonly':''}></label>${!reveal?`<button type="button" class="button light" id="toggle-sign" aria-label="Toggle negative sign">±</button>`:''}<p id="integer-hint">${reveal?(selected[q.id]===undefined?'Skipped':selected[q.id]===q.answer?'Correct':'Incorrect'):'Enter a whole number.'}</p></div>`:
       `<div class="options" aria-label="Answer options" lang="${questionLanguage==='hi'?'hi-Latn':'en'}">${options.map((option,i)=>`<div class="option ${reveal?(i===q.answer?'correct':i===selected[q.id]?'wrong':''):''}" data-option="${i}" role="button" tabindex="${reveal?-1:0}" aria-pressed="${selected[q.id]===i}" aria-disabled="${reveal}"><span>${label(i,q)}</span>${optionMarkup?.[i]?`<div class="pyq-rich">${optionMarkup[i]}</div>`:escape(option||(!q.optionDiagrams?.[i]?'Option '+label(i,q):''))}${q.optionDiagrams?.[i]?`<img class="option-image" src="${escape(q.optionDiagrams[i])}" alt="${escape(q.optionAlts?.[i]||'Source image for option '+label(i,q))}">`:''}</div>`).join('')}</div>`}
+      ${timed&&!reveal?`<p id="response-status" role="status"></p><div class="actions"><button class="button light" id="clear-response" ${selected[q.id]===undefined?'disabled':''}>Clear response</button>${realExam?`<button class="button light" id="mark-review" aria-pressed="${marked.has(q.id)}">${marked.has(q.id)?'Remove review mark':'Mark for review'}</button>`:''}</div>`:''}
       </div><aside class="question-side"><button class="button light" id="bookmark" aria-pressed="${bookmark}">${bookmark?'★ Saved':'☆ Add to revision deck'}</button>${reveal?solution(q):'<section class="solution solution-locked"><h3>Worked solution</h3><p>'+ (timed?'Solutions unlock after you submit the test.':'Answer the question to unlock the walkthrough.')+'</p></section>'}
       <div class="actions"><button class="button light" id="previous" ${current===0?'disabled':''}>← Previous</button>${!timed&&!reveal?`<button class="button primary" id="check" ${selected[q.id]===undefined?'disabled':''}>Check answer</button>`:''}<button class="button light" id="next" ${current===set.length-1?'disabled':''}>Next →</button>${revisit?'<button class="button light" id="restart">Back to filters</button>':'<button class="button light" id="finish">'+(timed?'Submit test':'Finish set')+'</button>'}</div>
-      ${timed&&!finished?`<div class="testgrid" aria-label="Jump to question">${set.map((item,i)=>`<button class="button light ${selected[item.id]!==undefined?'answered':''}" data-jump="${i}" aria-label="Question ${i+1}${selected[item.id]!==undefined?', answered':''}" ${i===current?'aria-current="step"':''}>${i+1}</button>`).join('')}</div>`:''}
-    </aside></section>`;
+      ${realExam&&!finished?`<div class="palette-toolbar"><label>Question palette<select id="palette-filter"><option value="all">All questions</option><option value="marked" ${onlyMarked?'selected':''}>Marked for review</option></select></label><label>Jump to section<select id="section-jump"><option value="">Select section</option>${activeExam.sections.map(section=>`<option value="${examSections.findIndex(item=>item.name===section.name)}">${escape(section.name)}</option>`).join('')}</select></label></div>`:''}
+      ${timed&&!finished?`<div class="testgrid" aria-label="Jump to question">${set.map((item,i)=>onlyMarked&&!marked.has(item.id)?'':`<button class="button light ${selected[item.id]!==undefined?'answered':''} ${marked.has(item.id)?'marked':''}" data-jump="${i}" aria-label="${paletteLabel(i)}" ${i===current?'aria-current="step"':''}>${i+1}</button>`).join('')}</div>`:''}
+      ${realExam&&!finished&&onlyMarked&&!marked.size?'<p>No questions marked for review.</p>':''}
+      ${realExam&&!finished?'<p class="palette-legend">Green means answered. An outline marks a question for review.</p>':''}
+    </aside></section>${realExam&&!finished?`<dialog id="confirm-submit" aria-labelledby="submit-heading"><h2 id="submit-heading">Submit this mock?</h2><p>${Object.keys(selected).length} of ${activeExam.attempts} answer slots filled · ${marked.size} marked for review</p><form method="dialog" class="actions"><button class="button light">Keep working</button><button type="button" class="button primary" id="submit-mock">Submit and view score</button></form></dialog>`:''}`;
     if(moveFocus)root.querySelector('h2').focus();
     if(timed&&!finished){
       tick();
       if(finished)return;
     }
+    beginTiming(q);
     $('#bookmark').onclick=()=>{
       if(data.bookmarks.has(q.id))data.bookmarks.delete(q.id);else data.bookmarks.add(q.id);
       save('bookmarks',[...data.bookmarks]);questionView();$('#bookmark').focus();
     };
     if(!reveal)root.querySelectorAll('[data-option]').forEach(btn=>{
       btn.onclick=()=>{
-        if(timed&&Date.now()>=deadline){finish();return;}
+        if(!selectionAllowed(q))return;
         selected[q.id]=Number(btn.dataset.option);questionView();
         root.querySelector('[data-option="'+btn.dataset.option+'"]')?.focus();
       };
@@ -334,27 +555,55 @@ function practice(catalog,root,original,partial){
         if(timed&&Date.now()>=deadline){finish();return;}
         const value=input.value.trim().replace(/^−/,'-');
         const valid=/^-?\d{1,6}$/.test(value);
+        if(valid&&!selectionAllowed(q)){input.value='';return;}
         if(valid)selected[q.id]=Number(value);else delete selected[q.id];
+        if($('#clear-response'))$('#clear-response').disabled=!valid;
         input.setAttribute('aria-invalid',String(Boolean(value&&!valid)));
         if(check)check.disabled=!valid;
-        const jump=root.querySelector('[aria-current="step"]');
-        if(jump){
-          jump.classList.toggle('answered',valid);
-          jump.setAttribute('aria-label','Question '+(current+1)+(valid?', answered':''));
-        }
+        updatePalette(current);
+      };
+      $('#toggle-sign').onclick=()=>{
+        input.value=input.value.startsWith('-')?input.value.slice(1):'-'+input.value;
+        input.dispatchEvent(new Event('input'));
+        input.focus();
       };
       input.onkeydown=(event)=>{if(event.key==='Enter'&&check&&!check.disabled)check.click();};
     }
-    if($('#check'))$('#check').onclick=()=>{checked.add(q.id);record(q);questionView();root.querySelector('.solution button')?.focus();};
+    if($('#check'))$('#check').onclick=()=>{stopTiming();checked.add(q.id);record(q);saveProgress();questionView();root.querySelector('.solution button')?.focus();};
     $('#previous').onclick=()=>{current--;questionView(true);};
     $('#next').onclick=()=>{current++;questionView(true);};
-    if($('#finish'))$('#finish').onclick=finish;
-    if($('#restart'))$('#restart').onclick=()=>location.reload();
+    if($('#clear-response'))$('#clear-response').onclick=()=>{
+      delete selected[q.id];questionView();
+      (root.querySelector('#integer-answer')||root.querySelector('[data-option]'))?.focus();
+    };
+    if($('#mark-review'))$('#mark-review').onclick=()=>{
+      if(marked.has(q.id))marked.delete(q.id);else marked.add(q.id);
+      questionView();$('#mark-review').focus();
+    };
+    if($('#finish'))$('#finish').onclick=()=>{if(realExam)$('#confirm-submit').showModal();else finish();};
+    if($('#submit-mock'))$('#submit-mock').onclick=finish;
+    if($('#restart'))$('#restart').onclick=()=>{activeDaily=null;activeExam=null;if(realExam)examSetup();else catalogView();};
+    if($('#palette-filter'))$('#palette-filter').onchange=event=>{
+      onlyMarked=event.target.value==='marked';
+      questionView();
+      $('#palette-filter').focus();
+    };
+    if($('#section-jump'))$('#section-jump').onchange=event=>{
+      if(!event.target.value)return;
+      current=Number(event.target.value);
+      questionView(true);
+    };
     root.querySelectorAll('[data-jump]').forEach(btn=>btn.onclick=()=>{current=Number(btn.dataset.jump);questionView(true);});
+    const palette=root.querySelector('.testgrid');
+    const currentButton=palette?.querySelector('[aria-current="step"]');
+    if(currentButton&&currentButton.offsetTop+currentButton.offsetHeight>palette.clientHeight){
+      palette.scrollTop=currentButton.offsetTop-palette.clientHeight/2;
+    }
     language(root,questionView);
   }
   const direct=page==='/practice'&&!timed&&params.get('question');
   const directQuestion=direct&&pool.find(question=>question.id===direct);
   if(directQuestion)start([directQuestion],0);
+  else if(realExam)examSetup();
   else catalogView();
 }

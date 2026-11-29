@@ -181,3 +181,20 @@ main{width:min(1440px,100%);padding:30px clamp(16px,3.6vw,56px) 44px}h1{font-siz
 .option[aria-disabled="false"]{cursor:pointer}
 .option[aria-disabled="true"]{cursor:default}
 .pyq-rich img.paper-question{width:100%;height:auto}
+
+.revision-controls,.palette-toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:end}
+.revision-controls label,.palette-toolbar label{margin:0;min-width:130px}
+.palette-toolbar label{flex:1 1 130px}
+.revision-today [aria-pressed="true"]{border-color:#5059bd;box-shadow:inset 0 0 0 1px #5059bd}
+.question-side .testgrid{position:relative;max-height:236px;overflow-y:auto;margin:0;padding:4px}
+.testgrid .marked{box-shadow:inset 0 0 0 2px #7379d8}
+.testgrid [aria-current="step"]{outline:2px solid #5059bd;outline-offset:1px}
+.palette-legend{font-size:.82rem;margin:0}
+#response-status:empty{display:none}
+#response-status{font-size:.9rem}
+#confirm-submit{color:var(--navy);background:var(--panel,#fff);border:1px solid var(--border);border-radius:16px;padding:22px;width:min(440px,calc(100% - 28px))}
+[data-theme=dark] #confirm-submit{background:#1a2028}
+#confirm-submit::backdrop{background:#101827a0}
+
+.real-exam-workspace .questionbar{position:sticky;top:0;z-index:2;background:var(--panel,#fff);border:1px solid var(--border);border-radius:10px;padding:8px 12px}
+[data-theme=dark] .real-exam-workspace .questionbar{background:#1a2028}
