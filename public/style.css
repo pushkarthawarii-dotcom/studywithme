@@ -200,3 +200,6 @@ main{width:min(1440px,100%);padding:30px clamp(16px,3.6vw,56px) 44px}h1{font-siz
 [data-theme=dark] .real-exam-workspace .questionbar{background:#1a2028}
 
 .review-subject{display:block;margin-top:3px;color:var(--muted);font-weight:400}
+
+.mock-question-history{margin-top:18px}
+.mock-question-history summary{cursor:pointer;font-weight:700;padding:8px 0}

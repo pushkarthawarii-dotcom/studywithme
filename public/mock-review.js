@@ -23,3 +23,31 @@ export function reviewMock(questions,selected,skipped,secondsById){
     ||b.wrong-a.wrong||b.slow-a.slow||a.chapter.localeCompare(b.chapter));
   return {priority,chapters:rows};
 }
+
+export function scoredMockAttempts(mockId,attempts){
+  const seen=new Set();
+  return attempts.filter(attempt=>{
+    if(attempt.mockId!==mockId||attempt.demo||seen.has(attempt.id))return false;
+    seen.add(attempt.id);
+    return true;
+  });
+}
+
+export function mockRetryQuestions(attempts,questions){
+  const available=new Map(questions.filter(q=>!q.demo&&!q.original).map(q=>[q.id,q]));
+  return attempts.filter(attempt=>attempt.skipped||attempt.correct===false)
+    .map(attempt=>available.get(attempt.id)).filter(Boolean);
+}
+
+export function mockSubjectResults(attempts){
+  const subjects=new Map();
+  for(const attempt of attempts){
+    const subject=attempt.subject||'Unknown subject';
+    if(!subjects.has(subject))subjects.set(subject,{subject,correct:0,wrong:0,skipped:0});
+    const row=subjects.get(subject);
+    if(attempt.skipped)row.skipped++;
+    else if(attempt.correct)row.correct++;
+    else row.wrong++;
+  }
+  return [...subjects.values()];
+}

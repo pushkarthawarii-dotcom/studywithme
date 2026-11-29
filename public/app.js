@@ -2,7 +2,7 @@ import { answerLabel as label, explanationLanguage, hasBilingualWorkedSolution, 
 import { diagram } from './diagram.js';
 import { examMarks, examPapers, examPattern, examYears, mixedExam } from './exam.js';
 import { draftQuestions, mockDraft, restoreMock, saveMockDraft } from './mock-session.js';
-import { reviewMock } from './mock-review.js';
+import { mockRetryQuestions, reviewMock, scoredMockAttempts } from './mock-review.js';
 import { dailyRevision, localDay, revisionHistory, revisionLabels, revisionReason, slowAttempt } from './revision.js';
 const $=(selector)=>document.querySelector(selector);
 const params=new URLSearchParams(location.search);
@@ -159,6 +159,9 @@ function practice(catalog,root,original,partial){
   const realExam=params.get('mode')==='exam'&&page==='/practice'&&!original;
   const timed=realExam||params.get('mode')==='timed'&&page==='/practice';
   const smartMix=timed&&params.get('mix')==='1';
+  const retryId=page==='/practice'&&!timed&&!original?params.get('retry-mock'):null;
+  const retryMock=retryId?stored('mock-results',[]).find(result=>result.id===retryId):null;
+  const retryResultUrl='/performance?mock='+encodeURIComponent(retryId||'')+'#mock-result';
   if(timed&&!realExam){$('h1').textContent='Timed tests';$('#practiceSubtitle').textContent='Build a timed set. Each correct answer earns 4 marks and each incorrect answer loses 1 mark.';}
   if(smartMix)$('#practiceSubtitle').textContent='Mixed retrieval practice across subjects and chapters. Choose a test length and time limit.';
   if(original){
@@ -561,18 +564,23 @@ function practice(catalog,root,original,partial){
         <a href="/practice?${escape(new URLSearchParams({exam:realExamName,subject:row.subject,chapter:row.chapter}))}">${escape(row.chapter)}</a><small class="review-subject">${escape(row.subject)}</small>
       </th><td>${row.wrong}</td><td>${row.skipped}</td><td>${row.slow}</td></tr>`).join('')}</tbody></table></div>
       </section>`:'';
-    root.innerHTML=`<section class="panel"><h2 tabindex="-1">${activeExam?'Mock results':'Set results'}</h2>
+    root.innerHTML=`<section class="panel"><h2 tabindex="-1">${activeExam?'Mock results':retryMock?'Retry results':'Set results'}</h2>
       ${activeExam?`<p>${escape(activeExam.title)}</p>`:''}
       <p>${correct} correct · ${incorrect} incorrect · ${skipped.length} skipped${slow?' · '+slow+' correct but slow':''}</p>
       ${timed?`<p><strong>${examMarks(correct,incorrect)} / ${activeExam?.maxMarks||4*set.length} marks</strong></p>`:''}
       ${sectionTable}
-      <div class="actions"><button class="button light" id="review">Review answers</button>${diagnostics?.priority.length?'<button class="button light" id="review-priority">Review priority questions</button>':''}<a class="button primary" href="/revision">Open Smart Revision</a>${activeExam?'<a class="button light" href="/performance#mock-history">View mock history</a>':''}<button class="button light" id="back">${realExam?'Choose another mock':'Back to filters'}</button></div></section>${chapterReview}`;
+      <div class="actions"><button class="button light" id="review">Review answers</button>${diagnostics?.priority.length?'<button class="button light" id="review-priority">Review priority questions</button>':''}<a class="button primary" href="/revision">Open Smart Revision</a>${activeExam?'<a class="button light" href="/performance#mock-history">View mock history</a>':''}<button class="button light" id="back">${realExam?'Choose another mock':retryMock?'Back to mock result':'Back to filters'}</button></div></section>${chapterReview}`;
     root.querySelector('h2').focus();
     $('#review').onclick=()=>{revisit=true;current=0;questionView(true);};
     if($('#review-priority'))$('#review-priority').onclick=()=>{
       revisit=true;reviewIndexes=diagnostics.priority;current=reviewIndexes[0];questionView(true);
     };
-    $('#back').onclick=()=>{activeDaily=null;activeExam=null;if(realExam)examSetup();else catalogView();};
+    $('#back').onclick=()=>{
+      activeDaily=null;activeExam=null;
+      if(realExam)examSetup();
+      else if(retryMock)location.assign(retryResultUrl);
+      else catalogView();
+    };
   }
 
   function paletteLabel(index){
@@ -719,6 +727,14 @@ function practice(catalog,root,original,partial){
       palette.scrollTop=currentButton.offsetTop-palette.clientHeight/2;
     }
     language(root,questionView);
+  }
+  if(retryId){
+    const questions=retryMock?mockRetryQuestions(scoredMockAttempts(retryId,data.attempts),pool):[];
+    $('h1').textContent='Retry mock questions';
+    $('#practiceSubtitle').textContent=retryMock?retryMock.exam+' '+retryMock.year+' · '+retryMock.title:'Mock history is saved in this browser.';
+    if(questions.length)start(questions,0,0);
+    else root.innerHTML=`<section class="panel"><p>No missed questions are available to retry.</p><a href="${retryResultUrl}">Open mock history</a></section>`;
+    return;
   }
   const direct=page==='/practice'&&!timed&&params.get('question');
   const directQuestion=direct&&pool.find(question=>question.id===direct);

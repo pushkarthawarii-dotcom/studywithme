@@ -1,3 +1,4 @@
+import { mockRetryQuestions, mockSubjectResults, scoredMockAttempts } from './mock-review.js';
 const $=s=>document.querySelector(s);
 const get=(k,d)=>{try{return JSON.parse(localStorage.getItem('swm:'+k))??d}catch{return d}};
 const put=(k,v)=>localStorage.setItem('swm:'+k,JSON.stringify(v));
@@ -9,21 +10,47 @@ if(theme)theme.onclick=()=>{const v=document.documentElement.dataset.theme==='da
 function progress(){const attempts=get('attempts',[]).filter(attempt=>!attempt.skipped), unique=new Set(attempts.filter(a=>a.correct&&!a.demo).map(a=>a.id)),xp=unique.size*10,level=1+Math.floor(xp/100);return {attempts,xp,level,rank:level>=20?'Expert':level>=10?'Advanced':level>=5?'Practitioner':'Beginner'};}
 function summary(){const {xp,level,rank}=progress();let el=$('#xpSummary');if(!el){el=document.createElement('a');el.id='xpSummary';el.href='/performance';el.className='xp-summary';$('.top')?.append(el)}el.textContent='Lv '+level+' · '+xp+' XP';}
 summary();window.addEventListener('swm-progress',summary);
-if($('#performance')){const root=$('#performance');const {attempts,xp,level,rank}=progress();const correct=attempts.filter(a=>a.correct).length;const pct=(n,d)=>d?Math.round(n/d*100)+'%':'—';let catalog=[];try{catalog=(await (await fetch('/catalog.json')).json()).questions}catch{}const lookup=new Map(catalog.map(q=>[q.id,q]));const groups=new Map();for(const a of attempts){const q=lookup.get(a.id);const key=(a.subject||q?.subject||'Unknown')+' / '+(a.chapter||q?.chapter||'Unknown');const g=groups.get(key)||{n:0,c:0,ids:new Set()};g.n++;g.c+=Number(a.correct);g.ids.add(a.id);groups.set(key,g)}const rows=[...groups].sort((a,b)=>a[1].c/a[1].n-b[1].c/b[1].n);const days=Array.from({length:7},(_,i)=>{const d=new Date();d.setDate(d.getDate()-6+i);const n=attempts.filter(a=>a.at&&new Date(a.at).toDateString()===d.toDateString());return '<tr><td>'+esc(d.toLocaleDateString())+'</td><td>'+n.length+'</td><td>'+pct(n.filter(a=>a.correct).length,n.length)+'</td></tr>'}).join('');root.innerHTML='<section class="panel"><h2>Level '+level+' · '+rank+'</h2><p>'+xp+' XP · 10 XP per unique correctly solved non-demo question</p><progress max="100" value="'+xp%100+'"></progress><p>'+(100-xp%100)+' XP to next level</p></section><section class="panel"><h2>Overall performance</h2><p>Attempts: '+attempts.length+' · Correct: '+correct+' · Incorrect: '+(attempts.length-correct)+' · Accuracy: '+pct(correct,attempts.length)+'</p><p>Unique questions attempted: '+new Set(attempts.map(a=>a.id)).size+' · Pending revision: '+get('wrong',[]).length+'</p></section><section class="panel"><h2>Chapter analysis</h2><p>Lowest accuracy first. Small samples may not reflect mastery.</p><div class="table-scroll"><table><thead><tr><th>Chapter</th><th>Attempts</th><th>Unique</th><th>Accuracy</th></tr></thead><tbody>'+rows.map(([k,g])=>'<tr><td>'+esc(k)+'</td><td>'+g.n+'</td><td>'+g.ids.size+'</td><td>'+pct(g.c,g.n)+'</td></tr>').join('')+'</tbody></table></div>'+(!rows.length?'<p>Start practicing to see analysis.</p>':'')+'</section><section class="panel"><h2>Last 7 days</h2><table><thead><tr><th>Date</th><th>Attempts</th><th>Accuracy</th></tr></thead><tbody>'+days+'</tbody></table><p>Older attempts without dates are excluded from daily totals.</p></section>';}
-if($('#performance')){
+if($('#performance')){const root=$('#performance');const {attempts,xp,level,rank}=progress();const correct=attempts.filter(a=>a.correct).length;const pct=(n,d)=>d?Math.round(n/d*100)+'%':'—';let catalog=[];try{catalog=(await (await fetch('/catalog.json')).json()).questions}catch{}const lookup=new Map(catalog.map(q=>[q.id,q]));const groups=new Map();for(const a of attempts){const q=lookup.get(a.id);const key=(a.subject||q?.subject||'Unknown')+' / '+(a.chapter||q?.chapter||'Unknown');const g=groups.get(key)||{n:0,c:0,ids:new Set()};g.n++;g.c+=Number(a.correct);g.ids.add(a.id);groups.set(key,g)}const rows=[...groups].sort((a,b)=>a[1].c/a[1].n-b[1].c/b[1].n);const days=Array.from({length:7},(_,i)=>{const d=new Date();d.setDate(d.getDate()-6+i);const n=attempts.filter(a=>a.at&&new Date(a.at).toDateString()===d.toDateString());return '<tr><td>'+esc(d.toLocaleDateString())+'</td><td>'+n.length+'</td><td>'+pct(n.filter(a=>a.correct).length,n.length)+'</td></tr>'}).join('');root.innerHTML='<section class="panel"><h2>Level '+level+' · '+rank+'</h2><p>'+xp+' XP · 10 XP per unique correctly solved non-demo question</p><progress max="100" value="'+xp%100+'"></progress><p>'+(100-xp%100)+' XP to next level</p></section><section class="panel"><h2>Overall performance</h2><p>Attempts: '+attempts.length+' · Correct: '+correct+' · Incorrect: '+(attempts.length-correct)+' · Accuracy: '+pct(correct,attempts.length)+'</p><p>Unique questions attempted: '+new Set(attempts.map(a=>a.id)).size+' · Pending revision: '+get('wrong',[]).length+'</p></section><section class="panel"><h2>Chapter analysis</h2><p>Lowest accuracy first. Small samples may not reflect mastery.</p><div class="table-scroll"><table><thead><tr><th>Chapter</th><th>Attempts</th><th>Unique</th><th>Accuracy</th></tr></thead><tbody>'+rows.map(([k,g])=>'<tr><td>'+esc(k)+'</td><td>'+g.n+'</td><td>'+g.ids.size+'</td><td>'+pct(g.c,g.n)+'</td></tr>').join('')+'</tbody></table></div>'+(!rows.length?'<p>Start practicing to see analysis.</p>':'')+'</section><section class="panel"><h2>Last 7 days</h2><table><thead><tr><th>Date</th><th>Attempts</th><th>Accuracy</th></tr></thead><tbody>'+days+'</tbody></table><p>Older attempts without dates are excluded from daily totals.</p></section>';
   const results=get('mock-results',[]);
-  const rows=results.map(result=>`<tr>
+  const detailUrl=id=>'/performance?mock='+encodeURIComponent(id)+'#mock-result';
+  const selectedId=new URLSearchParams(location.search).get('mock');
+  const active=results.find(result=>result.id===selectedId);
+  const mockRows=results.map(result=>`<tr>
     <td>${esc(new Date(result.at).toLocaleDateString())}</td>
-    <th scope="row">${esc(result.exam)} ${esc(result.year)}<small class="review-subject">${esc(result.title)}</small></th>
+    <th scope="row"><a href="${detailUrl(result.id)}">${esc(result.exam)} ${esc(result.year)}<small class="review-subject">${esc(result.title)}</small></a></th>
     <td>${esc(result.marks)} / ${esc(result.maxMarks)}</td>
     <td>${esc(result.correct)}</td><td>${esc(result.incorrect)}</td><td>${esc(result.skipped)}</td>
   </tr>`).join('');
-  $('#performance').insertAdjacentHTML('afterbegin',`<section class="panel" id="mock-history"><h2>Mock history</h2>
-    ${rows?`<div class="table-scroll"><table><thead><tr>
+  root.insertAdjacentHTML('afterbegin',`<section class="panel" id="mock-history"><h2>Mock history</h2>
+    ${mockRows?`<div class="table-scroll"><table><thead><tr>
       <th>Date</th><th>Mock</th><th>Marks</th><th>Correct</th><th>Incorrect</th><th>Skipped</th>
-    </tr></thead><tbody>${rows}</tbody></table></div>`:'<p>Scores from completed full mocks appear here.</p><a href="/practice?mode=exam">Take a full mock</a>'}
+    </tr></thead><tbody>${mockRows}</tbody></table></div>`:'<p>Scores from completed full mocks appear here.</p><a href="/practice?mode=exam">Take a full mock</a>'}
   </section>`);
-  if(location.hash==='#mock-history')$('#mock-history').scrollIntoView();
+  if(selectedId){
+    const attempts=active?scoredMockAttempts(selectedId,get('attempts',[])):[];
+    const retry=mockRetryQuestions(attempts,catalog);
+    const subjects=mockSubjectResults(attempts);
+    const lookup=new Map(catalog.map(q=>[q.id,q]));
+    const questionRows=attempts.map((attempt,index)=>{
+      const q=lookup.get(attempt.id);
+      const title=attempt.chapter||q?.chapter||'Question '+(index+1);
+      const state=attempt.skipped?'Skipped':attempt.correct?'Correct':'Incorrect';
+      return `<tr><th scope="row">${q?`<a href="/practice?question=${encodeURIComponent(q.id)}">${esc(title)}</a>`:esc(title)}</th>
+        <td>${state}</td><td>${Number.isFinite(attempt.seconds)?esc(attempt.seconds)+' s':'—'}</td></tr>`;
+    }).join('');
+    root.insertAdjacentHTML('afterbegin',`<section class="panel" id="mock-result" tabindex="-1"><h2>Saved mock result</h2>
+      ${active?`<p>${esc(active.exam)} ${esc(active.year)} · ${esc(active.title)}</p>
+      <p><strong>${esc(active.marks)} / ${esc(active.maxMarks)} marks</strong> · ${esc(active.correct)} correct · ${esc(active.incorrect)} incorrect · ${esc(active.skipped)} skipped</p>
+      ${subjects.length?`<div class="table-scroll"><table><thead><tr><th>Subject</th><th>Correct</th><th>Incorrect</th><th>Skipped</th></tr></thead>
+        <tbody>${subjects.map(row=>`<tr><th scope="row">${esc(row.subject)}</th><td>${row.correct}</td><td>${row.wrong}</td><td>${row.skipped}</td></tr>`).join('')}</tbody></table></div>`:'<p>Question-level history is unavailable for this mock.</p>'}
+      ${retry.length?`<div class="actions"><a class="button primary" href="/practice?retry-mock=${encodeURIComponent(selectedId)}">Retry ${retry.length} missed questions</a></div>`:''}
+      ${questionRows?`<details class="mock-question-history"><summary>Question outcomes</summary><div class="table-scroll"><table>
+        <thead><tr><th>Chapter</th><th>Outcome</th><th>Active time</th></tr></thead><tbody>${questionRows}</tbody></table></div></details>`:''}`:'<p>This result is unavailable in this browser.</p>'}
+      <div class="actions"><a href="/performance#mock-history">All mock results</a></div>
+    </section>`);
+    const result=$('#mock-result');
+    result.focus();
+  }else if(location.hash==='#mock-history')$('#mock-history').scrollIntoView();
 }
 if($('#flashcards')){
  const root=$('#flashcards');
