@@ -83,6 +83,18 @@
       "Total = 16 × 2470 + 12 × 190 + 4 × 20 = 39,520 + 2,280 + 80 = 41,880. Option B."
     ]
   },
+  "mirror-jee-main-2026-ml8t8oyt": {
+    "expectedFingerprint": "c9daa3437f083da389e4267a91cfd7da3bbc00357c389bb5f366ff84fd21e66c",
+    "expectedOptionIndex": 2,
+    "usePaperOptions": true,
+    "steps": [
+      "A = 15θ/2 aur B = 8θ lo. Expression expand karne par sin A cos B − cos A sin B + cos A cos B + sin A sin B milta hai.",
+      "Angle-difference identities se yeh sin(A − B) + cos(A − B) hai. A − B = −θ/2 hai, toh expression cos(θ/2) − sin(θ/2) ban jaata hai.",
+      "cot θ = −1/(2√2) aur θ second quadrant mein hai. sin θ = 2√2/3 aur cos θ = −1/3 milte hain.",
+      "θ/2 first quadrant mein hai, isliye positive half-angle roots lo. cos(θ/2) = 1/√3 aur sin(θ/2) = √2/√3.",
+      "Difference (1 − √2)/√3 hai, option C."
+    ]
+  },
   "mirror-jee-main-2026-mnrpty8n": {
     "expectedFingerprint": "61ac125e3977503767e714d05982d0c0d930abd9aef0c2ebc3cacbdd5b6bf607",
     "expectedOptionIndex": 2,
