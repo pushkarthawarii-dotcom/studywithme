@@ -399,6 +399,16 @@ def import_paper(paper, catalog, assets, seen):
                             subject=entry['subject'], chapter=entry['chapter'], prompt=entry['prompt'], options=entry.get('options', []))
             if integer:
                 question['responseType'] = 'integer'
+            elif numbered:
+                question['numberedOptions'] = True
+            if edition := entry.get('hinglishQuestion'):
+                prompt_hi, options_hi = edition.get('prompt'), edition.get('options')
+                if (not isinstance(prompt_hi, str) or not prompt_hi.strip()
+                        or not isinstance(options_hi, list) or len(options_hi) != len(question['options'])
+                        or not all(isinstance(option, str) and option.strip() for option in options_hi)):
+                    review.append({'paper':paper['id'], 'reason':'Hinglish question or options need review for '+qid})
+                else:
+                    question.update(promptHi=prompt_hi, optionsHi=options_hi)
             try:
                 if entry.get('questionCrop'):
                     if not numbered or any(entry['options']):
@@ -411,8 +421,6 @@ def import_paper(paper, catalog, assets, seen):
                     if not re.fullmatch(r'/diagrams/[a-z0-9-]+\.svg', vector) or not (ROOT/'public'/vector.lstrip('/')).is_file():
                         raise ValueError('Reviewed diagram asset is unavailable')
                     question.update(diagram=vector, alt=entry['promptAlt'], diagramOrigin='Vector redrawn from the official PDF')
-                    if numbered:
-                        question['numberedOptions'] = True
                 elif entry.get('promptCrop'):
                     question.update(diagram=crop(doc, entry['promptCrop'], question_id, assets), alt=entry['promptAlt'])
                     if entry.get('sourcePrompt'):

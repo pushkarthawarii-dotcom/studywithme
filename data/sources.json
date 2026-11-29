@@ -3701,21 +3701,14 @@
           "reviewed": true,
           "subject": "Biology",
           "chapter": "Biotechnology: Principles and Processes",
-          "prompt": "Booklet F1 · Question 2",
+          "prompt": "What is the sequence that controls the copy number of the linked DNA in a vector called?",
           "options": [
-            "",
-            "",
-            "",
-            ""
+            "Palindromic sequence",
+            "Recognition site",
+            "Selectable marker",
+            "Ori site"
           ],
           "expectedOption": 4,
-          "questionCrop": [
-            1,
-            52.2,
-            187.92,
-            305.28,
-            289.44
-          ],
           "originalSolution": {
             "expectedOptionId": "4",
             "steps": {
@@ -3730,6 +3723,15 @@
                 "Selectable marker vector wale cells ko identify karta hai. Copy number ke liye ori site chahiye, isliye option 4 sahi hai."
               ]
             }
+          },
+          "hinglishQuestion": {
+            "prompt": "Vector se jude DNA ka copy number control karne wale sequence ko kya kehte hain?",
+            "options": [
+              "Palindromic sequence",
+              "Recognition site",
+              "Selectable marker",
+              "Ori site"
+            ]
           }
         },
         {
@@ -3737,21 +3739,14 @@
           "reviewed": true,
           "subject": "Biology",
           "chapter": "Biotechnology: Principles and Processes",
-          "prompt": "Booklet F1 · Question 3",
+          "prompt": "Which specific palindromic sequence is recognized by EcoRI?",
           "options": [
-            "",
-            "",
-            "",
-            ""
+            "5′–CTTAAG–3′ / 3′–GAATTC–5′",
+            "5′–GGATCC–3′ / 3′–CCTAGG–5′",
+            "5′–GAATTC–3′ / 3′–CTTAAG–5′",
+            "5′–GGAACC–3′ / 3′–CCTTGG–5′"
           ],
           "expectedOption": 3,
-          "questionCrop": [
-            1,
-            52.2,
-            291.6,
-            305.28,
-            460.08
-          ],
           "originalSolution": {
             "expectedOptionId": "3",
             "steps": {
@@ -3766,6 +3761,15 @@
                 "Option 3 upar recognition sequence aur neeche sahi orientation mein complementary sequence dikhata hai."
               ]
             }
+          },
+          "hinglishQuestion": {
+            "prompt": "EcoRI inmein se kaunsa specific palindromic sequence recognize karta hai?",
+            "options": [
+              "5′–CTTAAG–3′ / 3′–GAATTC–5′",
+              "5′–GGATCC–3′ / 3′–CCTAGG–5′",
+              "5′–GAATTC–3′ / 3′–CTTAAG–5′",
+              "5′–GGAACC–3′ / 3′–CCTTGG–5′"
+            ]
           }
         },
         {
@@ -3867,21 +3871,14 @@
           "reviewed": true,
           "subject": "Biology",
           "chapter": "Biotechnology: Principles and Processes",
-          "prompt": "Booklet F1 · Question 7",
+          "prompt": "In gel electrophoresis, what is used to visualize the separated DNA fragments?",
           "options": [
-            "",
-            "",
-            "",
-            ""
+            "Acetocarmine in UV radiation",
+            "Ethidium bromide in infrared radiation",
+            "Acetocarmine in bright blue light",
+            "Ethidium bromide in UV radiation"
           ],
           "expectedOption": 4,
-          "questionCrop": [
-            1,
-            309.6,
-            307.8,
-            562.68,
-            415.08
-          ],
           "originalSolution": {
             "expectedOptionId": "4",
             "steps": {
@@ -3896,6 +3893,15 @@
                 "Ethidium bromide aur UV light ka pair option 4 mein hai."
               ]
             }
+          },
+          "hinglishQuestion": {
+            "prompt": "Gel electrophoresis mein alag hue DNA fragments ko dekhne ke liye kya use hota hai?",
+            "options": [
+              "UV radiation mein acetocarmine",
+              "Infrared radiation mein ethidium bromide",
+              "Bright blue light mein acetocarmine",
+              "UV radiation mein ethidium bromide"
+            ]
           }
         },
         {
@@ -3903,21 +3909,14 @@
           "reviewed": true,
           "subject": "Biology",
           "chapter": "Molecular Basis of Inheritance",
-          "prompt": "Booklet F1 · Question 8",
+          "prompt": "Which enzyme facilitates the opening of the DNA helix during transcription?",
           "options": [
-            "",
-            "",
-            "",
-            ""
+            "DNA polymerase",
+            "RNA polymerase",
+            "DNA ligase",
+            "DNA helicase"
           ],
           "expectedOption": 2,
-          "questionCrop": [
-            1,
-            309.6,
-            417.24,
-            562.68,
-            523.8
-          ],
           "originalSolution": {
             "expectedOptionId": "2",
             "steps": {
@@ -3932,6 +3931,15 @@
                 "Sahi enzyme RNA polymerase hai, option 2."
               ]
             }
+          },
+          "hinglishQuestion": {
+            "prompt": "Transcription ke dauran DNA helix ko kholne mein kaunsa enzyme madad karta hai?",
+            "options": [
+              "DNA polymerase",
+              "RNA polymerase",
+              "DNA ligase",
+              "DNA helicase"
+            ]
           }
         },
         {
@@ -4055,21 +4063,14 @@
           "reviewed": true,
           "subject": "Biology",
           "chapter": "Strategies for Enhancement in Food Production",
-          "prompt": "Booklet F1 · Question 13",
+          "prompt": "Which method was used to form the Hisardale breed of sheep using Bikaneri ewes and Merino rams?",
           "options": [
-            "",
-            "",
-            "",
-            ""
+            "Crossbreeding",
+            "Inbreeding",
+            "Outcrossing",
+            "Mutational breeding"
           ],
           "expectedOption": 1,
-          "questionCrop": [
-            2,
-            52.2,
-            317.88,
-            305.28,
-            426.96
-          ],
           "originalSolution": {
             "expectedOptionId": "1",
             "steps": {
@@ -4084,6 +4085,15 @@
                 "Hisardale crossbreeding se bana, isliye option 1."
               ]
             }
+          },
+          "hinglishQuestion": {
+            "prompt": "Bikaneri ewes aur Merino rams se Hisardale sheep breed banane ke liye kaunsa method use kiya gaya?",
+            "options": [
+              "Crossbreeding",
+              "Inbreeding",
+              "Outcrossing",
+              "Mutational breeding"
+            ]
           }
         },
         {
@@ -4156,21 +4166,14 @@
           "reviewed": true,
           "subject": "Biology",
           "chapter": "Biotechnology: Principles and Processes",
-          "prompt": "Booklet F1 · Question 16",
+          "prompt": "Choose the correctly matched enzyme and function.",
           "options": [
-            "",
-            "",
-            "",
-            ""
+            "Nucleases — separate the two strands of DNA",
+            "Exonucleases — make cuts at specific positions within DNA",
+            "Ligases — join two DNA molecules",
+            "Polymerases — break DNA into fragments"
           ],
           "expectedOption": 3,
-          "questionCrop": [
-            2,
-            309.6,
-            83.52,
-            562.68,
-            245.16
-          ],
           "originalSolution": {
             "expectedOptionId": "3",
             "steps": {
@@ -4185,6 +4188,15 @@
                 "Ligases DNA molecules ko jodte hain. Option 3 sahi hai."
               ]
             }
+          },
+          "hinglishQuestion": {
+            "prompt": "Enzyme aur uske function ka sahi pair chuno.",
+            "options": [
+              "Nucleases — DNA ke dono strands ko alag karte hain",
+              "Exonucleases — DNA ke beech specific positions par cut karte hain",
+              "Ligases — do DNA molecules ko jodte hain",
+              "Polymerases — DNA ko fragments mein todte hain"
+            ]
           }
         },
         {
@@ -4264,21 +4276,14 @@
           "reviewed": true,
           "subject": "Biology",
           "chapter": "Mineral Nutrition",
-          "prompt": "Booklet F1 · Question 19",
+          "prompt": "What products are formed in the reaction catalyzed by nitrogenase in the root nodules of legumes?",
           "options": [
-            "",
-            "",
-            "",
-            ""
+            "Ammonia and oxygen",
+            "Ammonia and hydrogen",
+            "Ammonia alone",
+            "Nitrate alone"
           ],
           "expectedOption": 2,
-          "questionCrop": [
-            2,
-            309.6,
-            631.8,
-            562.68,
-            727.56
-          ],
           "originalSolution": {
             "expectedOptionId": "2",
             "steps": {
@@ -4293,6 +4298,15 @@
                 "Products ammonia aur hydrogen hain, isliye option 2."
               ]
             }
+          },
+          "hinglishQuestion": {
+            "prompt": "Legumes ke root nodules mein nitrogenase jis reaction ko catalyze karta hai, uske products kya hain?",
+            "options": [
+              "Ammonia aur oxygen",
+              "Ammonia aur hydrogen",
+              "Sirf ammonia",
+              "Sirf nitrate"
+            ]
           }
         },
         {
@@ -4300,21 +4314,14 @@
           "reviewed": true,
           "subject": "Biology",
           "chapter": "Plant Growth and Development",
-          "prompt": "Booklet F1 · Question 20",
+          "prompt": "Which plant growth regulator increases the stem length and yield of a sugarcane crop when sprayed on it?",
           "options": [
-            "",
-            "",
-            "",
-            ""
+            "Ethylene",
+            "Abscisic acid",
+            "Cytokinin",
+            "Gibberellin"
           ],
           "expectedOption": 4,
-          "questionCrop": [
-            3,
-            52.2,
-            83.52,
-            305.28,
-            233.64
-          ],
           "originalSolution": {
             "expectedOptionId": "4",
             "steps": {
@@ -4329,6 +4336,15 @@
                 "Gibberellin option 4 hai."
               ]
             }
+          },
+          "hinglishQuestion": {
+            "prompt": "Sugarcane crop par kaunsa plant growth regulator spray karne se stem ki length aur crop yield badhti hai?",
+            "options": [
+              "Ethylene",
+              "Abscisic acid",
+              "Cytokinin",
+              "Gibberellin"
+            ]
           }
         },
         {
@@ -4336,21 +4352,14 @@
           "reviewed": true,
           "subject": "Biology",
           "chapter": "Sexual Reproduction in Flowering Plants",
-          "prompt": "Booklet F1 · Question 21",
+          "prompt": "At what point does the body of the ovule join the funicle?",
           "options": [
-            "",
-            "",
-            "",
-            ""
+            "Nucellus",
+            "Chalaza",
+            "Hilum",
+            "Micropyle"
           ],
           "expectedOption": 3,
-          "questionCrop": [
-            3,
-            52.2,
-            235.8,
-            305.28,
-            370.44
-          ],
           "originalSolution": {
             "expectedOptionId": "3",
             "steps": {
@@ -4365,6 +4374,15 @@
                 "Junction hilum hai, isliye option 3."
               ]
             }
+          },
+          "hinglishQuestion": {
+            "prompt": "Ovule ki body kis point par funicle se judti hai?",
+            "options": [
+              "Nucellus",
+              "Chalaza",
+              "Hilum",
+              "Micropyle"
+            ]
           }
         },
         {
@@ -4372,21 +4390,14 @@
           "reviewed": true,
           "subject": "Biology",
           "chapter": "Plant Growth and Development",
-          "prompt": "Booklet F1 · Question 22",
+          "prompt": "In which phase is the growth process at its maximum?",
           "options": [
-            "",
-            "",
-            "",
-            ""
+            "Senescence",
+            "Dormancy",
+            "Log phase",
+            "Lag phase"
           ],
           "expectedOption": 3,
-          "questionCrop": [
-            3,
-            52.2,
-            372.6,
-            305.28,
-            488.52
-          ],
           "originalSolution": {
             "expectedOptionId": "3",
             "steps": {
@@ -4401,6 +4412,15 @@
                 "Sahi answer log phase, option 3 hai."
               ]
             }
+          },
+          "hinglishQuestion": {
+            "prompt": "Growth kis phase mein sabse zyada hoti hai?",
+            "options": [
+              "Senescence",
+              "Dormancy",
+              "Log phase",
+              "Lag phase"
+            ]
           }
         },
         {
@@ -4444,21 +4464,14 @@
           "reviewed": true,
           "subject": "Biology",
           "chapter": "Microbes in Human Welfare",
-          "prompt": "Booklet F1 · Question 24",
+          "prompt": "Which material is put into the anaerobic sludge digester for further sewage treatment?",
           "options": [
-            "",
-            "",
-            "",
-            ""
+            "Effluents of primary treatment",
+            "Activated sludge",
+            "Primary sludge",
+            "Floating debris"
           ],
           "expectedOption": 2,
-          "questionCrop": [
-            3,
-            52.2,
-            621.0,
-            305.28,
-            731.52
-          ],
           "originalSolution": {
             "expectedOptionId": "2",
             "steps": {
@@ -4473,6 +4486,15 @@
                 "Digester mein activated sludge jaata hai, isliye option 2."
               ]
             }
+          },
+          "hinglishQuestion": {
+            "prompt": "Aage ke sewage treatment ke liye kaunsa material anaerobic sludge digester mein daala jaata hai?",
+            "options": [
+              "Primary treatment ka effluent",
+              "Activated sludge",
+              "Primary sludge",
+              "Tairta hua debris"
+            ]
           }
         },
         {
@@ -4595,21 +4617,14 @@
           "reviewed": true,
           "subject": "Biology",
           "chapter": "Biodiversity and Conservation",
-          "prompt": "Booklet F1 · Question 29",
+          "prompt": "Which of the following regions of the globe exhibits the highest species diversity?",
           "options": [
-            "",
-            "",
-            "",
-            ""
+            "Himalayas",
+            "Amazon forests",
+            "Western Ghats of India",
+            "Madagascar"
           ],
           "expectedOption": 2,
-          "questionCrop": [
-            4,
-            52.2,
-            83.52,
-            305.28,
-            189.0
-          ],
           "originalSolution": {
             "expectedOptionId": "2",
             "steps": {
@@ -4624,6 +4639,15 @@
                 "Amazon forests, option 2 choose karo."
               ]
             }
+          },
+          "hinglishQuestion": {
+            "prompt": "In regions mein sabse zyada species diversity kahaan milti hai?",
+            "options": [
+              "Himalayas",
+              "Amazon forests",
+              "India ke Western Ghats",
+              "Madagascar"
+            ]
           }
         },
         {
