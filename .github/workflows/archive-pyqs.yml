@@ -23,7 +23,10 @@ jobs:
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
           name: pyq-${{ matrix.year }}
-          path: data/mirror-years/
+          path: |
+            data/mirror-years/${{ matrix.year }}.json.gz
+            data/mirror-years/${{ matrix.year }}.svg
+          if-no-files-found: error
   publish:
     needs: import
     if: ${{ !cancelled() }}
