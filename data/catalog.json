@@ -2369,6 +2369,883 @@
       "solutionKind": "guided"
     },
     {
+      "id": "jee-2025-04-03-1-domestic-347577546",
+      "officialId": "347577546",
+      "officialAnswer": "14",
+      "answer": 14,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Permutations and Combinations",
+      "prompt": "Question 21",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577546.png",
+      "alt": "Original JEE Main Mathematics question 21",
+      "sourcePrompt": true,
+      "steps": {
+        "en": [
+          "Choose the first six digits. The first digit has 9 choices, and the next five each have 10 choices.",
+          "For each prefix, the last digit must have the same parity as the prefix's digit sum. Exactly 5 digits have the required parity.",
+          "The count is 9 × 10⁵ × 5 = 4,500,000. In m·n·10ⁿ, choosing n = 5 gives m = 9. A smaller n would require m > 9, and n ≥ 6 gives too large a count.",
+          "Therefore m + n = 14."
+        ],
+        "hi": [
+          "Pehle chhe digits select karo. Pehle digit ke 9 choices hain aur agle paanch digits ke 10 choices each hain.",
+          "Har prefix ke liye last digit ki parity prefix ke digit sum jaisi honi chahiye. Us parity ke 5 digits milte hain.",
+          "Count 9 × 10⁵ × 5 = 4,500,000 hai. m·n·10ⁿ mein n = 5 se m = 9 milta hai. Chhote n ke liye m > 9 chahiye aur n ≥ 6 par count zyada ho jata hai.",
+          "Isliye m + n = 14."
+        ]
+      }
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577547",
+      "officialId": "347577547",
+      "officialAnswer": "183",
+      "answer": 183,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Probability",
+      "prompt": "Question 22",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577547.png",
+      "alt": "Original JEE Main Mathematics question 22",
+      "sourcePrompt": true,
+      "steps": {
+        "en": [
+          "Count arrangements before CDBEA in dictionary order: 2·4! + 2·3! + 1·2! + 1·1! = 63. Hence its rank is 64.",
+          "The probability of rank n is 2ⁿ⁻¹ P(W₁). The sum across 5! = 120 words is P(W₁)(2¹²⁰ − 1) = 1.",
+          "P(CDBEA) = 2⁶³/(2¹²⁰ − 1), so α + β = 63 + 120 = 183."
+        ],
+        "hi": [
+          "Dictionary order mein CDBEA se pehle 2·4! + 2·3! + 1·2! + 1·1! = 63 words hain. Iska rank 64 hai.",
+          "Rank n ki probability 2ⁿ⁻¹ P(W₁) hai. Total 5! = 120 words ki probabilities jodne par P(W₁)(2¹²⁰ − 1) = 1 milta hai.",
+          "P(CDBEA) = 2⁶³/(2¹²⁰ − 1). Isliye α + β = 63 + 120 = 183."
+        ]
+      }
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577548",
+      "officialId": "347577548",
+      "officialAnswer": "120",
+      "answer": 120,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Conic Sections",
+      "prompt": "Question 23",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577548.png",
+      "alt": "Original JEE Main Mathematics question 23",
+      "sourcePrompt": true,
+      "steps": {
+        "en": [
+          "At P(4, 2√3), the hyperbola gives 16/a² − 12/b² = 1. Write t = 16 − a² > 0. Then b²/a² = 12/t.",
+          "On the right branch, the focal distances are 4e − a and 4e + a. Their product is 16e² − a² = t + 192/t because e² = 1 + b²/a².",
+          "Solve t + 192/t = 32. The roots are 8 and 24, and t = 24 is impossible because 0 < t < 16. Thus a² = 8 and b² = 12.",
+          "The conjugate axis has length p = 2b and the latus rectum has length q = 2b²/a. Hence p² + q² = 48 + 72 = 120."
+        ],
+        "hi": [
+          "P(4, 2√3) ko hyperbola mein rakho: 16/a² − 12/b² = 1. t = 16 − a² > 0 lene par b²/a² = 12/t.",
+          "Right branch par focal distances 4e − a aur 4e + a hain. e² = 1 + b²/a² use karne par product 16e² − a² = t + 192/t milta hai.",
+          "t + 192/t = 32 se t = 8 ya 24 milta hai. 0 < t < 16 hai, isliye t = 8. Tab a² = 8 aur b² = 12.",
+          "p = 2b aur q = 2b²/a. Isliye p² + q² = 48 + 72 = 120."
+        ]
+      }
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577549",
+      "officialId": "347577549",
+      "officialAnswer": "5",
+      "answer": 5,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Vector Algebra",
+      "prompt": "Question 24",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577549.png",
+      "alt": "Original JEE Main Mathematics question 24",
+      "sourcePrompt": true,
+      "steps": {
+        "en": [
+          "Since (b − a) × d = 0, the unit vector d is ±(2, 1, −2)/3.",
+          "Perpendicularity gives λ + μ = 0. With μ = −λ, c·d = ±λ = 1, so λ² = μ² = 1 and λμ = −1.",
+          "Expand the squared norm: |3λd + μc|² = 9λ²|d|² + μ²|c|² + 6λμ(d·c) = 9 + 2 − 6 = 5."
+        ],
+        "hi": [
+          "(b − a) × d = 0 hai, isliye unit vector d = ±(2, 1, −2)/3.",
+          "Perpendicularity se λ + μ = 0. μ = −λ rakhne par c·d = ±λ = 1, toh λ² = μ² = 1 aur λμ = −1.",
+          "Squared norm expand karo: |3λd + μc|² = 9λ²|d|² + μ²|c|² + 6λμ(d·c) = 9 + 2 − 6 = 5."
+        ]
+      }
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577550",
+      "officialId": "347577550",
+      "officialAnswer": "12",
+      "answer": 12,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Applications of Integrals",
+      "prompt": "Question 25",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577550.png",
+      "alt": "Original JEE Main Mathematics question 25",
+      "sourcePrompt": true,
+      "steps": {
+        "en": [
+          "For x < 0, the maximum is −x because x|x − 2| ≤ 0. For x > 0, compare |x − 2| with 1. The two functions switch at x = 1 and x = 3.",
+          "On [−2,0], [0,1], [1,3] and [3,4], respectively, integrate −x, 2x − x², x and x² − 2x.",
+          "The four areas are 2, 2/3, 4 and 16/3. Their sum is 12 square units."
+        ],
+        "hi": [
+          "x < 0 par maximum −x hai kyunki x|x − 2| ≤ 0. x > 0 par |x − 2| aur 1 compare karo. Function x = 1 aur x = 3 par switch hota hai.",
+          "[−2,0], [0,1], [1,3] aur [3,4] par respectively −x, 2x − x², x aur x² − 2x integrate karo.",
+          "Areas 2, 2/3, 4 aur 16/3 hain. Total 12 square units hai."
+        ]
+      }
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577571",
+      "officialId": "347577571",
+      "officialAnswer": "8",
+      "answer": 8,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 46",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577571.png",
+      "alt": "Original JEE Main Physics question 46",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577572",
+      "officialId": "347577572",
+      "officialAnswer": "48",
+      "answer": 48,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 47",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577572.png",
+      "alt": "Original JEE Main Physics question 47",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577573",
+      "officialId": "347577573",
+      "officialAnswer": "1",
+      "answer": 1,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 48",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577573.png",
+      "alt": "Original JEE Main Physics question 48",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577574",
+      "officialId": "347577574",
+      "officialAnswer": "5",
+      "answer": 5,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 49",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577574.png",
+      "alt": "Original JEE Main Physics question 49",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577575",
+      "officialId": "347577575",
+      "officialAnswer": "24",
+      "answer": 24,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 50",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577575.png",
+      "alt": "Original JEE Main Physics question 50",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577596",
+      "officialId": "347577596",
+      "officialAnswer": "25",
+      "answer": 25,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 71",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577596.png",
+      "alt": "Original JEE Main Chemistry question 71",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577597",
+      "officialId": "347577597",
+      "officialAnswer": "2",
+      "answer": 2,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 72",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577597.png",
+      "alt": "Original JEE Main Chemistry question 72",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577598",
+      "officialId": "347577598",
+      "officialAnswer": "6",
+      "answer": 6,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 73",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577598.png",
+      "alt": "Original JEE Main Chemistry question 73",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577599",
+      "officialId": "347577599",
+      "officialAnswer": "80",
+      "answer": 80,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 74",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577599.png",
+      "alt": "Original JEE Main Chemistry question 74",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577600",
+      "officialId": "347577600",
+      "officialAnswer": "109",
+      "answer": 109,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 75",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577600.png",
+      "alt": "Original JEE Main Chemistry question 75",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577554",
+      "officialId": "347577554",
+      "officialAnswer": "3475771885",
+      "answer": 2,
+      "optionIds": [
+        "3475771883",
+        "3475771884",
+        "3475771885",
+        "3475771886"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 29",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577554.png",
+      "alt": "Original JEE Main Physics question 29",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2025-04-03-1-domestic-347577554-0.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577554-1.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577554-2.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577554-3.png"
+      ]
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577555",
+      "officialId": "347577555",
+      "officialAnswer": "3475771890",
+      "answer": 3,
+      "optionIds": [
+        "3475771887",
+        "3475771888",
+        "3475771889",
+        "3475771890"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 30",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577555.png",
+      "alt": "Original JEE Main Physics question 30",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2025-04-03-1-domestic-347577555-0.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577555-1.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577555-2.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577555-3.png"
+      ]
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577556",
+      "officialId": "347577556",
+      "officialAnswer": "3475771894",
+      "answer": 3,
+      "optionIds": [
+        "3475771891",
+        "3475771892",
+        "3475771893",
+        "3475771894"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 31",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577556.png",
+      "alt": "Original JEE Main Physics question 31",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2025-04-03-1-domestic-347577556-0.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577556-1.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577556-2.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577556-3.png"
+      ]
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577560",
+      "officialId": "347577560",
+      "officialAnswer": "3475771908",
+      "answer": 1,
+      "optionIds": [
+        "3475771907",
+        "3475771908",
+        "3475771909",
+        "3475771910"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 35",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577560.png",
+      "alt": "Original JEE Main Physics question 35",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2025-04-03-1-domestic-347577560-0.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577560-1.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577560-2.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577560-3.png"
+      ]
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577561",
+      "officialId": "347577561",
+      "officialAnswer": "3475771914",
+      "answer": 3,
+      "optionIds": [
+        "3475771911",
+        "3475771912",
+        "3475771913",
+        "3475771914"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 36",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577561.png",
+      "alt": "Original JEE Main Physics question 36",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2025-04-03-1-domestic-347577561-0.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577561-1.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577561-2.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577561-3.png"
+      ]
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577570",
+      "officialId": "347577570",
+      "officialAnswer": "3475771950",
+      "answer": 3,
+      "optionIds": [
+        "3475771947",
+        "3475771948",
+        "3475771949",
+        "3475771950"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 45",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577570.png",
+      "alt": "Original JEE Main Physics question 45",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2025-04-03-1-domestic-347577570-0.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577570-1.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577570-2.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577570-3.png"
+      ]
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577584",
+      "officialId": "347577584",
+      "officialAnswer": "3475771989",
+      "answer": 1,
+      "optionIds": [
+        "3475771988",
+        "3475771989",
+        "3475771990",
+        "3475771991"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 59",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577584.png",
+      "alt": "Original JEE Main Chemistry question 59",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2025-04-03-1-domestic-347577584-0.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577584-1.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577584-2.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577584-3.png"
+      ]
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577589",
+      "officialId": "347577589",
+      "officialAnswer": "3475772011",
+      "answer": 3,
+      "optionIds": [
+        "3475772008",
+        "3475772009",
+        "3475772010",
+        "3475772011"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 64",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577589.png",
+      "alt": "Original JEE Main Chemistry question 64",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2025-04-03-1-domestic-347577589-0.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577589-1.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577589-2.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577589-3.png"
+      ]
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577590",
+      "officialId": "347577590",
+      "officialAnswer": "3475772014",
+      "answer": 2,
+      "optionIds": [
+        "3475772012",
+        "3475772013",
+        "3475772014",
+        "3475772015"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 65",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577590.png",
+      "alt": "Original JEE Main Chemistry question 65",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2025-04-03-1-domestic-347577590-0.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577590-1.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577590-2.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577590-3.png"
+      ]
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577591",
+      "officialId": "347577591",
+      "officialAnswer": "3475772019",
+      "answer": 3,
+      "optionIds": [
+        "3475772016",
+        "3475772017",
+        "3475772018",
+        "3475772019"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 66",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577591.png",
+      "alt": "Original JEE Main Chemistry question 66",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2025-04-03-1-domestic-347577591-0.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577591-1.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577591-2.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577591-3.png"
+      ]
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577594",
+      "officialId": "347577594",
+      "officialAnswer": "3475772028",
+      "answer": 0,
+      "optionIds": [
+        "3475772028",
+        "3475772029",
+        "3475772030",
+        "3475772031"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 69",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577594.png",
+      "alt": "Original JEE Main Chemistry question 69",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2025-04-03-1-domestic-347577594-0.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577594-1.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577594-2.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577594-3.png"
+      ]
+    },
+    {
+      "id": "jee-2025-04-03-1-domestic-347577595",
+      "officialId": "347577595",
+      "officialAnswer": "3475772033",
+      "answer": 1,
+      "optionIds": [
+        "3475772032",
+        "3475772033",
+        "3475772034",
+        "3475772035"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2025,
+      "shift": "3 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/202611201343557125.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2025/04/2025041892.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 70",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2025-04-03-1-domestic-347577595.png",
+      "alt": "Original JEE Main Chemistry question 70",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2025-04-03-1-domestic-347577595-0.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577595-1.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577595-2.png",
+        "/paper-assets/jee-2025-04-03-1-domestic-347577595-3.png"
+      ]
+    },
+    {
       "id": "neet-2020-09-13-f1-1",
       "officialId": "1",
       "officialAnswer": "3",
@@ -12499,6 +13376,633 @@
       "solutionKind": "guided"
     },
     {
+      "id": "jee-2026-04-05-1-domestic-695278321",
+      "officialId": "695278321",
+      "officialAnswer": "72",
+      "answer": 72,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 21",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278321.png",
+      "alt": "Original JEE Main Mathematics question 21",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278323",
+      "officialId": "695278323",
+      "officialAnswer": "21",
+      "answer": 21,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 23",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278323.png",
+      "alt": "Original JEE Main Mathematics question 23",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278324",
+      "officialId": "695278324",
+      "officialAnswer": "2048",
+      "answer": 2048,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 24",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278324.png",
+      "alt": "Original JEE Main Mathematics question 24",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278346",
+      "officialId": "695278346",
+      "officialAnswer": "2",
+      "answer": 2,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 46",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278346.png",
+      "alt": "Original JEE Main Physics question 46",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278348",
+      "officialId": "695278348",
+      "officialAnswer": "349",
+      "answer": 349,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 48",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278348.png",
+      "alt": "Original JEE Main Physics question 48",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278349",
+      "officialId": "695278349",
+      "officialAnswer": "12",
+      "answer": 12,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 49",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278349.png",
+      "alt": "Original JEE Main Physics question 49",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278371",
+      "officialId": "695278371",
+      "officialAnswer": "4",
+      "answer": 4,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 71",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278371.png",
+      "alt": "Original JEE Main Chemistry question 71",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278373",
+      "officialId": "695278373",
+      "officialAnswer": "175",
+      "answer": 175,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 73",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278373.png",
+      "alt": "Original JEE Main Chemistry question 73",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278374",
+      "officialId": "695278374",
+      "officialAnswer": "230",
+      "answer": 230,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 74",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278374.png",
+      "alt": "Original JEE Main Chemistry question 74",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278329",
+      "officialId": "695278329",
+      "officialAnswer": "6952781118",
+      "answer": 0,
+      "optionIds": [
+        "6952781118",
+        "6952781119",
+        "6952781120",
+        "6952781121"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 29",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278329.png",
+      "alt": "Original JEE Main Physics question 29",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-05-1-domestic-695278329-0.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278329-1.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278329-2.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278329-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278330",
+      "officialId": "695278330",
+      "officialAnswer": "6952781122",
+      "answer": 0,
+      "optionIds": [
+        "6952781122",
+        "6952781123",
+        "6952781124",
+        "6952781125"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 30",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278330.png",
+      "alt": "Original JEE Main Physics question 30",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-05-1-domestic-695278330-0.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278330-1.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278330-2.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278330-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278334",
+      "officialId": "695278334",
+      "officialAnswer": "6952781138",
+      "answer": 0,
+      "optionIds": [
+        "6952781138",
+        "6952781139",
+        "6952781140",
+        "6952781141"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 34",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278334.png",
+      "alt": "Original JEE Main Physics question 34",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-05-1-domestic-695278334-0.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278334-1.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278334-2.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278334-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278338",
+      "officialId": "695278338",
+      "officialAnswer": "6952781155",
+      "answer": 1,
+      "optionIds": [
+        "6952781154",
+        "6952781155",
+        "6952781156",
+        "6952781157"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 38",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278338.png",
+      "alt": "Original JEE Main Physics question 38",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-05-1-domestic-695278338-0.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278338-1.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278338-2.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278338-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278343",
+      "officialId": "695278343",
+      "officialAnswer": "6952781175",
+      "answer": 1,
+      "optionIds": [
+        "6952781174",
+        "6952781175",
+        "6952781176",
+        "6952781177"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 43",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278343.png",
+      "alt": "Original JEE Main Physics question 43",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-05-1-domestic-695278343-0.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278343-1.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278343-2.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278343-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278345",
+      "officialId": "695278345",
+      "officialAnswer": "6952781184",
+      "answer": 2,
+      "optionIds": [
+        "6952781182",
+        "6952781183",
+        "6952781184",
+        "6952781185"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 45",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278345.png",
+      "alt": "Original JEE Main Physics question 45",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-05-1-domestic-695278345-0.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278345-1.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278345-2.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278345-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278365",
+      "officialId": "695278365",
+      "officialAnswer": "6952781248",
+      "answer": 1,
+      "optionIds": [
+        "6952781247",
+        "6952781248",
+        "6952781249",
+        "6952781250"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 65",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278365.png",
+      "alt": "Original JEE Main Chemistry question 65",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-05-1-domestic-695278365-0.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278365-1.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278365-2.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278365-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278366",
+      "officialId": "695278366",
+      "officialAnswer": "6952781251",
+      "answer": 0,
+      "optionIds": [
+        "6952781251",
+        "6952781252",
+        "6952781253",
+        "6952781254"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 66",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278366.png",
+      "alt": "Original JEE Main Chemistry question 66",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-05-1-domestic-695278366-0.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278366-1.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278366-2.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278366-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278368",
+      "officialId": "695278368",
+      "officialAnswer": "6952781261",
+      "answer": 2,
+      "optionIds": [
+        "6952781259",
+        "6952781260",
+        "6952781261",
+        "6952781262"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 68",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278368.png",
+      "alt": "Original JEE Main Chemistry question 68",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-05-1-domestic-695278368-0.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278368-1.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278368-2.png",
+        "/paper-assets/jee-2026-04-05-1-domestic-695278368-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278322",
+      "officialId": "695278322",
+      "officialAnswer": "126",
+      "answer": 126,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 22",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278322.png",
+      "alt": "Original JEE Main Mathematics question 22",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278347",
+      "officialId": "695278347",
+      "officialAnswer": "13",
+      "answer": 13,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 47",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278347.png",
+      "alt": "Original JEE Main Physics question 47",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-05-1-domestic-695278375",
+      "officialId": "695278375",
+      "officialAnswer": "46",
+      "answer": 46,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "5 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409828731207.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 75",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-05-1-domestic-695278375.png",
+      "alt": "Original JEE Main Chemistry question 75",
+      "sourcePrompt": true
+    },
+    {
       "id": "jee-2026-04-02-1-domestic-6911211",
       "officialId": "6911211",
       "officialAnswer": "6911213",
@@ -15242,6 +16746,624 @@
       "solutionKind": "guided"
     },
     {
+      "id": "jee-2026-04-02-1-domestic-69112121",
+      "officialId": "69112121",
+      "officialAnswer": "4",
+      "answer": 4,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 21",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112121.png",
+      "alt": "Original JEE Main Mathematics question 21",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112122",
+      "officialId": "69112122",
+      "officialAnswer": "91",
+      "answer": 91,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 22",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112122.png",
+      "alt": "Original JEE Main Mathematics question 22",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112123",
+      "officialId": "69112123",
+      "officialAnswer": "81",
+      "answer": 81,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 23",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112123.png",
+      "alt": "Original JEE Main Mathematics question 23",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112124",
+      "officialId": "69112124",
+      "officialAnswer": "8",
+      "answer": 8,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 24",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112124.png",
+      "alt": "Original JEE Main Mathematics question 24",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112125",
+      "officialId": "69112125",
+      "officialAnswer": "192",
+      "answer": 192,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 25",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112125.png",
+      "alt": "Original JEE Main Mathematics question 25",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112146",
+      "officialId": "69112146",
+      "officialAnswer": "36",
+      "answer": 36,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 46",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112146.png",
+      "alt": "Original JEE Main Physics question 46",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112147",
+      "officialId": "69112147",
+      "officialAnswer": "120",
+      "answer": 120,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 47",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112147.png",
+      "alt": "Original JEE Main Physics question 47",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112148",
+      "officialId": "69112148",
+      "officialAnswer": "171",
+      "answer": 171,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 48",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112148.png",
+      "alt": "Original JEE Main Physics question 48",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112149",
+      "officialId": "69112149",
+      "officialAnswer": "3",
+      "answer": 3,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 49",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112149.png",
+      "alt": "Original JEE Main Physics question 49",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112150",
+      "officialId": "69112150",
+      "officialAnswer": "387",
+      "answer": 387,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 50",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112150.png",
+      "alt": "Original JEE Main Physics question 50",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112171",
+      "officialId": "69112171",
+      "officialAnswer": "33",
+      "answer": 33,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 71",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112171.png",
+      "alt": "Original JEE Main Chemistry question 71",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112172",
+      "officialId": "69112172",
+      "officialAnswer": "14",
+      "answer": 14,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 72",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112172.png",
+      "alt": "Original JEE Main Chemistry question 72",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112173",
+      "officialId": "69112173",
+      "officialAnswer": "17",
+      "answer": 17,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 73",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112173.png",
+      "alt": "Original JEE Main Chemistry question 73",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112174",
+      "officialId": "69112174",
+      "officialAnswer": "41",
+      "answer": 41,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 74",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112174.png",
+      "alt": "Original JEE Main Chemistry question 74",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112175",
+      "officialId": "69112175",
+      "officialAnswer": "727",
+      "answer": 727,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 75",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112175.png",
+      "alt": "Original JEE Main Chemistry question 75",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112132",
+      "officialId": "69112132",
+      "officialAnswer": "691121111",
+      "answer": 1,
+      "optionIds": [
+        "691121110",
+        "691121111",
+        "691121112",
+        "691121113"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 32",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112132.png",
+      "alt": "Original JEE Main Physics question 32",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-02-1-domestic-69112132-0.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112132-1.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112132-2.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112132-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112136",
+      "officialId": "69112136",
+      "officialAnswer": "691121127",
+      "answer": 1,
+      "optionIds": [
+        "691121126",
+        "691121127",
+        "691121128",
+        "691121129"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 36",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112136.png",
+      "alt": "Original JEE Main Physics question 36",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-02-1-domestic-69112136-0.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112136-1.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112136-2.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112136-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112137",
+      "officialId": "69112137",
+      "officialAnswer": "691121131",
+      "answer": 1,
+      "optionIds": [
+        "691121130",
+        "691121131",
+        "691121132",
+        "691121133"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 37",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112137.png",
+      "alt": "Original JEE Main Physics question 37",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-02-1-domestic-69112137-0.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112137-1.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112137-2.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112137-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112139",
+      "officialId": "69112139",
+      "officialAnswer": "691121138",
+      "answer": 0,
+      "optionIds": [
+        "691121138",
+        "691121139",
+        "691121140",
+        "691121141"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 39",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112139.png",
+      "alt": "Original JEE Main Physics question 39",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-02-1-domestic-69112139-0.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112139-1.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112139-2.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112139-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112141",
+      "officialId": "69112141",
+      "officialAnswer": "691121146",
+      "answer": 0,
+      "optionIds": [
+        "691121146",
+        "691121147",
+        "691121148",
+        "691121149"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 41",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112141.png",
+      "alt": "Original JEE Main Physics question 41",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-02-1-domestic-69112141-0.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112141-1.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112141-2.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112141-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112166",
+      "officialId": "69112166",
+      "officialAnswer": "691121234",
+      "answer": 3,
+      "optionIds": [
+        "691121231",
+        "691121232",
+        "691121233",
+        "691121234"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 66",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112166.png",
+      "alt": "Original JEE Main Chemistry question 66",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-02-1-domestic-69112166-0.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112166-1.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112166-2.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112166-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-02-1-domestic-69112168",
+      "officialId": "69112168",
+      "officialAnswer": "691121239",
+      "answer": 0,
+      "optionIds": [
+        "691121239",
+        "691121240",
+        "691121241",
+        "691121242"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "2 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604092096865379.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 68",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-02-1-domestic-69112168.png",
+      "alt": "Original JEE Main Chemistry question 68",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-02-1-domestic-69112168-0.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112168-1.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112168-2.png",
+        "/paper-assets/jee-2026-04-02-1-domestic-69112168-3.png"
+      ]
+    },
+    {
       "id": "jee-2026-04-04-1-domestic-695278226",
       "officialId": "695278226",
       "officialAnswer": "695278766",
@@ -17720,6 +19842,780 @@
         ]
       },
       "solutionKind": "guided"
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278246",
+      "officialId": "695278246",
+      "officialAnswer": "9",
+      "answer": 9,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 21",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278246.png",
+      "alt": "Original JEE Main Mathematics question 21",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278247",
+      "officialId": "695278247",
+      "officialAnswer": "3",
+      "answer": 3,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 22",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278247.png",
+      "alt": "Original JEE Main Mathematics question 22",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278248",
+      "officialId": "695278248",
+      "officialAnswer": "2",
+      "answer": 2,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 23",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278248.png",
+      "alt": "Original JEE Main Mathematics question 23",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278249",
+      "officialId": "695278249",
+      "officialAnswer": "3",
+      "answer": 3,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 24",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278249.png",
+      "alt": "Original JEE Main Mathematics question 24",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278250",
+      "officialId": "695278250",
+      "officialAnswer": "3",
+      "answer": 3,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Mathematics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 25",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278250.png",
+      "alt": "Original JEE Main Mathematics question 25",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278271",
+      "officialId": "695278271",
+      "officialAnswer": "35",
+      "answer": 35,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 46",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278271.png",
+      "alt": "Original JEE Main Physics question 46",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278272",
+      "officialId": "695278272",
+      "officialAnswer": "264",
+      "answer": 264,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 47",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278272.png",
+      "alt": "Original JEE Main Physics question 47",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278273",
+      "officialId": "695278273",
+      "officialAnswer": "44",
+      "answer": 44,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 48",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278273.png",
+      "alt": "Original JEE Main Physics question 48",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278274",
+      "officialId": "695278274",
+      "officialAnswer": "200",
+      "answer": 200,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 49",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278274.png",
+      "alt": "Original JEE Main Physics question 49",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278275",
+      "officialId": "695278275",
+      "officialAnswer": "100",
+      "answer": 100,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 50",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278275.png",
+      "alt": "Original JEE Main Physics question 50",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278296",
+      "officialId": "695278296",
+      "officialAnswer": "6",
+      "answer": 6,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 71",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278296.png",
+      "alt": "Original JEE Main Chemistry question 71",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278297",
+      "officialId": "695278297",
+      "officialAnswer": "78",
+      "answer": 78,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 72",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278297.png",
+      "alt": "Original JEE Main Chemistry question 72",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278298",
+      "officialId": "695278298",
+      "officialAnswer": "5",
+      "answer": 5,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 73",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278298.png",
+      "alt": "Original JEE Main Chemistry question 73",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278299",
+      "officialId": "695278299",
+      "officialAnswer": "756",
+      "answer": 756,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 74",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278299.png",
+      "alt": "Original JEE Main Chemistry question 74",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278300",
+      "officialId": "695278300",
+      "officialAnswer": "5",
+      "answer": 5,
+      "optionIds": [],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 75",
+      "options": [],
+      "responseType": "integer",
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278300.png",
+      "alt": "Original JEE Main Chemistry question 75",
+      "sourcePrompt": true
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278257",
+      "officialId": "695278257",
+      "officialAnswer": "695278875",
+      "answer": 0,
+      "optionIds": [
+        "695278875",
+        "695278876",
+        "695278877",
+        "695278878"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 32",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278257.png",
+      "alt": "Original JEE Main Physics question 32",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-04-1-domestic-695278257-0.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278257-1.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278257-2.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278257-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278263",
+      "officialId": "695278263",
+      "officialAnswer": "695278899",
+      "answer": 0,
+      "optionIds": [
+        "695278899",
+        "695278900",
+        "695278901",
+        "695278902"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 38",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278263.png",
+      "alt": "Original JEE Main Physics question 38",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-04-1-domestic-695278263-0.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278263-1.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278263-2.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278263-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278264",
+      "officialId": "695278264",
+      "officialAnswer": "695278904",
+      "answer": 1,
+      "optionIds": [
+        "695278903",
+        "695278904",
+        "695278905",
+        "695278906"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 39",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278264.png",
+      "alt": "Original JEE Main Physics question 39",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-04-1-domestic-695278264-0.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278264-1.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278264-2.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278264-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278267",
+      "officialId": "695278267",
+      "officialAnswer": "695278915",
+      "answer": 0,
+      "optionIds": [
+        "695278915",
+        "695278916",
+        "695278917",
+        "695278918"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 42",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278267.png",
+      "alt": "Original JEE Main Physics question 42",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-04-1-domestic-695278267-0.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278267-1.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278267-2.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278267-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278268",
+      "officialId": "695278268",
+      "officialAnswer": "695278920",
+      "answer": 1,
+      "optionIds": [
+        "695278919",
+        "695278920",
+        "695278921",
+        "695278922"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 43",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278268.png",
+      "alt": "Original JEE Main Physics question 43",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-04-1-domestic-695278268-0.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278268-1.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278268-2.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278268-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278270",
+      "officialId": "695278270",
+      "officialAnswer": "695278927",
+      "answer": 0,
+      "optionIds": [
+        "695278927",
+        "695278928",
+        "695278929",
+        "695278930"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Physics",
+      "chapter": "Chapter pending",
+      "prompt": "Question 45",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278270.png",
+      "alt": "Original JEE Main Physics question 45",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-04-1-domestic-695278270-0.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278270-1.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278270-2.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278270-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278289",
+      "officialId": "695278289",
+      "officialAnswer": "695278991",
+      "answer": 3,
+      "optionIds": [
+        "695278988",
+        "695278989",
+        "695278990",
+        "695278991"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 64",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278289.png",
+      "alt": "Original JEE Main Chemistry question 64",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-04-1-domestic-695278289-0.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278289-1.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278289-2.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278289-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278291",
+      "officialId": "695278291",
+      "officialAnswer": "695278996",
+      "answer": 0,
+      "optionIds": [
+        "695278996",
+        "695278997",
+        "695278998",
+        "695278999"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 66",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278291.png",
+      "alt": "Original JEE Main Chemistry question 66",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-04-1-domestic-695278291-0.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278291-1.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278291-2.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278291-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278292",
+      "officialId": "695278292",
+      "officialAnswer": "6952781001",
+      "answer": 1,
+      "optionIds": [
+        "6952781000",
+        "6952781001",
+        "6952781002",
+        "6952781003"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 67",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278292.png",
+      "alt": "Original JEE Main Chemistry question 67",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-04-1-domestic-695278292-0.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278292-1.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278292-2.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278292-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278293",
+      "officialId": "695278293",
+      "officialAnswer": "6952781007",
+      "answer": 3,
+      "optionIds": [
+        "6952781004",
+        "6952781005",
+        "6952781006",
+        "6952781007"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 68",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278293.png",
+      "alt": "Original JEE Main Chemistry question 68",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-04-1-domestic-695278293-0.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278293-1.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278293-2.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278293-3.png"
+      ]
+    },
+    {
+      "id": "jee-2026-04-04-1-domestic-695278295",
+      "officialId": "695278295",
+      "officialAnswer": "6952781015",
+      "answer": 3,
+      "optionIds": [
+        "6952781012",
+        "6952781013",
+        "6952781014",
+        "6952781015"
+      ],
+      "exams": [
+        "JEE Main"
+      ],
+      "year": 2026,
+      "shift": "4 Apr · Shift 1 · Domestic",
+      "sourceUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/202604091916616339.pdf",
+      "keyUrl": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260420409057044.pdf",
+      "permissionEvidence": "Site owner confirmed permission to republish official papers from the NTA website on 28 November 2026.",
+      "subject": "Chemistry",
+      "chapter": "Chapter pending",
+      "prompt": "Question 70",
+      "options": [
+        "",
+        "",
+        "",
+        ""
+      ],
+      "diagram": "/paper-assets/jee-2026-04-04-1-domestic-695278295.png",
+      "alt": "Original JEE Main Chemistry question 70",
+      "sourcePrompt": true,
+      "optionAlts": [],
+      "optionDiagrams": [
+        "/paper-assets/jee-2026-04-04-1-domestic-695278295-0.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278295-1.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278295-2.png",
+        "/paper-assets/jee-2026-04-04-1-domestic-695278295-3.png"
+      ]
     },
     {
       "id": "jee-2026-04-06-1-domestic-6952782136",
@@ -21343,14 +24239,14 @@
   ],
   "queue": [
     {
-      "paper": "Question Papers",
+      "paper": "12 B Tech 3rd Apr 2025 Shift 2 Domestic View",
       "reason": "Official paper found; final-key mapping and chapter review required before publication",
-      "url": "https://jeemain.nta.nic.in/question-papers-2025/"
+      "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/2026112014447862.pdf"
     },
     {
-      "paper": "B Tech 2nd Apr 2026 Shift 2",
+      "paper": "14 B Tech 2nd Apr 2025 Shift 1 Domestic View",
       "reason": "Official paper found; final-key mapping and chapter review required before publication",
-      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409481957146.pdf"
+      "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/2026112046597796.pdf"
     },
     {
       "paper": "B Tech 4th Apr 2026 Shift 2",
@@ -21358,9 +24254,9 @@
       "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409432593766.pdf"
     },
     {
-      "paper": "B Tech 5th Apr 2026 Shift 2",
+      "paper": "B Tech 2nd Apr 2026 Shift 2",
       "reason": "Official paper found; final-key mapping and chapter review required before publication",
-      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409829414602.pdf"
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409481957146.pdf"
     },
     {
       "paper": "B Tech 6th Apr 2026 Shift 2",
@@ -21368,9 +24264,19 @@
       "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409725707538.pdf"
     },
     {
+      "paper": "B Tech 5th Apr 2026 Shift 2",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409829414602.pdf"
+    },
+    {
       "paper": "B Tech 8th Apr 2026 Shift 2",
       "reason": "Official paper found; final-key mapping and chapter review required before publication",
       "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/04/20260409932754345.pdf"
+    },
+    {
+      "paper": "10 B Tech 4th Apr 2025 Shift 2 Domestic View",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201015393057.pdf"
     },
     {
       "paper": "2 B Tech 28th Jan 2025 Shift 1 View",
@@ -21378,14 +24284,24 @@
       "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201173848642.pdf"
     },
     {
-      "paper": "3 B Tech 23rd Jan 2025 Shift 2 View",
+      "paper": "9 B Tech 7th Apr 2025 Shift 1 Domestic View",
       "reason": "Official paper found; final-key mapping and chapter review required before publication",
-      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/20261120569639672.pdf"
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201193130010.pdf"
     },
     {
       "paper": "4 B Tech 2nd Apr 2025 Shift 2 Domestic View",
       "reason": "Official paper found; final-key mapping and chapter review required before publication",
       "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201861541815.pdf"
+    },
+    {
+      "paper": "11 B Tech 4th Apr 2025 Shift 1 Domestic View",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/2026112022376238.pdf"
+    },
+    {
+      "paper": "3 B Tech 23rd Jan 2025 Shift 2 View",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/20261120569639672.pdf"
     },
     {
       "paper": "7 B Tech 8th Apr 2025 Shift 2 Domestic View",
@@ -21398,31 +24314,6 @@
       "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/20261120998443382.pdf"
     },
     {
-      "paper": "9 B Tech 7th Apr 2025 Shift 1 Domestic View",
-      "reason": "Official paper found; final-key mapping and chapter review required before publication",
-      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201193130010.pdf"
-    },
-    {
-      "paper": "10 B Tech 4th Apr 2025 Shift 2 Domestic View",
-      "reason": "Official paper found; final-key mapping and chapter review required before publication",
-      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/202611201015393057.pdf"
-    },
-    {
-      "paper": "11 B Tech 4th Apr 2025 Shift 1 Domestic View",
-      "reason": "Official paper found; final-key mapping and chapter review required before publication",
-      "url": "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/11/2026112022376238.pdf"
-    },
-    {
-      "paper": "12 B Tech 3rd Apr 2025 Shift 2 Domestic View",
-      "reason": "Official paper found; final-key mapping and chapter review required before publication",
-      "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/2026112014447862.pdf"
-    },
-    {
-      "paper": "14 B Tech 2nd Apr 2025 Shift 1 Domestic View",
-      "reason": "Official paper found; final-key mapping and chapter review required before publication",
-      "url": "https://cdnbbsr.s3waas.gov.in/s388a839f2f6f1427879fc33ee4acf4f66/uploads/2026/11/2026112046597796.pdf"
-    },
-    {
       "paper": "Question Papers",
       "reason": "Official paper found; final-key mapping and chapter review required before publication",
       "url": "https://jeemain.nta.nic.in/2026/"
@@ -21433,120 +24324,273 @@
       "url": "https://jeemain.nta.nic.in/documents/"
     },
     {
+      "paper": "Question Papers",
+      "reason": "Official paper found; final-key mapping and chapter review required before publication",
+      "url": "https://jeemain.nta.nic.in/question-papers-2025/"
+    },
+    {
       "paper": "jee-2025-04-03-1-domestic",
       "reason": "Official key marks question dropped for 347577562"
     },
     {
       "paper": "jee-2025-04-03-1-domestic",
-      "reason": "Diagram or extraction requires review for 347577554"
+      "reason": "Worked solution requires review for 347577571"
     },
     {
       "paper": "jee-2025-04-03-1-domestic",
-      "reason": "Diagram or extraction requires review for 347577555"
+      "reason": "Worked solution requires review for 347577572"
     },
     {
       "paper": "jee-2025-04-03-1-domestic",
-      "reason": "Diagram or extraction requires review for 347577556"
+      "reason": "Worked solution requires review for 347577573"
     },
     {
       "paper": "jee-2025-04-03-1-domestic",
-      "reason": "Diagram or extraction requires review for 347577560"
+      "reason": "Worked solution requires review for 347577574"
     },
     {
       "paper": "jee-2025-04-03-1-domestic",
-      "reason": "Diagram or extraction requires review for 347577561"
+      "reason": "Worked solution requires review for 347577575"
     },
     {
       "paper": "jee-2025-04-03-1-domestic",
-      "reason": "Diagram or extraction requires review for 347577570"
+      "reason": "Worked solution requires review for 347577596"
     },
     {
       "paper": "jee-2025-04-03-1-domestic",
-      "reason": "Diagram or extraction requires review for 347577584"
+      "reason": "Worked solution requires review for 347577597"
     },
     {
       "paper": "jee-2025-04-03-1-domestic",
-      "reason": "Diagram or extraction requires review for 347577589"
+      "reason": "Worked solution requires review for 347577598"
     },
     {
       "paper": "jee-2025-04-03-1-domestic",
-      "reason": "Diagram or extraction requires review for 347577590"
+      "reason": "Worked solution requires review for 347577599"
     },
     {
       "paper": "jee-2025-04-03-1-domestic",
-      "reason": "Diagram or extraction requires review for 347577591"
+      "reason": "Worked solution requires review for 347577600"
     },
     {
       "paper": "jee-2025-04-03-1-domestic",
-      "reason": "Diagram or extraction requires review for 347577594"
+      "reason": "Worked solution requires review for 347577554"
     },
     {
       "paper": "jee-2025-04-03-1-domestic",
-      "reason": "Diagram or extraction requires review for 347577595"
+      "reason": "Worked solution requires review for 347577555"
+    },
+    {
+      "paper": "jee-2025-04-03-1-domestic",
+      "reason": "Worked solution requires review for 347577556"
+    },
+    {
+      "paper": "jee-2025-04-03-1-domestic",
+      "reason": "Worked solution requires review for 347577560"
+    },
+    {
+      "paper": "jee-2025-04-03-1-domestic",
+      "reason": "Worked solution requires review for 347577561"
+    },
+    {
+      "paper": "jee-2025-04-03-1-domestic",
+      "reason": "Worked solution requires review for 347577570"
+    },
+    {
+      "paper": "jee-2025-04-03-1-domestic",
+      "reason": "Worked solution requires review for 347577584"
+    },
+    {
+      "paper": "jee-2025-04-03-1-domestic",
+      "reason": "Worked solution requires review for 347577589"
+    },
+    {
+      "paper": "jee-2025-04-03-1-domestic",
+      "reason": "Worked solution requires review for 347577590"
+    },
+    {
+      "paper": "jee-2025-04-03-1-domestic",
+      "reason": "Worked solution requires review for 347577591"
+    },
+    {
+      "paper": "jee-2025-04-03-1-domestic",
+      "reason": "Worked solution requires review for 347577594"
+    },
+    {
+      "paper": "jee-2025-04-03-1-domestic",
+      "reason": "Worked solution requires review for 347577595"
     },
     {
       "paper": "jee-2026-04-05-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278329"
+      "reason": "Worked solution requires review for 695278321"
     },
     {
       "paper": "jee-2026-04-05-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278330"
+      "reason": "Worked solution requires review for 695278323"
     },
     {
       "paper": "jee-2026-04-05-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278334"
+      "reason": "Worked solution requires review for 695278324"
     },
     {
       "paper": "jee-2026-04-05-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278338"
+      "reason": "Worked solution requires review for 695278346"
     },
     {
       "paper": "jee-2026-04-05-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278343"
+      "reason": "Worked solution requires review for 695278348"
     },
     {
       "paper": "jee-2026-04-05-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278345"
+      "reason": "Worked solution requires review for 695278349"
     },
     {
       "paper": "jee-2026-04-05-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278365"
+      "reason": "Worked solution requires review for 695278371"
     },
     {
       "paper": "jee-2026-04-05-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278366"
+      "reason": "Worked solution requires review for 695278373"
     },
     {
       "paper": "jee-2026-04-05-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278368"
+      "reason": "Worked solution requires review for 695278374"
+    },
+    {
+      "paper": "jee-2026-04-05-1-domestic",
+      "reason": "Worked solution requires review for 695278329"
+    },
+    {
+      "paper": "jee-2026-04-05-1-domestic",
+      "reason": "Worked solution requires review for 695278330"
+    },
+    {
+      "paper": "jee-2026-04-05-1-domestic",
+      "reason": "Worked solution requires review for 695278334"
+    },
+    {
+      "paper": "jee-2026-04-05-1-domestic",
+      "reason": "Worked solution requires review for 695278338"
+    },
+    {
+      "paper": "jee-2026-04-05-1-domestic",
+      "reason": "Worked solution requires review for 695278343"
+    },
+    {
+      "paper": "jee-2026-04-05-1-domestic",
+      "reason": "Worked solution requires review for 695278345"
+    },
+    {
+      "paper": "jee-2026-04-05-1-domestic",
+      "reason": "Worked solution requires review for 695278365"
+    },
+    {
+      "paper": "jee-2026-04-05-1-domestic",
+      "reason": "Worked solution requires review for 695278366"
+    },
+    {
+      "paper": "jee-2026-04-05-1-domestic",
+      "reason": "Worked solution requires review for 695278368"
+    },
+    {
+      "paper": "jee-2026-04-05-1-domestic",
+      "reason": "Worked solution requires review for 695278322"
+    },
+    {
+      "paper": "jee-2026-04-05-1-domestic",
+      "reason": "Worked solution requires review for 695278347"
+    },
+    {
+      "paper": "jee-2026-04-05-1-domestic",
+      "reason": "Worked solution requires review for 695278375"
     },
     {
       "paper": "jee-2026-04-02-1-domestic",
-      "reason": "Diagram or extraction requires review for 69112132"
+      "reason": "Worked solution requires review for 69112121"
     },
     {
       "paper": "jee-2026-04-02-1-domestic",
-      "reason": "Diagram or extraction requires review for 69112136"
+      "reason": "Worked solution requires review for 69112122"
     },
     {
       "paper": "jee-2026-04-02-1-domestic",
-      "reason": "Diagram or extraction requires review for 69112137"
+      "reason": "Worked solution requires review for 69112123"
     },
     {
       "paper": "jee-2026-04-02-1-domestic",
-      "reason": "Diagram or extraction requires review for 69112139"
+      "reason": "Worked solution requires review for 69112124"
     },
     {
       "paper": "jee-2026-04-02-1-domestic",
-      "reason": "Diagram or extraction requires review for 69112141"
+      "reason": "Worked solution requires review for 69112125"
     },
     {
       "paper": "jee-2026-04-02-1-domestic",
-      "reason": "Diagram or extraction requires review for 69112166"
+      "reason": "Worked solution requires review for 69112146"
     },
     {
       "paper": "jee-2026-04-02-1-domestic",
-      "reason": "Diagram or extraction requires review for 69112168"
+      "reason": "Worked solution requires review for 69112147"
+    },
+    {
+      "paper": "jee-2026-04-02-1-domestic",
+      "reason": "Worked solution requires review for 69112148"
+    },
+    {
+      "paper": "jee-2026-04-02-1-domestic",
+      "reason": "Worked solution requires review for 69112149"
+    },
+    {
+      "paper": "jee-2026-04-02-1-domestic",
+      "reason": "Worked solution requires review for 69112150"
+    },
+    {
+      "paper": "jee-2026-04-02-1-domestic",
+      "reason": "Worked solution requires review for 69112171"
+    },
+    {
+      "paper": "jee-2026-04-02-1-domestic",
+      "reason": "Worked solution requires review for 69112172"
+    },
+    {
+      "paper": "jee-2026-04-02-1-domestic",
+      "reason": "Worked solution requires review for 69112173"
+    },
+    {
+      "paper": "jee-2026-04-02-1-domestic",
+      "reason": "Worked solution requires review for 69112174"
+    },
+    {
+      "paper": "jee-2026-04-02-1-domestic",
+      "reason": "Worked solution requires review for 69112175"
+    },
+    {
+      "paper": "jee-2026-04-02-1-domestic",
+      "reason": "Worked solution requires review for 69112132"
+    },
+    {
+      "paper": "jee-2026-04-02-1-domestic",
+      "reason": "Worked solution requires review for 69112136"
+    },
+    {
+      "paper": "jee-2026-04-02-1-domestic",
+      "reason": "Worked solution requires review for 69112137"
+    },
+    {
+      "paper": "jee-2026-04-02-1-domestic",
+      "reason": "Worked solution requires review for 69112139"
+    },
+    {
+      "paper": "jee-2026-04-02-1-domestic",
+      "reason": "Worked solution requires review for 69112141"
+    },
+    {
+      "paper": "jee-2026-04-02-1-domestic",
+      "reason": "Worked solution requires review for 69112166"
+    },
+    {
+      "paper": "jee-2026-04-02-1-domestic",
+      "reason": "Worked solution requires review for 69112168"
     },
     {
       "paper": "jee-2026-04-04-1-domestic",
@@ -21554,51 +24598,111 @@
     },
     {
       "paper": "jee-2026-04-04-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278257"
+      "reason": "Worked solution requires review for 695278246"
     },
     {
       "paper": "jee-2026-04-04-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278263"
+      "reason": "Worked solution requires review for 695278247"
     },
     {
       "paper": "jee-2026-04-04-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278264"
+      "reason": "Worked solution requires review for 695278248"
     },
     {
       "paper": "jee-2026-04-04-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278267"
+      "reason": "Worked solution requires review for 695278249"
     },
     {
       "paper": "jee-2026-04-04-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278268"
+      "reason": "Worked solution requires review for 695278250"
     },
     {
       "paper": "jee-2026-04-04-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278270"
+      "reason": "Worked solution requires review for 695278271"
     },
     {
       "paper": "jee-2026-04-04-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278289"
+      "reason": "Worked solution requires review for 695278272"
     },
     {
       "paper": "jee-2026-04-04-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278291"
+      "reason": "Worked solution requires review for 695278273"
     },
     {
       "paper": "jee-2026-04-04-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278292"
+      "reason": "Worked solution requires review for 695278274"
     },
     {
       "paper": "jee-2026-04-04-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278293"
+      "reason": "Worked solution requires review for 695278275"
     },
     {
       "paper": "jee-2026-04-04-1-domestic",
-      "reason": "Diagram or extraction requires review for 695278295"
+      "reason": "Worked solution requires review for 695278296"
+    },
+    {
+      "paper": "jee-2026-04-04-1-domestic",
+      "reason": "Worked solution requires review for 695278297"
+    },
+    {
+      "paper": "jee-2026-04-04-1-domestic",
+      "reason": "Worked solution requires review for 695278298"
+    },
+    {
+      "paper": "jee-2026-04-04-1-domestic",
+      "reason": "Worked solution requires review for 695278299"
+    },
+    {
+      "paper": "jee-2026-04-04-1-domestic",
+      "reason": "Worked solution requires review for 695278300"
+    },
+    {
+      "paper": "jee-2026-04-04-1-domestic",
+      "reason": "Worked solution requires review for 695278257"
+    },
+    {
+      "paper": "jee-2026-04-04-1-domestic",
+      "reason": "Worked solution requires review for 695278263"
+    },
+    {
+      "paper": "jee-2026-04-04-1-domestic",
+      "reason": "Worked solution requires review for 695278264"
+    },
+    {
+      "paper": "jee-2026-04-04-1-domestic",
+      "reason": "Worked solution requires review for 695278267"
+    },
+    {
+      "paper": "jee-2026-04-04-1-domestic",
+      "reason": "Worked solution requires review for 695278268"
+    },
+    {
+      "paper": "jee-2026-04-04-1-domestic",
+      "reason": "Worked solution requires review for 695278270"
+    },
+    {
+      "paper": "jee-2026-04-04-1-domestic",
+      "reason": "Worked solution requires review for 695278289"
+    },
+    {
+      "paper": "jee-2026-04-04-1-domestic",
+      "reason": "Worked solution requires review for 695278291"
+    },
+    {
+      "paper": "jee-2026-04-04-1-domestic",
+      "reason": "Worked solution requires review for 695278292"
+    },
+    {
+      "paper": "jee-2026-04-04-1-domestic",
+      "reason": "Worked solution requires review for 695278293"
+    },
+    {
+      "paper": "jee-2026-04-04-1-domestic",
+      "reason": "Worked solution requires review for 695278295"
     }
   ],
   "stats": {
-    "mapped": 493,
+    "mapped": 550,
     "matched": 5,
     "republishable": 0,
     "translationReview": 0,

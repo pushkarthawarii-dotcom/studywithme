@@ -130,8 +130,8 @@ def numeric_answers(document, key_document, paper):
         kinds.setdefault(header[2], set()).add(numeric)
     answers = {}
     for line in final_key_section(key_document, paper).splitlines():
-        for cell in re.split(r' {2,}', line.strip()):
-            match = re.fullmatch(r'(\d{7,})\s+(-?\d{1,6})', cell)
+        for column in re.split(r' {10,}',line.strip()):
+            match = re.fullmatch(r'(\d{7,})\s+(-?\d{1,6})',column)
             if match and kinds.get(match[1]) == {True}:
                 answers.setdefault(match[1], set()).add(int(match[2]))
     return {qid: values.pop() for qid, values in answers.items() if len(values) == 1}
@@ -302,6 +302,9 @@ def read_solution(entry, question, paper, review, stats):
             review.append({'paper':paper['id'], 'reason':'Original explanation requires review for '+question['officialId']})
     record = entry.get('solution') or {}
     if not original and not record:
+        if entry.get('answerOnly'):
+            review.append({'paper':paper['id'],'reason':'Worked solution requires review for '+question['officialId']})
+            return
         add_guided_solution(question, stats)
         return
     if (entry.get('questionCrop') or entry.get('sourcePrompt')) and not record:

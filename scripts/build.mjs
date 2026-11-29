@@ -75,7 +75,7 @@ for(const file of glyphSources){
 }
 if(glyphPaths.size)writeFileSync('dist/mirror-math.svg','<svg xmlns="http://www.w3.org/2000/svg"><defs>'+
   [...glyphPaths].map(([id,path])=>`<path id="${id}" d="${path}"/>`).join('')+'</defs></svg>');
-const original = originalLessons(slug,catalog.questions);
+const original = originalLessons(slug,catalog.questions.filter(q=>q.chapter!=='Chapter pending'));
 const originalByPath = new Map();
 mkdirSync('dist/original',{recursive:true});
 for(const {id,exam,subject,chapter,questions:items} of original){
@@ -102,12 +102,24 @@ function countPaperQuestions(items){
 }
 countPaperQuestions(mirror.questions);
 countPaperQuestions(catalog.questions);
-const coveragePapers=[...new Map(mirror.coverage.map(paper=>[paper.url,paper])).values()].map(paper=>({
+const coverageByUrl=new Map();
+for(const paper of mirror.coverage){
+  if(!paper.expected&&coverageByUrl.get(paper.url)?.expected)continue;
+  coverageByUrl.set(paper.url,paper);
+}
+const coveragePapers=[...coverageByUrl.values()].map(paper=>({
   ...paper,...(mirrorCounts.get(paper.url)||{published:0,worked:0})
 })).sort((a,b)=>a.year-b.year||a.exam.localeCompare(b.exam)||a.shift.localeCompare(b.shift));
+const officialCoverage=sources.papers.map(paper=>({
+  exam:paper.exam,year:paper.year,shift:paper.shift,url:paper.paperUrl,
+  expected:paper.format==='neet-booklet-2020'?180:75,
+  ...(mirrorCounts.get(paper.paperUrl)||{published:0,worked:0})
+}));
 writeFileSync('dist/pyq-coverage.json',JSON.stringify({
   papers:coveragePapers,
+  officialPapers:officialCoverage,
   published:mirror.questions.length,
+  totalPublished:mirror.questions.length+catalog.questions.length,
 }));
 mkdirSync('dist/question-details',{recursive:true});
 for(const [name,details] of paperDetails){
@@ -137,7 +149,7 @@ page('/performance','Performance', '<h1>Performance</h1><div id="performance"></
 page('/flashcards','Quick revision notes','<h1>Quick revision notes</h1><p>Chapter-wise formulas and essential concepts for JEE and NEET.</p><div id="flashcards"></div>');
 page('/planner','Study planner','<h1>Study planner</h1><div id="planner"></div>',{index:false});
 page('/coverage','PYQ coverage',`<h1>PYQ coverage</h1><p>${catalog.questions.length+mirror.questions.length} previous-year questions available in practice.</p><div class="table-scroll"><table><thead><tr><th>Exam</th><th>Year</th><th>Sitting</th><th>Questions</th><th>Worked solutions</th></tr></thead><tbody>${[
-  ...sources.papers.map(paper=>({...paper,...(mirrorCounts.get(paper.paperUrl)||{published:0,worked:0})})),
+  ...officialCoverage,
   ...coveragePapers,
 ].map(paper=>`<tr><td>${esc(paper.exam)}</td><td>${paper.year}</td><td>${esc(paper.shift)}</td><td>${paper.published?`<a href="/practice?${esc(new URLSearchParams({exam:paper.exam,year:paper.year,shift:paper.shift}))}">${paper.published} questions</a>`:'Pending'}${paper.expected?' / '+paper.expected:''}</td><td>${paper.worked}</td></tr>`).join('')}</tbody></table></div>`);
 const chapters=new Map();

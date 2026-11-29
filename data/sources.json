@@ -2607,22 +2607,1047 @@
             "3475772026",
             "3475772027"
           ]
+        },
+        {
+          "id": "347577546",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Permutations and Combinations",
+          "prompt": "Question 21",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            13,
+            44.333,
+            774.547,
+            454.723,
+            803.047
+          ],
+          "promptAlt": "Original JEE Main Mathematics question 21",
+          "responseType": "integer",
+          "expectedNumericAnswer": 14,
+          "originalSolution": {
+            "expectedOptionId": "14",
+            "steps": {
+              "en": ["Choose the first six digits. The first digit has 9 choices, and the next five each have 10 choices.", "For each prefix, the last digit must have the same parity as the prefix's digit sum. Exactly 5 digits have the required parity.", "The count is 9 × 10⁵ × 5 = 4,500,000. In m·n·10ⁿ, choosing n = 5 gives m = 9. A smaller n would require m > 9, and n ≥ 6 gives too large a count.", "Therefore m + n = 14."],
+              "hi": ["Pehle chhe digits select karo. Pehle digit ke 9 choices hain aur agle paanch digits ke 10 choices each hain.", "Har prefix ke liye last digit ki parity prefix ke digit sum jaisi honi chahiye. Us parity ke 5 digits milte hain.", "Count 9 × 10⁵ × 5 = 4,500,000 hai. m·n·10ⁿ mein n = 5 se m = 9 milta hai. Chhote n ke liye m > 9 chahiye aur n ≥ 6 par count zyada ho jata hai.", "Isliye m + n = 14."]
+            }
+          }
+        },
+        {
+          "id": "347577547",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Probability",
+          "prompt": "Question 22",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            14,
+            44.333,
+            360.358,
+            521.854,
+            437.623
+          ],
+          "promptAlt": "Original JEE Main Mathematics question 22",
+          "responseType": "integer",
+          "expectedNumericAnswer": 183,
+          "originalSolution": {
+            "expectedOptionId": "183",
+            "steps": {
+              "en": ["Count arrangements before CDBEA in dictionary order: 2·4! + 2·3! + 1·2! + 1·1! = 63. Hence its rank is 64.", "The probability of rank n is 2ⁿ⁻¹ P(W₁). The sum across 5! = 120 words is P(W₁)(2¹²⁰ − 1) = 1.", "P(CDBEA) = 2⁶³/(2¹²⁰ − 1), so α + β = 63 + 120 = 183."],
+              "hi": ["Dictionary order mein CDBEA se pehle 2·4! + 2·3! + 1·2! + 1·1! = 63 words hain. Iska rank 64 hai.", "Rank n ki probability 2ⁿ⁻¹ P(W₁) hai. Total 5! = 120 words ki probabilities jodne par P(W₁)(2¹²⁰ − 1) = 1 milta hai.", "P(CDBEA) = 2⁶³/(2¹²⁰ − 1). Isliye α + β = 63 + 120 = 183."]
+            }
+          }
+        },
+        {
+          "id": "347577548",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Conic Sections",
+          "prompt": "Question 23",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            15,
+            44.333,
+            43.066,
+            561.12,
+            113.364
+          ],
+          "promptAlt": "Original JEE Main Mathematics question 23",
+          "responseType": "integer",
+          "expectedNumericAnswer": 120,
+          "originalSolution": {
+            "expectedOptionId": "120",
+            "steps": {
+              "en": ["At P(4, 2√3), the hyperbola gives 16/a² − 12/b² = 1. Write t = 16 − a² > 0. Then b²/a² = 12/t.", "On the right branch, the focal distances are 4e − a and 4e + a. Their product is 16e² − a² = t + 192/t because e² = 1 + b²/a².", "Solve t + 192/t = 32. The roots are 8 and 24, and t = 24 is impossible because 0 < t < 16. Thus a² = 8 and b² = 12.", "The conjugate axis has length p = 2b and the latus rectum has length q = 2b²/a. Hence p² + q² = 48 + 72 = 120."],
+              "hi": ["P(4, 2√3) ko hyperbola mein rakho: 16/a² − 12/b² = 1. t = 16 − a² > 0 lene par b²/a² = 12/t.", "Right branch par focal distances 4e − a aur 4e + a hain. e² = 1 + b²/a² use karne par product 16e² − a² = t + 192/t milta hai.", "t + 192/t = 32 se t = 8 ya 24 milta hai. 0 < t < 16 hai, isliye t = 8. Tab a² = 8 aur b² = 12.", "p = 2b aur q = 2b²/a. Isliye p² + q² = 48 + 72 = 120."]
+            }
+          }
+        },
+        {
+          "id": "347577549",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Vector Algebra",
+          "prompt": "Question 24",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            15,
+            44.333,
+            476.888,
+            533.254,
+            519.954
+          ],
+          "promptAlt": "Original JEE Main Mathematics question 24",
+          "responseType": "integer",
+          "expectedNumericAnswer": 5,
+          "originalSolution": {
+            "expectedOptionId": "5",
+            "steps": {
+              "en": ["Since (b − a) × d = 0, the unit vector d is ±(2, 1, −2)/3.", "Perpendicularity gives λ + μ = 0. With μ = −λ, c·d = ±λ = 1, so λ² = μ² = 1 and λμ = −1.", "Expand the squared norm: |3λd + μc|² = 9λ²|d|² + μ²|c|² + 6λμ(d·c) = 9 + 2 − 6 = 5."],
+              "hi": ["(b − a) × d = 0 hai, isliye unit vector d = ±(2, 1, −2)/3.", "Perpendicularity se λ + μ = 0. μ = −λ rakhne par c·d = ±λ = 1, toh λ² = μ² = 1 aur λμ = −1.", "Squared norm expand karo: |3λd + μc|² = 9λ²|d|² + μ²|c|² + 6λμ(d·c) = 9 + 2 − 6 = 5."]
+            }
+          }
+        },
+        {
+          "id": "347577550",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Applications of Integrals",
+          "prompt": "Question 25",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            16,
+            44.333,
+            90.565,
+            474.989,
+            119.698
+          ],
+          "promptAlt": "Original JEE Main Mathematics question 25",
+          "responseType": "integer",
+          "expectedNumericAnswer": 12,
+          "originalSolution": {
+            "expectedOptionId": "12",
+            "steps": {
+              "en": ["For x < 0, the maximum is −x because x|x − 2| ≤ 0. For x > 0, compare |x − 2| with 1. The two functions switch at x = 1 and x = 3.", "On [−2,0], [0,1], [1,3] and [3,4], respectively, integrate −x, 2x − x², x and x² − 2x.", "The four areas are 2, 2/3, 4 and 16/3. Their sum is 12 square units."],
+              "hi": ["x < 0 par maximum −x hai kyunki x|x − 2| ≤ 0. x > 0 par |x − 2| aur 1 compare karo. Function x = 1 aur x = 3 par switch hota hai.", "[−2,0], [0,1], [1,3] aur [3,4] par respectively −x, 2x − x², x aur x² − 2x integrate karo.", "Areas 2, 2/3, 4 aur 16/3 hain. Total 12 square units hai."]
+            }
+          }
+        },
+        {
+          "id": "347577571",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 46",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            36,
+            44.333,
+            518.055,
+            539.587,
+            576.32
+          ],
+          "promptAlt": "Original JEE Main Physics question 46",
+          "responseType": "integer",
+          "expectedNumericAnswer": 8,
+          "answerOnly": true
+        },
+        {
+          "id": "347577572",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 47",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            37,
+            44.333,
+            160.23,
+            497.155,
+            188.729
+          ],
+          "promptAlt": "Original JEE Main Physics question 47",
+          "responseType": "integer",
+          "expectedNumericAnswer": 48,
+          "answerOnly": true
+        },
+        {
+          "id": "347577573",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 48",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            37,
+            44.333,
+            519.954,
+            525.021,
+            683.35
+          ],
+          "promptAlt": "Original JEE Main Physics question 48",
+          "responseType": "integer",
+          "expectedNumericAnswer": 1,
+          "answerOnly": true
+        },
+        {
+          "id": "347577574",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 49",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            38,
+            44.333,
+            377.456,
+            515.521,
+            523.753
+          ],
+          "promptAlt": "Original JEE Main Physics question 49",
+          "responseType": "integer",
+          "expectedNumericAnswer": 5,
+          "answerOnly": true
+        },
+        {
+          "id": "347577575",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 50",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            39,
+            44.333,
+            333.128,
+            539.587,
+            376.193
+          ],
+          "promptAlt": "Original JEE Main Physics question 50",
+          "responseType": "integer",
+          "expectedNumericAnswer": 24,
+          "answerOnly": true
+        },
+        {
+          "id": "347577596",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 71",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            58,
+            44.333,
+            388.226,
+            424.323,
+            566.188
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 71",
+          "responseType": "integer",
+          "expectedNumericAnswer": 25,
+          "answerOnly": true
+        },
+        {
+          "id": "347577597",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 72",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            59,
+            44.333,
+            359.723,
+            523.754,
+            416.721
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 72",
+          "responseType": "integer",
+          "expectedNumericAnswer": 2,
+          "answerOnly": true
+        },
+        {
+          "id": "347577598",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 73",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            60,
+            44.333,
+            29.134,
+            415.457,
+            182.397
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 73",
+          "responseType": "integer",
+          "expectedNumericAnswer": 6,
+          "answerOnly": true
+        },
+        {
+          "id": "347577599",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 74",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            60,
+            44.333,
+            644.715,
+            495.255,
+            706.78
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 74",
+          "responseType": "integer",
+          "expectedNumericAnswer": 80,
+          "answerOnly": true
+        },
+        {
+          "id": "347577600",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 75",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            61,
+            44.333,
+            290.059,
+            422.423,
+            473.087
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 75",
+          "responseType": "integer",
+          "expectedNumericAnswer": 109,
+          "answerOnly": true
+        },
+        {
+          "id": "347577554",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 29",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            19,
+            44.333,
+            215.328,
+            526.288,
+            245.727
+          ],
+          "promptAlt": "Original JEE Main Physics question 29",
+          "optionCrops": [
+            [
+              19,
+              100.698,
+              262.827,
+              199.496,
+              362.891
+            ],
+            [
+              19,
+              100.698,
+              380.624,
+              196.962,
+              477.522
+            ],
+            [
+              19,
+              100.698,
+              495.254,
+              200.762,
+              595.318
+            ],
+            [
+              19,
+              100.698,
+              613.051,
+              198.862,
+              709.315
+            ]
+          ],
+          "expectedOptionIds": [
+            "3475771883",
+            "3475771884",
+            "3475771885",
+            "3475771886"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "347577555",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 30",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            21,
+            44.333,
+            29.134,
+            492.722,
+            491.456
+          ],
+          "promptAlt": "Original JEE Main Physics question 30",
+          "optionCrops": [
+            [
+              21,
+              100.698,
+              508.554,
+              186.196,
+              522.487
+            ],
+            [
+              21,
+              100.698,
+              540.221,
+              186.829,
+              554.154
+            ],
+            [
+              21,
+              100.698,
+              571.886,
+              170.363,
+              585.186
+            ],
+            [
+              21,
+              100.698,
+              602.919,
+              186.829,
+              616.852
+            ]
+          ],
+          "expectedOptionIds": [
+            "3475771887",
+            "3475771888",
+            "3475771889",
+            "3475771890"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "347577556",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 31",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            23,
+            44.333,
+            29.134,
+            535.154,
+            164.03
+          ],
+          "promptAlt": "Original JEE Main Physics question 31",
+          "optionCrops": [
+            [
+              23,
+              100.698,
+              181.129,
+              151.997,
+              196.328
+            ],
+            [
+              23,
+              100.698,
+              214.061,
+              145.03,
+              228.628
+            ],
+            [
+              23,
+              100.698,
+              246.362,
+              151.997,
+              261.561
+            ],
+            [
+              23,
+              100.698,
+              279.294,
+              145.664,
+              293.861
+            ]
+          ],
+          "expectedOptionIds": [
+            "3475771891",
+            "3475771892",
+            "3475771893",
+            "3475771894"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "347577560",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 35",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            26,
+            44.333,
+            29.134,
+            540.854,
+            286.894
+          ],
+          "promptAlt": "Original JEE Main Physics question 35",
+          "optionCrops": [
+            [
+              26,
+              100.698,
+              303.992,
+              269.161,
+              335.024
+            ],
+            [
+              26,
+              100.698,
+              352.759,
+              276.76,
+              383.158
+            ],
+            [
+              26,
+              100.698,
+              400.89,
+              282.46,
+              430.656
+            ],
+            [
+              26,
+              100.698,
+              448.389,
+              276.127,
+              477.522
+            ]
+          ],
+          "expectedOptionIds": [
+            "3475771907",
+            "3475771908",
+            "3475771909",
+            "3475771910"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "347577561",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 36",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            27,
+            44.333,
+            291.328,
+            537.687,
+            635.853
+          ],
+          "promptAlt": "Original JEE Main Physics question 36",
+          "optionCrops": [
+            [
+              27,
+              100.698,
+              652.952,
+              170.363,
+              666.252
+            ],
+            [
+              27,
+              100.698,
+              683.985,
+              170.363,
+              697.918
+            ],
+            [
+              27,
+              100.698,
+              715.65,
+              169.73,
+              728.95
+            ],
+            [
+              27,
+              100.698,
+              746.683,
+              170.996,
+              759.349
+            ]
+          ],
+          "expectedOptionIds": [
+            "3475771911",
+            "3475771912",
+            "3475771913",
+            "3475771914"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "347577570",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 45",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            35,
+            44.333,
+            177.328,
+            447.123,
+            311.591
+          ],
+          "promptAlt": "Original JEE Main Physics question 45",
+          "optionCrops": [
+            [
+              35,
+              100.698,
+              328.691,
+              319.193,
+              374.923
+            ],
+            [
+              35,
+              100.698,
+              392.657,
+              318.559,
+              433.823
+            ],
+            [
+              35,
+              100.698,
+              451.554,
+              320.459,
+              493.987
+            ],
+            [
+              35,
+              100.698,
+              511.719,
+              319.826,
+              553.518
+            ]
+          ],
+          "expectedOptionIds": [
+            "3475771947",
+            "3475771948",
+            "3475771949",
+            "3475771950"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "347577584",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 59",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            46,
+            44.333,
+            29.134,
+            374.291,
+            198.863
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 59",
+          "optionCrops": [
+            [
+              46,
+              100.698,
+              215.962,
+              212.795,
+              228.629
+            ],
+            [
+              46,
+              100.698,
+              246.36,
+              211.529,
+              259.026
+            ],
+            [
+              46,
+              100.698,
+              276.761,
+              211.529,
+              289.428
+            ],
+            [
+              46,
+              100.698,
+              307.159,
+              211.529,
+              319.825
+            ]
+          ],
+          "expectedOptionIds": [
+            "3475771988",
+            "3475771989",
+            "3475771990",
+            "3475771991"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "347577589",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 64",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            50,
+            44.333,
+            401.524,
+            424.323,
+            676.383
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 64",
+          "optionCrops": [
+            [
+              50,
+              100.698,
+              693.484,
+              177.963,
+              707.417
+            ],
+            [
+              50,
+              100.698,
+              725.149,
+              164.663,
+              738.448
+            ],
+            [
+              50,
+              100.698,
+              756.18,
+              165.93,
+              770.113
+            ],
+            [
+              51,
+              100.698,
+              29.767,
+              164.663,
+              43.067
+            ]
+          ],
+          "expectedOptionIds": [
+            "3475772008",
+            "3475772009",
+            "3475772010",
+            "3475772011"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "347577590",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 65",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            51,
+            44.333,
+            614.318,
+            414.19,
+            628.25
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 65",
+          "optionCrops": [
+            [
+              51,
+              100.698,
+              645.349,
+              153.264,
+              704.247
+            ],
+            [
+              51,
+              100.698,
+              721.984,
+              159.597,
+              787.849
+            ],
+            [
+              52,
+              100.698,
+              29.768,
+              142.497,
+              101.332
+            ],
+            [
+              52,
+              100.698,
+              119.062,
+              156.43,
+              181.128
+            ]
+          ],
+          "expectedOptionIds": [
+            "3475772012",
+            "3475772013",
+            "3475772014",
+            "3475772015"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "347577591",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 66",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            52,
+            44.333,
+            676.384,
+            419.89,
+            753.648
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 66",
+          "optionCrops": [
+            [
+              53,
+              100.698,
+              29.767,
+              295.76,
+              94.366
+            ],
+            [
+              53,
+              100.698,
+              112.099,
+              304.626,
+              173.531
+            ],
+            [
+              53,
+              100.698,
+              191.261,
+              333.759,
+              261.559
+            ],
+            [
+              53,
+              100.698,
+              279.292,
+              314.759,
+              347.057
+            ]
+          ],
+          "expectedOptionIds": [
+            "3475772016",
+            "3475772017",
+            "3475772018",
+            "3475772019"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "347577594",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 69",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            55,
+            44.333,
+            421.789,
+            319.826,
+            435.088
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 69",
+          "optionCrops": [
+            [
+              55,
+              100.698,
+              452.19,
+              277.394,
+              509.189
+            ],
+            [
+              55,
+              100.698,
+              526.92,
+              280.56,
+              585.185
+            ],
+            [
+              55,
+              100.698,
+              602.917,
+              314.126,
+              662.449
+            ],
+            [
+              55,
+              100.698,
+              680.182,
+              327.426,
+              755.547
+            ]
+          ],
+          "expectedOptionIds": [
+            "3475772028",
+            "3475772029",
+            "3475772030",
+            "3475772031"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "347577595",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 70",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            56,
+            44.333,
+            456.622,
+            366.058,
+            470.555
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 70",
+          "optionCrops": [
+            [
+              56,
+              100.698,
+              487.654,
+              177.963,
+              590.885
+            ],
+            [
+              56,
+              100.698,
+              608.617,
+              171.63,
+              703.615
+            ],
+            [
+              57,
+              100.698,
+              29.764,
+              176.696,
+              131.728
+            ],
+            [
+              57,
+              100.698,
+              149.464,
+              171.63,
+              244.461
+            ]
+          ],
+          "expectedOptionIds": [
+            "3475772032",
+            "3475772033",
+            "3475772034",
+            "3475772035"
+          ],
+          "answerOnly": true
         }
       ],
-      "deferredQuestions": {
-        "347577554": "Diagram or extraction requires review",
-        "347577555": "Diagram or extraction requires review",
-        "347577556": "Diagram or extraction requires review",
-        "347577560": "Diagram or extraction requires review",
-        "347577561": "Diagram or extraction requires review",
-        "347577570": "Diagram or extraction requires review",
-        "347577584": "Diagram or extraction requires review",
-        "347577589": "Diagram or extraction requires review",
-        "347577590": "Diagram or extraction requires review",
-        "347577591": "Diagram or extraction requires review",
-        "347577594": "Diagram or extraction requires review",
-        "347577595": "Diagram or extraction requires review"
-      }
+      "deferredQuestions": {}
     },
     {
       "id": "neet-2020-09-13-f1",
@@ -10004,19 +11029,780 @@
             "6952781269",
             "6952781270"
           ]
+        },
+        {
+          "id": "695278321",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 21",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            7,
+            43.875,
+            150.27,
+            398.73,
+            178.56
+          ],
+          "promptAlt": "Original JEE Main Mathematics question 21",
+          "responseType": "integer",
+          "expectedNumericAnswer": 72,
+          "answerOnly": true
+        },
+        {
+          "id": "695278323",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 23",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            7,
+            43.875,
+            500.82,
+            326.775,
+            554.94
+          ],
+          "promptAlt": "Original JEE Main Mathematics question 23",
+          "responseType": "integer",
+          "expectedNumericAnswer": 21,
+          "answerOnly": true
+        },
+        {
+          "id": "695278324",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 24",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            7,
+            43.875,
+            695.775,
+            365.52,
+            735.75
+          ],
+          "promptAlt": "Original JEE Main Mathematics question 24",
+          "responseType": "integer",
+          "expectedNumericAnswer": 2048,
+          "answerOnly": true
+        },
+        {
+          "id": "695278346",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 46",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            16,
+            43.875,
+            657.03,
+            388.275,
+            697.62
+          ],
+          "promptAlt": "Original JEE Main Physics question 46",
+          "responseType": "integer",
+          "expectedNumericAnswer": 2,
+          "answerOnly": true
+        },
+        {
+          "id": "695278348",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 48",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            17,
+            43.875,
+            252.976,
+            380.895,
+            316.936
+          ],
+          "promptAlt": "Original JEE Main Physics question 48",
+          "responseType": "integer",
+          "expectedNumericAnswer": 349,
+          "answerOnly": true
+        },
+        {
+          "id": "695278349",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 49",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            17,
+            43.875,
+            457.771,
+            395.655,
+            508.201
+          ],
+          "promptAlt": "Original JEE Main Physics question 49",
+          "responseType": "integer",
+          "expectedNumericAnswer": 12,
+          "answerOnly": true
+        },
+        {
+          "id": "695278371",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 71",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            27,
+            43.875,
+            708.69,
+            355.065,
+            756.66
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 71",
+          "responseType": "integer",
+          "expectedNumericAnswer": 4,
+          "answerOnly": true
+        },
+        {
+          "id": "695278373",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 73",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            28,
+            43.875,
+            299.715,
+            393.81,
+            373.515
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 73",
+          "responseType": "integer",
+          "expectedNumericAnswer": 175,
+          "answerOnly": true
+        },
+        {
+          "id": "695278374",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 74",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            28,
+            43.875,
+            514.35,
+            394.425,
+            695.16
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 74",
+          "responseType": "integer",
+          "expectedNumericAnswer": 230,
+          "answerOnly": true
+        },
+        {
+          "id": "695278329",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 29",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            9,
+            43.875,
+            518.04,
+            393.195,
+            741.285
+          ],
+          "promptAlt": "Original JEE Main Physics question 29",
+          "optionCrops": [
+            [
+              9,
+              97.995,
+              757.89,
+              115.215,
+              769.575
+            ],
+            [
+              9,
+              97.995,
+              786.795,
+              115.215,
+              798.48
+            ],
+            [
+              10,
+              98.61,
+              29.73,
+              115.83,
+              42.03
+            ],
+            [
+              10,
+              98.61,
+              59.25,
+              115.83,
+              71.55
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952781118",
+            "6952781119",
+            "6952781120",
+            "6952781121"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "695278330",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 30",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            10,
+            43.875,
+            130.59,
+            403.65,
+            299.1
+          ],
+          "promptAlt": "Original JEE Main Physics question 30",
+          "optionCrops": [
+            [
+              10,
+              98.61,
+              315.705,
+              107.835,
+              326.775
+            ],
+            [
+              10,
+              98.61,
+              343.995,
+              108.45,
+              355.065
+            ],
+            [
+              10,
+              98.61,
+              372.285,
+              115.215,
+              387.66
+            ],
+            [
+              10,
+              98.61,
+              404.88,
+              120.135,
+              419.64
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952781122",
+            "6952781123",
+            "6952781124",
+            "6952781125"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "695278334",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 34",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            12,
+            43.875,
+            29.115,
+            366.75,
+            181.635
+          ],
+          "promptAlt": "Original JEE Main Physics question 34",
+          "optionCrops": [
+            [
+              12,
+              98.61,
+              198.24,
+              268.965,
+              213.0
+            ],
+            [
+              12,
+              98.61,
+              230.22,
+              268.965,
+              244.98
+            ],
+            [
+              12,
+              98.61,
+              262.2,
+              268.965,
+              276.96
+            ],
+            [
+              12,
+              98.61,
+              294.18,
+              257.895,
+              308.94
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952781138",
+            "6952781139",
+            "6952781140",
+            "6952781141"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "695278338",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 38",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            13,
+            43.875,
+            473.145,
+            355.065,
+            650.265
+          ],
+          "promptAlt": "Original JEE Main Physics question 38",
+          "optionCrops": [
+            [
+              13,
+              98.61,
+              666.87,
+              121.98,
+              677.94
+            ],
+            [
+              13,
+              98.61,
+              695.16,
+              121.98,
+              706.23
+            ],
+            [
+              13,
+              98.61,
+              723.45,
+              115.83,
+              734.52
+            ],
+            [
+              13,
+              98.61,
+              751.74,
+              107.22,
+              762.81
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952781154",
+            "6952781155",
+            "6952781156",
+            "6952781157"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "695278343",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 43",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            15,
+            43.875,
+            182.865,
+            402.42,
+            428.865
+          ],
+          "promptAlt": "Original JEE Main Physics question 43",
+          "optionCrops": [
+            [
+              15,
+              98.61,
+              445.47,
+              113.37,
+              456.54
+            ],
+            [
+              15,
+              98.61,
+              473.76,
+              113.37,
+              484.83
+            ],
+            [
+              15,
+              98.61,
+              502.05,
+              113.37,
+              513.12
+            ],
+            [
+              15,
+              98.61,
+              530.34,
+              115.83,
+              541.41
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952781174",
+            "6952781175",
+            "6952781176",
+            "6952781177"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "695278345",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 45",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            16,
+            43.875,
+            116.445,
+            405.495,
+            267.735
+          ],
+          "promptAlt": "Original JEE Main Physics question 45",
+          "optionCrops": [
+            [
+              16,
+              98.61,
+              284.34,
+              188.4,
+              297.87
+            ],
+            [
+              16,
+              98.61,
+              315.09,
+              188.4,
+              328.62
+            ],
+            [
+              16,
+              98.61,
+              345.84,
+              188.4,
+              359.37
+            ],
+            [
+              16,
+              98.61,
+              376.59,
+              188.4,
+              390.12
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952781182",
+            "6952781183",
+            "6952781184",
+            "6952781185"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "695278365",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 65",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            24,
+            43.875,
+            158.88,
+            406.725,
+            354.45
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 65",
+          "optionCrops": [
+            [
+              24,
+              98.61,
+              371.055,
+              163.8,
+              385.815
+            ],
+            [
+              24,
+              98.61,
+              403.035,
+              161.955,
+              417.795
+            ],
+            [
+              24,
+              98.61,
+              435.015,
+              162.57,
+              449.775
+            ],
+            [
+              24,
+              98.61,
+              466.995,
+              163.185,
+              481.755
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952781247",
+            "6952781248",
+            "6952781249",
+            "6952781250"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "695278366",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 66",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            25,
+            43.875,
+            29.115,
+            301.56,
+            374.745
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 66",
+          "optionCrops": [
+            [
+              25,
+              98.61,
+              391.35,
+              165.03,
+              406.11
+            ],
+            [
+              25,
+              98.61,
+              423.33,
+              165.03,
+              438.09
+            ],
+            [
+              25,
+              98.61,
+              455.31,
+              165.645,
+              470.07
+            ],
+            [
+              25,
+              98.61,
+              487.29,
+              164.415,
+              502.05
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952781251",
+            "6952781252",
+            "6952781253",
+            "6952781254"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "695278368",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 68",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            26,
+            43.875,
+            168.105,
+            418.41,
+            444.855
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 68",
+          "optionCrops": [
+            [
+              26,
+              98.61,
+              461.46,
+              166.26,
+              476.22
+            ],
+            [
+              26,
+              98.61,
+              493.44,
+              165.03,
+              508.2
+            ],
+            [
+              26,
+              98.61,
+              525.42,
+              164.415,
+              540.18
+            ],
+            [
+              26,
+              98.61,
+              557.4,
+              165.03,
+              572.16
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952781259",
+            "6952781260",
+            "6952781261",
+            "6952781262"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "695278322",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 22",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            7,
+            43.875,
+            319.395,
+            404.88,
+            359.985
+          ],
+          "promptAlt": "Original JEE Main Mathematics question 22",
+          "responseType": "integer",
+          "expectedNumericAnswer": 126,
+          "answerOnly": true
+        },
+        {
+          "id": "695278347",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 47",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            17,
+            43.875,
+            55.561,
+            400.575,
+            112.141
+          ],
+          "promptAlt": "Original JEE Main Physics question 47",
+          "responseType": "integer",
+          "expectedNumericAnswer": 13,
+          "answerOnly": true
+        },
+        {
+          "id": "695278375",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 75",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            29,
+            43.875,
+            55.56,
+            400.575,
+            96.15
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 75",
+          "responseType": "integer",
+          "expectedNumericAnswer": 46,
+          "answerOnly": true
         }
       ],
-      "deferredQuestions": {
-        "695278329": "Diagram or extraction requires review",
-        "695278330": "Diagram or extraction requires review",
-        "695278334": "Diagram or extraction requires review",
-        "695278338": "Diagram or extraction requires review",
-        "695278343": "Diagram or extraction requires review",
-        "695278345": "Diagram or extraction requires review",
-        "695278365": "Diagram or extraction requires review",
-        "695278366": "Diagram or extraction requires review",
-        "695278368": "Diagram or extraction requires review"
-      }
+      "deferredQuestions": {}
     },
     {
       "id": "jee-2026-04-02-1-domestic",
@@ -13271,17 +15057,722 @@
             "691121249",
             "691121250"
           ]
+        },
+        {
+          "id": "69112121",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 21",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            8,
+            43.199,
+            160.206,
+            562.38,
+            227.823
+          ],
+          "promptAlt": "Original JEE Main Mathematics question 21",
+          "responseType": "integer",
+          "expectedNumericAnswer": 4,
+          "answerOnly": true
+        },
+        {
+          "id": "69112122",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 22",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            8,
+            43.199,
+            351.885,
+            388.34,
+            400.687
+          ],
+          "promptAlt": "Original JEE Main Mathematics question 22",
+          "responseType": "integer",
+          "expectedNumericAnswer": 91,
+          "answerOnly": true
+        },
+        {
+          "id": "69112123",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 23",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            8,
+            43.199,
+            524.75,
+            562.38,
+            573.551
+          ],
+          "promptAlt": "Original JEE Main Mathematics question 23",
+          "responseType": "integer",
+          "expectedNumericAnswer": 81,
+          "answerOnly": true
+        },
+        {
+          "id": "69112124",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 24",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            8,
+            43.199,
+            697.614,
+            562.38,
+            755.823
+          ],
+          "promptAlt": "Original JEE Main Mathematics question 24",
+          "responseType": "integer",
+          "expectedNumericAnswer": 8,
+          "answerOnly": true
+        },
+        {
+          "id": "69112125",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 25",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            9,
+            43.199,
+            99.057,
+            421.266,
+            147.859
+          ],
+          "promptAlt": "Original JEE Main Mathematics question 25",
+          "responseType": "integer",
+          "expectedNumericAnswer": 192,
+          "answerOnly": true
+        },
+        {
+          "id": "69112146",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 46",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            18,
+            43.199,
+            69.658,
+            562.38,
+            109.052
+          ],
+          "promptAlt": "Original JEE Main Physics question 46",
+          "responseType": "integer",
+          "expectedNumericAnswer": 36,
+          "answerOnly": true
+        },
+        {
+          "id": "69112147",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 47",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            18,
+            43.199,
+            233.115,
+            562.38,
+            286.621
+          ],
+          "promptAlt": "Original JEE Main Physics question 47",
+          "responseType": "integer",
+          "expectedNumericAnswer": 120,
+          "answerOnly": true
+        },
+        {
+          "id": "69112148",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 48",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            18,
+            43.199,
+            410.682,
+            563.556,
+            515.929
+          ],
+          "promptAlt": "Original JEE Main Physics question 48",
+          "responseType": "integer",
+          "expectedNumericAnswer": 171,
+          "answerOnly": true
+        },
+        {
+          "id": "69112149",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 49",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            18,
+            43.199,
+            639.992,
+            562.38,
+            721.72
+          ],
+          "promptAlt": "Original JEE Main Physics question 49",
+          "responseType": "integer",
+          "expectedNumericAnswer": 3,
+          "answerOnly": true
+        },
+        {
+          "id": "69112150",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 50",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            19,
+            43.199,
+            73.185,
+            562.38,
+            159.617
+          ],
+          "promptAlt": "Original JEE Main Physics question 50",
+          "responseType": "integer",
+          "expectedNumericAnswer": 387,
+          "answerOnly": true
+        },
+        {
+          "id": "69112171",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 71",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            28,
+            43.199,
+            160.207,
+            563.556,
+            246.64
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 71",
+          "responseType": "integer",
+          "expectedNumericAnswer": 33,
+          "answerOnly": true
+        },
+        {
+          "id": "69112172",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 72",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            28,
+            43.199,
+            370.703,
+            562.38,
+            438.319
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 72",
+          "responseType": "integer",
+          "expectedNumericAnswer": 14,
+          "answerOnly": true
+        },
+        {
+          "id": "69112173",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 73",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            28,
+            43.199,
+            562.382,
+            562.38,
+            601.776
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 73",
+          "responseType": "integer",
+          "expectedNumericAnswer": 17,
+          "answerOnly": true
+        },
+        {
+          "id": "69112174",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 74",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            28,
+            43.199,
+            725.837,
+            562.38,
+            802.861
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 74",
+          "responseType": "integer",
+          "expectedNumericAnswer": 41,
+          "answerOnly": true
+        },
+        {
+          "id": "69112175",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 75",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            29,
+            43.199,
+            150.799,
+            562.38,
+            204.304
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 75",
+          "responseType": "integer",
+          "expectedNumericAnswer": 727,
+          "answerOnly": true
+        },
+        {
+          "id": "69112132",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 32",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            12,
+            43.199,
+            29.089,
+            567.084,
+            190.781
+          ],
+          "promptAlt": "Original JEE Main Physics question 32",
+          "optionCrops": [
+            [
+              12,
+              90.237,
+              206.657,
+              129.631,
+              227.236
+            ],
+            [
+              12,
+              89.649,
+              243.698,
+              129.043,
+              264.277
+            ],
+            [
+              12,
+              90.237,
+              280.741,
+              120.224,
+              301.32
+            ],
+            [
+              12,
+              90.237,
+              317.783,
+              120.224,
+              338.362
+            ]
+          ],
+          "expectedOptionIds": [
+            "691121110",
+            "691121111",
+            "691121112",
+            "691121113"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "69112136",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 36",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            13,
+            43.199,
+            484.179,
+            562.38,
+            612.946
+          ],
+          "promptAlt": "Original JEE Main Physics question 36",
+          "optionCrops": [
+            [
+              13,
+              90.237,
+              628.821,
+              118.46,
+              668.215
+            ],
+            [
+              13,
+              90.237,
+              684.679,
+              124.928,
+              709.962
+            ],
+            [
+              13,
+              90.237,
+              726.425,
+              120.224,
+              765.819
+            ],
+            [
+              14,
+              90.237,
+              29.677,
+              115.52,
+              54.959
+            ]
+          ],
+          "expectedOptionIds": [
+            "691121126",
+            "691121127",
+            "691121128",
+            "691121129"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "69112137",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 37",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            14,
+            43.199,
+            110.817,
+            562.38,
+            291.325
+          ],
+          "promptAlt": "Original JEE Main Physics question 37",
+          "optionCrops": [
+            [
+              14,
+              90.237,
+              307.2,
+              261.338,
+              337.187
+            ],
+            [
+              14,
+              90.237,
+              353.65,
+              261.338,
+              383.637
+            ],
+            [
+              14,
+              90.237,
+              400.1,
+              261.338,
+              434.202
+            ],
+            [
+              14,
+              90.237,
+              450.666,
+              261.338,
+              485.356
+            ]
+          ],
+          "expectedOptionIds": [
+            "691121130",
+            "691121131",
+            "691121132",
+            "691121133"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "69112139",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 39",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            15,
+            43.199,
+            54.371,
+            562.38,
+            263.102
+          ],
+          "promptAlt": "Original JEE Main Physics question 39",
+          "optionCrops": [
+            [
+              15,
+              90.237,
+              278.977,
+              134.335,
+              313.667
+            ],
+            [
+              15,
+              90.237,
+              330.13,
+              134.335,
+              364.821
+            ],
+            [
+              15,
+              90.237,
+              381.284,
+              134.335,
+              415.974
+            ],
+            [
+              15,
+              90.237,
+              432.438,
+              134.335,
+              467.128
+            ]
+          ],
+          "expectedOptionIds": [
+            "691121138",
+            "691121139",
+            "691121140",
+            "691121141"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "69112141",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 41",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            16,
+            43.199,
+            29.088,
+            562.38,
+            176.669
+          ],
+          "promptAlt": "Original JEE Main Physics question 41",
+          "optionCrops": [
+            [
+              16,
+              90.237,
+              192.545,
+              106.113,
+              213.124
+            ],
+            [
+              16,
+              90.237,
+              229.586,
+              115.52,
+              250.165
+            ],
+            [
+              16,
+              90.237,
+              266.629,
+              115.52,
+              287.208
+            ],
+            [
+              16,
+              90.237,
+              303.671,
+              120.224,
+              324.25
+            ]
+          ],
+          "expectedOptionIds": [
+            "691121146",
+            "691121147",
+            "691121148",
+            "691121149"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "69112166",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 66",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            25,
+            43.199,
+            455.37,
+            482.416,
+            593.544
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 66",
+          "optionCrops": [
+            [
+              25,
+              90.825,
+              609.418,
+              214.888,
+              634.701
+            ],
+            [
+              25,
+              90.825,
+              651.165,
+              163.146,
+              671.744
+            ],
+            [
+              25,
+              90.825,
+              688.208,
+              163.146,
+              713.49
+            ],
+            [
+              25,
+              90.825,
+              729.953,
+              214.888,
+              755.235
+            ]
+          ],
+          "expectedOptionIds": [
+            "691121231",
+            "691121232",
+            "691121233",
+            "691121234"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "69112168",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 68",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            26,
+            43.199,
+            380.107,
+            562.38,
+            645.284
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 68",
+          "optionCrops": [
+            [
+              26,
+              90.825,
+              661.161,
+              153.738,
+              685.855
+            ],
+            [
+              26,
+              90.825,
+              702.319,
+              153.738,
+              727.602
+            ],
+            [
+              26,
+              90.825,
+              744.064,
+              153.738,
+              768.759
+            ],
+            [
+              27,
+              90.825,
+              29.678,
+              153.738,
+              54.96
+            ]
+          ],
+          "expectedOptionIds": [
+            "691121239",
+            "691121240",
+            "691121241",
+            "691121242"
+          ],
+          "answerOnly": true
         }
       ],
-      "deferredQuestions": {
-        "69112132": "Diagram or extraction requires review",
-        "69112136": "Diagram or extraction requires review",
-        "69112137": "Diagram or extraction requires review",
-        "69112139": "Diagram or extraction requires review",
-        "69112141": "Diagram or extraction requires review",
-        "69112166": "Diagram or extraction requires review",
-        "69112168": "Diagram or extraction requires review"
-      }
+      "deferredQuestions": {}
     },
     {
       "id": "jee-2026-04-04-1-domestic",
@@ -16227,21 +18718,958 @@
             "6952781010",
             "6952781011"
           ]
+        },
+        {
+          "id": "695278246",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 21",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            6,
+            43.875,
+            765.27,
+            407.955,
+            805.86
+          ],
+          "promptAlt": "Original JEE Main Mathematics question 21",
+          "responseType": "integer",
+          "expectedNumericAnswer": 9,
+          "answerOnly": true
+        },
+        {
+          "id": "695278247",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 22",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            7,
+            43.875,
+            167.49,
+            395.655,
+            226.53
+          ],
+          "promptAlt": "Original JEE Main Mathematics question 22",
+          "responseType": "integer",
+          "expectedNumericAnswer": 3,
+          "answerOnly": true
+        },
+        {
+          "id": "695278248",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 23",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            7,
+            43.875,
+            367.365,
+            377.205,
+            409.8
+          ],
+          "promptAlt": "Original JEE Main Mathematics question 23",
+          "responseType": "integer",
+          "expectedNumericAnswer": 2,
+          "answerOnly": true
+        },
+        {
+          "id": "695278249",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 24",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            7,
+            43.875,
+            550.635,
+            377.82,
+            658.875
+          ],
+          "promptAlt": "Original JEE Main Mathematics question 24",
+          "responseType": "integer",
+          "expectedNumericAnswer": 3,
+          "answerOnly": true
+        },
+        {
+          "id": "695278250",
+          "reviewed": true,
+          "subject": "Mathematics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 25",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            8,
+            43.875,
+            29.115,
+            395.655,
+            86.925
+          ],
+          "promptAlt": "Original JEE Main Mathematics question 25",
+          "responseType": "integer",
+          "expectedNumericAnswer": 3,
+          "answerOnly": true
+        },
+        {
+          "id": "695278271",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 46",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            16,
+            43.875,
+            55.56,
+            394.425,
+            109.065
+          ],
+          "promptAlt": "Original JEE Main Physics question 46",
+          "responseType": "integer",
+          "expectedNumericAnswer": 35,
+          "answerOnly": true
+        },
+        {
+          "id": "695278272",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 47",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            16,
+            43.875,
+            249.9,
+            398.115,
+            307.71
+          ],
+          "promptAlt": "Original JEE Main Physics question 47",
+          "responseType": "integer",
+          "expectedNumericAnswer": 264,
+          "answerOnly": true
+        },
+        {
+          "id": "695278273",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 48",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            16,
+            43.875,
+            448.545,
+            404.88,
+            500.82
+          ],
+          "promptAlt": "Original JEE Main Physics question 48",
+          "responseType": "integer",
+          "expectedNumericAnswer": 44,
+          "answerOnly": true
+        },
+        {
+          "id": "695278274",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 49",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            16,
+            43.875,
+            641.655,
+            407.34,
+            692.085
+          ],
+          "promptAlt": "Original JEE Main Physics question 49",
+          "responseType": "integer",
+          "expectedNumericAnswer": 200,
+          "answerOnly": true
+        },
+        {
+          "id": "695278275",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 50",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            17,
+            43.875,
+            55.561,
+            407.955,
+            109.681
+          ],
+          "promptAlt": "Original JEE Main Physics question 50",
+          "responseType": "integer",
+          "expectedNumericAnswer": 100,
+          "answerOnly": true
+        },
+        {
+          "id": "695278296",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 71",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            25,
+            43.875,
+            761.58,
+            390.735,
+            792.33
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 71",
+          "responseType": "integer",
+          "expectedNumericAnswer": 6,
+          "answerOnly": true
+        },
+        {
+          "id": "695278297",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 72",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            26,
+            43.875,
+            153.96,
+            406.11,
+            294.18
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 72",
+          "responseType": "integer",
+          "expectedNumericAnswer": 78,
+          "answerOnly": true
+        },
+        {
+          "id": "695278298",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 73",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            26,
+            43.875,
+            435.015,
+            403.035,
+            491.595
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 73",
+          "responseType": "integer",
+          "expectedNumericAnswer": 5,
+          "answerOnly": true
+        },
+        {
+          "id": "695278299",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 74",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            26,
+            43.875,
+            632.43,
+            395.655,
+            732.06
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 74",
+          "responseType": "integer",
+          "expectedNumericAnswer": 756,
+          "answerOnly": true
+        },
+        {
+          "id": "695278300",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 75",
+          "options": [],
+          "sourcePrompt": true,
+          "promptCrop": [
+            27,
+            43.875,
+            87.54,
+            408.57,
+            169.95
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 75",
+          "responseType": "integer",
+          "expectedNumericAnswer": 5,
+          "answerOnly": true
+        },
+        {
+          "id": "695278257",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 32",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            10,
+            43.875,
+            289.26,
+            396.27,
+            457.77
+          ],
+          "promptAlt": "Original JEE Main Physics question 32",
+          "optionCrops": [
+            [
+              10,
+              93.69,
+              474.375,
+              109.065,
+              489.135
+            ],
+            [
+              10,
+              93.69,
+              506.354,
+              109.68,
+              521.115
+            ],
+            [
+              10,
+              93.69,
+              538.335,
+              109.68,
+              553.095
+            ],
+            [
+              10,
+              93.69,
+              570.315,
+              413.49,
+              585.075
+            ]
+          ],
+          "expectedOptionIds": [
+            "695278875",
+            "695278876",
+            "695278877",
+            "695278878"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "695278263",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 38",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            12,
+            43.875,
+            503.28,
+            395.04,
+            554.325
+          ],
+          "promptAlt": "Original JEE Main Physics question 38",
+          "optionCrops": [
+            [
+              12,
+              93.69,
+              570.93,
+              136.125,
+              582.0
+            ],
+            [
+              12,
+              93.69,
+              599.22,
+              137.97,
+              610.29
+            ],
+            [
+              12,
+              93.69,
+              627.51,
+              135.51,
+              638.58
+            ],
+            [
+              12,
+              93.69,
+              655.8,
+              137.97,
+              666.87
+            ]
+          ],
+          "expectedOptionIds": [
+            "695278899",
+            "695278900",
+            "695278901",
+            "695278902"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "695278264",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 39",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            13,
+            43.875,
+            29.115,
+            397.5,
+            159.495
+          ],
+          "promptAlt": "Original JEE Main Physics question 39",
+          "optionCrops": [
+            [
+              13,
+              93.69,
+              176.1,
+              110.91,
+              187.17
+            ],
+            [
+              13,
+              93.69,
+              204.39,
+              102.3,
+              215.46
+            ],
+            [
+              13,
+              93.69,
+              232.68,
+              110.91,
+              243.75
+            ],
+            [
+              13,
+              93.69,
+              260.97,
+              103.53,
+              272.04
+            ]
+          ],
+          "expectedOptionIds": [
+            "695278903",
+            "695278904",
+            "695278905",
+            "695278906"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "695278267",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 42",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            14,
+            43.875,
+            29.115,
+            388.275,
+            241.905
+          ],
+          "promptAlt": "Original JEE Main Physics question 42",
+          "optionCrops": [
+            [
+              14,
+              93.69,
+              258.51,
+              110.91,
+              269.58
+            ],
+            [
+              14,
+              93.69,
+              286.8,
+              110.91,
+              297.87
+            ],
+            [
+              14,
+              93.69,
+              315.09,
+              110.91,
+              326.16
+            ],
+            [
+              14,
+              93.69,
+              343.38,
+              110.91,
+              354.45
+            ]
+          ],
+          "expectedOptionIds": [
+            "695278915",
+            "695278916",
+            "695278917",
+            "695278918"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "695278268",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 43",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            14,
+            43.875,
+            412.875,
+            366.75,
+            641.655
+          ],
+          "promptAlt": "Original JEE Main Physics question 43",
+          "optionCrops": [
+            [
+              14,
+              93.69,
+              658.26,
+              145.35,
+              671.175
+            ],
+            [
+              14,
+              93.69,
+              688.395,
+              139.2,
+              701.31
+            ],
+            [
+              14,
+              93.69,
+              718.53,
+              145.35,
+              731.445
+            ],
+            [
+              14,
+              93.69,
+              748.665,
+              139.2,
+              761.58
+            ]
+          ],
+          "expectedOptionIds": [
+            "695278919",
+            "695278920",
+            "695278921",
+            "695278922"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "695278270",
+          "reviewed": true,
+          "subject": "Physics",
+          "chapter": "Chapter pending",
+          "prompt": "Question 45",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            15,
+            43.875,
+            269.58,
+            397.5,
+            431.94
+          ],
+          "promptAlt": "Original JEE Main Physics question 45",
+          "optionCrops": [
+            [
+              15,
+              93.69,
+              448.545,
+              225.3,
+              467.61
+            ],
+            [
+              15,
+              93.69,
+              484.83,
+              220.995,
+              502.05
+            ],
+            [
+              15,
+              93.69,
+              519.27,
+              232.68,
+              538.95
+            ],
+            [
+              15,
+              93.69,
+              556.17,
+              270.81,
+              575.235
+            ]
+          ],
+          "expectedOptionIds": [
+            "695278927",
+            "695278928",
+            "695278929",
+            "695278930"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "695278289",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 64",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            22,
+            43.875,
+            29.115,
+            458.385,
+            128.745
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 64",
+          "optionCrops": [
+            [
+              22,
+              93.69,
+              145.35,
+              137.355,
+              186.555
+            ],
+            [
+              22,
+              93.69,
+              203.775,
+              134.28,
+              257.895
+            ],
+            [
+              22,
+              93.69,
+              275.115,
+              143.505,
+              323.085
+            ],
+            [
+              22,
+              93.69,
+              340.305,
+              144.12,
+              388.89
+            ]
+          ],
+          "expectedOptionIds": [
+            "695278988",
+            "695278989",
+            "695278990",
+            "695278991"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "695278291",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 66",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            23,
+            43.875,
+            29.115,
+            401.805,
+            298.485
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 66",
+          "optionCrops": [
+            [
+              23,
+              93.69,
+              315.09,
+              102.3,
+              326.16
+            ],
+            [
+              23,
+              93.69,
+              343.38,
+              103.53,
+              354.45
+            ],
+            [
+              23,
+              93.69,
+              371.67,
+              103.53,
+              382.74
+            ],
+            [
+              23,
+              93.69,
+              399.96,
+              102.3,
+              411.03
+            ]
+          ],
+          "expectedOptionIds": [
+            "695278996",
+            "695278997",
+            "695278998",
+            "695278999"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "695278292",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 67",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            23,
+            43.875,
+            469.455,
+            439.32,
+            576.465
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 67",
+          "optionCrops": [
+            [
+              23,
+              98.61,
+              593.07,
+              213.0,
+              605.37
+            ],
+            [
+              23,
+              98.61,
+              622.59,
+              246.21,
+              636.735
+            ],
+            [
+              23,
+              98.61,
+              653.955,
+              213.0,
+              666.255
+            ],
+            [
+              23,
+              98.61,
+              683.475,
+              212.385,
+              697.62
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952781000",
+            "6952781001",
+            "6952781002",
+            "6952781003"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "695278293",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 68",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            24,
+            43.875,
+            29.115,
+            400.575,
+            372.285
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 68",
+          "optionCrops": [
+            [
+              24,
+              98.61,
+              388.89,
+              290.49,
+              401.19
+            ],
+            [
+              24,
+              98.61,
+              418.41,
+              294.18,
+              430.71
+            ],
+            [
+              24,
+              98.61,
+              447.93,
+              291.72,
+              460.23
+            ],
+            [
+              24,
+              98.61,
+              477.45,
+              291.72,
+              489.75
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952781004",
+            "6952781005",
+            "6952781006",
+            "6952781007"
+          ],
+          "answerOnly": true
+        },
+        {
+          "id": "695278295",
+          "reviewed": true,
+          "subject": "Chemistry",
+          "chapter": "Chapter pending",
+          "prompt": "Question 70",
+          "options": [
+            "",
+            "",
+            "",
+            ""
+          ],
+          "sourcePrompt": true,
+          "promptCrop": [
+            25,
+            43.875,
+            101.07,
+            387.66,
+            379.665
+          ],
+          "promptAlt": "Original JEE Main Chemistry question 70",
+          "optionCrops": [
+            [
+              25,
+              98.61,
+              396.27,
+              130.59,
+              407.955
+            ],
+            [
+              25,
+              98.61,
+              425.175,
+              129.975,
+              436.245
+            ],
+            [
+              25,
+              98.61,
+              453.465,
+              121.365,
+              465.15
+            ],
+            [
+              25,
+              98.61,
+              482.37,
+              150.27,
+              494.67
+            ]
+          ],
+          "expectedOptionIds": [
+            "6952781012",
+            "6952781013",
+            "6952781014",
+            "6952781015"
+          ],
+          "answerOnly": true
         }
       ],
-      "deferredQuestions": {
-        "695278257": "Diagram or extraction requires review",
-        "695278263": "Diagram or extraction requires review",
-        "695278264": "Diagram or extraction requires review",
-        "695278267": "Diagram or extraction requires review",
-        "695278268": "Diagram or extraction requires review",
-        "695278270": "Diagram or extraction requires review",
-        "695278289": "Diagram or extraction requires review",
-        "695278291": "Diagram or extraction requires review",
-        "695278292": "Diagram or extraction requires review",
-        "695278293": "Diagram or extraction requires review",
-        "695278295": "Diagram or extraction requires review"
-      }
+      "deferredQuestions": {}
     },
     {
       "id": "jee-2026-04-06-1-domestic",
