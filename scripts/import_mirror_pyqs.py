@@ -186,7 +186,13 @@ def image_url(node):
 
 
 def parse_page(qid, url):
-    tree = html.fromstring(fetch(url))
+    try:
+        raw = fetch(url, tries=1)
+    except HTTPError as error:
+        if error.code not in {500, 502, 503, 504}:
+            raise
+        raw = fetch(url+'?utm_source=pdf&utm_medium=link', tries=2)
+    tree = html.fromstring(raw)
     cards = tree.xpath(f'//*[@data-question and @data-qid="{qid}"]')
     if len(cards) != 1:
         return {'deferred':'question card missing or ambiguous','qid':qid,'url':url}
@@ -306,7 +312,11 @@ def main():
     CACHE.mkdir(exist_ok=True)
     output, deferred, prompt_hashes = [], [], set()
     coverage = []
-    prior = json.loads(OUT.read_text()) if OUT.exists() and not args.output_dir else {}
+    prior_path = args.output_dir/f'{args.year}.json.gz' if args.output_dir else OUT
+    prior = {}
+    if prior_path.exists():
+        prior = (json.loads(gzip.decompress(prior_path.read_bytes())) if args.output_dir
+                 else json.loads(prior_path.read_text()))
     prior_by_paper = {}
     for question in prior.get('questions',[]):
         prior_by_paper.setdefault(question['sourceUrl'],[]).append(question)
@@ -337,6 +347,8 @@ def main():
     def parse_link(link):
         try:
             return parse_page(*link)
+        except HTTPError as error:
+            return {'deferred':f'HTTP {error.code}','qid':link[0],'url':link[1]}
         except (OSError, ValueError, TimeoutError) as error:
             return {'deferred':type(error).__name__,'qid':link[0],'url':link[1]}
 
@@ -362,8 +374,24 @@ def main():
       for paper, result in zip(all_papers,pdf_pool.map(read_paper,all_papers)):
         exam,year,shift,paper_url = paper
         links,total,answers,error = result
-        numbers = sorted(links.keys() & answers.keys())
-        accepted = 0
+        existing = {}
+        if args.output_dir:
+            for q in prior_by_paper.get(paper_url,[]):
+                number = q.get('paperNumber')
+                if number not in links or q['officialId'] != links[number][0]:
+                    continue
+                numeric = q.get('responseType') == 'integer'
+                label = str(q['answer']) if numeric else chr(ord('A')+q['answer'])
+                recorded = answers.get(number,'')
+                if recorded == label or (numeric and re.fullmatch(re.escape(label)+r'\.0+',recorded)):
+                    existing[number] = q
+        output.extend(existing.values())
+        for q in existing.values():
+            prompt_hashes.add(q['officialId'])
+            if q.get('contentFingerprint'):
+                prompt_hashes.add(q['contentFingerprint'])
+        numbers = sorted((links.keys() & answers.keys()) - existing.keys())
+        accepted = len(existing)
         for number, record in zip(numbers,page_pool.map(parse_link,(links[n] for n in numbers))):
             if record.get('deferred'):
                 deferred.append({'paper':shift,'number':number,'reason':record['deferred']})
