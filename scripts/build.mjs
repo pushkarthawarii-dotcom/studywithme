@@ -1,6 +1,6 @@
 import { originalLessons } from '../data/original.mjs';
 import { canonicalPyqChapter } from '../data/pyq-chapters.mjs';
-import { answerLabel, hasEnglishSolution, hasExplanation, hasHinglishSolution, renderExplanation } from '../public/solution.js';
+import { answerLabel, hasBilingualWorkedSolution, hasEnglishSolution, hasExplanation, hasHinglishSolution, hasWorkedSolution, renderExplanation } from '../public/solution.js';
 import { diagram } from '../public/diagram.js';
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
@@ -115,8 +115,8 @@ function countPaperQuestions(items){
   for(const q of items){
     const counts=mirrorCounts.get(q.sourceUrl)||{published:0,worked:0,bilingual:0};
     counts.published++;
-    if(hasExplanation(q)&&q.solutionKind!=='guided')counts.worked++;
-    if(hasEnglishSolution(q)&&hasHinglishSolution(q)&&q.solutionKind!=='guided')counts.bilingual++;
+    if(hasWorkedSolution(q))counts.worked++;
+    if(hasBilingualWorkedSolution(q))counts.bilingual++;
     mirrorCounts.set(q.sourceUrl,counts);
   }
 }
@@ -184,14 +184,14 @@ for(const path of new Set([...chapters.keys(),...originalByPath.keys()])){
   const qs=chapters.get(path)||[];
   const bank=originalByPath.get(path);
   const {exam,subject,chapter}=bank||{exam:qs[0].exams[0],subject:qs[0].subject,chapter:qs[0].chapter};
-  const solved=qs.filter(hasExplanation).length;
+  const solved=qs.filter(hasWorkedSolution).length;
   const practice=new URLSearchParams({exam,subject,chapter});
   const officialLinks=qs.length?`<div class="actions"><a class="button primary" href="/practice?${esc(practice)}">Practice PYQs</a><a class="button light" href="/practice?mode=timed&amp;${esc(practice)}">Timed PYQ test</a></div>`:'';
   const originalLinks=bank?`<section class="panel lesson-section"><h2>Original Practice</h2><p>${bank.count} questions · ${bank.count} with worked solutions</p><div class="actions"><a class="button primary" href="/practice?original=${bank.id}">Practice original questions</a><a class="button light" href="/practice?original=${bank.id}&amp;mode=timed">Timed original test</a></div></section>`:'';
   verifiedChapterPaths.push({path,chapter,exam,subject,count:qs.length,solved,original:bank?.count||0});
   page(path,chapter+' · '+exam,`<h1>${esc(chapter)}</h1><p>${esc(exam)} · ${esc(subject)}</p>
     ${qs.length?`<section class="panel lesson-section"><h2>Previous-year questions</h2><p>${qs.length} PYQs · ${solved} with worked solutions</p>${officialLinks}
-    ${solved?`<ul class="catalog-list">${qs.filter(hasExplanation).map(q=>`<li><a href="${q.promptMarkup?'/practice?question='+encodeURIComponent(q.id):'/solutions/'+esc(q.id)}">${q.paperNumber?esc(q.year+' · '+q.shift+' · Question '+q.paperNumber):'Solution for question '+esc(q.officialId)}</a></li>`).join('')}</ul>`:''}</section>`:''}
+    ${solved?`<ul class="catalog-list">${qs.filter(hasWorkedSolution).map(q=>`<li><a href="${q.promptMarkup?'/practice?question='+encodeURIComponent(q.id):'/solutions/'+esc(q.id)}">${q.paperNumber?esc(q.year+' · '+q.shift+' · Question '+q.paperNumber):'Solution for question '+esc(q.officialId)}</a></li>`).join('')}</ul>`:''}</section>`:''}
     ${originalLinks}
     ${ad?`<aside class="notice">Sponsored · <a href="${esc(ad.url)}" rel="sponsored">${esc(ad.label)}</a></aside>`:''}`);
 }

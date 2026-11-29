@@ -10,6 +10,14 @@ export function hasExplanation(question) {
   return hasEnglishSolution(question)||hasHinglishSolution(question);
 }
 
+export function hasWorkedSolution(question) {
+  return question.solutionKind!=='guided'&&hasExplanation(question);
+}
+
+export function hasBilingualWorkedSolution(question) {
+  return question.solutionKind!=='guided'&&hasEnglishSolution(question)&&hasHinglishSolution(question);
+}
+
 export function explanationLanguage(question, preference) {
   return hasHinglishSolution(question)&&(preference==='hi'||!hasEnglishSolution(question))?'hi':'en';
 }

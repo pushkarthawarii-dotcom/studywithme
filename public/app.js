@@ -1,4 +1,4 @@
-import { answerLabel as label, explanationLanguage, hasExplanation, renderExplanation } from './solution.js';
+import { answerLabel as label, explanationLanguage, hasBilingualWorkedSolution, hasExplanation, hasWorkedSolution, renderExplanation } from './solution.js';
 import { diagram } from './diagram.js';
 const $=(selector)=>document.querySelector(selector);
 const params=new URLSearchParams(location.search);
@@ -162,9 +162,10 @@ function practice(catalog,root,original,partial){
   let listingPage=0;
   let includeDemo=params.get('demo')==='1';
   let solvedOnly=params.get('solved')==='1';
+  let bilingualOnly=params.get('bilingual')==='1';
   let set=[],current=0,selected={},checked=new Set(),deadline=0,clock,finished=false,revisit=false;
   function values(q,key){return key==='exam'?q.exams:[String(q[key]??'')].filter(Boolean);}
-  function eligible(){return pool.filter(q=>(includeDemo||!q.demo||page!=='/practice')&&(!solvedOnly||hasExplanation(q)));}
+  function eligible(){return pool.filter(q=>(includeDemo||!q.demo||page!=='/practice')&&(!solvedOnly||hasWorkedSolution(q))&&(!bilingualOnly||hasBilingualWorkedSolution(q)));}
   function results(){return eligible().filter(q=>fields.every(([key])=>!filters[key]||values(q,key).includes(filters[key])));}
   function choices(index){
     const [key]=fields[index];
@@ -185,12 +186,12 @@ function practice(catalog,root,original,partial){
         if(key==='year')options.reverse();
         return `<label>${title}<select aria-label="${title}" data-filter="${key}"><option value="">All</option>${options.map(val=>`<option ${filters[key]===val?'selected':''}>${escape(val)}</option>`).join('')}</select></label>`;
       }).join('')}</div>
-      ${page==='/practice'&&!original?`<label class="demo-toggle"><input id="show-demo" type="checkbox" ${includeDemo?'checked':''}> Include demo questions</label><label class="demo-toggle"><input id="solved-only" type="checkbox" ${solvedOnly?'checked':''}> Only questions with worked solutions</label>`:''}
-      <p>${matches.length} ${original?'original questions':'available'} · ${matches.filter(hasExplanation).length} with worked solutions${matches.some(q=>q.demo)?' · '+matches.filter(q=>q.demo).length+' demo':''}</p>
+      ${page==='/practice'&&!original?`<label class="demo-toggle"><input id="show-demo" type="checkbox" ${includeDemo?'checked':''}> Include demo questions</label><label class="demo-toggle"><input id="solved-only" type="checkbox" ${solvedOnly?'checked':''}> Only questions with worked solutions</label><label class="demo-toggle"><input id="bilingual-only" type="checkbox" ${bilingualOnly?'checked':''}> English + Hinglish worked solutions</label>`:''}
+      <p>${matches.length} ${original?'original questions':'available'} · ${matches.filter(hasWorkedSolution).length} with worked solutions${matches.some(q=>q.demo)?' · '+matches.filter(q=>q.demo).length+' demo':''}</p>
       ${timed?`<label>Questions in this test<select id="test-length"><option value="10">10 questions</option><option value="20" selected>20 questions</option><option value="45">45 questions</option><option value="75">75 questions</option>${filters.shift&&matches.length?`<option value="${matches.length}">All ${matches.length} available questions</option>`:''}</select></label>`:''}
       ${timed?'<label>Time limit<select id="duration"><option value="5">5 minutes</option><option value="10" selected>10 minutes</option><option value="20">20 minutes</option><option value="60">60 minutes</option><option value="180">180 minutes</option></select></label>':''}
-      <div class="actions"><button class="button primary" id="begin" ${matches.length?'':'disabled'}>${timed?'Start test':'Start practice'} →</button>${original?'<a href="/chapters" class="button light">Browse chapters</a>':'<button class="button light" id="reset">Reset filters</button>'}${page==='/practice'?`<a class="button light" href="/practice?${new URLSearchParams({...Object.fromEntries(Object.entries(filters).filter(([,value])=>value)),...(timed?{}:{mode:'timed'}),...(original?{original:original.id}:{}),...(includeDemo?{demo:'1'}:{}),...(solvedOnly?{solved:'1'}:{})})}">${timed?'Switch to practice':'Use these filters for a timed test'}</a>`:''}</div>
-    </section>${matches.length&&!timed?`<section class="panel question-catalog"><h2>Questions</h2><ul class="catalog-list">${displayed.map((q,i)=>`<li><button class="button light" data-open="${pageStart+i}"><small class="catalog-meta">${escape(q.exams?.[0]||'')} · ${escape(q.subject)} · ${escape(q.original?'Original':q.demo?'Demo':q.year+' · '+q.shift)}</small><strong>${escape(q.chapter)}</strong><span class="catalog-prompt">${escape(q.prompt||'Open question to view the original image.')}</span></button>${hasExplanation(q)?'<span class="question-worked">Worked solution</span>':''}</li>`).join('')}</ul>${lastPage?`<nav class="actions" aria-label="Question pages"><button class="button light" data-list-page="-1" ${listingPage===0?'disabled':''}>Previous page</button><span>Page ${listingPage+1} of ${lastPage+1}</span><button class="button light" data-list-page="1" ${listingPage===lastPage?'disabled':''}>Next page</button></nav>`:''}</section>`:!matches.length?'<p>No questions match this set.</p>':''}`;
+      <div class="actions"><button class="button primary" id="begin" ${matches.length?'':'disabled'}>${timed?'Start test':'Start practice'} →</button>${original?'<a href="/chapters" class="button light">Browse chapters</a>':'<button class="button light" id="reset">Reset filters</button>'}${page==='/practice'?`<a class="button light" href="/practice?${new URLSearchParams({...Object.fromEntries(Object.entries(filters).filter(([,value])=>value)),...(timed?{}:{mode:'timed'}),...(original?{original:original.id}:{}),...(includeDemo?{demo:'1'}:{}),...(solvedOnly?{solved:'1'}:{}),...(bilingualOnly?{bilingual:'1'}:{})})}">${timed?'Switch to practice':'Use these filters for a timed test'}</a>`:''}</div>
+    </section>${matches.length&&!timed?`<section class="panel question-catalog"><h2>Questions</h2><ul class="catalog-list">${displayed.map((q,i)=>`<li><button class="button light" data-open="${pageStart+i}"><small class="catalog-meta">${escape(q.exams?.[0]||'')} · ${escape(q.subject)} · ${escape(q.original?'Original':q.demo?'Demo':q.year+' · '+q.shift)}</small><strong>${escape(q.chapter)}</strong><span class="catalog-prompt">${escape(q.prompt||'Open question to view the original image.')}</span></button>${hasWorkedSolution(q)?'<span class="question-worked">Worked solution</span>':''}</li>`).join('')}</ul>${lastPage?`<nav class="actions" aria-label="Question pages"><button class="button light" data-list-page="-1" ${listingPage===0?'disabled':''}>Previous page</button><span>Page ${listingPage+1} of ${lastPage+1}</span><button class="button light" data-list-page="1" ${listingPage===lastPage?'disabled':''}>Next page</button></nav>`:''}</section>`:!matches.length?'<p>No questions match this set.</p>':''}`;
     root.querySelectorAll('[data-filter]').forEach(control=>control.onchange=()=>{
       filters[control.dataset.filter]=control.value;
       listingPage=0;
@@ -204,6 +205,7 @@ function practice(catalog,root,original,partial){
     });
     if($('#show-demo'))$('#show-demo').onchange=event=>{includeDemo=event.target.checked;listingPage=0;catalogView();$('#show-demo').focus();};
     if($('#solved-only'))$('#solved-only').onchange=event=>{solvedOnly=event.target.checked;listingPage=0;catalogView();$('#solved-only').focus();};
+    if($('#bilingual-only'))$('#bilingual-only').onchange=event=>{bilingualOnly=event.target.checked;listingPage=0;catalogView();$('#bilingual-only').focus();};
     if($('#reset'))$('#reset').onclick=()=>{fields.forEach(([key])=>filters[key]='');listingPage=0;catalogView();};
     root.querySelectorAll('[data-list-page]').forEach(button=>button.onclick=()=>{
       listingPage+=Number(button.dataset.listPage);

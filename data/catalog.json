@@ -3317,17 +3317,16 @@
       "questionImage": "/paper-assets/neet-2020-09-13-f1-2-question.png",
       "steps": {
         "en": [
-          "Identify the biological process and its stage, trace the genetic or cellular outcome, and test every statement against the standard sequence.",
-          "Applying those checks to the source question matches option 4; the matching option text or artwork is shown above.",
-          "NTA’s final answer key confirms 4 for question ID 2."
+          "A plasmid needs an origin of replication (ori), where replication of its DNA begins.",
+          "A DNA fragment linked to that vector is copied whenever the vector replicates. The ori helps determine how many copies of the vector and its insert accumulate in a cell.",
+          "A selectable marker identifies cells carrying the vector. The part asked for is the ori site, option 4."
         ],
         "hi": [
-          "Biological process aur uska stage identify karo, genetic ya cellular outcome trace karo aur har statement standard sequence se test karo.",
-          "Source question par ye checks lagane se option 4 match hota hai; matching option text ya artwork upar diya hai.",
-          "NTA final answer key question ID 2 ke liye 4 confirm karti hai."
+          "Plasmid mein origin of replication (ori) hota hai. Plasmid DNA ki replication wahin se shuru hoti hai.",
+          "Vector replicate hota hai to uske saath juda DNA fragment bhi copy hota hai. Ori vector aur uske insert ka copy number tay karne mein madad karta hai.",
+          "Selectable marker vector wale cells ko identify karta hai. Copy number ke liye ori site chahiye, isliye option 4 sahi hai."
         ]
-      },
-      "solutionKind": "guided"
+      }
     },
     {
       "id": "neet-2020-09-13-f1-3",
@@ -3360,17 +3359,16 @@
       "questionImage": "/paper-assets/neet-2020-09-13-f1-3-question.png",
       "steps": {
         "en": [
-          "Identify the biological process and its stage, trace the genetic or cellular outcome, and test every statement against the standard sequence.",
-          "Applying those checks to the source question matches option 3; the matching option text or artwork is shown above.",
-          "NTA’s final answer key confirms 3 for question ID 3."
+          "The EcoRI recognition site is the palindromic sequence 5′–GAATTC–3′.",
+          "The complementary strand below it in antiparallel orientation is 3′–CTTAAG–5′. Reading that lower strand in its own 5′→3′ direction gives GAATTC again.",
+          "Option 3 shows the recognition sequence on the top strand and the complementary sequence in the correct orientation underneath."
         ],
         "hi": [
-          "Biological process aur uska stage identify karo, genetic ya cellular outcome trace karo aur har statement standard sequence se test karo.",
-          "Source question par ye checks lagane se option 3 match hota hai; matching option text ya artwork upar diya hai.",
-          "NTA final answer key question ID 3 ke liye 3 confirm karti hai."
+          "EcoRI ka recognition site palindromic sequence 5′–GAATTC–3′ hai.",
+          "Iske neeche antiparallel complementary strand 3′–CTTAAG–5′ hai. Neeche wala strand apni 5′→3′ direction mein padho to phir se GAATTC milta hai.",
+          "Option 3 upar recognition sequence aur neeche sahi orientation mein complementary sequence dikhata hai."
         ]
-      },
-      "solutionKind": "guided"
+      }
     },
     {
       "id": "neet-2020-09-13-f1-4",
@@ -3485,17 +3483,16 @@
       "questionImage": "/paper-assets/neet-2020-09-13-f1-6-question.png",
       "steps": {
         "en": [
-          "Recall the defining structure, function and sequence for this chapter, then evaluate each statement or labelled feature one at a time.",
-          "Applying those checks to the source question matches option 1; the matching option text or artwork is shown above.",
-          "NTA’s final answer key confirms 1 for question ID 6."
+          "Match iron to (iii), chlorophyll biosynthesis. Iron is needed for synthesis even though magnesium is the central atom in chlorophyll.",
+          "Zinc is needed for auxin (IAA) synthesis, so (b)–(iv). Boron supports pollen germination, so (c)–(ii).",
+          "Manganese participates in the water-splitting complex of photosystem II, so (d)–(i). The complete order (iii), (iv), (ii), (i) is option 1."
         ],
         "hi": [
-          "Is chapter ki defining structure, function aur sequence recall karo, phir har statement ya labelled feature ek-ek karke evaluate karo.",
-          "Source question par ye checks lagane se option 1 match hota hai; matching option text ya artwork upar diya hai.",
-          "NTA final answer key question ID 6 ke liye 1 confirm karti hai."
+          "Iron ko (iii), chlorophyll biosynthesis, se match karo. Chlorophyll ka central atom magnesium hai aur chlorophyll banne ke liye iron bhi zaroori hai.",
+          "Auxin (IAA) banane ke liye zinc chahiye, isliye (b)–(iv). Pollen germination mein boron ka role hai, isliye (c)–(ii).",
+          "Photosystem II mein water-splitting complex manganese use karta hai, isliye (d)–(i). Pura order (iii), (iv), (ii), (i) hai. Option 1 sahi hai."
         ]
-      },
-      "solutionKind": "guided"
+      }
     },
     {
       "id": "neet-2020-09-13-f1-7",
@@ -3528,17 +3525,16 @@
       "questionImage": "/paper-assets/neet-2020-09-13-f1-7-question.png",
       "steps": {
         "en": [
-          "Identify the biological process and its stage, trace the genetic or cellular outcome, and test every statement against the standard sequence.",
-          "Applying those checks to the source question matches option 4; the matching option text or artwork is shown above.",
-          "NTA’s final answer key confirms 4 for question ID 7."
+          "DNA fragments separated by electrophoresis need a detectable stain to appear as distinct bands.",
+          "Ethidium bromide binds DNA and fluoresces under ultraviolet light, revealing the positions of the fragments.",
+          "The stain and illumination asked for are ethidium bromide and UV, option 4."
         ],
         "hi": [
-          "Biological process aur uska stage identify karo, genetic ya cellular outcome trace karo aur har statement standard sequence se test karo.",
-          "Source question par ye checks lagane se option 4 match hota hai; matching option text ya artwork upar diya hai.",
-          "NTA final answer key question ID 7 ke liye 4 confirm karti hai."
+          "Electrophoresis se alag hue DNA fragments ko alag bands ke roop mein dekhne ke liye detectable stain chahiye.",
+          "Ethidium bromide DNA se bind karta hai aur UV light mein fluoresce karta hai. Isse fragments ki position dikh jaati hai.",
+          "Ethidium bromide aur UV light ka pair option 4 mein hai."
         ]
-      },
-      "solutionKind": "guided"
+      }
     },
     {
       "id": "neet-2020-09-13-f1-8",
@@ -3571,17 +3567,16 @@
       "questionImage": "/paper-assets/neet-2020-09-13-f1-8-question.png",
       "steps": {
         "en": [
-          "Identify the biological process and its stage, trace the genetic or cellular outcome, and test every statement against the standard sequence.",
-          "Applying those checks to the source question matches option 2; the matching option text or artwork is shown above.",
-          "NTA’s final answer key confirms 2 for question ID 8."
+          "The question concerns transcription, in which RNA is made from a DNA template.",
+          "At a promoter, RNA polymerase locally opens the DNA duplex to form a transcription bubble. It can then read the template strand to make RNA.",
+          "The enzyme in the question is RNA polymerase, option 2."
         ],
         "hi": [
-          "Biological process aur uska stage identify karo, genetic ya cellular outcome trace karo aur har statement standard sequence se test karo.",
-          "Source question par ye checks lagane se option 2 match hota hai; matching option text ya artwork upar diya hai.",
-          "NTA final answer key question ID 8 ke liye 2 confirm karti hai."
+          "Transcription mein DNA template se RNA banta hai.",
+          "Promoter par RNA polymerase DNA duplex ka chhota hissa kholta hai. Is transcription bubble mein template strand ko padhkar RNA banta hai.",
+          "Sahi enzyme RNA polymerase hai, option 2."
         ]
-      },
-      "solutionKind": "guided"
+      }
     },
     {
       "id": "neet-2020-09-13-f1-9",
@@ -3778,17 +3773,16 @@
       "questionImage": "/paper-assets/neet-2020-09-13-f1-13-question.png",
       "steps": {
         "en": [
-          "Recall the defining structure, function and sequence for this chapter, then evaluate each statement or labelled feature one at a time.",
-          "Applying those checks to the source question matches option 1; the matching option text or artwork is shown above.",
-          "NTA’s final answer key confirms 1 for question ID 13."
+          "Bikaneri and Merino are distinct sheep breeds. The breeding was between ewes from one breed and rams from the other.",
+          "Mating individuals of different breeds of the same species is crossbreeding. Outcrossing in this context refers to unrelated animals within the same breed.",
+          "Hisardale was produced by crossbreeding, option 1."
         ],
         "hi": [
-          "Is chapter ki defining structure, function aur sequence recall karo, phir har statement ya labelled feature ek-ek karke evaluate karo.",
-          "Source question par ye checks lagane se option 1 match hota hai; matching option text ya artwork upar diya hai.",
-          "NTA final answer key question ID 13 ke liye 1 confirm karti hai."
+          "Bikaneri aur Merino alag sheep breeds hain. Ek breed ki ewes aur doosri breed ke rams ko mate karaya gaya.",
+          "Same species ki alag breeds ke beech mating ko crossbreeding bolte hain. Is context mein outcrossing same breed ke unrelated animals ke beech hoti hai.",
+          "Hisardale crossbreeding se bana, isliye option 1."
         ]
-      },
-      "solutionKind": "guided"
+      }
     },
     {
       "id": "neet-2020-09-13-f1-14",
@@ -3821,17 +3815,16 @@
       "questionImage": "/paper-assets/neet-2020-09-13-f1-14-question.png",
       "steps": {
         "en": [
-          "Recall the defining structure, function and sequence for this chapter, then evaluate each statement or labelled feature one at a time.",
-          "Applying those checks to the source question matches option 1; the matching option text or artwork is shown above.",
-          "NTA’s final answer key confirms 1 for question ID 14."
+          "Deficient ADH release from the posterior pituitary causes central diabetes insipidus, so (a)–(iii). Graves’ disease affects the thyroid, so (b)–(i).",
+          "Addison’s disease involves adrenal cortex insufficiency, so (c)–(iv). Impaired insulin production or action underlies diabetes mellitus, making the pancreatic match (d)–(ii).",
+          "The complete order (iii), (i), (iv), (ii) is option 1."
         ],
         "hi": [
-          "Is chapter ki defining structure, function aur sequence recall karo, phir har statement ya labelled feature ek-ek karke evaluate karo.",
-          "Source question par ye checks lagane se option 1 match hota hai; matching option text ya artwork upar diya hai.",
-          "NTA final answer key question ID 14 ke liye 1 confirm karti hai."
+          "Posterior pituitary se ADH kam release hone par central diabetes insipidus hota hai, isliye (a)–(iii). Graves’ disease thyroid se judi hai, isliye (b)–(i).",
+          "Addison’s disease adrenal cortex ki insufficiency se hoti hai, isliye (c)–(iv). Insulin production ya action mein dikkat diabetes mellitus se judi hai, isliye pancreas ka match (d)–(ii) hai.",
+          "Pura order (iii), (i), (iv), (ii) hai, yaani option 1."
         ]
-      },
-      "solutionKind": "guided"
+      }
     },
     {
       "id": "neet-2020-09-13-f1-15",
@@ -3905,17 +3898,16 @@
       "questionImage": "/paper-assets/neet-2020-09-13-f1-16-question.png",
       "steps": {
         "en": [
-          "Identify the biological process and its stage, trace the genetic or cellular outcome, and test every statement against the standard sequence.",
-          "Applying those checks to the source question matches option 3; the matching option text or artwork is shown above.",
-          "NTA’s final answer key confirms 3 for question ID 16."
+          "Nucleases cut nucleic acids. Exonucleases remove nucleotides from an end, while endonucleases cut within a strand.",
+          "Polymerases build a nucleic-acid chain. DNA ligase forms the phosphodiester bond that seals a break or joins compatible DNA ends.",
+          "The correct enzyme–function pair is ligases joining DNA molecules, option 3."
         ],
         "hi": [
-          "Biological process aur uska stage identify karo, genetic ya cellular outcome trace karo aur har statement standard sequence se test karo.",
-          "Source question par ye checks lagane se option 3 match hota hai; matching option text ya artwork upar diya hai.",
-          "NTA final answer key question ID 16 ke liye 3 confirm karti hai."
+          "Nucleases nucleic acids ko kaat-te hain. Exonucleases ends se nucleotides hataate hain. Endonucleases strand ke beech cut karte hain.",
+          "Polymerases nucleic-acid chain banaate hain. DNA ligase phosphodiester bond bana kar DNA strand ka break seal karta hai ya compatible ends ko jodta hai.",
+          "Ligases DNA molecules ko jodte hain. Option 3 sahi hai."
         ]
-      },
-      "solutionKind": "guided"
+      }
     },
     {
       "id": "neet-2020-09-13-f1-17",
@@ -3990,17 +3982,16 @@
       "questionImage": "/paper-assets/neet-2020-09-13-f1-18-question.png",
       "steps": {
         "en": [
-          "Identify the biological process and its stage, trace the genetic or cellular outcome, and test every statement against the standard sequence.",
-          "Applying those checks to the source question matches option 4; the matching option text or artwork is shown above.",
-          "NTA’s final answer key confirms 4 for question ID 18."
+          "Bacillus thuringiensis produces Cry proteins, so (a)–(iv). Thermus aquaticus is the source of the thermostable DNA polymerase Taq, so (b)–(iii).",
+          "The Ti plasmid of Agrobacterium tumefaciens provides a vector for plant cells, so (c)–(i). The early recombinant-DNA example in the syllabus used a resistance gene from Salmonella typhimurium, so (d)–(ii).",
+          "The resulting order (iv), (iii), (i), (ii) is option 4."
         ],
         "hi": [
-          "Biological process aur uska stage identify karo, genetic ya cellular outcome trace karo aur har statement standard sequence se test karo.",
-          "Source question par ye checks lagane se option 4 match hota hai; matching option text ya artwork upar diya hai.",
-          "NTA final answer key question ID 18 ke liye 4 confirm karti hai."
+          "Bacillus thuringiensis Cry proteins banata hai, isliye (a)–(iv). Thermus aquaticus se thermostable DNA polymerase Taq milta hai, isliye (b)–(iii).",
+          "Agrobacterium tumefaciens ka Ti plasmid plant cells ke liye vector deta hai, isliye (c)–(i). Syllabus ke early recombinant-DNA example mein Salmonella typhimurium ka resistance gene use hua tha, isliye (d)–(ii).",
+          "Pura order (iv), (iii), (i), (ii) hai, yaani option 4."
         ]
-      },
-      "solutionKind": "guided"
+      }
     },
     {
       "id": "neet-2020-09-13-f1-19",
@@ -4033,17 +4024,16 @@
       "questionImage": "/paper-assets/neet-2020-09-13-f1-19-question.png",
       "steps": {
         "en": [
-          "Recall the defining structure, function and sequence for this chapter, then evaluate each statement or labelled feature one at a time.",
-          "Applying those checks to the source question matches option 2; the matching option text or artwork is shown above.",
-          "NTA’s final answer key confirms 2 for question ID 19."
+          "Symbiotic bacteria in legume root nodules use nitrogenase to reduce atmospheric N₂.",
+          "The balanced overall reaction is N₂ + 8H⁺ + 8e⁻ + 16 ATP → 2NH₃ + H₂ + 16 ADP + 16 Pᵢ. Hydrogen is released along with ammonia.",
+          "Ammonia and hydrogen are both products, so option 2 matches."
         ],
         "hi": [
-          "Is chapter ki defining structure, function aur sequence recall karo, phir har statement ya labelled feature ek-ek karke evaluate karo.",
-          "Source question par ye checks lagane se option 2 match hota hai; matching option text ya artwork upar diya hai.",
-          "NTA final answer key question ID 19 ke liye 2 confirm karti hai."
+          "Legume root nodules mein symbiotic bacteria nitrogenase se atmospheric N₂ ko reduce karte hain.",
+          "Overall reaction N₂ + 8H⁺ + 8e⁻ + 16 ATP → 2NH₃ + H₂ + 16 ADP + 16 Pᵢ hai. Ammonia ke saath hydrogen bhi nikalta hai.",
+          "Products ammonia aur hydrogen hain, isliye option 2."
         ]
-      },
-      "solutionKind": "guided"
+      }
     },
     {
       "id": "neet-2020-09-13-f1-20",
@@ -4076,17 +4066,16 @@
       "questionImage": "/paper-assets/neet-2020-09-13-f1-20-question.png",
       "steps": {
         "en": [
-          "Identify the ecological or physiological level, apply the stated trend or pathway, and compare every option with the expected outcome.",
-          "Applying those checks to the source question matches option 4; the matching option text or artwork is shown above.",
-          "NTA’s final answer key confirms 4 for question ID 20."
+          "The effect named in the question is stem elongation. Gibberellins promote elongation of stem internodes.",
+          "Applying gibberellins to sugarcane lengthens its internodes. That increases the length of the sugar-storing stalk and can increase yield.",
+          "Gibberellin is option 4."
         ],
         "hi": [
-          "Ecological ya physiological level identify karo, stated trend ya pathway lagao aur har option expected outcome se compare karo.",
-          "Source question par ye checks lagane se option 4 match hota hai; matching option text ya artwork upar diya hai.",
-          "NTA final answer key question ID 20 ke liye 4 confirm karti hai."
+          "Question mein stem elongation diya hai. Gibberellins stem ke internodes ki length badhaate hain.",
+          "Sugarcane par gibberellin lagane se internodes lambe hote hain. Sugar store karne wala stalk lamba hota hai aur yield badh sakti hai.",
+          "Gibberellin option 4 hai."
         ]
-      },
-      "solutionKind": "guided"
+      }
     },
     {
       "id": "neet-2020-09-13-f1-21",
@@ -4119,17 +4108,16 @@
       "questionImage": "/paper-assets/neet-2020-09-13-f1-21-question.png",
       "steps": {
         "en": [
-          "Identify the biological process and its stage, trace the genetic or cellular outcome, and test every statement against the standard sequence.",
-          "Applying those checks to the source question matches option 3; the matching option text or artwork is shown above.",
-          "NTA’s final answer key confirms 3 for question ID 21."
+          "The funicle is the stalk attaching an ovule to the placenta.",
+          "The point where the ovule body joins its funicle is called the hilum. The micropyle is the opening in the integuments, and the chalaza is at the opposite end from that opening.",
+          "The attachment point is the hilum, option 3."
         ],
         "hi": [
-          "Biological process aur uska stage identify karo, genetic ya cellular outcome trace karo aur har statement standard sequence se test karo.",
-          "Source question par ye checks lagane se option 3 match hota hai; matching option text ya artwork upar diya hai.",
-          "NTA final answer key question ID 21 ke liye 3 confirm karti hai."
+          "Funicle woh stalk hai jo ovule ko placenta se jodta hai.",
+          "Jahaan ovule body funicle se judti hai use hilum bolte hain. Micropyle integuments ka opening hai aur chalaza us opening se opposite end par hai.",
+          "Junction hilum hai, isliye option 3."
         ]
-      },
-      "solutionKind": "guided"
+      }
     },
     {
       "id": "neet-2020-09-13-f1-22",
@@ -4162,17 +4150,16 @@
       "questionImage": "/paper-assets/neet-2020-09-13-f1-22-question.png",
       "steps": {
         "en": [
-          "Identify the ecological or physiological level, apply the stated trend or pathway, and compare every option with the expected outcome.",
-          "Applying those checks to the source question matches option 3; the matching option text or artwork is shown above.",
-          "NTA’s final answer key confirms 3 for question ID 22."
+          "In the lag phase, cells adapt and growth starts slowly. In the log phase, cell number increases exponentially.",
+          "The log phase therefore represents the period of rapid growth in the growth curve. Dormancy suppresses growth and senescence is associated with ageing.",
+          "The correct phase is the log phase, option 3."
         ],
         "hi": [
-          "Ecological ya physiological level identify karo, stated trend ya pathway lagao aur har option expected outcome se compare karo.",
-          "Source question par ye checks lagane se option 3 match hota hai; matching option text ya artwork upar diya hai.",
-          "NTA final answer key question ID 22 ke liye 3 confirm karti hai."
+          "Lag phase mein cells adapt karte hain aur growth dheere shuru hoti hai. Log phase mein cell number exponentially badhta hai.",
+          "Growth curve mein rapid growth log phase mein hoti hai. Dormancy mein growth dabi hoti hai aur senescence ageing se juda hai.",
+          "Sahi answer log phase, option 3 hai."
         ]
-      },
-      "solutionKind": "guided"
+      }
     },
     {
       "id": "neet-2020-09-13-f1-23",
@@ -4247,17 +4234,16 @@
       "questionImage": "/paper-assets/neet-2020-09-13-f1-24-question.png",
       "steps": {
         "en": [
-          "Recall the defining structure, function and sequence for this chapter, then evaluate each statement or labelled feature one at a time.",
-          "Applying those checks to the source question matches option 2; the matching option text or artwork is shown above.",
-          "NTA’s final answer key confirms 2 for question ID 24."
+          "During secondary sewage treatment, aerobic microbial flocs consume organic matter. Once the BOD falls, the flocs settle in a settling tank.",
+          "That sediment is activated sludge. A small fraction returns to the aeration tank, and the rest goes to an anaerobic sludge digester.",
+          "The material sent to the digester is activated sludge, option 2."
         ],
         "hi": [
-          "Is chapter ki defining structure, function aur sequence recall karo, phir har statement ya labelled feature ek-ek karke evaluate karo.",
-          "Source question par ye checks lagane se option 2 match hota hai; matching option text ya artwork upar diya hai.",
-          "NTA final answer key question ID 24 ke liye 2 confirm karti hai."
+          "Secondary sewage treatment mein aerobic microbial flocs organic matter consume karte hain. BOD girne ke baad flocs settling tank mein baith jaate hain.",
+          "Is sediment ko activated sludge bolte hain. Thoda sludge aeration tank mein wapas jaata hai aur baaki anaerobic sludge digester mein jaata hai.",
+          "Digester mein activated sludge jaata hai, isliye option 2."
         ]
-      },
-      "solutionKind": "guided"
+      }
     },
     {
       "id": "neet-2020-09-13-f1-25",
@@ -4290,17 +4276,16 @@
       "questionImage": "/paper-assets/neet-2020-09-13-f1-25-question.png",
       "steps": {
         "en": [
-          "Recall the defining structure, function and sequence for this chapter, then evaluate each statement or labelled feature one at a time.",
-          "Applying those checks to the source question matches option 2; the matching option text or artwork is shown above.",
-          "NTA’s final answer key confirms 2 for question ID 25."
+          "Floating ribs do not connect to the sternum, so (a)–(iv). The acromion articulates with the clavicle, so (b)–(iii).",
+          "The scapula lies on the posterior thorax between the second and seventh ribs, so (c)–(i). Its glenoid cavity receives the head of the humerus, so (d)–(ii).",
+          "The order (iv), (iii), (i), (ii) is option 2."
         ],
         "hi": [
-          "Is chapter ki defining structure, function aur sequence recall karo, phir har statement ya labelled feature ek-ek karke evaluate karo.",
-          "Source question par ye checks lagane se option 2 match hota hai; matching option text ya artwork upar diya hai.",
-          "NTA final answer key question ID 25 ke liye 2 confirm karti hai."
+          "Floating ribs sternum se connect nahi hoti, isliye (a)–(iv). Acromion clavicle se articulate karta hai, isliye (b)–(iii).",
+          "Scapula thorax ke pichhe second aur seventh ribs ke beech hota hai, isliye (c)–(i). Uski glenoid cavity mein humerus ka head fit hota hai, isliye (d)–(ii).",
+          "Order (iv), (iii), (i), (ii) hai, yaani option 2."
         ]
-      },
-      "solutionKind": "guided"
+      }
     },
     {
       "id": "neet-2020-09-13-f1-26",
@@ -4330,20 +4315,7 @@
         "",
         ""
       ],
-      "questionImage": "/paper-assets/neet-2020-09-13-f1-26-question.png",
-      "steps": {
-        "en": [
-          "Identify the biological process and its stage, trace the genetic or cellular outcome, and test every statement against the standard sequence.",
-          "Applying those checks to the source question matches option 2; the matching option text or artwork is shown above.",
-          "NTA’s final answer key confirms 2 for question ID 26."
-        ],
-        "hi": [
-          "Biological process aur uska stage identify karo, genetic ya cellular outcome trace karo aur har statement standard sequence se test karo.",
-          "Source question par ye checks lagane se option 2 match hota hai; matching option text ya artwork upar diya hai.",
-          "NTA final answer key question ID 26 ke liye 2 confirm karti hai."
-        ]
-      },
-      "solutionKind": "guided"
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-26-question.png"
     },
     {
       "id": "neet-2020-09-13-f1-27",
@@ -4376,17 +4348,16 @@
       "questionImage": "/paper-assets/neet-2020-09-13-f1-27-question.png",
       "steps": {
         "en": [
-          "Recall the defining structure, function and sequence for this chapter, then evaluate each statement or labelled feature one at a time.",
-          "Applying those checks to the source question matches option 4; the matching option text or artwork is shown above.",
-          "NTA’s final answer key confirms 4 for question ID 27."
+          "Locusta is a gregarious, polyphagous pest, so (a)–(iv). The starfish Asterias has radial adult symmetry and bilateral larval symmetry, so (b)–(i).",
+          "A scorpion breathes with book lungs, so (c)–(ii). Ctenoplana is a ctenophore associated with bioluminescence, so (d)–(iii).",
+          "The full order (iv), (i), (ii), (iii) is option 4."
         ],
         "hi": [
-          "Is chapter ki defining structure, function aur sequence recall karo, phir har statement ya labelled feature ek-ek karke evaluate karo.",
-          "Source question par ye checks lagane se option 4 match hota hai; matching option text ya artwork upar diya hai.",
-          "NTA final answer key question ID 27 ke liye 4 confirm karti hai."
+          "Locusta ek gregarious, polyphagous pest hai, isliye (a)–(iv). Asterias starfish ka adult radial aur larva bilateral symmetry dikhata hai, isliye (b)–(i).",
+          "Scorpion book lungs se breathe karta hai, isliye (c)–(ii). Ctenoplana ek bioluminescent ctenophore hai, isliye (d)–(iii).",
+          "Pura order (iv), (i), (ii), (iii) hai, yaani option 4."
         ]
-      },
-      "solutionKind": "guided"
+      }
     },
     {
       "id": "neet-2020-09-13-f1-28",
@@ -4462,17 +4433,16 @@
       "questionImage": "/paper-assets/neet-2020-09-13-f1-29-question.png",
       "steps": {
         "en": [
-          "Identify the ecological or physiological level, apply the stated trend or pathway, and compare every option with the expected outcome.",
-          "Applying those checks to the source question matches option 2; the matching option text or artwork is shown above.",
-          "NTA’s final answer key confirms 2 for question ID 29."
+          "Species richness generally increases towards the equator. Tropical regions have high diversity across many groups.",
+          "The Amazon rainforest is a large equatorial forest with exceptionally high species richness. The other listed places are biodiversity-rich regions as well, but the Amazon is the expected maximum in this comparison.",
+          "Choose Amazon forests, option 2."
         ],
         "hi": [
-          "Ecological ya physiological level identify karo, stated trend ya pathway lagao aur har option expected outcome se compare karo.",
-          "Source question par ye checks lagane se option 2 match hota hai; matching option text ya artwork upar diya hai.",
-          "NTA final answer key question ID 29 ke liye 2 confirm karti hai."
+          "Equator ke paas jaane par species richness aam taur par badhti hai. Tropical regions mein kai groups ki diversity zyada hoti hai.",
+          "Amazon rainforest ek bahut bada equatorial forest hai jahan species richness bahut zyada hai. Baaki options bhi biodiversity-rich hain, aur in choices mein Amazon sabse upar hai.",
+          "Amazon forests, option 2 choose karo."
         ]
-      },
-      "solutionKind": "guided"
+      }
     },
     {
       "id": "neet-2020-09-13-f1-30",
@@ -4544,20 +4514,7 @@
         "",
         ""
       ],
-      "questionImage": "/paper-assets/neet-2020-09-13-f1-31-question.png",
-      "steps": {
-        "en": [
-          "Recall the defining structure, function and sequence for this chapter, then evaluate each statement or labelled feature one at a time.",
-          "Applying those checks to the source question matches option 2; the matching option text or artwork is shown above.",
-          "NTA’s final answer key confirms 2 for question ID 31."
-        ],
-        "hi": [
-          "Is chapter ki defining structure, function aur sequence recall karo, phir har statement ya labelled feature ek-ek karke evaluate karo.",
-          "Source question par ye checks lagane se option 2 match hota hai; matching option text ya artwork upar diya hai.",
-          "NTA final answer key question ID 31 ke liye 2 confirm karti hai."
-        ]
-      },
-      "solutionKind": "guided"
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-31-question.png"
     },
     {
       "id": "neet-2020-09-13-f1-32",
@@ -24699,6 +24656,14 @@
     {
       "paper": "jee-2026-04-04-1-domestic",
       "reason": "Worked solution requires review for 695278295"
+    },
+    {
+      "paper": "neet-2020-09-13-f1",
+      "reason": "Restriction enzyme wording and keyed option need review for 26"
+    },
+    {
+      "paper": "neet-2020-09-13-f1",
+      "reason": "Textbook use of algae and keyed option need review for 31"
     }
   ],
   "stats": {
@@ -24706,7 +24671,7 @@
     "matched": 5,
     "republishable": 0,
     "translationReview": 0,
-    "guided": 302,
+    "guided": 283,
     "officialPaperInventory": 23,
     "configuredPapers": 6,
     "pendingOfficialPapers": 18

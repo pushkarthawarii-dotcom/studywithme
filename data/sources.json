@@ -3715,7 +3715,22 @@
             187.92,
             305.28,
             289.44
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "A plasmid needs an origin of replication (ori), where replication of its DNA begins.",
+                "A DNA fragment linked to that vector is copied whenever the vector replicates. The ori helps determine how many copies of the vector and its insert accumulate in a cell.",
+                "A selectable marker identifies cells carrying the vector. The part asked for is the ori site, option 4."
+              ],
+              "hi": [
+                "Plasmid mein origin of replication (ori) hota hai. Plasmid DNA ki replication wahin se shuru hoti hai.",
+                "Vector replicate hota hai to uske saath juda DNA fragment bhi copy hota hai. Ori vector aur uske insert ka copy number tay karne mein madad karta hai.",
+                "Selectable marker vector wale cells ko identify karta hai. Copy number ke liye ori site chahiye, isliye option 4 sahi hai."
+              ]
+            }
+          }
         },
         {
           "id": "3",
@@ -3736,7 +3751,22 @@
             291.6,
             305.28,
             460.08
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "3",
+            "steps": {
+              "en": [
+                "The EcoRI recognition site is the palindromic sequence 5′–GAATTC–3′.",
+                "The complementary strand below it in antiparallel orientation is 3′–CTTAAG–5′. Reading that lower strand in its own 5′→3′ direction gives GAATTC again.",
+                "Option 3 shows the recognition sequence on the top strand and the complementary sequence in the correct orientation underneath."
+              ],
+              "hi": [
+                "EcoRI ka recognition site palindromic sequence 5′–GAATTC–3′ hai.",
+                "Iske neeche antiparallel complementary strand 3′–CTTAAG–5′ hai. Neeche wala strand apni 5′→3′ direction mein padho to phir se GAATTC milta hai.",
+                "Option 3 upar recognition sequence aur neeche sahi orientation mein complementary sequence dikhata hai."
+              ]
+            }
+          }
         },
         {
           "id": "4",
@@ -3815,7 +3845,22 @@
             83.52,
             562.68,
             305.64
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "Match iron to (iii), chlorophyll biosynthesis. Iron is needed for synthesis even though magnesium is the central atom in chlorophyll.",
+                "Zinc is needed for auxin (IAA) synthesis, so (b)–(iv). Boron supports pollen germination, so (c)–(ii).",
+                "Manganese participates in the water-splitting complex of photosystem II, so (d)–(i). The complete order (iii), (iv), (ii), (i) is option 1."
+              ],
+              "hi": [
+                "Iron ko (iii), chlorophyll biosynthesis, se match karo. Chlorophyll ka central atom magnesium hai aur chlorophyll banne ke liye iron bhi zaroori hai.",
+                "Auxin (IAA) banane ke liye zinc chahiye, isliye (b)–(iv). Pollen germination mein boron ka role hai, isliye (c)–(ii).",
+                "Photosystem II mein water-splitting complex manganese use karta hai, isliye (d)–(i). Pura order (iii), (iv), (ii), (i) hai. Option 1 sahi hai."
+              ]
+            }
+          }
         },
         {
           "id": "7",
@@ -3836,7 +3881,22 @@
             307.8,
             562.68,
             415.08
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "DNA fragments separated by electrophoresis need a detectable stain to appear as distinct bands.",
+                "Ethidium bromide binds DNA and fluoresces under ultraviolet light, revealing the positions of the fragments.",
+                "The stain and illumination asked for are ethidium bromide and UV, option 4."
+              ],
+              "hi": [
+                "Electrophoresis se alag hue DNA fragments ko alag bands ke roop mein dekhne ke liye detectable stain chahiye.",
+                "Ethidium bromide DNA se bind karta hai aur UV light mein fluoresce karta hai. Isse fragments ki position dikh jaati hai.",
+                "Ethidium bromide aur UV light ka pair option 4 mein hai."
+              ]
+            }
+          }
         },
         {
           "id": "8",
@@ -3857,7 +3917,22 @@
             417.24,
             562.68,
             523.8
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "The question concerns transcription, in which RNA is made from a DNA template.",
+                "At a promoter, RNA polymerase locally opens the DNA duplex to form a transcription bubble. It can then read the template strand to make RNA.",
+                "The enzyme in the question is RNA polymerase, option 2."
+              ],
+              "hi": [
+                "Transcription mein DNA template se RNA banta hai.",
+                "Promoter par RNA polymerase DNA duplex ka chhota hissa kholta hai. Is transcription bubble mein template strand ko padhkar RNA banta hai.",
+                "Sahi enzyme RNA polymerase hai, option 2."
+              ]
+            }
+          }
         },
         {
           "id": "9",
@@ -3994,7 +4069,22 @@
             317.88,
             305.28,
             426.96
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "Bikaneri and Merino are distinct sheep breeds. The breeding was between ewes from one breed and rams from the other.",
+                "Mating individuals of different breeds of the same species is crossbreeding. Outcrossing in this context refers to unrelated animals within the same breed.",
+                "Hisardale was produced by crossbreeding, option 1."
+              ],
+              "hi": [
+                "Bikaneri aur Merino alag sheep breeds hain. Ek breed ki ewes aur doosri breed ke rams ko mate karaya gaya.",
+                "Same species ki alag breeds ke beech mating ko crossbreeding bolte hain. Is context mein outcrossing same breed ke unrelated animals ke beech hoti hai.",
+                "Hisardale crossbreeding se bana, isliye option 1."
+              ]
+            }
+          }
         },
         {
           "id": "14",
@@ -4015,7 +4105,22 @@
             429.12,
             305.28,
             636.84
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "Deficient ADH release from the posterior pituitary causes central diabetes insipidus, so (a)–(iii). Graves’ disease affects the thyroid, so (b)–(i).",
+                "Addison’s disease involves adrenal cortex insufficiency, so (c)–(iv). Impaired insulin production or action underlies diabetes mellitus, making the pancreatic match (d)–(ii).",
+                "The complete order (iii), (i), (iv), (ii) is option 1."
+              ],
+              "hi": [
+                "Posterior pituitary se ADH kam release hone par central diabetes insipidus hota hai, isliye (a)–(iii). Graves’ disease thyroid se judi hai, isliye (b)–(i).",
+                "Addison’s disease adrenal cortex ki insufficiency se hoti hai, isliye (c)–(iv). Insulin production ya action mein dikkat diabetes mellitus se judi hai, isliye pancreas ka match (d)–(ii) hai.",
+                "Pura order (iii), (i), (iv), (ii) hai, yaani option 1."
+              ]
+            }
+          }
         },
         {
           "id": "15",
@@ -4065,7 +4170,22 @@
             83.52,
             562.68,
             245.16
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "3",
+            "steps": {
+              "en": [
+                "Nucleases cut nucleic acids. Exonucleases remove nucleotides from an end, while endonucleases cut within a strand.",
+                "Polymerases build a nucleic-acid chain. DNA ligase forms the phosphodiester bond that seals a break or joins compatible DNA ends.",
+                "The correct enzyme–function pair is ligases joining DNA molecules, option 3."
+              ],
+              "hi": [
+                "Nucleases nucleic acids ko kaat-te hain. Exonucleases ends se nucleotides hataate hain. Endonucleases strand ke beech cut karte hain.",
+                "Polymerases nucleic-acid chain banaate hain. DNA ligase phosphodiester bond bana kar DNA strand ka break seal karta hai ya compatible ends ko jodta hai.",
+                "Ligases DNA molecules ko jodte hain. Option 3 sahi hai."
+              ]
+            }
+          }
         },
         {
           "id": "17",
@@ -4122,7 +4242,22 @@
             343.44,
             562.68,
             629.64
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "Bacillus thuringiensis produces Cry proteins, so (a)–(iv). Thermus aquaticus is the source of the thermostable DNA polymerase Taq, so (b)–(iii).",
+                "The Ti plasmid of Agrobacterium tumefaciens provides a vector for plant cells, so (c)–(i). The early recombinant-DNA example in the syllabus used a resistance gene from Salmonella typhimurium, so (d)–(ii).",
+                "The resulting order (iv), (iii), (i), (ii) is option 4."
+              ],
+              "hi": [
+                "Bacillus thuringiensis Cry proteins banata hai, isliye (a)–(iv). Thermus aquaticus se thermostable DNA polymerase Taq milta hai, isliye (b)–(iii).",
+                "Agrobacterium tumefaciens ka Ti plasmid plant cells ke liye vector deta hai, isliye (c)–(i). Syllabus ke early recombinant-DNA example mein Salmonella typhimurium ka resistance gene use hua tha, isliye (d)–(ii).",
+                "Pura order (iv), (iii), (i), (ii) hai, yaani option 4."
+              ]
+            }
+          }
         },
         {
           "id": "19",
@@ -4143,7 +4278,22 @@
             631.8,
             562.68,
             727.56
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "Symbiotic bacteria in legume root nodules use nitrogenase to reduce atmospheric N₂.",
+                "The balanced overall reaction is N₂ + 8H⁺ + 8e⁻ + 16 ATP → 2NH₃ + H₂ + 16 ADP + 16 Pᵢ. Hydrogen is released along with ammonia.",
+                "Ammonia and hydrogen are both products, so option 2 matches."
+              ],
+              "hi": [
+                "Legume root nodules mein symbiotic bacteria nitrogenase se atmospheric N₂ ko reduce karte hain.",
+                "Overall reaction N₂ + 8H⁺ + 8e⁻ + 16 ATP → 2NH₃ + H₂ + 16 ADP + 16 Pᵢ hai. Ammonia ke saath hydrogen bhi nikalta hai.",
+                "Products ammonia aur hydrogen hain, isliye option 2."
+              ]
+            }
+          }
         },
         {
           "id": "20",
@@ -4164,7 +4314,22 @@
             83.52,
             305.28,
             233.64
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "The effect named in the question is stem elongation. Gibberellins promote elongation of stem internodes.",
+                "Applying gibberellins to sugarcane lengthens its internodes. That increases the length of the sugar-storing stalk and can increase yield.",
+                "Gibberellin is option 4."
+              ],
+              "hi": [
+                "Question mein stem elongation diya hai. Gibberellins stem ke internodes ki length badhaate hain.",
+                "Sugarcane par gibberellin lagane se internodes lambe hote hain. Sugar store karne wala stalk lamba hota hai aur yield badh sakti hai.",
+                "Gibberellin option 4 hai."
+              ]
+            }
+          }
         },
         {
           "id": "21",
@@ -4185,7 +4350,22 @@
             235.8,
             305.28,
             370.44
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "3",
+            "steps": {
+              "en": [
+                "The funicle is the stalk attaching an ovule to the placenta.",
+                "The point where the ovule body joins its funicle is called the hilum. The micropyle is the opening in the integuments, and the chalaza is at the opposite end from that opening.",
+                "The attachment point is the hilum, option 3."
+              ],
+              "hi": [
+                "Funicle woh stalk hai jo ovule ko placenta se jodta hai.",
+                "Jahaan ovule body funicle se judti hai use hilum bolte hain. Micropyle integuments ka opening hai aur chalaza us opening se opposite end par hai.",
+                "Junction hilum hai, isliye option 3."
+              ]
+            }
+          }
         },
         {
           "id": "22",
@@ -4206,7 +4386,22 @@
             372.6,
             305.28,
             488.52
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "3",
+            "steps": {
+              "en": [
+                "In the lag phase, cells adapt and growth starts slowly. In the log phase, cell number increases exponentially.",
+                "The log phase therefore represents the period of rapid growth in the growth curve. Dormancy suppresses growth and senescence is associated with ageing.",
+                "The correct phase is the log phase, option 3."
+              ],
+              "hi": [
+                "Lag phase mein cells adapt karte hain aur growth dheere shuru hoti hai. Log phase mein cell number exponentially badhta hai.",
+                "Growth curve mein rapid growth log phase mein hoti hai. Dormancy mein growth dabi hoti hai aur senescence ageing se juda hai.",
+                "Sahi answer log phase, option 3 hai."
+              ]
+            }
+          }
         },
         {
           "id": "23",
@@ -4263,7 +4458,22 @@
             621.0,
             305.28,
             731.52
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "During secondary sewage treatment, aerobic microbial flocs consume organic matter. Once the BOD falls, the flocs settle in a settling tank.",
+                "That sediment is activated sludge. A small fraction returns to the aeration tank, and the rest goes to an anaerobic sludge digester.",
+                "The material sent to the digester is activated sludge, option 2."
+              ],
+              "hi": [
+                "Secondary sewage treatment mein aerobic microbial flocs organic matter consume karte hain. BOD girne ke baad flocs settling tank mein baith jaate hain.",
+                "Is sediment ko activated sludge bolte hain. Thoda sludge aeration tank mein wapas jaata hai aur baaki anaerobic sludge digester mein jaata hai.",
+                "Digester mein activated sludge jaata hai, isliye option 2."
+              ]
+            }
+          }
         },
         {
           "id": "25",
@@ -4284,7 +4494,22 @@
             83.52,
             562.68,
             298.44
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "Floating ribs do not connect to the sternum, so (a)–(iv). The acromion articulates with the clavicle, so (b)–(iii).",
+                "The scapula lies on the posterior thorax between the second and seventh ribs, so (c)–(i). Its glenoid cavity receives the head of the humerus, so (d)–(ii).",
+                "The order (iv), (iii), (i), (ii) is option 2."
+              ],
+              "hi": [
+                "Floating ribs sternum se connect nahi hoti, isliye (a)–(iv). Acromion clavicle se articulate karta hai, isliye (b)–(iii).",
+                "Scapula thorax ke pichhe second aur seventh ribs ke beech hota hai, isliye (c)–(i). Uski glenoid cavity mein humerus ka head fit hota hai, isliye (d)–(ii).",
+                "Order (iv), (iii), (i), (ii) hai, yaani option 2."
+              ]
+            }
+          }
         },
         {
           "id": "26",
@@ -4305,7 +4530,8 @@
             300.6,
             562.68,
             404.64
-          ]
+          ],
+          "answerOnly": true
         },
         {
           "id": "27",
@@ -4326,7 +4552,22 @@
             406.8,
             562.68,
             581.4
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "Locusta is a gregarious, polyphagous pest, so (a)–(iv). The starfish Asterias has radial adult symmetry and bilateral larval symmetry, so (b)–(i).",
+                "A scorpion breathes with book lungs, so (c)–(ii). Ctenoplana is a ctenophore associated with bioluminescence, so (d)–(iii).",
+                "The full order (iv), (i), (ii), (iii) is option 4."
+              ],
+              "hi": [
+                "Locusta ek gregarious, polyphagous pest hai, isliye (a)–(iv). Asterias starfish ka adult radial aur larva bilateral symmetry dikhata hai, isliye (b)–(i).",
+                "Scorpion book lungs se breathe karta hai, isliye (c)–(ii). Ctenoplana ek bioluminescent ctenophore hai, isliye (d)–(iii).",
+                "Pura order (iv), (i), (ii), (iii) hai, yaani option 4."
+              ]
+            }
+          }
         },
         {
           "id": "28",
@@ -4368,7 +4609,22 @@
             83.52,
             305.28,
             189.0
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "Species richness generally increases towards the equator. Tropical regions have high diversity across many groups.",
+                "The Amazon rainforest is a large equatorial forest with exceptionally high species richness. The other listed places are biodiversity-rich regions as well, but the Amazon is the expected maximum in this comparison.",
+                "Choose Amazon forests, option 2."
+              ],
+              "hi": [
+                "Equator ke paas jaane par species richness aam taur par badhti hai. Tropical regions mein kai groups ki diversity zyada hoti hai.",
+                "Amazon rainforest ek bahut bada equatorial forest hai jahan species richness bahut zyada hai. Baaki options bhi biodiversity-rich hain, aur in choices mein Amazon sabse upar hai.",
+                "Amazon forests, option 2 choose karo."
+              ]
+            }
+          }
         },
         {
           "id": "30",
@@ -4425,7 +4681,8 @@
             298.44,
             305.28,
             403.92
-          ]
+          ],
+          "answerOnly": true
         },
         {
           "id": "32",
