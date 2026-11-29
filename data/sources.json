@@ -6209,7 +6209,22 @@
             85.32,
             562.68,
             257.76
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "Use the potential of a short dipole at polar coordinates (r, θ), V = kp cos θ/r².",
+                "Substitute k = 9 × 10⁹, p = 16 × 10⁻⁹ C·m, cos 60° = 0.5 and r = 0.6 m.",
+                "V = (9 × 16 × 0.5)/0.6² = 72/0.36 = 200 V. Choose option 4."
+              ],
+              "hi": [
+                "Short dipole ke liye polar coordinates (r, θ) par potential V = kp cos θ/r² hota hai.",
+                "k = 9 × 10⁹, p = 16 × 10⁻⁹ C·m, cos 60° = 0.5 aur r = 0.6 m rakho.",
+                "V = (9 × 16 × 0.5)/0.6² = 72/0.36 = 200 V. Option 4 chuno."
+              ]
+            }
+          }
         },
         {
           "id": "92",
@@ -6230,7 +6245,22 @@
             259.92,
             562.68,
             422.28
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "Removing the inductor leaves a series RC circuit, with phase-angle magnitude arctan(X_C/R). Removing the capacitor leaves RL, with magnitude arctan(X_L/R).",
+                "The given phase angles have the same magnitude, so X_L = X_C. The reactances cancel in the full circuit and its impedance is R.",
+                "Current and voltage are in phase. The power factor is cos 0 = 1, option 1."
+              ],
+              "hi": [
+                "Inductor hataane par series RC circuit ka phase-angle magnitude arctan(X_C/R) hai. Capacitor hataane par RL circuit mein magnitude arctan(X_L/R) hai.",
+                "Dono phase angles ka magnitude same hai, isliye X_L = X_C. Full circuit mein reactances cancel hote hain aur impedance R reh jaata hai.",
+                "Current aur voltage same phase mein hain. Power factor cos 0 = 1 hai, option 1."
+              ]
+            }
+          }
         },
         {
           "id": "93",
@@ -6321,7 +6351,22 @@
             622.08,
             562.68,
             731.16
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "An electron accelerated from rest through V volts gains kinetic energy eV, so p = √(2meV).",
+                "The de Broglie formula gives λ = h/√(2meV). With λ in nanometres, this is λ ≈ 1.227/√V nm.",
+                "Here 1.227/√V = 1.227 × 10⁻², so √V = 100 and V = 10⁴ V, option 2."
+              ],
+              "hi": [
+                "Rest se V volts ke through accelerate hue electron ki kinetic energy eV hoti hai, isliye p = √(2meV).",
+                "De Broglie formula λ = h/√(2meV) hai. λ ko nanometres mein lo to λ ≈ 1.227/√V nm milta hai.",
+                "Yahaan 1.227/√V = 1.227 × 10⁻² hai. Isliye √V = 100 aur V = 10⁴ V, option 2."
+              ]
+            }
+          }
         },
         {
           "id": "96",
@@ -6342,7 +6387,22 @@
             83.52,
             305.28,
             223.56
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "For fixed plate area and separation, capacitance is proportional to the permittivity between the plates.",
+                "The dielectric constant is κ = C/C₀ = 30 pF/6 pF = 5.",
+                "Therefore ε = κε₀ = 5 × 8.85 × 10⁻¹² ≈ 0.44 × 10⁻¹⁰ C² N⁻¹ m⁻², option 1."
+              ],
+              "hi": [
+                "Plate area aur separation fixed hon to capacitance plates ke beech ki permittivity ke proportional hoti hai.",
+                "Dielectric constant κ = C/C₀ = 30 pF/6 pF = 5 hai.",
+                "Isliye ε = κε₀ = 5 × 8.85 × 10⁻¹² ≈ 0.44 × 10⁻¹⁰ C² N⁻¹ m⁻², option 1."
+              ]
+            }
+          }
         },
         {
           "id": "97",
@@ -6774,7 +6834,22 @@
             198.72,
             562.68,
             266.04
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "Convert the mass into SI units, m = 0.5 g = 5 × 10⁻⁴ kg.",
+                "Use mass–energy equivalence E = mc² with c ≈ 3 × 10⁸ m/s.",
+                "E = (5 × 10⁻⁴)(9 × 10¹⁶) = 4.5 × 10¹³ J, option 4."
+              ],
+              "hi": [
+                "Mass ko SI units mein convert karo, m = 0.5 g = 5 × 10⁻⁴ kg.",
+                "Mass–energy equivalence E = mc² mein c ≈ 3 × 10⁸ m/s rakho.",
+                "E = (5 × 10⁻⁴)(9 × 10¹⁶) = 4.5 × 10¹³ J, option 4."
+              ]
+            }
+          }
         },
         {
           "id": "112",
@@ -6795,7 +6870,22 @@
             268.2,
             562.68,
             417.24
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "For hard-sphere molecules of diameter d, a collision occurs when the centres pass within d. The collision cross-section is πd².",
+                "The collision probability per unit distance is √2 nπd² for a gas of moving molecules. The √2 accounts for their relative motion.",
+                "The mean free path is the reciprocal, λ = 1/(√2 nπd²). This is option 4."
+              ],
+              "hi": [
+                "Diameter d wale hard-sphere molecules ke centres d ke andar se guzrein to collision hota hai. Collision cross-section πd² hai.",
+                "Moving molecules wali gas mein per unit distance collision probability √2 nπd² hai. √2 molecules ki relative motion ko account karta hai.",
+                "Mean free path iska reciprocal hai, λ = 1/(√2 nπd²). Yeh option 4 hai."
+              ]
+            }
+          }
         },
         {
           "id": "113",
@@ -6816,7 +6906,22 @@
             419.4,
             562.68,
             584.28
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "Hanging mass M applies tensile force Mg to area A, giving stress Mg/A.",
+                "The extension is L₁ − L. Divide by the original length L to get strain (L₁ − L)/L.",
+                "Young’s modulus = stress/strain = MgL/[A(L₁ − L)], option 2."
+              ],
+              "hi": [
+                "Latka hua mass M area A par tensile force Mg lagaata hai. Stress Mg/A hai.",
+                "Extension L₁ − L hai. Original length L se divide karne par strain (L₁ − L)/L milta hai.",
+                "Young’s modulus = stress/strain = MgL/[A(L₁ − L)], option 2."
+              ]
+            }
+          }
         },
         {
           "id": "114",
@@ -6837,7 +6942,22 @@
             586.44,
             562.68,
             726.12
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "The point at 15 cm lies outside the 10 cm conducting sphere. Its external field is the same as that of a point charge Q at the centre.",
+                "Use r = 0.15 m in E = kQ/r² with Q = 3.2 × 10⁻⁷ C.",
+                "E = (9 × 10⁹)(3.2 × 10⁻⁷)/0.15² = 1.28 × 10⁵ N/C, option 4."
+              ],
+              "hi": [
+                "15 cm wala point 10 cm radius ke conducting sphere ke baahar hai. Baahar field aise milti hai jaise poora charge Q centre par point charge ho.",
+                "E = kQ/r² mein r = 0.15 m aur Q = 3.2 × 10⁻⁷ C use karo.",
+                "E = (9 × 10⁹)(3.2 × 10⁻⁷)/0.15² = 1.28 × 10⁵ N/C, option 4."
+              ]
+            }
+          }
         },
         {
           "id": "115",
@@ -6985,7 +7105,22 @@
             83.52,
             562.68,
             206.64
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "Capillary rise is h = 2γ cos θ/(ρgr), so doubling the radius halves the rise with liquid and surface conditions fixed.",
+                "The lifted mass is ρπr²h. At radius 2r, the area is four times larger and the rise is h/2, so the mass doubles.",
+                "The new mass is 2 × 5 g = 10 g, option 1."
+              ],
+              "hi": [
+                "Capillary rise h = 2γ cos θ/(ρgr) hai. Same liquid aur surface conditions mein radius double karne par height aadhi ho jaati hai.",
+                "Upar uthe paani ka mass ρπr²h hai. Radius 2r par area chaar guna aur height h/2 hai, isliye mass double hota hai.",
+                "Naya mass 2 × 5 g = 10 g hai, option 1."
+              ]
+            }
+          }
         },
         {
           "id": "120",
@@ -7006,7 +7141,22 @@
             208.8,
             562.68,
             315.36
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "Rewrite pV = nRT using n = m/M. The gas density is ρ = m/V = pM/(RT).",
+                "For H₂ take M = 2 × 10⁻³ kg/mol. The pressure is 249 × 10³ Pa and 27 °C ≈ 300 K.",
+                "ρ = (249 × 10³)(2 × 10⁻³)/(8.3 × 300) = 0.20 kg/m³, option 4."
+              ],
+              "hi": [
+                "pV = nRT mein n = m/M rakho. Gas density ρ = m/V = pM/(RT) milti hai.",
+                "H₂ ka M = 2 × 10⁻³ kg/mol hai. Pressure 249 × 10³ Pa aur temperature 27 °C ≈ 300 K hai.",
+                "ρ = (249 × 10³)(2 × 10⁻³)/(8.3 × 300) = 0.20 kg/m³, option 4."
+              ]
+            }
+          }
         },
         {
           "id": "121",
@@ -7048,7 +7198,22 @@
             439.2,
             562.68,
             576.72
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "Torque about the origin is τ = r × F, with r = 2k̂ m and F = 3ĵ N.",
+                "Because ĵ × k̂ = î, reversing the order gives k̂ × ĵ = −î.",
+                "Therefore τ = 6(k̂ × ĵ) = −6î N·m, option 1."
+              ],
+              "hi": [
+                "Origin ke about torque τ = r × F hai, jahan r = 2k̂ m aur F = 3ĵ N.",
+                "ĵ × k̂ = î hai. Order reverse karne par k̂ × ĵ = −î milta hai.",
+                "Isliye τ = 6(k̂ × ĵ) = −6î N·m, option 1."
+              ]
+            }
+          }
         },
         {
           "id": "123",
@@ -7393,7 +7558,22 @@
             211.68,
             305.28,
             360.72
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "The initial beat frequency is |f_A − f_B| = 6 Hz. With f_A = 530 Hz, the candidates for f_B are 524 Hz and 536 Hz.",
+                "For a string, f = (1/2L)√(T/μ), so decreasing B’s tension lowers its frequency. The beat frequency then increases to 7 Hz, meaning B moves farther below A.",
+                "B was originally below 530 Hz, at 524 Hz. Choose option 4."
+              ],
+              "hi": [
+                "Initial beat frequency |f_A − f_B| = 6 Hz hai. f_A = 530 Hz par f_B ki do possible values 524 Hz aur 536 Hz milti hain.",
+                "String mein f = (1/2L)√(T/μ) hai. B ka tension ghataane se uski frequency kam hoti hai. Beat frequency 7 Hz ho gayi, yaani B ki frequency A se aur neeche chali gayi.",
+                "B ki shuru ki frequency 530 Hz se kam, 524 Hz thi. Option 4 chuno."
+              ]
+            }
+          }
         },
         {
           "id": "135",
@@ -7414,7 +7594,22 @@
             362.88,
             305.28,
             518.4
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "Choose the 5 kg particle as x = 0. The 10 kg particle is at x = 1 m and the massless rod contributes zero.",
+                "The centre of mass is x_cm = (5 × 0 + 10 × 1)/(5 + 10) = 2/3 m.",
+                "That is about 67 cm from the 5 kg particle, option 1."
+              ],
+              "hi": [
+                "5 kg particle ko x = 0 lo. 10 kg particle x = 1 m par hai aur massless rod ka contribution zero hai.",
+                "Centre of mass x_cm = (5 × 0 + 10 × 1)/(5 + 10) = 2/3 m hai.",
+                "Yeh 5 kg particle se lagbhag 67 cm hai, option 1."
+              ]
+            }
+          }
         },
         {
           "id": "136",
@@ -7435,7 +7630,22 @@
             520.56,
             305.28,
             630.72
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "Acetophenone has α-hydrogens on its methyl group. Dilute base can form the corresponding enolate.",
+                "The enolate adds to benzaldehyde. The aldol addition product can lose water to give the α,β-unsaturated ketone chalcone.",
+                "Two different carbonyl compounds are involved, so this is crossed aldol condensation, option 2."
+              ],
+              "hi": [
+                "Acetophenone ke methyl group par α-hydrogens hain. Dilute base se uska enolate banta hai.",
+                "Enolate benzaldehyde par add hota hai. Aldol addition product se water nikalne par α,β-unsaturated ketone chalcone banta hai.",
+                "Do alag carbonyl compounds react karte hain, isliye yeh crossed aldol condensation hai, option 2."
+              ]
+            }
+          }
         },
         {
           "id": "137",
@@ -7477,7 +7687,22 @@
             83.52,
             562.68,
             195.12
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "The empty p orbital of a carbocation can overlap with neighbouring C–H σ bonds, allowing electron density to spread through hyperconjugation.",
+                "The tert-butyl carbocation has nine adjacent C–H bonds. The sec-butyl carbocation has five. More hyperconjugative interactions stabilize the tertiary carbocation.",
+                "The relevant effect is hyperconjugation, option 2."
+              ],
+              "hi": [
+                "Carbocation ka empty p orbital paas ke C–H σ bonds se overlap kar sakta hai. Hyperconjugation se electron density spread hoti hai.",
+                "Tert-butyl carbocation mein nau adjacent C–H bonds hain. Sec-butyl mein paanch hain. Zyada hyperconjugative interactions tertiary carbocation ko stabilize karte hain.",
+                "Relevant effect hyperconjugation hai, option 2."
+              ]
+            }
+          }
         },
         {
           "id": "139",
@@ -7498,7 +7723,22 @@
             197.28,
             562.68,
             298.08
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "3",
+            "steps": {
+              "en": [
+                "Adiabatic expansion has no heat exchange, so q = 0. Free expansion into a vacuum has external pressure zero, so pressure–volume work w = 0.",
+                "By the first law ΔU = q + w = 0. The internal energy of an ideal gas depends only on temperature.",
+                "Thus ΔT = 0 along with q = w = 0, option 3."
+              ],
+              "hi": [
+                "Adiabatic expansion mein heat exchange zero hai, isliye q = 0. Vacuum mein free expansion par external pressure zero hai, isliye pressure–volume work w = 0.",
+                "First law se ΔU = q + w = 0. Ideal gas ki internal energy sirf temperature par depend karti hai.",
+                "Isliye q = w = 0 ke saath ΔT = 0 bhi hai, option 3."
+              ]
+            }
+          }
         },
         {
           "id": "140",
@@ -7540,7 +7780,22 @@
             511.92,
             562.68,
             612.36
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "Acetone has two methyl groups on the carbonyl carbon. The methyl group from CH₃MgCl adds to that carbon, producing a tertiary alkoxide.",
+                "Hydrolysis protonates the alkoxide oxygen. The product is (CH₃)₃C–OH, with three methyl groups attached to the carbon bearing OH.",
+                "This is tert-butyl alcohol (2-methylpropan-2-ol), option 1."
+              ],
+              "hi": [
+                "Acetone ke carbonyl carbon par do methyl groups hain. CH₃MgCl ka methyl group us carbon par add hota hai aur tertiary alkoxide banta hai.",
+                "Hydrolysis alkoxide oxygen ko protonate karti hai. Product (CH₃)₃C–OH hai, jismein OH wale carbon se teen methyl groups jude hain.",
+                "Yeh tert-butyl alcohol (2-methylpropan-2-ol) hai, option 1."
+              ]
+            }
+          }
         },
         {
           "id": "142",
@@ -7639,7 +7894,22 @@
             85.32,
             562.68,
             253.08
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "3",
+            "steps": {
+              "en": [
+                "Use the spectrochemical series, which orders ligands by the size of their crystal-field splitting.",
+                "Among the four ligands given, S-bound thiocyanate is weaker than fluoride. Oxalate follows fluoride, and cyanide is a strong-field ligand.",
+                "The increasing order is SCN⁻ < F⁻ < C₂O₄²⁻ < CN⁻, option 3."
+              ],
+              "hi": [
+                "Spectrochemical series use karo. Yeh ligands ko crystal-field splitting ke size ke hisaab se order karti hai.",
+                "In chaar ligands mein S-bound thiocyanate fluoride se weaker hai. Oxalate fluoride ke baad aata hai, aur cyanide strong-field ligand hai.",
+                "Increasing order SCN⁻ < F⁻ < C₂O₄²⁻ < CN⁻ hai, option 3."
+              ]
+            }
+          }
         },
         {
           "id": "146",
@@ -7660,7 +7930,22 @@
             255.24,
             562.68,
             374.4
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "1",
+            "steps": {
+              "en": [
+                "A cationic detergent has a positively charged surface-active ion. Look for a long hydrocarbon chain attached to a quaternary ammonium group.",
+                "Cetyltrimethylammonium has the cation [C₁₆H₃₃N(CH₃)₃]⁺ with Br⁻ as its counterion. The other listed surfactants have anionic head groups.",
+                "Cetyltrimethylammonium bromide is option 1."
+              ],
+              "hi": [
+                "Cationic detergent mein surface-active ion positive hota hai. Quaternary ammonium group se judi long hydrocarbon chain dekho.",
+                "Cetyltrimethylammonium mein [C₁₆H₃₃N(CH₃)₃]⁺ cation hai aur Br⁻ counterion hai. Baaki listed surfactants ke head groups anionic hain.",
+                "Cetyltrimethylammonium bromide option 1 hai."
+              ]
+            }
+          }
         },
         {
           "id": "147",
@@ -7831,7 +8116,22 @@
             85.32,
             562.68,
             182.88
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "3",
+            "steps": {
+              "en": [
+                "The isotope notation gives atomic number Z = 71 and mass number A = 175.",
+                "Protons = Z = 71 and neutrons = A − Z = 175 − 71 = 104. A neutral atom has 71 electrons.",
+                "The requested order is 71, 104, 71, option 3."
+              ],
+              "hi": [
+                "Isotope notation se atomic number Z = 71 aur mass number A = 175 milta hai.",
+                "Protons = Z = 71 aur neutrons = A − Z = 175 − 71 = 104. Neutral atom mein 71 electrons hote hain.",
+                "Pooche gaye order mein 71, 104, 71 milta hai, option 3."
+              ]
+            }
+          }
         },
         {
           "id": "153",
@@ -8285,7 +8585,22 @@
             349.92,
             305.28,
             435.96
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "4",
+            "steps": {
+              "en": [
+                "Neutral Cr is [Ar] 3d⁵ 4s¹. Forming Cr²⁺ removes the 4s electron and then one 3d electron, leaving 3d⁴.",
+                "For the free ion, Hund’s rule gives four unpaired d electrons. The spin-only moment is μ = √[n(n + 2)] BM.",
+                "With n = 4, μ = √24 ≈ 4.90 BM, option 4."
+              ],
+              "hi": [
+                "Neutral Cr [Ar] 3d⁵ 4s¹ hai. Cr²⁺ banne par pehle 4s aur phir ek 3d electron nikalta hai, toh 3d⁴ bachta hai.",
+                "Free ion mein Hund’s rule se chaar unpaired d electrons milte hain. Spin-only moment μ = √[n(n + 2)] BM hai.",
+                "n = 4 rakhne par μ = √24 ≈ 4.90 BM hai, option 4."
+              ]
+            }
+          }
         },
         {
           "id": "170",
@@ -8361,7 +8676,22 @@
             85.32,
             562.68,
             480.6
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "3",
+            "steps": {
+              "en": [
+                "HI protonates the oxygen of anisole. The two groups attached to oxygen are phenyl and methyl.",
+                "Iodide attacks the methyl carbon by the S_N2 mechanism. Cleavage of the methyl–oxygen bond gives methyl iodide and the phenyl group retains oxygen as phenol.",
+                "The products are C₆H₅OH and CH₃I, option 3."
+              ],
+              "hi": [
+                "HI anisole ke oxygen ko protonate karta hai. Oxygen se phenyl aur methyl groups jude hain.",
+                "Iodide methyl carbon par S_N2 mechanism se attack karta hai. Methyl–oxygen bond tootne par methyl iodide banta hai aur phenyl group oxygen ke saath phenol banata hai.",
+                "Products C₆H₅OH aur CH₃I hain, option 3."
+              ]
+            }
+          }
         },
         {
           "id": "173",
@@ -8587,7 +8917,22 @@
             487.8,
             562.68,
             633.96
-          ]
+          ],
+          "originalSolution": {
+            "expectedOptionId": "2",
+            "steps": {
+              "en": [
+                "Identify whether the bond dipoles cancel by symmetry. BF₃ is trigonal planar, and the three equivalent bond dipoles cancel.",
+                "BeF₂ and CO₂ are both linear with equal bonds on opposite sides of the central atom. Their net dipole is zero.",
+                "In 1,4-dichlorobenzene the identical chlorine substituents are opposite. Their dipoles cancel too, so option 2 contains all four zero-dipole molecules."
+              ],
+              "hi": [
+                "Dekho symmetry se bond dipoles cancel hote hain ya nahi. BF₃ trigonal planar hai aur teen equal bond dipoles cancel hote hain.",
+                "BeF₂ aur CO₂ dono linear hain aur central atom ke opposite sides par equal bonds hain. Dono ka net dipole zero hai.",
+                "1,4-dichlorobenzene mein same chlorine substituents opposite hain. Unke dipoles bhi cancel hote hain, isliye option 2 ke chaaron molecules ka dipole zero hai."
+              ]
+            }
+          }
         }
       ]
     },
