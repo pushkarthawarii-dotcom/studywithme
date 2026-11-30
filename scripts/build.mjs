@@ -6,6 +6,8 @@ import { diagram } from '../public/diagram.js';
 import { cpSync, existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
 import demo from '../data/demo.mjs';
+import { examGuides } from '../data/exam-guide.mjs';
+import { encodeLd, pageSchema } from './search-metadata.mjs';
 import { httpsUrl, validatePublishedQuestion } from './markup-security.mjs';
 const load = (file, fallback) => {
   try { return JSON.parse(gunzipSync(readFileSync('data/'+file+'.json.gz')).toString()); }
@@ -211,7 +213,6 @@ const shortText=(value,max=155)=>{
   const end=text.lastIndexOf(' ',max-1);
   return text.slice(0,end>max/2?end:max-1)+'…';
 };
-const encodeLd=value=>JSON.stringify(value).replace(/</g,'\\u003c');
 const homeCrumb={name:'StudyWithMe',path:'/'};
 const chaptersCrumb={name:'Chapters',path:'/chapters'};
 function chapterTrail(exam,subject,chapter){
@@ -221,24 +222,21 @@ function chapterTrail(exam,subject,chapter){
   if(chapter)trail.push({name:chapter,path:subjectPath+'/'+slug(chapter)});
   return trail;
 }
-function page(path,title,body,{index=true,description='Practice JEE Main and NEET questions by chapter with explained answers in English and Roman Hinglish.',breadcrumbs=[]}={}){
+function page(path,title,body,{index=true,description='Practice JEE Main and NEET questions by chapter with explained answers in English and Roman Hinglish.',breadcrumbs=[],kind='WebPage',resource=null}={}){
   if(index) indexed.push(path);
   const url=site+path;
   const fullTitle=title+' · StudyWithMe';
-  const publicMetadata=index?`<meta property="og:site_name" content="StudyWithMe"><meta property="og:type" content="${path.startsWith('/solutions/')?'article':'website'}"><meta property="og:title" content="${esc(fullTitle)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${esc(url)}">`:'';
-  const itemList=breadcrumbs.map(({name,path},i)=>({'@type':'ListItem',position:i+1,name,item:site+path}));
-  const schema=index&&path==='/'?{'@context':'https://schema.org','@type':'WebSite',name:'StudyWithMe',url}
-    :index&&itemList.length>1?{'@context':'https://schema.org','@type':'BreadcrumbList',itemListElement:itemList}:null;
-  const structuredData=schema?`<script type="application/ld+json">${encodeLd(schema)}</script>`:'';
+  const publicMetadata=index?`<meta property="og:site_name" content="StudyWithMe"><meta property="og:type" content="${path.startsWith('/solutions/')?'article':'website'}"><meta property="og:title" content="${esc(fullTitle)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${esc(url)}"><meta property="og:image" content="${esc(site+'/share-preview.png')}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="StudyWithMe · JEE Main and NEET UG practice"><meta name="twitter:card" content="summary_large_image">`:'';
+  const structuredData=index?`<script type="application/ld+json">${encodeLd(pageSchema({site,path,title,description,breadcrumbs,kind,resource}))}</script>`:'';
   const breadcrumbNav=breadcrumbs.length>1?`<nav class="breadcrumbs" aria-label="Breadcrumb"><ol>${breadcrumbs.map(({name,path},i)=>
     `<li>${i===breadcrumbs.length-1?`<span aria-current="page">${esc(name)}</span>`:`<a href="${esc(path)}">${esc(name)}</a>`}</li>`).join('')}</ol></nav>`:'';
   const destination=path==='/'?'dist/index.html':'dist'+path+'.html';
   mkdirSync(destination.slice(0,destination.lastIndexOf('/')),{recursive:true});
-  writeFileSync(destination,`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(fullTitle)}</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${esc(url)}">${publicMetadata}${structuredData}${index?'':'<meta name="robots" content="noindex, nofollow">'}<link rel="icon" type="image/svg+xml" href="/logo.svg"><link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script><script type="module" src="/study.js"></script></head><body data-page="${esc(path)}"><a class="skip" href="#main">Skip to content</a><aside class="sidebar"><a href="/" class="brand"><img class="logo" src="/logo.svg" alt="" width="44" height="44"><span>StudyWithMe<small>EXAM PRACTICE</small></span></a><div class="navlabel">WORKSPACE</div><nav aria-label="Main navigation">${nav.map(([url,icon,label])=>`<a href="${url}" ${url===path?'aria-current="page"':''}><span aria-hidden="true">${icon}</span>${label}</a>`).join('')}</nav><div class="sidefoot"><a href="/report">⚑ &nbsp; Report an error</a><a href="/editor">⚙ &nbsp; Editor queue</a></div></aside><div class="shell"><header class="top"><button class="menu" aria-label="Open navigation" aria-expanded="false">☰</button><a class="mobilebrand" href="/"><img class="logo" src="/logo.svg" alt="" width="44" height="44"> StudyWithMe</a><nav class="header-nav" aria-label="Primary navigation">${nav.slice(0,4).concat([nav[5],nav[7]]).map(([url,icon,label])=>`<a href="${url}" ${url===path?'aria-current="page"':''}>${label}</a>`).join('')}</nav><button id="themeToggle" class="button light" type="button">Dark</button><a class="toplink" href="/practice"><span aria-hidden="true">↗</span> Start practice</a></header><main id="main">${breadcrumbNav}${body}</main><footer><span>StudyWithMe</span><a href="/privacy">Privacy</a><a href="/contact">Contact</a><a href="/report">Report an error</a></footer></div><dialog class="diagram-viewer" aria-labelledby="diagram-title"><div class="diagram-toolbar"><strong id="diagram-title">Diagram</strong><button type="button" class="button light" data-zoom="-1" aria-label="Zoom out">−</button><output aria-live="polite">100%</output><button type="button" class="button light" data-zoom="1" aria-label="Zoom in">+</button><form method="dialog" class="close-diagram"><button class="button light" aria-label="Close diagram">✕</button></form></div><div class="diagram-stage" tabindex="0" aria-label="Scrollable diagram"><img alt=""></div></dialog></body></html>`);
+  writeFileSync(destination,`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${esc(fullTitle)}</title><meta name="description" content="${esc(description)}"><link rel="canonical" href="${esc(url)}">${publicMetadata}${structuredData}${index?'<meta name="robots" content="max-image-preview:large">':'<meta name="robots" content="noindex, nofollow">'}<link rel="icon" type="image/svg+xml" href="/logo.svg"><link rel="stylesheet" href="/style.css"><script type="module" src="/app.js"></script><script type="module" src="/study.js"></script></head><body data-page="${esc(path)}"><a class="skip" href="#main">Skip to content</a><aside class="sidebar"><a href="/" class="brand"><img class="logo" src="/logo.svg" alt="" width="44" height="44"><span>StudyWithMe<small>EXAM PRACTICE</small></span></a><div class="navlabel">WORKSPACE</div><nav aria-label="Main navigation">${nav.map(([url,icon,label])=>`<a href="${url}" ${url===path?'aria-current="page"':''}><span aria-hidden="true">${icon}</span>${label}</a>`).join('')}</nav><div class="sidefoot"><a href="/report">⚑ &nbsp; Report an error</a><a href="/editor">⚙ &nbsp; Editor queue</a></div></aside><div class="shell"><header class="top"><button class="menu" aria-label="Open navigation" aria-expanded="false">☰</button><a class="mobilebrand" href="/"><img class="logo" src="/logo.svg" alt="" width="44" height="44"> StudyWithMe</a><nav class="header-nav" aria-label="Primary navigation">${nav.slice(0,4).concat([nav[5],nav[7]]).map(([url,icon,label])=>`<a href="${url}" ${url===path?'aria-current="page"':''}>${label}</a>`).join('')}</nav><button id="themeToggle" class="button light" type="button">Dark</button><a class="toplink" href="/practice"><span aria-hidden="true">↗</span> Start practice</a></header><main id="main">${breadcrumbNav}${body}</main><footer><span>StudyWithMe</span><a href="/exam-pattern">Exam patterns</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/contact">Contact</a><a href="/report">Report an error</a></footer></div><dialog class="diagram-viewer" aria-labelledby="diagram-title"><div class="diagram-toolbar"><strong id="diagram-title">Diagram</strong><button type="button" class="button light" data-zoom="-1" aria-label="Zoom out">−</button><output aria-live="polite">100%</output><button type="button" class="button light" data-zoom="1" aria-label="Zoom in">+</button><form method="dialog" class="close-diagram"><button class="button light" aria-label="Close diagram">✕</button></form></div><div class="diagram-stage" tabindex="0" aria-label="Scrollable diagram"><img alt=""></div></dialog></body></html>`);
 }
 page('/','JEE Main and NEET UG PYQ Practice',`
 <section class="hero"><div><h1>JEE Main and NEET UG practice</h1><p>Build exam confidence one chapter at a time. Practice for JEE Main and NEET, then revise the questions you missed.</p><div class="heroactions"><a class="button mint" href="/practice">Explore question bank <span>→</span></a><a class="button outline" href="/practice?mode=exam">◷ &nbsp; Take a full mock</a></div></div><div class="orbit" aria-hidden="true"><div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div><i class="star s1">✦</i><i class="star s2">✦</i><i class="star s3">✧</i><div class="formula">π</div><div class="formula f2">∑</div><div class="formula f3">+4</div></div></section>
-<section class="metricrow" aria-label="Your practice activity"><article><span class="stat-icon lilac">▤</span><div><strong id="attemptCount">0</strong><span>Questions attempted</span></div></article><article><span class="stat-icon mintbg">◎</span><div><strong id="accuracy">—</strong><span>Practice accuracy</span></div></article><article><span class="stat-icon orange">↻</span><div><strong id="revisionCount">0</strong><span>Ready for revision</span></div></article></section>
+<section class="metricrow" aria-label="Your practice activity" data-nosnippet><article><span class="stat-icon lilac">▤</span><div><strong id="attemptCount">0</strong><span>Questions attempted</span></div></article><article><span class="stat-icon mintbg">◎</span><div><strong id="accuracy">—</strong><span>Practice accuracy</span></div></article><article><span class="stat-icon orange">↻</span><div><strong id="revisionCount">0</strong><span>Ready for revision</span></div></article></section>
 <div class="sectionhead"><div><h2>Choose your exam</h2><p>Find practice organized by subject and chapter.</p></div><a href="/chapters">Browse chapters →</a></div>
 <section class="examgrid"><a class="examcard" href="/chapters/jee-main"><span class="examicon lilac">∫</span><span class="pill lilac">ENGINEERING</span><h3>JEE Main</h3><p>Physics, Chemistry and Mathematics</p><span class="examfoot">Browse JEE Main <b>↗</b></span></a><a class="examcard" href="/chapters/neet"><span class="examicon mintbg">✚</span><span class="pill mintbg">MEDICAL</span><h3>NEET UG</h3><p>Physics, Chemistry and Biology</p><span class="examfoot">Browse NEET questions <b>↗</b></span></a></section>
 <div class="notice"><span>ⓘ</span><div><strong>Previous-year questions</strong><p>${catalog.questions.length+mirror.questions.length} questions available across JEE Main, NEET UG, AIEEE and AIPMT.</p></div><a href="/coverage">See year and shift coverage →</a></div>`);
@@ -283,6 +281,7 @@ function solutionPage(q,index){
     ${ad?`<aside class="notice">Sponsored · <a href="${esc(ad.url)}" rel="sponsored">${esc(ad.label)}</a></aside>`:''}</section>`,{
       index,description:shortText(examLabel(exam)+' '+q.year+' '+q.chapter+' worked PYQ. '+q.prompt),
       breadcrumbs:[...chapterTrail(exam,q.subject,q.chapter),{name:'Question solution',path}],
+      resource:index?{type:'Worked example',languages:hasBilingualWorkedSolution(q)?['en','hi-Latn']:['en'],topics:[examLabel(exam),q.subject,q.chapter]}:null,
     });
   publicSolutionIds.add(q.id);
 }
@@ -297,18 +296,21 @@ for(const path of new Set([...chapters.keys(),...originalByPath.keys()])){
   const bank=originalByPath.get(path);
   const {exam,subject,chapter}=bank||{exam:qs[0].exams[0],subject:qs[0].subject,chapter:qs[0].chapter};
   const solved=qs.filter(hasWorkedSolution).length;
+  const bilingual=qs.filter(hasBilingualWorkedSolution).length;
+  const years=qs.map(q=>q.year).filter(Number.isInteger);
+  const yearSpan=years.length?Math.min(...years)+(Math.min(...years)===Math.max(...years)?'':'–'+Math.max(...years)):'';
   const practice=new URLSearchParams({exam,subject,chapter});
   const officialLinks=qs.length?`<div class="actions"><a class="button primary" href="/practice?${esc(practice)}">Practice PYQs</a><a class="button light" href="/practice?mode=timed&amp;${esc(practice)}">Timed PYQ test</a></div>`:'';
   const originalLinks=bank?`<section class="panel lesson-section"><h2>Original Practice</h2><p>${bank.count} questions · ${bank.count} with worked solutions</p><div class="actions"><a class="button primary" href="/practice?original=${bank.id}">Practice original questions</a><a class="button light" href="/practice?original=${bank.id}&amp;mode=timed">Timed original test</a></div></section>`:'';
   verifiedChapterPaths.push({path,chapter,exam,subject,count:qs.length,solved,original:bank?.count||0});
   page(path,chapter+' PYQs and practice · '+examLabel(exam),`<h1>${esc(chapter)} PYQs and practice</h1><p>${esc(examLabel(exam))} · ${esc(subject)}</p>
-    ${qs.length?`<section class="panel lesson-section"><h2>Previous-year questions</h2><p>${qs.length} PYQs · ${solved} with worked solutions</p>${officialLinks}
+    ${qs.length?`<section class="panel lesson-section"><h2>Previous-year questions</h2><p><strong>${qs.length} previous-year questions</strong>${yearSpan?' from '+yearSpan:''}. ${solved} have worked solutions, including ${bilingual} in English and Roman Hinglish.</p>${officialLinks}
     ${solved?`<ul class="catalog-list">${qs.filter(hasWorkedSolution).map(q=>`<li><a href="${publicSolutionIds.has(q.id)?'/solutions/'+esc(q.id):'/practice?question='+encodeURIComponent(q.id)}">${q.paperNumber?esc(q.year+' · '+q.shift+' · Question '+q.paperNumber):'Solution for question '+esc(q.officialId)}</a></li>`).join('')}</ul>`:''}</section>`:''}
     ${originalLinks}
     ${ad?`<aside class="notice">Sponsored · <a href="${esc(ad.url)}" rel="sponsored">${esc(ad.label)}</a></aside>`:''}`,{
       index:chapter!=='Chapter pending',
       description:shortText('Practice '+chapter+' for '+examLabel(exam)+' '+subject+'. '+(qs.length?qs.length+' PYQs and '+solved+' worked solutions. ':'')+(bank?bank.count+' original practice questions.':'')),
-      breadcrumbs:chapterTrail(exam,subject,chapter),
+      breadcrumbs:chapterTrail(exam,subject,chapter),kind:'CollectionPage',
     });
 }
 function publicLessons(lessons){
@@ -327,28 +329,75 @@ for(const [exam,subjects] of examGroups){
   const examPath='/chapters/'+slug(exam);
   const name=examLabel(exam);
   const examTrail=[homeCrumb,chaptersCrumb,{name,path:examPath}];
+  const examLessons=[...subjects.values()].flat();
+  const examCount=examLessons.reduce((sum,lesson)=>sum+lesson.count,0);
+  const solvedCount=examLessons.reduce((sum,lesson)=>sum+lesson.solved,0);
   page(examPath,name+' PYQs and chapter practice',`<h1>${esc(name)} PYQs and chapter practice</h1>
-    <p>Browse previous-year questions and worked solutions by subject.</p>
+    <p>Browse <strong>${examCount} chapter-mapped ${esc(name)} previous-year questions</strong> by subject. ${solvedCount} have worked solutions.</p>
     <ul class="chapter-catalog">${[...subjects].sort(([a],[b])=>a.localeCompare(b)).map(([subject,lessons])=>
       `<li><a href="${examPath}/${slug(subject)}"><strong>${esc(subject)}</strong><small>${lessons.length} chapters · ${lessons.reduce((sum,lesson)=>sum+lesson.count,0)} PYQs</small></a></li>`).join('')}</ul>
     <div class="actions"><a class="button primary" href="/practice?${esc(new URLSearchParams({exam}))}">Open question bank</a>
-      <a class="button light" href="/practice?${esc(new URLSearchParams({mode:'exam',exam}))}">Take a full mock</a></div>`,{
-      description:'Browse '+name+' previous-year questions, worked solutions and chapter practice by subject.',breadcrumbs:examTrail,
+      <a class="button light" href="/practice?${esc(new URLSearchParams({mode:'exam',exam}))}">Take a full mock</a>
+      <a class="button light" href="/exam-pattern/${slug(exam)}">${esc(name)} exam pattern</a></div>`,{
+      description:'Browse '+name+' previous-year questions, worked solutions and chapter practice by subject.',breadcrumbs:examTrail,kind:'CollectionPage',
     });
   for(const [subject,lessons] of subjects){
     const subjectPath=examPath+'/'+slug(subject);
     page(subjectPath,name+' '+subject+' PYQs by chapter',`<h1>${esc(name+' '+subject)} PYQs by chapter</h1>
       <p>Choose a chapter to practice previous-year questions or explore worked solutions.</p>${publicLessons(lessons)}`,{
         description:'Browse '+name+' '+subject+' PYQs, worked solutions and original practice questions by chapter.',
-        breadcrumbs:[...examTrail,{name:subject,path:subjectPath}],
+        breadcrumbs:[...examTrail,{name:subject,path:subjectPath}],kind:'CollectionPage',
       });
   }
 }
 page('/chapters','JEE Main and NEET UG chapter practice',`<h1>Practice by chapter</h1>
   <p>Choose an exam for previous-year questions, Original Practice and timed tests.</p>
   <ul class="chapter-catalog">${[...examGroups.keys()].map(exam=>`<li><a href="/chapters/${slug(exam)}"><strong>${esc(examLabel(exam))}</strong></a></li>`).join('')}</ul>`,{
-  description:'Explore JEE Main and NEET UG chapters across Physics, Chemistry, Mathematics and Biology.',breadcrumbs:[homeCrumb,chaptersCrumb],
+  description:'Explore JEE Main and NEET UG chapters across Physics, Chemistry, Mathematics and Biology.',breadcrumbs:[homeCrumb,chaptersCrumb],kind:'CollectionPage',
+});
+const patternsCrumb={name:'Exam patterns',path:'/exam-pattern'};
+page('/exam-pattern','JEE Main and NEET UG exam patterns by year',`<h1>JEE Main and NEET UG exam patterns</h1>
+  <p>Compare question counts, exam duration, maximum marks and optional sections by year.</p>
+  <ul class="chapter-catalog">${examGuides.map(guide=>`<li><a href="/exam-pattern/${guide.slug}"><strong>${esc(guide.name)}</strong><small>${guide.patterns.map(pattern=>pattern.year).join(' · ')}</small></a></li>`).join('')}</ul>`,{
+  description:'Compare NTA exam patterns by year for JEE Main Paper 1 and NEET UG, including questions, time limits and marking.',
+  breadcrumbs:[homeCrumb,patternsCrumb],kind:'CollectionPage',
+});
+for(const guide of examGuides){
+  const path='/exam-pattern/'+guide.slug;
+  const latest=guide.patterns[0];
+  const answer=`${guide.name} ${latest.year} has ${latest.shown} questions for ${latest.maxMarks} marks. The standard exam duration is ${latest.minutes} minutes.`;
+  const quickQuestion=`How many questions are in ${guide.name} ${latest.year}?`;
+  page(path,guide.name+' exam pattern '+latest.year+' · Questions and marking',`<h1>${esc(guide.name)} exam pattern by year</h1>
+    <p>${esc(guide.meaning)}</p>
+    <section class="panel" id="quick-answer"><h2>${esc(quickQuestion)}</h2><p>${esc(answer)}</p>
+      <p>Correct answer +4 · Incorrect answer −1 · Unanswered 0</p></section>
+    <nav aria-label="On this page"><ul class="answer-jumps"><li><a href="#year-comparison">Compare years</a></li><li><a href="#common-questions">Common questions</a></li><li><a href="#official-sources">Official sources</a></li></ul></nav>
+    <section class="panel" id="year-comparison"><h2>Question counts, time and marks by year</h2>
+      <div class="table-scroll"><table aria-label="${esc(guide.name)} pattern by year">
+      <thead><tr><th scope="col">Year</th><th scope="col">Questions shown</th><th scope="col">Answer slots</th><th scope="col">Time</th><th scope="col">Maximum marks</th><th scope="col">Practice</th></tr></thead>
+      <tbody>${guide.patterns.map(pattern=>`<tr><th scope="row">${pattern.year}</th><td>${pattern.shown}</td><td>${pattern.attempts}</td><td>${pattern.minutes} min</td><td>${pattern.maxMarks}</td><td>${pattern.mock?`<a href="/practice?${esc(new URLSearchParams({mode:'exam',exam:guide.exam,year:pattern.year}))}">Take ${pattern.year} mock</a>`:`<a href="/chapters/${guide.slug}">Browse past questions</a>`}</td></tr>`).join('')}</tbody></table></div></section>
+    <section class="panel" id="common-questions"><h2>Common questions about ${esc(guide.name)}</h2>
+      ${guide.questions.map(([question,response])=>`<h3 id="${slug(question)}">${esc(question)}</h3><p>${esc(response)}</p>`).join('')}</section>
+    <section class="panel" id="official-sources"><h2>Official NTA sources</h2><ul>${guide.patterns.flatMap(pattern=>pattern.sources).map(([label,url])=>`<li><a href="${esc(url)}">${esc(label)}</a></li>`).join('')}</ul></section>
+    <div class="actions"><a class="button primary" href="/chapters/${guide.slug}">Browse ${esc(guide.name)} PYQs by chapter</a></div>`,{
+      description:shortText(answer+' Compare marking and optional sections by year using official NTA documents.'),
+      breadcrumbs:[homeCrumb,patternsCrumb,{name:guide.name,path}],
+      resource:{type:'Exam guide',languages:['en'],topics:[guide.name,'Exam pattern'],
+        citations:guide.patterns.flatMap(pattern=>pattern.sources.map(([,url])=>url))},
+    });
+}
+page('/about','About StudyWithMe and editorial checks',`<h1>About StudyWithMe</h1>
+  <p>StudyWithMe is an independent practice website for students preparing for JEE Main and NEET UG in India. It offers previous-year questions, worked solutions, timed mocks and revision tools.</p>
+  <section class="panel"><h2>How questions and answers are checked</h2>
+    <p>The question bank uses configured official papers and permission-confirmed archives. Questions matched to an official final key carry the official answer label. Other published keys are labelled on their questions. Extraction problems and answer mismatches go to the editor queue.</p>
+    <p>Worked solutions can be available in English, Roman Hinglish or both. Each chapter shows its available question and solution counts. Original Practice questions are labelled separately from previous-year questions.</p>
+    <p><a href="/coverage">See current coverage by exam, year and sitting</a></p></section>
+  <section class="panel"><h2>Study progress and corrections</h2>
+    <p>Quiz attempts, bookmarks and mock history are saved in your browser. Use the report link on a question to send its ID with a correction.</p>
+    <p><a href="/privacy">Privacy</a> · <a href="/report">Report an error</a> · <a href="/contact">Contact</a></p></section>`,{
+  description:'Learn how StudyWithMe publishes JEE Main and NEET UG practice questions, labels answer keys and handles corrections.',
+  breadcrumbs:[homeCrumb,{name:'About StudyWithMe',path:'/about'}],kind:'AboutPage',
 });
 const sitemapUrls=[...new Set(indexed)].sort();
 writeFileSync('dist/sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${sitemapUrls.map(p=>`<url><loc>${esc(site+p)}</loc></url>`).join('')}</urlset>`);
-writeFileSync('dist/robots.txt',`User-agent: *\nSitemap: ${site}/sitemap.xml\n`);
+writeFileSync('dist/robots.txt',`User-agent: *\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nSitemap: ${site}/sitemap.xml\n`);
