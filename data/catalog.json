@@ -3282,6 +3282,7 @@
         "PS II and the cytochrome b₆f complex",
         "The cytochrome b₆f complex and PS I"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "Follow the electron path immediately after photosystem II loses an electron.",
@@ -3293,8 +3294,7 @@
           "Plastoquinone PS II se electrons leta hai, reduce hota hai aur unhe cytochrome b₆f complex tak le jaata hai.",
           "Uske baad PS I ki taraf electrons plastocyanin le jaata hai. Woh alag step hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-2",
@@ -3324,6 +3324,14 @@
         "Selectable marker",
         "Ori site"
       ],
+      "numberedOptions": true,
+      "promptHi": "Vector se jude DNA ka copy number control karne wale sequence ko kya kehte hain?",
+      "optionsHi": [
+        "Palindromic sequence",
+        "Recognition site",
+        "Selectable marker",
+        "Ori site"
+      ],
       "steps": {
         "en": [
           "A plasmid needs an origin of replication (ori), where replication of its DNA begins.",
@@ -3335,15 +3343,7 @@
           "Vector replicate hota hai to uske saath juda DNA fragment bhi copy hota hai. Ori vector aur uske insert ka copy number tay karne mein madad karta hai.",
           "Selectable marker vector wale cells ko identify karta hai. Copy number ke liye ori site chahiye, isliye option 4 sahi hai."
         ]
-      },
-      "numberedOptions": true,
-      "promptHi": "Vector se jude DNA ka copy number control karne wale sequence ko kya kehte hain?",
-      "optionsHi": [
-        "Palindromic sequence",
-        "Recognition site",
-        "Selectable marker",
-        "Ori site"
-      ]
+      }
     },
     {
       "id": "neet-2020-09-13-f1-3",
@@ -3373,6 +3373,14 @@
         "5′–GAATTC–3′ / 3′–CTTAAG–5′",
         "5′–GGAACC–3′ / 3′–CCTTGG–5′"
       ],
+      "numberedOptions": true,
+      "promptHi": "EcoRI inmein se kaunsa specific palindromic sequence recognize karta hai?",
+      "optionsHi": [
+        "5′–CTTAAG–3′ / 3′–GAATTC–5′",
+        "5′–GGATCC–3′ / 3′–CCTAGG–5′",
+        "5′–GAATTC–3′ / 3′–CTTAAG–5′",
+        "5′–GGAACC–3′ / 3′–CCTTGG–5′"
+      ],
       "steps": {
         "en": [
           "The EcoRI recognition site is the palindromic sequence 5′–GAATTC–3′.",
@@ -3384,15 +3392,7 @@
           "Iske neeche antiparallel complementary strand 3′–CTTAAG–5′ hai. Neeche wala strand apni 5′→3′ direction mein padho to phir se GAATTC milta hai.",
           "Option 3 upar recognition sequence aur neeche sahi orientation mein complementary sequence dikhata hai."
         ]
-      },
-      "numberedOptions": true,
-      "promptHi": "EcoRI inmein se kaunsa specific palindromic sequence recognize karta hai?",
-      "optionsHi": [
-        "5′–CTTAAG–3′ / 3′–GAATTC–5′",
-        "5′–GGATCC–3′ / 3′–CCTAGG–5′",
-        "5′–GAATTC–3′ / 3′–CTTAAG–5′",
-        "5′–GGAACC–3′ / 3′–CCTTGG–5′"
-      ]
+      }
     },
     {
       "id": "neet-2020-09-13-f1-4",
@@ -3422,6 +3422,7 @@
         "A host producing antibodies upon antigen exposure is an example of active immunity.",
         "Direct administration of ready-made antibodies is passive immunity."
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "Active immunity happens when the individual's immune system makes its own antibodies after antigen exposure.",
@@ -3433,8 +3434,7 @@
           "Antibody banane wale cells ko badhne mein time lagta hai, khaaskar pehle exposure par.",
           "Passive immunity mein ready-made antibodies milti hain. Isliye active immunity ko immediate kehna galat hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-5",
@@ -3464,6 +3464,7 @@
         "Mendel",
         "Sutton"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "Sutton and Boveri proposed that chromosomes explain Mendelian inheritance.",
@@ -3475,8 +3476,7 @@
           "Morgan ne fruit flies par experiment kiya. White-eye trait X chromosome ke saath inherit hota dikha.",
           "Isliye experimental verification Morgan ne diya."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-6",
@@ -3506,6 +3506,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-6-question.png",
       "steps": {
         "en": [
@@ -3518,8 +3519,7 @@
           "Auxin (IAA) banane ke liye zinc chahiye, isliye (b)–(iv). Pollen germination mein boron ka role hai, isliye (c)–(ii).",
           "Photosystem II mein water-splitting complex manganese use karta hai, isliye (d)–(i). Pura order (iii), (iv), (ii), (i) hai. Option 1 sahi hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-7",
@@ -3549,6 +3549,14 @@
         "Acetocarmine in bright blue light",
         "Ethidium bromide in UV radiation"
       ],
+      "numberedOptions": true,
+      "promptHi": "Gel electrophoresis mein alag hue DNA fragments ko dekhne ke liye kya use hota hai?",
+      "optionsHi": [
+        "UV radiation mein acetocarmine",
+        "Infrared radiation mein ethidium bromide",
+        "Bright blue light mein acetocarmine",
+        "UV radiation mein ethidium bromide"
+      ],
       "steps": {
         "en": [
           "DNA fragments separated by electrophoresis need a detectable stain to appear as distinct bands.",
@@ -3560,15 +3568,7 @@
           "Ethidium bromide DNA se bind karta hai aur UV light mein fluoresce karta hai. Isse fragments ki position dikh jaati hai.",
           "Ethidium bromide aur UV light ka pair option 4 mein hai."
         ]
-      },
-      "numberedOptions": true,
-      "promptHi": "Gel electrophoresis mein alag hue DNA fragments ko dekhne ke liye kya use hota hai?",
-      "optionsHi": [
-        "UV radiation mein acetocarmine",
-        "Infrared radiation mein ethidium bromide",
-        "Bright blue light mein acetocarmine",
-        "UV radiation mein ethidium bromide"
-      ]
+      }
     },
     {
       "id": "neet-2020-09-13-f1-8",
@@ -3598,6 +3598,14 @@
         "DNA ligase",
         "DNA helicase"
       ],
+      "numberedOptions": true,
+      "promptHi": "Transcription ke dauran DNA helix ko kholne mein kaunsa enzyme madad karta hai?",
+      "optionsHi": [
+        "DNA polymerase",
+        "RNA polymerase",
+        "DNA ligase",
+        "DNA helicase"
+      ],
       "steps": {
         "en": [
           "The question concerns transcription, in which RNA is made from a DNA template.",
@@ -3609,15 +3617,7 @@
           "Promoter par RNA polymerase DNA duplex ka chhota hissa kholta hai. Is transcription bubble mein template strand ko padhkar RNA banta hai.",
           "Sahi enzyme RNA polymerase hai, option 2."
         ]
-      },
-      "numberedOptions": true,
-      "promptHi": "Transcription ke dauran DNA helix ko kholne mein kaunsa enzyme madad karta hai?",
-      "optionsHi": [
-        "DNA polymerase",
-        "RNA polymerase",
-        "DNA ligase",
-        "DNA helicase"
-      ]
+      }
     },
     {
       "id": "neet-2020-09-13-f1-9",
@@ -3647,6 +3647,7 @@
         "ZIFT and IUT",
         "GIFT and ZIFT"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "Identify what each procedure transfers. ZIFT transfers a zygote or an early embryo into a fallopian tube.",
@@ -3658,8 +3659,7 @@
           "IUT early cleavage stage ke baad wale embryo ko uterus mein transfer karta hai.",
           "GIFT gametes transfer karta hai aur ICSI sperm ko ovum mein inject karta hai. Sahi pair ZIFT aur IUT hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-10",
@@ -3689,6 +3689,7 @@
         "Tyrosine",
         "Glutamic acid"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "Classify the side chains by their groups. Lysine has an extra amino group in its side chain.",
@@ -3700,8 +3701,7 @@
           "Yeh group proton accept karta hai aur physiological pH par zyada tar positive hota hai.",
           "Valine aur tyrosine mein basic side-chain amino group nahi hai, aur glutamic acid acidic hai. Lysine choose karo."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-11",
@@ -3731,6 +3731,7 @@
         "Oxygen binding to haemoglobin depends mainly on the partial pressure of oxygen.",
         "The partial pressure of CO₂ can affect oxygen binding to haemoglobin."
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "In the alveoli, high pO₂ and low pCO₂ favour oxygen loading onto haemoglobin.",
@@ -3742,8 +3743,7 @@
           "H⁺ badhne se pH girta hai, haemoglobin ki oxygen affinity kam hoti hai aur dissociation curve right shift hota hai.",
           "Isliye H⁺ badhne par oxygen release favour hota hai. Oxyhaemoglobin formation wali statement galat hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-12",
@@ -3773,6 +3773,7 @@
         "Starch and cellulose",
         "Amylopectin and glycogen"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "Floridean starch is the storage carbohydrate in red algae.",
@@ -3784,8 +3785,7 @@
           "Yeh branched glucose polymer hai. Options mein amylopectin aur glycogen dono branched glucose storage polysaccharides hain.",
           "Isliye structural match amylopectin aur glycogen hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-13",
@@ -3815,6 +3815,14 @@
         "Outcrossing",
         "Mutational breeding"
       ],
+      "numberedOptions": true,
+      "promptHi": "Bikaneri ewes aur Merino rams se Hisardale sheep breed banane ke liye kaunsa method use kiya gaya?",
+      "optionsHi": [
+        "Crossbreeding",
+        "Inbreeding",
+        "Outcrossing",
+        "Mutational breeding"
+      ],
       "steps": {
         "en": [
           "Bikaneri and Merino are distinct sheep breeds. The breeding was between ewes from one breed and rams from the other.",
@@ -3826,15 +3834,7 @@
           "Same species ki alag breeds ke beech mating ko crossbreeding bolte hain. Is context mein outcrossing same breed ke unrelated animals ke beech hoti hai.",
           "Hisardale crossbreeding se bana, isliye option 1."
         ]
-      },
-      "numberedOptions": true,
-      "promptHi": "Bikaneri ewes aur Merino rams se Hisardale sheep breed banane ke liye kaunsa method use kiya gaya?",
-      "optionsHi": [
-        "Crossbreeding",
-        "Inbreeding",
-        "Outcrossing",
-        "Mutational breeding"
-      ]
+      }
     },
     {
       "id": "neet-2020-09-13-f1-14",
@@ -3864,6 +3864,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-14-question.png",
       "steps": {
         "en": [
@@ -3876,8 +3877,7 @@
           "Addison’s disease adrenal cortex ki insufficiency se hoti hai, isliye (c)–(iv). Insulin production ya action mein dikkat diabetes mellitus se judi hai, isliye pancreas ka match (d)–(ii) hai.",
           "Pura order (iii), (i), (iv), (ii) hai, yaani option 1."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-15",
@@ -3907,6 +3907,7 @@
         "Gonorrhoea, syphilis and genital herpes",
         "Gonorrhoea, malaria and genital herpes"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "Check each group for diseases transmitted by sexual contact.",
@@ -3918,8 +3919,7 @@
           "Gonorrhoea aur syphilis bacterial STIs hain aur genital herpes viral STI hai.",
           "Malaria aur filariasis vectors se failte hain aur cancer khud STI nahi hai. Sirf gonorrhoea–syphilis–herpes wala group sahi hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-16",
@@ -3949,6 +3949,14 @@
         "Ligases — join two DNA molecules",
         "Polymerases — break DNA into fragments"
       ],
+      "numberedOptions": true,
+      "promptHi": "Enzyme aur uske function ka sahi pair chuno.",
+      "optionsHi": [
+        "Nucleases — DNA ke dono strands ko alag karte hain",
+        "Exonucleases — DNA ke beech specific positions par cut karte hain",
+        "Ligases — do DNA molecules ko jodte hain",
+        "Polymerases — DNA ko fragments mein todte hain"
+      ],
       "steps": {
         "en": [
           "Nucleases cut nucleic acids. Exonucleases remove nucleotides from an end, while endonucleases cut within a strand.",
@@ -3960,15 +3968,7 @@
           "Polymerases nucleic-acid chain banaate hain. DNA ligase phosphodiester bond bana kar DNA strand ka break seal karta hai ya compatible ends ko jodta hai.",
           "Ligases DNA molecules ko jodte hain. Option 3 sahi hai."
         ]
-      },
-      "numberedOptions": true,
-      "promptHi": "Enzyme aur uske function ka sahi pair chuno.",
-      "optionsHi": [
-        "Nucleases — DNA ke dono strands ko alag karte hain",
-        "Exonucleases — DNA ke beech specific positions par cut karte hain",
-        "Ligases — do DNA molecules ko jodte hain",
-        "Polymerases — DNA ko fragments mein todte hain"
-      ]
+      }
     },
     {
       "id": "neet-2020-09-13-f1-17",
@@ -3998,6 +3998,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-17-question.png",
       "steps": {
         "en": [
@@ -4010,8 +4011,7 @@
           "Sunflower mein epigynous arrangement hai: baaki floral parts ovary ke upar se nikalte hain.",
           "Isliye ovary inferior hai, option 3."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-18",
@@ -4041,6 +4041,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-18-question.png",
       "steps": {
         "en": [
@@ -4053,8 +4054,7 @@
           "Agrobacterium tumefaciens ka Ti plasmid plant cells ke liye vector deta hai, isliye (c)–(i). Syllabus ke early recombinant-DNA example mein Salmonella typhimurium ka resistance gene use hua tha, isliye (d)–(ii).",
           "Pura order (iv), (iii), (i), (ii) hai, yaani option 4."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-19",
@@ -4084,6 +4084,14 @@
         "Ammonia alone",
         "Nitrate alone"
       ],
+      "numberedOptions": true,
+      "promptHi": "Legumes ke root nodules mein nitrogenase jis reaction ko catalyze karta hai, uske products kya hain?",
+      "optionsHi": [
+        "Ammonia aur oxygen",
+        "Ammonia aur hydrogen",
+        "Sirf ammonia",
+        "Sirf nitrate"
+      ],
       "steps": {
         "en": [
           "Symbiotic bacteria in legume root nodules use nitrogenase to reduce atmospheric N₂.",
@@ -4095,15 +4103,7 @@
           "Overall reaction N₂ + 8H⁺ + 8e⁻ + 16 ATP → 2NH₃ + H₂ + 16 ADP + 16 Pᵢ hai. Ammonia ke saath hydrogen bhi nikalta hai.",
           "Products ammonia aur hydrogen hain, isliye option 2."
         ]
-      },
-      "numberedOptions": true,
-      "promptHi": "Legumes ke root nodules mein nitrogenase jis reaction ko catalyze karta hai, uske products kya hain?",
-      "optionsHi": [
-        "Ammonia aur oxygen",
-        "Ammonia aur hydrogen",
-        "Sirf ammonia",
-        "Sirf nitrate"
-      ]
+      }
     },
     {
       "id": "neet-2020-09-13-f1-20",
@@ -4133,6 +4133,14 @@
         "Cytokinin",
         "Gibberellin"
       ],
+      "numberedOptions": true,
+      "promptHi": "Sugarcane crop par kaunsa plant growth regulator spray karne se stem ki length aur crop yield badhti hai?",
+      "optionsHi": [
+        "Ethylene",
+        "Abscisic acid",
+        "Cytokinin",
+        "Gibberellin"
+      ],
       "steps": {
         "en": [
           "The effect named in the question is stem elongation. Gibberellins promote elongation of stem internodes.",
@@ -4144,15 +4152,7 @@
           "Sugarcane par gibberellin lagane se internodes lambe hote hain. Sugar store karne wala stalk lamba hota hai aur yield badh sakti hai.",
           "Gibberellin option 4 hai."
         ]
-      },
-      "numberedOptions": true,
-      "promptHi": "Sugarcane crop par kaunsa plant growth regulator spray karne se stem ki length aur crop yield badhti hai?",
-      "optionsHi": [
-        "Ethylene",
-        "Abscisic acid",
-        "Cytokinin",
-        "Gibberellin"
-      ]
+      }
     },
     {
       "id": "neet-2020-09-13-f1-21",
@@ -4182,6 +4182,14 @@
         "Hilum",
         "Micropyle"
       ],
+      "numberedOptions": true,
+      "promptHi": "Ovule ki body kis point par funicle se judti hai?",
+      "optionsHi": [
+        "Nucellus",
+        "Chalaza",
+        "Hilum",
+        "Micropyle"
+      ],
       "steps": {
         "en": [
           "The funicle is the stalk attaching an ovule to the placenta.",
@@ -4193,15 +4201,7 @@
           "Jahaan ovule body funicle se judti hai use hilum bolte hain. Micropyle integuments ka opening hai aur chalaza us opening se opposite end par hai.",
           "Junction hilum hai, isliye option 3."
         ]
-      },
-      "numberedOptions": true,
-      "promptHi": "Ovule ki body kis point par funicle se judti hai?",
-      "optionsHi": [
-        "Nucellus",
-        "Chalaza",
-        "Hilum",
-        "Micropyle"
-      ]
+      }
     },
     {
       "id": "neet-2020-09-13-f1-22",
@@ -4231,6 +4231,14 @@
         "Log phase",
         "Lag phase"
       ],
+      "numberedOptions": true,
+      "promptHi": "Growth kis phase mein sabse zyada hoti hai?",
+      "optionsHi": [
+        "Senescence",
+        "Dormancy",
+        "Log phase",
+        "Lag phase"
+      ],
       "steps": {
         "en": [
           "In the lag phase, cells adapt and growth starts slowly. In the log phase, cell number increases exponentially.",
@@ -4242,15 +4250,7 @@
           "Growth curve mein rapid growth log phase mein hoti hai. Dormancy mein growth dabi hoti hai aur senescence ageing se juda hai.",
           "Sahi answer log phase, option 3 hai."
         ]
-      },
-      "numberedOptions": true,
-      "promptHi": "Growth kis phase mein sabse zyada hoti hai?",
-      "optionsHi": [
-        "Senescence",
-        "Dormancy",
-        "Log phase",
-        "Lag phase"
-      ]
+      }
     },
     {
       "id": "neet-2020-09-13-f1-23",
@@ -4280,6 +4280,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-23-question.png",
       "steps": {
         "en": [
@@ -4292,8 +4293,7 @@
           "Platyhelminthes ke flatworms dono conditions meet karte hain. Annelids mein true coelom aur aschelminths mein pseudocoelom hota hai.",
           "Platyhelminthes, option 4, choose karo."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-24",
@@ -4323,6 +4323,14 @@
         "Primary sludge",
         "Floating debris"
       ],
+      "numberedOptions": true,
+      "promptHi": "Aage ke sewage treatment ke liye kaunsa material anaerobic sludge digester mein daala jaata hai?",
+      "optionsHi": [
+        "Primary treatment ka effluent",
+        "Activated sludge",
+        "Primary sludge",
+        "Tairta hua debris"
+      ],
       "steps": {
         "en": [
           "During secondary sewage treatment, aerobic microbial flocs consume organic matter. Once the BOD falls, the flocs settle in a settling tank.",
@@ -4334,15 +4342,7 @@
           "Is sediment ko activated sludge bolte hain. Thoda sludge aeration tank mein wapas jaata hai aur baaki anaerobic sludge digester mein jaata hai.",
           "Digester mein activated sludge jaata hai, isliye option 2."
         ]
-      },
-      "numberedOptions": true,
-      "promptHi": "Aage ke sewage treatment ke liye kaunsa material anaerobic sludge digester mein daala jaata hai?",
-      "optionsHi": [
-        "Primary treatment ka effluent",
-        "Activated sludge",
-        "Primary sludge",
-        "Tairta hua debris"
-      ]
+      }
     },
     {
       "id": "neet-2020-09-13-f1-25",
@@ -4372,6 +4372,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-25-question.png",
       "steps": {
         "en": [
@@ -4384,8 +4385,7 @@
           "Scapula thorax ke pichhe second aur seventh ribs ke beech hota hai, isliye (c)–(i). Uski glenoid cavity mein humerus ka head fit hota hai, isliye (d)–(ii).",
           "Order (iv), (iii), (i), (ii) hai, yaani option 2."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-26",
@@ -4415,8 +4415,8 @@
         "",
         ""
       ],
-      "questionImage": "/paper-assets/neet-2020-09-13-f1-26-question.png",
-      "numberedOptions": true
+      "numberedOptions": true,
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-26-question.png"
     },
     {
       "id": "neet-2020-09-13-f1-27",
@@ -4446,6 +4446,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-27-question.png",
       "steps": {
         "en": [
@@ -4458,8 +4459,7 @@
           "Scorpion book lungs se breathe karta hai, isliye (c)–(ii). Ctenoplana ek bioluminescent ctenophore hai, isliye (d)–(iii).",
           "Pura order (iv), (i), (ii), (iii) hai, yaani option 4."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-28",
@@ -4489,6 +4489,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-28-question.png",
       "steps": {
         "en": [
@@ -4502,8 +4503,7 @@
           "NTA final answer key question ID 28 ke liye 1 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-29",
@@ -4533,6 +4533,14 @@
         "Western Ghats of India",
         "Madagascar"
       ],
+      "numberedOptions": true,
+      "promptHi": "In regions mein sabse zyada species diversity kahaan milti hai?",
+      "optionsHi": [
+        "Himalayas",
+        "Amazon forests",
+        "India ke Western Ghats",
+        "Madagascar"
+      ],
       "steps": {
         "en": [
           "Species richness generally increases towards the equator. Tropical regions have high diversity across many groups.",
@@ -4544,15 +4552,7 @@
           "Amazon rainforest ek bahut bada equatorial forest hai jahan species richness bahut zyada hai. Baaki options bhi biodiversity-rich hain, aur in choices mein Amazon sabse upar hai.",
           "Amazon forests, option 2 choose karo."
         ]
-      },
-      "numberedOptions": true,
-      "promptHi": "In regions mein sabse zyada species diversity kahaan milti hai?",
-      "optionsHi": [
-        "Himalayas",
-        "Amazon forests",
-        "India ke Western Ghats",
-        "Madagascar"
-      ]
+      }
     },
     {
       "id": "neet-2020-09-13-f1-30",
@@ -4582,6 +4582,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-30-question.png",
       "steps": {
         "en": [
@@ -4594,8 +4595,7 @@
           "Golgi apparatus ER se aaye proteins aur lipids ko modify aur sort karta hai. Unke carbohydrate groups bhi add ya process karta hai.",
           "Isliye expected site Golgi bodies hai, option 1."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-31",
@@ -4625,8 +4625,8 @@
         "",
         ""
       ],
-      "questionImage": "/paper-assets/neet-2020-09-13-f1-31-question.png",
-      "numberedOptions": true
+      "numberedOptions": true,
+      "questionImage": "/paper-assets/neet-2020-09-13-f1-31-question.png"
     },
     {
       "id": "neet-2020-09-13-f1-32",
@@ -4656,6 +4656,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-32-question.png",
       "steps": {
         "en": [
@@ -4668,8 +4669,7 @@
           "Collagen skin, tendons aur bone matrix jaise connective tissues ka major structural protein hai.",
           "Itni widespread presence ki wajah se collagen, option 4, sahi hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-33",
@@ -4699,6 +4699,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-33-question.png",
       "steps": {
         "en": [
@@ -4711,8 +4712,7 @@
           "Pachytene mein complex present rehta hai aur crossing over hota hai.",
           "Diplotene mein complex dissolve hota hai. Homologues separate hone lagte hain lekin chiasmata par jude rehte hain. Option 1 choose karo."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-34",
@@ -4742,6 +4742,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-34-question.png",
       "steps": {
         "en": [
@@ -4755,8 +4756,7 @@
           "NTA final answer key question ID 34 ke liye 1 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-35",
@@ -4786,6 +4786,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-35-question.png",
       "steps": {
         "en": [
@@ -4799,8 +4800,7 @@
           "NTA final answer key question ID 35 ke liye 1 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-36",
@@ -4830,6 +4830,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-36-question.png",
       "steps": {
         "en": [
@@ -4843,8 +4844,7 @@
           "NTA final answer key question ID 36 ke liye 4 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-37",
@@ -4874,6 +4874,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-37-question.png",
       "steps": {
         "en": [
@@ -4887,8 +4888,7 @@
           "NTA final answer key question ID 37 ke liye 4 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-38",
@@ -4918,6 +4918,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-38-question.png",
       "steps": {
         "en": [
@@ -4931,8 +4932,7 @@
           "NTA final answer key question ID 38 ke liye 4 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-39",
@@ -4962,6 +4962,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-39-question.png",
       "steps": {
         "en": [
@@ -4975,8 +4976,7 @@
           "NTA final answer key question ID 39 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-40",
@@ -5006,6 +5006,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-40-question.png",
       "steps": {
         "en": [
@@ -5019,8 +5020,7 @@
           "NTA final answer key question ID 40 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-41",
@@ -5050,6 +5050,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-41-question.png",
       "steps": {
         "en": [
@@ -5063,8 +5064,7 @@
           "NTA final answer key question ID 41 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-42",
@@ -5094,6 +5094,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-42-question.png",
       "steps": {
         "en": [
@@ -5106,8 +5107,7 @@
           "Swimming ki functional demands similar hain, isliye dono lineages ne independently flipper-like structures evolve kiye.",
           "Similar environment mein independent adaptation convergent evolution hai, option 4."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-43",
@@ -5137,6 +5137,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-43-question.png",
       "steps": {
         "en": [
@@ -5150,8 +5151,7 @@
           "NTA final answer key question ID 43 ke liye 4 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-44",
@@ -5181,6 +5181,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-44-question.png",
       "steps": {
         "en": [
@@ -5194,8 +5195,7 @@
           "NTA final answer key question ID 44 ke liye 4 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-45",
@@ -5225,6 +5225,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-45-question.png",
       "steps": {
         "en": [
@@ -5238,8 +5239,7 @@
           "NTA final answer key question ID 45 ke liye 1 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-46",
@@ -5269,6 +5269,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-46-question.png",
       "steps": {
         "en": [
@@ -5282,8 +5283,7 @@
           "NTA final answer key question ID 46 ke liye 4 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-47",
@@ -5313,6 +5313,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-47-question.png",
       "steps": {
         "en": [
@@ -5326,8 +5327,7 @@
           "NTA final answer key question ID 47 ke liye 4 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-48",
@@ -5357,6 +5357,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-48-question.png",
       "steps": {
         "en": [
@@ -5370,8 +5371,7 @@
           "NTA final answer key question ID 48 ke liye 1 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-49",
@@ -5401,6 +5401,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-49-question.png",
       "steps": {
         "en": [
@@ -5414,8 +5415,7 @@
           "NTA final answer key question ID 49 ke liye 2 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-50",
@@ -5445,6 +5445,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-50-question.png",
       "steps": {
         "en": [
@@ -5457,8 +5458,7 @@
           "Species interaction species ke beech ka relation hai, jaise competition ya predation.",
           "Isliye yeh population attribute nahi hai, option 2."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-51",
@@ -5488,6 +5488,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-51-question.png",
       "steps": {
         "en": [
@@ -5501,8 +5502,7 @@
           "NTA final answer key question ID 51 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-52",
@@ -5532,6 +5532,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-52-question.png",
       "steps": {
         "en": [
@@ -5544,8 +5545,7 @@
           "QRS complex rapid ventricular depolarisation ka signal hai. Atrial repolarisation aam taur par iske andar mask ho jaati hai.",
           "T wave ventricular repolarisation hai. QRS ke liye option 1 choose karo."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-53",
@@ -5575,6 +5575,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-53-question.png",
       "steps": {
         "en": [
@@ -5588,8 +5589,7 @@
           "NTA final answer key question ID 53 ke liye 1 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-54",
@@ -5619,6 +5619,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-54-question.png",
       "steps": {
         "en": [
@@ -5631,8 +5632,7 @@
           "Citric acid cycle ke ek turn mein yeh succinyl-CoA se succinate wali step par hota hai. Ek GTP ya ATP equivalent milta hai.",
           "Baaki energy-conserving steps reduced cofactors deti hain. Seedha phosphorylation ek hi baar hota hai, option 4."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-55",
@@ -5662,6 +5662,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-55-question.png",
       "steps": {
         "en": [
@@ -5674,8 +5675,7 @@
           "Chitin fungal cell walls ka structural component hai. Textbook classification mein baaki match ricin ka listed secondary metabolite category se hai.",
           "Sequence (ii), (iv), (iii), (i) hai, option 3."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-56",
@@ -5705,6 +5705,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-56-question.png",
       "steps": {
         "en": [
@@ -5718,8 +5719,7 @@
           "NTA final answer key question ID 56 ke liye 1 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-57",
@@ -5749,6 +5749,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-57-question.png",
       "steps": {
         "en": [
@@ -5761,8 +5762,7 @@
           "Quiescence mein jaane wala cell S phase ke bajay G₁ se G₀ mein chala jaata hai.",
           "Isliye exit G₁ ke end se hota hai, option 4."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-58",
@@ -5792,6 +5792,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-58-question.png",
       "steps": {
         "en": [
@@ -5804,8 +5805,7 @@
           "Yeh compounds plant ko khane ya attack karne wale organisms ko deter ya harm kar sakte hain.",
           "Options mein inka role defence action hai, option 1."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-59",
@@ -5835,6 +5835,7 @@
         "Before ovulation",
         "At the time of copulation"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "At ovulation, the secondary oocyte is arrested in metaphase II.",
@@ -5846,8 +5847,7 @@
           "Fertilisation mein sperm entry meiosis II complete karwati hai. Ovum aur second polar body bante hain.",
           "Yeh male aur female pronuclei ke unite hone se pehle, fertilisation ke dauran hota hai. Fertilisation wala option choose karo."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-60",
@@ -5877,6 +5877,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-60-question.png",
       "steps": {
         "en": [
@@ -5890,8 +5891,7 @@
           "NTA final answer key question ID 60 ke liye 1 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-61",
@@ -5921,6 +5921,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-61-question.png",
       "steps": {
         "en": [
@@ -5934,8 +5935,7 @@
           "NTA final answer key question ID 61 ke liye 4 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-62",
@@ -5965,6 +5965,7 @@
         "Salvinia",
         "Pteris"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "A strobilus is a compact cluster of spore-bearing structures.",
@@ -5976,8 +5977,7 @@
           "Equisetum mein tip par strobili bante hain, jinke sporangiophores par sporangia hote hain.",
           "Options mein cones wala plant Equisetum hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-63",
@@ -6007,6 +6007,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-63-question.png",
       "steps": {
         "en": [
@@ -6020,8 +6021,7 @@
           "NTA final answer key question ID 63 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-64",
@@ -6051,6 +6051,7 @@
         "Gross primary productivity is always lower.",
         "Gross primary productivity is always higher."
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "Gross primary productivity (GPP) counts all organic matter produced by photosynthesis per unit time.",
@@ -6062,8 +6063,7 @@
           "Producers respiration R mein uska kuch hissa use karte hain. Baaki NPP = GPP − R hai.",
           "Respiration mein kuch production kharch hoti hai, isliye GPP, NPP se zyada hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-65",
@@ -6093,6 +6093,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-65-question.png",
       "steps": {
         "en": [
@@ -6106,8 +6107,7 @@
           "NTA final answer key question ID 65 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-66",
@@ -6137,6 +6137,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-66-question.png",
       "steps": {
         "en": [
@@ -6150,8 +6151,7 @@
           "NTA final answer key question ID 66 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-67",
@@ -6181,6 +6181,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-67-question.png",
       "steps": {
         "en": [
@@ -6194,8 +6195,7 @@
           "NTA final answer key question ID 67 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-68",
@@ -6225,6 +6225,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-68-question.png",
       "steps": {
         "en": [
@@ -6237,8 +6238,7 @@
           "Yeh stem ke base se nikalti hain, jaise kai monocots mein.",
           "Lateral roots existing roots ki branches hoti hain aur prop roots support deti hain. Fibrous roots, option 3, choose karo."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-69",
@@ -6268,6 +6268,7 @@
         "Squamous epithelial cells",
         "Columnar epithelial cells"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "The lining of the intestine includes simple columnar epithelial cells.",
@@ -6279,8 +6280,7 @@
           "Kuch cells mucus secrete karne ke liye specialise hote hain aur goblet jaisi shape lete hain.",
           "Isliye goblet cells modified columnar epithelial cells hain."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-70",
@@ -6310,6 +6310,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-70-question.png",
       "steps": {
         "en": [
@@ -6322,8 +6323,7 @@
           "Yeh CFCs jaise ozone-depleting substances ki production aur consumption control karta hai.",
           "Diye options mein ozone-depleting substances ki emission relevant hai, option 4."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-71",
@@ -6353,6 +6353,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-71-question.png",
       "steps": {
         "en": [
@@ -6366,8 +6367,7 @@
           "NTA final answer key question ID 71 ke liye 2 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-72",
@@ -6397,6 +6397,7 @@
         "Chitin, cholesterol",
         "Glycerol, trypsin"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "A glycosidic bond links sugar residues. Inulin is a fructose polymer, so it contains glycosidic linkages.",
@@ -6408,8 +6409,7 @@
           "Peptide bond amino acids ko jodta hai. Insulin amino-acid chains se bana hai, isliye ismein peptide bonds hain.",
           "Required order carbohydrate phir protein hai: inulin, insulin."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-73",
@@ -6439,6 +6439,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-73-question.png",
       "steps": {
         "en": [
@@ -6452,8 +6453,7 @@
           "NTA final answer key question ID 73 ke liye 2 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-74",
@@ -6483,6 +6483,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-74-question.png",
       "steps": {
         "en": [
@@ -6495,8 +6496,7 @@
           "6.6 × 10⁹ base pairs se multiply karo: length ≈ 0.34 × 6.6 m = 2.244 m.",
           "Closest listed length 2.2 m hai, option 1."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-75",
@@ -6526,6 +6526,7 @@
         "Brinjal",
         "Mustard"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "In a perigynous flower, the other floral parts arise around the ovary from the rim of a cup-shaped receptacle.",
@@ -6537,8 +6538,7 @@
           "Textbook classification mein is arrangement ko half-inferior ovary kehte hain.",
           "Yahan plum perigynous hai. Sunflower ki ovary inferior hai, aur brinjal aur mustard ki superior hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-76",
@@ -6568,6 +6568,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-76-question.png",
       "steps": {
         "en": [
@@ -6580,8 +6581,7 @@
           "G₁ mein cell metabolically active hota hai aur grow karta hai. DNA replication baad mein S phase mein start hota hai.",
           "Nuclear division M phase mein hota hai. Growth-without-replication wala option 1 sahi hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-77",
@@ -6611,6 +6611,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-77-question.png",
       "steps": {
         "en": [
@@ -6624,8 +6625,7 @@
           "NTA final answer key question ID 77 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-78",
@@ -6655,6 +6655,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-78-question.png",
       "steps": {
         "en": [
@@ -6668,8 +6669,7 @@
           "NTA final answer key question ID 78 ke liye 1 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-79",
@@ -6699,6 +6699,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-79-question.png",
       "steps": {
         "en": [
@@ -6712,8 +6713,7 @@
           "NTA final answer key question ID 79 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-80",
@@ -6743,6 +6743,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-80-question.png",
       "steps": {
         "en": [
@@ -6756,8 +6757,7 @@
           "NTA final answer key question ID 80 ke liye 2 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-81",
@@ -6787,6 +6787,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-81-question.png",
       "steps": {
         "en": [
@@ -6800,8 +6801,7 @@
           "NTA final answer key question ID 81 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-82",
@@ -6831,6 +6831,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-82-question.png",
       "steps": {
         "en": [
@@ -6844,8 +6845,7 @@
           "NTA final answer key question ID 82 ke liye 1 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-83",
@@ -6875,6 +6875,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-83-question.png",
       "steps": {
         "en": [
@@ -6888,8 +6889,7 @@
           "NTA final answer key question ID 83 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-84",
@@ -6919,6 +6919,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-84-question.png",
       "steps": {
         "en": [
@@ -6932,8 +6933,7 @@
           "NTA final answer key question ID 84 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-85",
@@ -6963,6 +6963,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-85-question.png",
       "steps": {
         "en": [
@@ -6976,8 +6977,7 @@
           "NTA final answer key question ID 85 ke liye 4 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-86",
@@ -7007,6 +7007,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-86-question.png",
       "steps": {
         "en": [
@@ -7020,8 +7021,7 @@
           "NTA final answer key question ID 86 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-87",
@@ -7051,6 +7051,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-87-question.png",
       "steps": {
         "en": [
@@ -7064,8 +7065,7 @@
           "NTA final answer key question ID 87 ke liye 1 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-88",
@@ -7095,6 +7095,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-88-question.png",
       "steps": {
         "en": [
@@ -7108,8 +7109,7 @@
           "NTA final answer key question ID 88 ke liye 4 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-89",
@@ -7139,6 +7139,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-89-question.png",
       "steps": {
         "en": [
@@ -7152,8 +7153,7 @@
           "NTA final answer key question ID 89 ke liye 1 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-90",
@@ -7183,6 +7183,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-90-question.png",
       "steps": {
         "en": [
@@ -7196,8 +7197,7 @@
           "NTA final answer key question ID 90 ke liye 4 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-91",
@@ -7227,6 +7227,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-91-question.png",
       "steps": {
         "en": [
@@ -7239,8 +7240,7 @@
           "k = 9 × 10⁹, p = 16 × 10⁻⁹ C·m, cos 60° = 0.5 aur r = 0.6 m rakho.",
           "V = (9 × 16 × 0.5)/0.6² = 72/0.36 = 200 V. Option 4 chuno."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-92",
@@ -7270,6 +7270,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-92-question.png",
       "steps": {
         "en": [
@@ -7282,8 +7283,7 @@
           "Dono phase angles ka magnitude same hai, isliye X_L = X_C. Full circuit mein reactances cancel hote hain aur impedance R reh jaata hai.",
           "Current aur voltage same phase mein hain. Power factor cos 0 = 1 hai, option 1."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-93",
@@ -7313,6 +7313,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-93-question.png",
       "steps": {
         "en": [
@@ -7325,8 +7326,7 @@
           "New frequency (1.5ν₀)/2 = 0.75ν₀ hai, jo threshold se kam hai.",
           "Intensity double karne se sub-threshold photons badhte hain. Photoelectric current zero hai, option 2."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-94",
@@ -7356,6 +7356,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-94-question.png",
       "steps": {
         "en": [
@@ -7366,8 +7367,7 @@
           "Stress force divided by cross-sectional area hai.",
           "Force ke dimensions MLT⁻² ko area ke L² se divide karo. ML⁻¹T⁻² milta hai, option 2."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-95",
@@ -7397,6 +7397,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-95-question.png",
       "steps": {
         "en": [
@@ -7409,8 +7410,7 @@
           "De Broglie formula λ = h/√(2meV) hai. λ ko nanometres mein lo to λ ≈ 1.227/√V nm milta hai.",
           "Yahaan 1.227/√V = 1.227 × 10⁻² hai. Isliye √V = 100 aur V = 10⁴ V, option 2."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-96",
@@ -7440,6 +7440,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-96-question.png",
       "steps": {
         "en": [
@@ -7452,8 +7453,7 @@
           "Dielectric constant κ = C/C₀ = 30 pF/6 pF = 5 hai.",
           "Isliye ε = κε₀ = 5 × 8.85 × 10⁻¹² ≈ 0.44 × 10⁻¹⁰ C² N⁻¹ m⁻², option 1."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-97",
@@ -7483,6 +7483,7 @@
         "Metals",
         "Insulators only"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "A negative temperature coefficient means resistance falls as temperature rises.",
@@ -7494,8 +7495,7 @@
           "Semiconductors aur insulators mein heating se available charge carriers badh sakte hain, jisse is classification mein resistance girta hai.",
           "Ordinary metals mein heating se resistance badhta hai. Insulators aur semiconductors choose karo."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-98",
@@ -7525,6 +7525,7 @@
         "The base, emitter and collector have the same doping concentration.",
         "The base, emitter and collector have the same size."
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "In active operation, the emitter injects carriers into the base through the forward-biased emitter junction.",
@@ -7536,8 +7537,7 @@
           "Thin aur lightly doped base recombination kam karta hai, taaki carriers reverse-biased collector junction tak pahunch sakein.",
           "Isliye zyada tar injected carriers collect hote hain. Thin aur lightly doped base wali statement sahi hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-99",
@@ -7567,6 +7567,7 @@
         "0.01 mm",
         "0.25 mm"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "The screw pitch is the linear travel in one complete turn.",
@@ -7578,8 +7579,7 @@
           "Ek turn mein circular scale ki 50 divisions cover hoti hain. Isliye least count = pitch/50.",
           "Pitch = 50 × 0.01 mm = 0.50 mm."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-100",
@@ -7609,6 +7609,7 @@
         "π rad",
         "3π/2 rad"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "In simple harmonic motion, the restoring acceleration is a = −ω²x.",
@@ -7620,8 +7621,7 @@
           "Minus sign ka matlab nonzero displacement par acceleration opposite direction mein hai.",
           "Dono half cycle apart hain. Phase difference π rad hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-101",
@@ -7651,6 +7651,7 @@
         "6.28 × 10⁻⁴ T",
         "3.14 × 10⁻⁴ T"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "Find turns per metre: n = 100/0.50 m = 200 m⁻¹.",
@@ -7662,8 +7663,7 @@
           "Long solenoid ke centre par B = μ₀nI hota hai.",
           "Values rakho: B = (4π × 10⁻⁷)(200)(2.5) T = 6.28 × 10⁻⁴ T."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-102",
@@ -7693,6 +7693,7 @@
         "360 m",
         "340 m"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "Take downward as positive. The initial velocity is 20 m/s, the final velocity is 80 m/s, and a = 10 m/s².",
@@ -7704,8 +7705,7 @@
           "v² = u² + 2ah lagao aur h = (v² − u²)/(2a) nikalo.",
           "h = (80² − 20²)/(2 × 10) m = 300 m."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-103",
@@ -7735,6 +7735,7 @@
         "470 kΩ, 5%",
         "47 kΩ, 10%"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "The first two colour bands give the digits: yellow is 4, violet is 7.",
@@ -7746,8 +7747,7 @@
           "Brown multiplier 10¹ hai, toh R = 47 × 10 Ω = 470 Ω.",
           "Gold tolerance band hai, jiska matlab ±5% hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-104",
@@ -7777,6 +7777,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-104-question.png",
       "steps": {
         "en": [
@@ -7787,8 +7788,7 @@
           "Brewster law mein medium 1 se medium 2 mein tan iᵦ = n₂/n₁ hai.",
           "Exam ke usual air-to-denser case mein n₂/n₁, 1 se zyada hai. Toh 45° < iᵦ < 90°, option 1. Direction reverse ho to angle 45° se kam bhi ho sakta hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-105",
@@ -7818,6 +7818,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-105-question.png",
       "steps": {
         "en": [
@@ -7828,8 +7829,7 @@
           "Normal emergence mein ray second face par r₂ = 0 angle se pahunchti hai. r₁ + r₂ = A se first internal angle r₁ = A milta hai.",
           "First face par Snell law se sin i = μ sin A. Chhote angles radians mein ho to sin i ≈ i aur sin A ≈ A, isliye i ≈ μA."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-106",
@@ -7859,6 +7859,7 @@
         "Isothermal",
         "Adiabatic"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "The gas expands into the evacuated cylinder, so it does no work against an external pressure.",
@@ -7870,8 +7871,7 @@
           "System thermally insulated hai, toh boundary se heat transfer nahi hota aur Q = 0 hai.",
           "Zero heat transfer ki wajah se yeh adiabatic free expansion hai. Ideal gas ka final temperature bhi shuru ke barabar hota hai, lekin yahan classification insulation se aati hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-107",
@@ -7901,6 +7901,7 @@
         "Hydrogen atom",
         "Singly ionised helium (He⁺)"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "The basic Bohr model applies to a one-electron atom or ion.",
@@ -7912,8 +7913,7 @@
           "Hydrogen, deuterium aur He⁺ mein ek-ek electron hai.",
           "Neon mein das electrons hote hain. Ek hatane par nau bachte hain, isliye Ne⁺ par basic model apply nahi hota."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-108",
@@ -7943,10 +7943,10 @@
         "g",
         "g/2"
       ],
+      "numberedOptions": true,
       "diagram": "/diagrams/neet-2020-f1-108.svg",
       "alt": "The 4 kg mass hangs on the left and the 6 kg mass hangs lower on the right, with a string passing over the pulley.",
       "diagramOrigin": "Vector redrawn from the official PDF",
-      "numberedOptions": true,
       "steps": {
         "en": [
           "The heavier mass descends and the lighter mass rises.",
@@ -7988,6 +7988,7 @@
         "Zero",
         "0.5 N/C"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "The electric field is the negative gradient of the potential, E = −∇V.",
@@ -7999,8 +8000,7 @@
           "Har point par V = 5 V same hai, toh potential gradient zero hai.",
           "Field magnitude 0 N/C hai. Region ka volume is calculation ko change nahi karta."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-110",
@@ -8030,6 +8030,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-110-question.png",
       "steps": {
         "en": [
@@ -8043,8 +8044,7 @@
           "NTA final answer key question ID 110 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-111",
@@ -8074,6 +8074,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-111-question.png",
       "steps": {
         "en": [
@@ -8086,8 +8087,7 @@
           "Mass–energy equivalence E = mc² mein c ≈ 3 × 10⁸ m/s rakho.",
           "E = (5 × 10⁻⁴)(9 × 10¹⁶) = 4.5 × 10¹³ J, option 4."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-112",
@@ -8117,6 +8117,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-112-question.png",
       "steps": {
         "en": [
@@ -8129,8 +8130,7 @@
           "Moving molecules wali gas mein per unit distance collision probability √2 nπd² hai. √2 molecules ki relative motion ko account karta hai.",
           "Mean free path iska reciprocal hai, λ = 1/(√2 nπd²). Yeh option 4 hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-113",
@@ -8160,6 +8160,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-113-question.png",
       "steps": {
         "en": [
@@ -8172,8 +8173,7 @@
           "Extension L₁ − L hai. Original length L se divide karne par strain (L₁ − L)/L milta hai.",
           "Young’s modulus = stress/strain = MgL/[A(L₁ − L)], option 2."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-114",
@@ -8203,6 +8203,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-114-question.png",
       "steps": {
         "en": [
@@ -8215,8 +8216,7 @@
           "E = kQ/r² mein r = 0.15 m aur Q = 3.2 × 10⁻⁷ C use karo.",
           "E = (9 × 10⁹)(3.2 × 10⁻⁷)/0.15² = 1.28 × 10⁵ N/C, option 4."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-115",
@@ -8246,6 +8246,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-115-question.png",
       "steps": {
         "en": [
@@ -8256,8 +8257,7 @@
           "1 eV ≈ 1.602 × 10⁻¹⁹ J use karo. Joules se electronvolts mein jaane ke liye ek eV ke joules se divide karo.",
           "10⁻²⁰/(1.602 × 10⁻¹⁹) ≈ 0.0624 eV. Closest option 0.06 eV hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-116",
@@ -8287,6 +8287,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-116-question.png",
       "steps": {
         "en": [
@@ -8299,8 +8300,7 @@
           "Height R/2 par centre se distance 3R/2 hai. Surface weight ke comparison mein factor [R/(3R/2)]² = 4/9 hai.",
           "New weight 72 × 4/9 = 32 N hai, option 4."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-117",
@@ -8330,6 +8330,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-117-question.png",
       "steps": {
         "en": [
@@ -8343,8 +8344,7 @@
           "NTA final answer key question ID 117 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-118",
@@ -8374,6 +8374,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-118-question.png",
       "steps": {
         "en": [
@@ -8386,8 +8387,7 @@
           "Yahan λ same hai, D se 2D aur d se d/2 ho raha hai.",
           "New spacing λ(2D)/(d/2) = 4λD/d = 4β hai, option 1."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-119",
@@ -8417,6 +8417,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-119-question.png",
       "steps": {
         "en": [
@@ -8429,8 +8430,7 @@
           "Upar uthe paani ka mass ρπr²h hai. Radius 2r par area chaar guna aur height h/2 hai, isliye mass double hota hai.",
           "Naya mass 2 × 5 g = 10 g hai, option 1."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-120",
@@ -8460,6 +8460,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-120-question.png",
       "steps": {
         "en": [
@@ -8472,8 +8473,7 @@
           "H₂ ka M = 2 × 10⁻³ kg/mol hai. Pressure 249 × 10³ Pa aur temperature 27 °C ≈ 300 K hai.",
           "ρ = (249 × 10³)(2 × 10⁻³)/(8.3 × 300) = 0.20 kg/m³, option 4."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-121",
@@ -8503,6 +8503,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-121-question.png",
       "steps": {
         "en": [
@@ -8516,8 +8517,7 @@
           "NTA final answer key question ID 121 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-122",
@@ -8547,6 +8547,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-122-question.png",
       "steps": {
         "en": [
@@ -8559,8 +8560,7 @@
           "ĵ × k̂ = î hai. Order reverse karne par k̂ × ĵ = −î milta hai.",
           "Isliye τ = 6(k̂ × ĵ) = −6î N·m, option 1."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-123",
@@ -8590,6 +8590,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-123-question.png",
       "steps": {
         "en": [
@@ -8603,8 +8604,7 @@
           "NTA final answer key question ID 123 ke liye 4 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-124",
@@ -8634,6 +8634,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-124-question.png",
       "steps": {
         "en": [
@@ -8644,8 +8645,7 @@
           "Circular objective ke liye Rayleigh criterion θ = 1.22λ/D lagao.",
           "Yahan λ = 600 × 10⁻⁹ m aur D = 2 m hai. θ = 1.22(600 × 10⁻⁹)/2 = 3.66 × 10⁻⁷ rad."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-125",
@@ -8675,6 +8675,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-125-question.png",
       "steps": {
         "en": [
@@ -8688,8 +8689,7 @@
           "NTA final answer key question ID 125 ke liye 1 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-126",
@@ -8719,6 +8719,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-126-question.png",
       "steps": {
         "en": [
@@ -8731,8 +8732,7 @@
           "Electric energy density ε₀E²/2 hai. E = cB rakhne par B²/(2μ₀) milta hai, jo magnetic energy density hai.",
           "Dono contributions equal hain, ratio 1:1 hai, option 4."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-127",
@@ -8762,10 +8762,10 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "diagram": "/diagrams/neet-2020-f1-127.svg",
       "alt": "Options 1–4 plot resistivity against temperature. Graph 1 curves upwards as it rises. Graph 2 curves downwards as it falls. Graph 3 is a rising straight line. Graph 4 curves upwards as it falls.",
       "diagramOrigin": "Vector redrawn from the official PDF",
-      "numberedOptions": true,
       "steps": {
         "en": [
           "Copper’s resistivity increases with temperature as stronger lattice vibrations scatter conduction electrons more frequently.",
@@ -8807,6 +8807,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-128-question.png",
       "steps": {
         "en": [
@@ -8820,8 +8821,7 @@
           "NTA final answer key question ID 128 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-129",
@@ -8851,6 +8851,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-129-question.png",
       "steps": {
         "en": [
@@ -8861,8 +8862,7 @@
           "Bridge balance par X/10 Ω = 3/2 hai, isliye 1.5 m wire ka resistance X = 15 Ω hai.",
           "Ek hi uniform wire ke liye resistance length ke proportional hai. 1 Ω ke liye length 1.5 m × (1 Ω/15 Ω) = 0.10 m hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-130",
@@ -8892,6 +8892,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-130-question.png",
       "steps": {
         "en": [
@@ -8904,8 +8905,7 @@
           "Isse uncovered fixed ions ka region aur wide ho jaata hai, toh depletion width badhti hai.",
           "Forward bias width kam karta hai. Sirf reverse bias, option 4, choose karo."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-131",
@@ -8935,6 +8935,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-131-question.png",
       "steps": {
         "en": [
@@ -8948,8 +8949,7 @@
           "NTA final answer key question ID 131 ke liye 1 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-132",
@@ -8979,6 +8979,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-132-question.png",
       "steps": {
         "en": [
@@ -8989,8 +8990,7 @@
           "Pehle full precision mein subtract karo: 9.99 − 0.0099 = 9.9801 m.",
           "Subtraction mein inputs ki sabse kam decimal places tak round karo. 9.99 m mein do hain, isliye 9.98 m report karo."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-133",
@@ -9020,6 +9020,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-133-question.png",
       "steps": {
         "en": [
@@ -9030,8 +9031,7 @@
           "Mobility drift speed per unit electric field magnitude hai, isliye μ = v_d/E.",
           "Di hui values divide karo: (7.5 × 10⁻⁴)/(3 × 10⁻¹⁰) = 2.5 × 10⁶ m² V⁻¹ s⁻¹."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-134",
@@ -9061,6 +9061,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-134-question.png",
       "steps": {
         "en": [
@@ -9073,8 +9074,7 @@
           "String mein f = (1/2L)√(T/μ) hai. B ka tension ghataane se uski frequency kam hoti hai. Beat frequency 7 Hz ho gayi, yaani B ki frequency A se aur neeche chali gayi.",
           "B ki shuru ki frequency 530 Hz se kam, 524 Hz thi. Option 4 chuno."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-135",
@@ -9104,6 +9104,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-135-question.png",
       "steps": {
         "en": [
@@ -9116,8 +9117,7 @@
           "Centre of mass x_cm = (5 × 0 + 10 × 1)/(5 + 10) = 2/3 m hai.",
           "Yeh 5 kg particle se lagbhag 67 cm hai, option 1."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-136",
@@ -9147,6 +9147,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-136-question.png",
       "steps": {
         "en": [
@@ -9159,8 +9160,7 @@
           "Enolate benzaldehyde par add hota hai. Aldol addition product se water nikalne par α,β-unsaturated ketone chalcone banta hai.",
           "Do alag carbonyl compounds react karte hain, isliye yeh crossed aldol condensation hai, option 2."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-137",
@@ -9190,6 +9190,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-137-question.png",
       "steps": {
         "en": [
@@ -9203,8 +9204,7 @@
           "NTA final answer key question ID 137 ke liye 1 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-138",
@@ -9234,6 +9234,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-138-question.png",
       "steps": {
         "en": [
@@ -9246,8 +9247,7 @@
           "Tert-butyl carbocation mein nau adjacent C–H bonds hain. Sec-butyl mein paanch hain. Zyada hyperconjugative interactions tertiary carbocation ko stabilize karte hain.",
           "Relevant effect hyperconjugation hai, option 2."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-139",
@@ -9277,6 +9277,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-139-question.png",
       "steps": {
         "en": [
@@ -9289,8 +9290,7 @@
           "First law se ΔU = q + w = 0. Ideal gas ki internal energy sirf temperature par depend karti hai.",
           "Isliye q = w = 0 ke saath ΔT = 0 bhi hai, option 3."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-140",
@@ -9320,6 +9320,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-140-question.png",
       "steps": {
         "en": [
@@ -9333,8 +9334,7 @@
           "NTA final answer key question ID 140 ke liye 4 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-141",
@@ -9364,6 +9364,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-141-question.png",
       "steps": {
         "en": [
@@ -9376,8 +9377,7 @@
           "Hydrolysis alkoxide oxygen ko protonate karti hai. Product (CH₃)₃C–OH hai, jismein OH wale carbon se teen methyl groups jude hain.",
           "Yeh tert-butyl alcohol (2-methylpropan-2-ol) hai, option 1."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-142",
@@ -9407,6 +9407,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-142-question.png",
       "steps": {
         "en": [
@@ -9420,8 +9421,7 @@
           "NTA final answer key question ID 142 ke liye 2 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-143",
@@ -9451,6 +9451,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-143-question.png",
       "steps": {
         "en": [
@@ -9463,8 +9464,7 @@
           "Lysine ki side chain mein extra basic amino group hai jo proton accept kar sakta hai.",
           "Tyrosine, serine aur alanine mein yeh extra amino group nahi hai. Lysine, option 2, choose karo."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-144",
@@ -9494,6 +9494,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-144-question.png",
       "steps": {
         "en": [
@@ -9507,8 +9508,7 @@
           "NTA final answer key question ID 144 ke liye 1 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-145",
@@ -9538,6 +9538,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-145-question.png",
       "steps": {
         "en": [
@@ -9550,8 +9551,7 @@
           "In chaar ligands mein S-bound thiocyanate fluoride se weaker hai. Oxalate fluoride ke baad aata hai, aur cyanide strong-field ligand hai.",
           "Increasing order SCN⁻ < F⁻ < C₂O₄²⁻ < CN⁻ hai, option 3."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-146",
@@ -9581,6 +9581,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-146-question.png",
       "steps": {
         "en": [
@@ -9593,8 +9594,7 @@
           "Cetyltrimethylammonium mein [C₁₆H₃₃N(CH₃)₃]⁺ cation hai aur Br⁻ counterion hai. Baaki listed surfactants ke head groups anionic hain.",
           "Cetyltrimethylammonium bromide option 1 hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-147",
@@ -9624,6 +9624,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-147-question.png",
       "steps": {
         "en": [
@@ -9636,8 +9637,7 @@
           "Li, Ag aur Mg ke liye per gram amounts 1/7, 1/108 aur 1/24 mol hain.",
           "1/7 mol sabse zyada hai. 1 g lithium mein sabse zyada atoms hain, option 2."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-148",
@@ -9667,6 +9667,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-148-question.png",
       "steps": {
         "en": [
@@ -9680,8 +9681,7 @@
           "NTA final answer key question ID 148 ke liye 2 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-149",
@@ -9711,6 +9711,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-149-question.png",
       "steps": {
         "en": [
@@ -9724,8 +9725,7 @@
           "NTA final answer key question ID 149 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-150",
@@ -9755,6 +9755,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-150-question.png",
       "steps": {
         "en": [
@@ -9767,8 +9768,7 @@
           "Solvent paper par move karta hai. Solutes apni affinities ke hisaab se moving aur stationary phases ke beech distribute hote hain.",
           "Yeh mechanism partition chromatography hai, option 4."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-151",
@@ -9798,6 +9798,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-151-question.png",
       "steps": {
         "en": [
@@ -9810,8 +9811,7 @@
           "Nitrogen ka mole fraction 0.25/(0.25 + 0.20) = 5/9 hai.",
           "Dalton's law se p(N₂) = (5/9) × 27 bar = 15 bar, option 1."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-152",
@@ -9841,6 +9841,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-152-question.png",
       "steps": {
         "en": [
@@ -9853,8 +9854,7 @@
           "Protons = Z = 71 aur neutrons = A − Z = 175 − 71 = 104. Neutral atom mein 71 electrons hote hain.",
           "Pooche gaye order mein 71, 104, 71 milta hai, option 3."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-153",
@@ -9884,6 +9884,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-153-question.png",
       "steps": {
         "en": [
@@ -9894,8 +9895,7 @@
           "First-order law t = ln(m₀/mₜ)/k use karo. Yahan mass remaining concentration ke proportional hai.",
           "Mass ratio 2.0/0.2 = 10 hai. Toh t = ln(10)/(4.606 × 10⁻³) ≈ 500 s."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-154",
@@ -9925,6 +9925,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-154-question.png",
       "steps": {
         "en": [
@@ -9938,8 +9939,7 @@
           "NTA final answer key question ID 154 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-155",
@@ -9969,6 +9969,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-155-question.png",
       "steps": {
         "en": [
@@ -9982,8 +9983,7 @@
           "NTA final answer key question ID 155 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-156",
@@ -10013,6 +10013,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-156-question.png",
       "steps": {
         "en": [
@@ -10025,8 +10026,7 @@
           "Do moles gas-phase atoms se ek mole gas-phase molecules bante hain. Independent particles kam hote hain.",
           "Entropy change bhi negative hai. ΔH < 0 aur ΔS < 0 wala option 2 choose karo."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-157",
@@ -10056,6 +10056,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-157-question.png",
       "steps": {
         "en": [
@@ -10069,8 +10070,7 @@
           "NTA final answer key question ID 157 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-158",
@@ -10100,6 +10100,7 @@
         "Hydrogen gas",
         "Oxygen gas"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "The anode is where oxidation occurs. Platinum serves as an inert electrode.",
@@ -10111,8 +10112,7 @@
           "Dilute sulfuric acid mein anode par water oxidise hota hai: 2H₂O → O₂ + 4H⁺ + 4e⁻.",
           "Anode product oxygen gas hai. Hydrogen cathode par banta hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-159",
@@ -10142,6 +10142,7 @@
         "Carbon monoxide forms carboxyhaemoglobin.",
         "Carbon monoxide reduces the oxygen-carrying capacity of blood."
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "Carbon monoxide forms during incomplete combustion and binds to haemoglobin, producing carboxyhaemoglobin.",
@@ -10153,8 +10154,7 @@
           "Haemoglobin CO ko oxygen se kaafi strongly bind karta hai, isliye blood ki oxygen-carrying capacity girti hai.",
           "Carboxyhaemoglobin ko oxyhaemoglobin se kam stable kehna galat hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-160",
@@ -10184,6 +10184,7 @@
         "1",
         "2"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "At the cathode, Ca²⁺ + 2e⁻ → Ca. Each mole of calcium needs 2 mol of electrons.",
@@ -10195,8 +10196,7 @@
           "Calcium ki amount 20 g/(40 g mol⁻¹) = 0.50 mol hai.",
           "Required electrons = 2 × 0.50 = 1 mol. Charge 1 faraday hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-161",
@@ -10226,6 +10226,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-161-question.png",
       "steps": {
         "en": [
@@ -10239,8 +10240,7 @@
           "NTA final answer key question ID 161 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-162",
@@ -10270,6 +10270,7 @@
         "+4 to +4",
         "0 to +4"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "In CH₄, each H has oxidation number +1. Charge balance gives x + 4 = 0, so carbon is −4.",
@@ -10281,8 +10282,7 @@
           "CCl₄ mein har Cl ka oxidation number −1 hai. x − 4 = 0 se carbon +4 hai.",
           "Toh carbon ka oxidation number −4 se +4 hota hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-163",
@@ -10312,6 +10312,7 @@
         "n-Hexane",
         "2,3-Dimethylbutane"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "Wurtz coupling of two molecules of the same alkyl halide gives a symmetrical alkane with an even carbon count.",
@@ -10323,8 +10324,7 @@
           "n-Heptane ke liye propyl aur butyl jaise do alag alkyl groups jodne padte hain.",
           "Dono groups khud se bhi couple karte hain, jisse mixture aata hai. Isliye n-heptane good yield mein nahi milta."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-164",
@@ -10354,6 +10354,7 @@
         "β-D-glucose and α-D-fructose",
         "α-D-glucose and β-D-glucose"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "Sucrose has an α-D-glucose residue and a β-D-fructose residue joined through their anomeric carbons.",
@@ -10365,8 +10366,7 @@
           "Hydrolysis glycosidic linkage todta hai, jisse glucose aur fructose 1:1 molar ratio mein milte hain.",
           "Option A ka glucose–fructose pair choose karo. Free sugars baad mein paani mein mutarotate kar sakte hain."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-165",
@@ -10396,6 +10396,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-165-question.png",
       "steps": {
         "en": [
@@ -10409,8 +10410,7 @@
           "NTA final answer key question ID 165 ke liye 2 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-166",
@@ -10440,6 +10440,7 @@
         "Both MgCl₂ and CaCl₂",
         "Only NaCl"
       ],
+      "numberedOptions": true,
       "steps": {
         "en": [
           "Hydrogen chloride supplies additional Cl⁻ to the solution.",
@@ -10451,8 +10452,7 @@
           "Added common ion se is mixture mein NaCl ki solubility kam hoti hai. Di gayi separation conditions mein calcium aur magnesium chlorides zyada soluble rehte hain.",
           "Isliye NaCl crystallise hota hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-167",
@@ -10482,6 +10482,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-167-question.png",
       "steps": {
         "en": [
@@ -10495,8 +10496,7 @@
           "NTA final answer key question ID 167 ke liye 2 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-168",
@@ -10526,6 +10526,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-168-question.png",
       "steps": {
         "en": [
@@ -10536,8 +10537,7 @@
           "Concentration badhne se same volume mein zyada reactant particles hote hain. Same temperature par per unit time collisions badh jaate hain.",
           "Energy barrier aur heat of reaction stated conditions mein reaction ki properties hain. Yahan collision frequency badalti hai, option 2."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-169",
@@ -10567,6 +10567,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-169-question.png",
       "steps": {
         "en": [
@@ -10579,8 +10580,7 @@
           "Free ion mein Hund’s rule se chaar unpaired d electrons milte hain. Spin-only moment μ = √[n(n + 2)] BM hai.",
           "n = 4 rakhne par μ = √24 ≈ 4.90 BM hai, option 4."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-170",
@@ -10610,6 +10610,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-170-question.png",
       "steps": {
         "en": [
@@ -10623,8 +10624,7 @@
           "NTA final answer key question ID 170 ke liye 3 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-171",
@@ -10654,6 +10654,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-171-question.png",
       "steps": {
         "en": [
@@ -10664,8 +10665,7 @@
           "Positive deviation mein mixture ka vapour pressure Raoult's law prediction se higher hai. Yeh tab hota hai jab unlike-molecule attraction overall original interactions se weaker ho.",
           "Listed textbook example mein acetone ethanol ki self-hydrogen-bonded network ko disrupt karta hai. Ethanol aur acetone positive deviation dete hain, option 3."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-172",
@@ -10695,6 +10695,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-172-question.png",
       "steps": {
         "en": [
@@ -10707,8 +10708,7 @@
           "Iodide methyl carbon par S_N2 mechanism se attack karta hai. Methyl–oxygen bond tootne par methyl iodide banta hai aur phenyl group oxygen ke saath phenol banata hai.",
           "Products C₆H₅OH aur CH₃I hain, option 3."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-173",
@@ -10738,6 +10738,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-173-question.png",
       "steps": {
         "en": [
@@ -10751,8 +10752,7 @@
           "NTA final answer key question ID 173 ke liye 4 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-174",
@@ -10782,6 +10782,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-174-question.png",
       "steps": {
         "en": [
@@ -10792,8 +10793,7 @@
           "Non-electrolyte ke liye van ’t Hoff factor i = 1 hai. ΔT𝒻 = iK𝒻m lagao.",
           "Depression 1 × 5.12 × 0.078 = 0.39936 K hai. Do decimal places par 0.40 K."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-175",
@@ -10823,6 +10823,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-175-question.png",
       "steps": {
         "en": [
@@ -10835,8 +10836,7 @@
           "Peroxodisulfuric acid H₂S₂O₈ mein do sulfur-containing groups –O–O– bridge se jude hain.",
           "Pyrosulfuric acid mein single oxygen bridge hota hai. Peroxodisulfuric acid, option 1, choose karo."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-176",
@@ -10866,6 +10866,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-176-question.png",
       "steps": {
         "en": [
@@ -10879,8 +10880,7 @@
           "NTA final answer key question ID 176 ke liye 2 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-177",
@@ -10910,6 +10910,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-177-question.png",
       "steps": {
         "en": [
@@ -10922,8 +10923,7 @@
           "Polybutadiene aur listed copolymers synthetic rubbers hain.",
           "Options mein natural polymer cis-1,4-polyisoprene hai, option 3."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-178",
@@ -10953,6 +10953,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-178-question.png",
       "steps": {
         "en": [
@@ -10965,8 +10966,7 @@
           "Diagonal ki length √3a hai aur ismein chaar atomic radii aate hain, toh 4r = √3a.",
           "a = 288 pm rakhne par r = √3 × 288/4 pm = 72√3 pm ≈ 124.7 pm, option 3."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "neet-2020-09-13-f1-179",
@@ -10996,6 +10996,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-179-question.png",
       "steps": {
         "en": [
@@ -11009,8 +11010,7 @@
           "NTA final answer key question ID 179 ke liye 1 confirm karti hai."
         ]
       },
-      "solutionKind": "guided",
-      "numberedOptions": true
+      "solutionKind": "guided"
     },
     {
       "id": "neet-2020-09-13-f1-180",
@@ -11040,6 +11040,7 @@
         "",
         ""
       ],
+      "numberedOptions": true,
       "questionImage": "/paper-assets/neet-2020-09-13-f1-180-question.png",
       "steps": {
         "en": [
@@ -11052,8 +11053,7 @@
           "BeF₂ aur CO₂ dono linear hain aur central atom ke opposite sides par equal bonds hain. Dono ka net dipole zero hai.",
           "1,4-dichlorobenzene mein same chlorine substituents opposite hain. Unke dipoles bhi cancel hote hain, isliye option 2 ke chaaron molecules ka dipole zero hai."
         ]
-      },
-      "numberedOptions": true
+      }
     },
     {
       "id": "jee-2026-04-05-1-domestic-695278301",
@@ -24628,6 +24628,14 @@
       "reason": "Worked solution requires review for 347577595"
     },
     {
+      "paper": "neet-2020-09-13-f1",
+      "reason": "Worked solution requires review for 26"
+    },
+    {
+      "paper": "neet-2020-09-13-f1",
+      "reason": "Worked solution requires review for 31"
+    },
+    {
       "paper": "jee-2026-04-05-1-domestic",
       "reason": "Worked solution requires review for 695278321"
     },
@@ -24898,14 +24906,6 @@
     {
       "paper": "jee-2026-04-04-1-domestic",
       "reason": "Worked solution requires review for 695278295"
-    },
-    {
-      "paper": "neet-2020-09-13-f1",
-      "reason": "Restriction enzyme wording and keyed option need review for 26"
-    },
-    {
-      "paper": "neet-2020-09-13-f1",
-      "reason": "Textbook use of algae and keyed option need review for 31"
     }
   ],
   "stats": {
