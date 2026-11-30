@@ -37,3 +37,10 @@ Real Exam Mode supports JEE Main Paper 1 and NEET UG for 2024–2026. Full past 
 Real Exam Mode saves the active mock in the current browser tab, including its absolute deadline. On refresh it checks that the questions and answer keys still match the saved paper. After submission, chapter practice links and a focused review list reflect incorrect, skipped and slow correct answers from that mock. Performance keeps the most recent 30 full mock summaries in this browser. Reopen a mock to see its subject and question outcomes, or retry its incorrect and skipped questions that are still in the catalog. Retrying preserves the original mock score. Run `npm test` to check draft validation and diagnostic grouping.
 
 Mock progress groups saved scores by exam, year and maximum marks. Pick two mocks from a group to compare marks, answered questions, skips and accuracy on answered questions. The score trend displays the eight most recent results in that group.
+
+
+## Security and indexing
+
+The static site sends a Content Security Policy that allows site scripts, approved diagram hosts and Google Fonts. Embedding is blocked. The build checks imported HTML, SVG references and URLs against the question renderer's allowlist before publishing. Run `npm ci` followed by `npm test` and `npm run build` to validate a release.
+
+Canonical URLs default to the production site. Set `SITE_URL` to an HTTPS origin when moving to a new primary domain. The sitemap includes exam, subject and chapter pages and qualifying worked solutions. New rich solution URLs come from a stable sample keyed by question ID. Practice filters, personal pages and JSON downloads carry noindex signals.

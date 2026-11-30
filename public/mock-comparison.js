@@ -65,9 +65,15 @@ export function renderMockComparison(root,results,detailUrl,escape){
         const width=Math.abs(zero-end);
         const left=Math.min(zero,end);
         return `<li><a href="${detailUrl(result.id)}" title="${escape(result.title)}">${escape(dateStamp.format(result.at))}</a>
-          <span class="mock-score-track" aria-hidden="true" style="--zero:${zero}%"><span class="mock-score-bar${result.marks<0?' negative':''}" style="--start:${left}%;--length:${width}%"></span></span>
+          <span class="mock-score-track" aria-hidden="true" data-zero="${zero}"><span class="mock-score-bar${result.marks<0?' negative':''}" data-start="${left}" data-length="${width}"></span></span>
           <strong>${escape(result.marks)} / ${escape(result.maxMarks)}</strong></li>`;
       }).join('')}</ul>`;
+    for(const track of trend.querySelectorAll('.mock-score-track')){
+      track.style.setProperty('--zero',track.dataset.zero+'%');
+      const bar=track.firstElementChild;
+      bar.style.setProperty('--start',bar.dataset.start+'%');
+      bar.style.setProperty('--length',bar.dataset.length+'%');
+    }
     if(group.results.length<2){
       comparisonArea.innerHTML='<p>Complete a second full mock in this exam and year to compare the two results.</p>';
       return;

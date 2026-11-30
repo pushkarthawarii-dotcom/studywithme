@@ -43,6 +43,10 @@ jobs:
           path: hinglish-artifacts
           merge-multiple: true
       - run: python scripts/merge_hinglish.py hinglish-artifacts data/mirror-hinglish
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22
+      - run: npm ci
       - run: npm run build
       - run: |
           git add data/mirror-hinglish

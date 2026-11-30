@@ -215,3 +215,12 @@ main{width:min(1440px,100%);padding:30px clamp(16px,3.6vw,56px) 44px}h1{font-siz
 .mock-compare-controls{margin-top:10px}
 .mock-compare-controls select{min-width:0;text-overflow:ellipsis}
 .mock-comparison-note{font-size:.85rem}
+
+img.logo{object-fit:contain;background:white;padding:0;flex-shrink:0}
+
+.breadcrumbs ol{display:flex;flex-wrap:wrap;gap:6px 10px;list-style:none;padding:0;margin:0 0 16px;font-size:.86rem}
+.breadcrumbs li+li::before{content:'›';margin-right:10px;color:var(--muted)}
+.breadcrumbs [aria-current]{color:var(--muted)}
+.solution-options{display:grid;gap:8px;list-style:none;padding:0}
+.solution-options li{overflow-wrap:anywhere}
+.solution-options .pyq-rich{display:inline-block}

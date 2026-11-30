@@ -22,8 +22,11 @@ jobs:
         run: |
           set -o pipefail
           python scripts/import_nta.py 2>&1 | tee import.log
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020
+        with:
+          node-version: 22
       - name: Validate site build
-        run: npm run build
+        run: npm ci && npm run build
       - name: Save reviewed catalog changes
         run: |
           git add data/catalog.json
