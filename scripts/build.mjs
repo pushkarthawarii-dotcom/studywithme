@@ -8,6 +8,7 @@ import { gunzipSync } from 'node:zlib';
 import demo from '../data/demo.mjs';
 import { examGuides } from '../data/exam-guide.mjs';
 import { encodeLd, pageSchema } from './search-metadata.mjs';
+import { simplifyHinglishMarkup, simplifyHinglishOptions, simplifyPlainHinglish } from './hinglish-style.mjs';
 import { httpsUrl, validatePublishedQuestion } from './markup-security.mjs';
 const load = (file, fallback) => {
   try { return JSON.parse(gunzipSync(readFileSync('data/'+file+'.json.gz')).toString()); }
@@ -103,8 +104,13 @@ for(const part of [...archive,previousMirror,...pdfArchive]){
     mirror.questions.push({
       ...q,
       chapter:canonicalPyqChapter(q.exams[0],chapter),
-      ...(validEdition?{promptMarkupHi:edition.prompt,optionMarkupHi:usePaperOptions?q.optionMarkup:edition.options,solutionMarkupHi:edition.solution}:{}),
-      ...(reviewedHinglish?{steps:{...q.steps,hi:translation.steps}}:{})
+      ...(validEdition?{
+        promptMarkupHi:simplifyHinglishMarkup(edition.prompt),
+        optionMarkupHi:usePaperOptions?q.optionMarkup:simplifyHinglishOptions(edition.options),
+        solutionMarkupHi:simplifyHinglishMarkup(edition.solution),
+      }:{}),
+      ...(reviewedHinglish?{steps:{...q.steps,hi:translation.steps}}:{}),
+      ...(reviewedHinglish&&translation.prompt?{promptHi:translation.prompt,promptMarkupHi:undefined}:{})
     });
   }
   mirror.deferred.push(...part.deferred);
@@ -148,11 +154,11 @@ const originalByPath = new Map();
 mkdirSync('dist/original',{recursive:true});
 for(const {id,exam,subject,chapter,questions:items} of original){
   originalByPath.set('/chapters/'+[exam,subject,chapter].map(slug).join('/'), {id,exam,subject,chapter,count:items.length});
-  writeFileSync('dist/original/'+id+'.json',JSON.stringify(items));
+  writeFileSync('dist/original/'+id+'.json',JSON.stringify(items.map(simplifyPlainHinglish)));
 }
 const paperDetails = new Map();
 const practiceCatalog = questions.map(q=>{
-  const {permissionEvidence,solutionPermission,...published}=q;
+  const {permissionEvidence,solutionPermission,...published}=simplifyPlainHinglish(q);
   if(!q.promptMarkup)return published;
   const {promptMarkup,optionMarkup,solutionMarkup,promptMarkupHi,optionMarkupHi,solutionMarkupHi,...summary}=published;
   const detailGroup = slug(q.sourceUrl.split('/').at(-2));

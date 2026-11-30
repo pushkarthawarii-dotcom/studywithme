@@ -106,6 +106,18 @@
       "Origin ke saath triangle ka area |4 × (−4) − 3 × (−3)|/2 = 7/2 hai, option C."
     ]
   },
+  "mirror-jee-main-2026-mnrqi2lu": {
+    "expectedFingerprint": "66b2bf5dbcfe3715a12b806a28c0d5a42ca1ead10b37a53841bb37e77e3119af",
+    "expectedOptionIndex": 1,
+    "usePaperOptions": true,
+    "prompt": "Planck's constant h, length L, mass M aur time T ke terms mein gravitational constant G ki dimensions kya hain?",
+    "steps": [
+      "Newton ka formula lo: F = Gm₁m₂/r². G ko akela rakho: G = Fr²/(m₁m₂).",
+      "Force ki dimensions [F] = MLT⁻² hain. Isse [G] = (MLT⁻²) × L²/M² = L³/(MT²).",
+      "Ab h ki dimensions dekho. E = hf se h = E/f, isliye [h] = (ML²T⁻²)/(T⁻¹) = ML²/T.",
+      "Option B mein hL/(TM²) diya hai. [h] rakhte hi (ML²/T) × L/(TM²) = L³/(MT²) milta hai. Yahi G ki dimensions hain, isliye B sahi hai."
+    ]
+  },
   "mirror-jee-main-2026-mnrroayj": {
     "expectedAnswer": "11.44",
     "steps": [
